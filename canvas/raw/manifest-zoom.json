@@ -1,0 +1,186 @@
+[
+  {
+    "item": "https://emory.zoom.us/rec/share/CReyidBeqlgNeUb5sf-SxwWsrPmfvVloGorRXnwXnxB6jP6mP8C96AF3I1UEsljS.zpKfbdUFhBEtmisd",
+    "title": "HLTH 250 Zoom class recording, 2026-08-27 (Module 1 - Thursday)",
+    "status": "ok",
+    "original": null,
+    "text": "transcripts/2026-08-27_Module-1_Thursday.md",
+    "reason": "374 cues; {\"ok\":true,\"status\":200,\"len\":62585,\"date\":\"Aug 27, 2026\"}"
+  },
+  {
+    "item": "https://emory.zoom.us/rec/share/04QAjdy0qL6lKQGX-kRTAHna6Doo0p4MEP1fzVGqMzz39vYNX8kBXD3WfQyME9Q.dpk8ZdwyEY5E-ChV",
+    "title": "HLTH 250 Zoom class recording, 2026-09-01 (Module 2 - Tuesday)",
+    "status": "ok",
+    "original": null,
+    "text": "transcripts/2026-09-01_Module-2_Tuesday.md",
+    "reason": "315 cues; {\"ok\":true,\"status\":200,\"len\":47216,\"date\":\"Sep 1, 2026\"}"
+  },
+  {
+    "item": "https://emory.zoom.us/rec/share/T9ce0M_kmFFSgQSEmQYWDoK-aomsVV9DPuRBpeZ50Q3SdYYROsTbopGrRKNshkEY.TQd1sINHNiYYJmqR",
+    "title": "HLTH 250 Zoom class recording, 2026-09-03 (Module 2 - Thursday)",
+    "status": "ok",
+    "original": null,
+    "text": "transcripts/2026-09-03_Module-2_Thursday.md",
+    "reason": "398 cues; {\"ok\":true,\"status\":200,\"len\":50489,\"date\":\"Sep 3, 2026\"}"
+  },
+  {
+    "item": "https://emory.zoom.us/rec/share/YSdVxVSGZgrlAjWusvUc6S2e6ZVODIPzcaHe1AtNlSVUSbZw6u7ViPEslHYnUuAy.RxEliwoYySKJajqU",
+    "title": "HLTH 250 Zoom class recording, 2026-09-08 (Module 3 - Tuesday)",
+    "status": "ok",
+    "original": null,
+    "text": "transcripts/2026-09-08_Module-3_Tuesday.md",
+    "reason": "355 cues; {\"ok\":true,\"status\":200,\"len\":53982,\"date\":\"Sep 8, 2026\"}"
+  },
+  {
+    "item": "https://emory.zoom.us/rec/share/Tu3w61LI4jFVbs9xsazQSidDrhWnZDue1773ZJEIQPGQ09eesjXU3rEPc3UOW6g5.DR4gm7v-lUjfxkHk",
+    "title": "HLTH 250 Zoom class recording, 2026-09-10 (Module 3 - Thursday)",
+    "status": "ok",
+    "original": null,
+    "text": "transcripts/2026-09-10_Module-3_Thursday.md",
+    "reason": "466 cues; {\"ok\":true,\"status\":200,\"len\":66184,\"date\":\"Sep 10, 2026\"}"
+  },
+  {
+    "item": "https://emory.zoom.us/rec/share/WbUpzJSNb8fnM6XYwvgE-yroZB96XU0l-JPQlq95LxOchSrl5cmr9xOF5VA7Bc3d.uNb52XvZHbj5cQo5",
+    "title": "HLTH 250 Zoom class recording, 2026-09-15 (Module 4 - Tuesday)",
+    "status": "ok",
+    "original": null,
+    "text": "transcripts/2026-09-15_Module-4_Tuesday.md",
+    "reason": "360 cues; {\"ok\":true,\"status\":200,\"len\":61122,\"date\":\"Sep 15, 2026\"}"
+  },
+  {
+    "item": "https://emory.zoom.us/rec/share/vHukxc3CfWorMvw8ZWh75IOIZLaNKhN9RIXRX63VjCM-9uvH2R5FHIlw1EJK_Q7A.QCGCH9-7L36wVy6o",
+    "title": "HLTH 250 Zoom class recording, 2026-09-17 (Module 4 Thursday)",
+    "status": "failed",
+    "original": null,
+    "text": null,
+    "reason": "no Zoom transcript pulled. grab log: error: timeout: no response for 'evaluate' after 15s. A browser context is connected, so the extension is reachable — this is usually an oversized or slow response, not a dead extension. The outcome is unknown, not failed: run 'interceptor read' to see whether the action landed before retrying it. If it persists, the tab may be busy or the response too large (narrow with --text-only"
+  },
+  {
+    "item": "https://emory.zoom.us/rec/share/Uf07E-zXAPL47ZYdRZYSHwVJq6k9nKEBWc71fjJ05CJEysRP0pWnKwi_wP2_u2Pk.h52vRCaJcJ4_K6hp",
+    "title": "HLTH 250 Zoom class recording, 2026-09-24 (Module 5 - Thursday)",
+    "status": "ok",
+    "original": null,
+    "text": "transcripts/2026-09-24_Module-5_Thursday.md",
+    "reason": "252 cues; {\"ok\":true,\"status\":200,\"len\":42676,\"date\":\"Sep 24, 2026\"}"
+  },
+  {
+    "item": "https://emory.zoom.us/rec/share/oW-WyAXv4Q1xEVpJZjlCBCzGooNjk0HC47PoQ6bOFZO7FpZBjz7Jw786WECgPOgS.-qd1u9UfIYLoR-hh",
+    "title": "HLTH 250 Zoom class recording, 2026-09-29 (Module 6 - Tuesday)",
+    "status": "ok",
+    "original": null,
+    "text": "transcripts/2026-09-29_Module-6_Tuesday.md",
+    "reason": "141 cues; {\"ok\":true,\"status\":200,\"len\":31340,\"date\":\"Sep 29, 2026\"}"
+  },
+  {
+    "item": "https://emory.zoom.us/rec/share/2X3Jm_qG0hQ4E_EgzZBw61XIg1fLjC9HhqKsrjQPmStWZSfwsAeEXORgYPKguavF.V32AmIeuX3pAIO_M",
+    "title": "HLTH 250 Zoom class recording, 2026-10-01 (Module 6 - Thursday)",
+    "status": "ok",
+    "original": null,
+    "text": "transcripts/2026-10-01_Module-6_Thursday.md",
+    "reason": "310 cues; {\"ok\":true,\"status\":200,\"len\":42159,\"date\":\"Oct 1, 2026\"}"
+  },
+  {
+    "item": "https://emory.zoom.us/rec/share/I22YzSPpL8xpqYxdpOz3jaYdV8srBJAFqcY9qWW5uE-Qr_Z0z3JdAeBZU1HUM2qi.Db2_yD57_H_r0qPe",
+    "title": "HLTH 250 Zoom class recording, 2026-10-08 (Module 7 - Thursday)",
+    "status": "ok",
+    "original": null,
+    "text": "transcripts/2026-10-08_Module-7_Thursday.md",
+    "reason": "329 cues; {\"ok\":true,\"status\":200,\"len\":54193,\"date\":\"Oct 8, 2026\"}"
+  },
+  {
+    "item": "https://emory.zoom.us/rec/share/Bt41cIiVVLGxsvTowDTgRM5-QOLuk-blxRiggZmblAXE9wttxpqbpNcxxWBh3vxm.7K253MkPNUThPwCT",
+    "title": "HLTH 250 Zoom class recording, 2026-10-15 (Module 8 - Thursday)",
+    "status": "ok",
+    "original": null,
+    "text": "transcripts/2026-10-15_Module-8_Thursday.md",
+    "reason": "316 cues; {\"ok\":true,\"status\":200,\"len\":46564,\"date\":\"Oct 15, 2026\"}"
+  },
+  {
+    "item": "https://emory.zoom.us/rec/share/u-sazDu0AEHdivyox85HhIf5ZB5iZBQdLVgi1R2i1bwModMg9u3c8kOoJkvzfo_O.vnEIlS0ZulLkvr3H",
+    "title": "HLTH 250 Zoom class recording, 2026-10-20 (Module 9 - Tuesday)",
+    "status": "ok",
+    "original": null,
+    "text": "transcripts/2026-10-20_Module-9_Tuesday.md",
+    "reason": "281 cues; {\"ok\":true,\"status\":200,\"len\":62837,\"date\":\"Oct 20, 2026\"}"
+  },
+  {
+    "item": "https://emory.zoom.us/rec/share/rm2CU8LI_d_HWj2CbBd3P2M5JlMSMLQnQnJrSX9rJKl-uacQ9bDVwxDQPsTWJpIw.3wqaDgb9FnOL-1Aw",
+    "title": "HLTH 250 Zoom class recording, 2026-10-22 (Module 9 - Thursday)",
+    "status": "ok",
+    "original": null,
+    "text": "transcripts/2026-10-22_Module-9_Thursday.md",
+    "reason": "285 cues; {\"ok\":true,\"status\":200,\"len\":37221,\"date\":\"Oct 22, 2026\"}"
+  },
+  {
+    "item": "https://emory.zoom.us/rec/share/vHXgbqZlwDuuHNBPXkVVGwRZwqEDQR9ja4S6w-Tz5UND-SXkGg0GcXrU44E_TeHy.X61w7z-7OseMhC6A",
+    "title": "HLTH 250 Zoom class recording, 2026-10-27 (Module 10 - Tuesday)",
+    "status": "ok",
+    "original": null,
+    "text": "transcripts/2026-10-27_Module-10_Tuesday.md",
+    "reason": "360 cues; {\"ok\":true,\"status\":200,\"len\":77686,\"date\":\"Oct 27, 2026\"}"
+  },
+  {
+    "item": "https://emory.zoom.us/rec/share/DnLvAh2wni2ioF1s4FKpgANBED-14YYDLCky6I4d6W3jlUdjWpx33odOHDPmxL0L._dFNYkiIAryPPGoT",
+    "title": "HLTH 250 Zoom class recording, 2026-11-03 (Module 10 - Tuesday)",
+    "status": "ok",
+    "original": null,
+    "text": "transcripts/2026-11-03_Module-10_Tuesday.md",
+    "reason": "240 cues; {\"ok\":true,\"status\":200,\"len\":52653,\"date\":\"Nov 3, 2026\"}"
+  },
+  {
+    "item": "https://emory.zoom.us/rec/share/_p7RWLbx8B47PeokLkmusNd6gan1O8eOTwZeXBBDZHdikzgR9lmDB6kwfkHqCNlo.cKzhlG8SZqfBF808",
+    "title": "HLTH 250 Zoom class recording, 2026-11-05 (Module 11- Thursday)",
+    "status": "ok",
+    "original": null,
+    "text": "transcripts/2026-11-05_Module-11_Thursday.md",
+    "reason": "251 cues; {\"ok\":true,\"status\":200,\"len\":43764,\"date\":\"Nov 5, 2026\"}"
+  },
+  {
+    "item": "https://emory.zoom.us/rec/share/sXsZLHnf55kgkg83Q__bdVMJcnX_zqny_Mg_-A-FeKyc0sdpEqov1ru71T4yvRI.r-7nqdZX3-nwAL_P",
+    "title": "HLTH 250 Zoom class recording, 2026-11-10 (Module 12 - Tuesday)",
+    "status": "ok",
+    "original": null,
+    "text": "transcripts/2026-11-10_Module-12_Tuesday.md",
+    "reason": "267 cues; {\"ok\":true,\"status\":200,\"len\":53758,\"date\":\"Nov 10, 2026\"}"
+  },
+  {
+    "item": "https://emory.zoom.us/rec/share/Vb-7S5Dqf2pK6QihIHProbditRSXIN0FPlzCfrLNOeuT7KQBA0qcqHGYgq87PCWV.d-7ky5PUE-lKFxBA",
+    "title": "HLTH 250 Zoom class recording, 2026-11-12 (Module 12 - Thursday)",
+    "status": "ok",
+    "original": null,
+    "text": "transcripts/2026-11-12_Module-12_Thursday.md",
+    "reason": "65 cues; {\"ok\":true,\"status\":200,\"len\":13294,\"date\":\"Nov 12, 2026\"}"
+  },
+  {
+    "item": "https://emory.zoom.us/rec/share/_dWgzIZ72L33UevPnEAfZSUZbsfCjWEjXxB3D0U2e8bRivoisVeu52GzYXwIS_vM.6kxm07RdVR3RtiPh",
+    "title": "HLTH 250 Zoom class recording, 2026-11-17 (Module 13 - Tuesday)",
+    "status": "ok",
+    "original": null,
+    "text": "transcripts/2026-11-17_Module-13_Tuesday.md",
+    "reason": "379 cues; {\"ok\":true,\"status\":200,\"len\":85249,\"date\":\"Nov 17, 2026\"}"
+  },
+  {
+    "item": "https://emory.zoom.us/rec/share/BR9-zQPcjpkKbMWZh9Ex1fmtMA6OVV65vkDHDK_KZZc8HHpYzA43QYxwOFjUFEQ.lrKqQieX8b2sXFYl",
+    "title": "HLTH 250 Zoom class recording, 2026-11-19 (Module 13 - Thursday)",
+    "status": "ok",
+    "original": null,
+    "text": "transcripts/2026-11-19_Module-13_Thursday.md",
+    "reason": "280 cues; {\"ok\":true,\"status\":200,\"len\":42750,\"date\":\"Nov 19, 2026\"}"
+  },
+  {
+    "item": "https://emory.zoom.us/rec/share/pGb9HP4kt0bHtMizqXnZKG9WHBtr2yPLrvvftP2scdSMCFUrNRHOU6NohxtNe6my.5IxncphyCFhoIonN",
+    "title": "HLTH 250 Zoom class recording, 2026-12-01 (Module 14 - Tuesday)",
+    "status": "ok",
+    "original": null,
+    "text": "transcripts/2026-12-01_Module-14_Tuesday.md",
+    "reason": "345 cues; already have"
+  },
+  {
+    "item": "https://emory.zoom.us/rec/share/UiikhQSMaBqS2WwVcL8XHvQd6M6VU7qcBkpeIaqJBQZHgrMVR8e04lFp1xkax_HV.3iWUqcZSDnpn82mz",
+    "title": "HLTH 250 Zoom class recording, 2026-12-03 (Module 14 - Thursday)",
+    "status": "ok",
+    "original": null,
+    "text": "transcripts/2026-12-03_Module-14_Thursday.md",
+    "reason": "107 cues; already have"
+  }
+]

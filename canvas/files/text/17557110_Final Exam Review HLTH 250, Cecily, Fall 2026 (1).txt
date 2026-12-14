@@ -1,0 +1,280 @@
+Final Exam Review
+HLTH 250, Fall 2026
+Module 4, Epidemiology
+Module 7, Ethics
+Module 9, Intervention Design
+Epidemiology
+Module 4
+Materials:
+ ● Foundations of Global Health,
+    pgs. 56-58, 86-92, 112-119
+ ● Foundations of Global Health
+    pgs. 66-83
+ ● Record Lecture: Global burden
+    of disease and indicators by Dr
+    Senait Kebede
+Disease trends, incidence, and prevalence
+
+What is Epidemiology?
+→ The study of the distribution and determinants of
+health-related states or events in populations.
+→ Examines patterns of disease and health outcomes.
+→ Helps identify factors associated with disease
+occurrence.
+→ Uses population-level evidence to guide public health
+action.
+                       Incidence and Prevalence
+ Understanding Incidence                       Understanding Prevalence
+Incidence measures the occurrence of new     Prevalence measures the proportion of a
+cases of a disease in a population over a    population that has a particular disease at a
+specified period.                            specified point or during a specified period.
+Helps assess the risk of developing a        Includes both new and previously existing
+disease.                                     cases.
+Useful for identifying emerging health       Helps measure the overall burden of
+threats and evaluating prevention efforts.   disease in a population.
+
+
+Calculation: NEW cases during a period/      Calculation: EXISTING cases at a specific
+Population at risk at the beginning          time/ Total population t that time
+  Factors that affect the health of populations
+Epidemiologists describe disease
+distribution using three major
+characteristics:
+1. Person: Who is affected?
+    a. Age, sex, occupation,
+       socioeconomic status
+2. Place: Where is the disease occurring?
+    a. Countries, regions, neighborhoods,
+       communities
+3. Time: When is the disease occurring?
+    a. Seasonal patterns, outbreaks,
+       long-term trends
+Global Burden of Disease
+Measures:
+DALY: Disability-adjusted
+life years
+YLL: Years of life lost
+YLD: Years lived with
+disability
+QALY: Quality-adjusted
+life years
+Where Does GBD Data Come From?
+- Data sources: Population-based surveys, health
+measurements, and epidemiological studies.
+- Data collection: Hundreds to thousands of datasets
+compiled by IHME.
+- Data analysis: Statistical and mathematical modeling to
+generate estimates.
+- Data tools: Comparisons of mortality, DALYs, diseases, and
+risk factors across countries, age groups, and time.
+Using GBD Estimates to Influence Health Policy
+● Identify major causes of disease, disability, and death.
+● Determine which populations experience the greatest
+  disease burden.
+● Use Comparative Risk Assessment (CRA) to estimate
+  disease burden attributable to risk factors.
+● Use counterfactual scenarios to estimate potential health
+  improvements from reducing exposures.
+● Guide public health interventions, funding, and policy
+  decisions.
+                  9
+
+
+
+
+Questions?
+End of Module 4
+                                Learning Objectives:
+
+                                 1.   Reflect on the role of politics and history in health
+Ethics Module 7                  1.   Identify the Impact of social inequalities on health
+                                 -    Analyze how factors such as poverty, racism, and gender
+                                      inequality shape health outcomes at both individual and
+                                      population levels.
+Materials:                       1.   Define structural violence and recognize how social, economic,
+ ● Foundations of Global              and political structures contribute to health disparities.
+    Health, pgs. 324-332
+ ● SAMJ Benatar Festschrift      1.   Differentiate between proximal and distal interventions
+    Research Ethics 2026
+                                 1.   Examine why medical professionals are often not equipped to
+ ● Recorded Lectures: Ethics,         address structural causes of poor health and discuss the
+    Health and Human Rights           importance of interdisciplinary approaches.
+    and Access to Genetic
+    Resources and Benefit        1.   Apply case study Insights to global health practice
+    Sharing
+                                 1.   Encourage critical analysis of how awareness of structural
+                                      violence can inform better clinical care, public health policy, and
+                                      advocacy.
+     The                           Historical development examples:
+
+Foundations of
+Research Ethics                     ● World War II and unethical human
+                                      experimentation
+
+
+       Ethics vs. Morals            ● Nuremberg Code (1947)
+
+ Morals: Individual or cultural
+beliefs about right and wrong.      ● Declaration of Helsinki (1964)
+
+
+Ethics: Principles and standards    ● Belmont Report (1979)
+  used to guide behavior and
+            decisions.
+The Three Core Principles of
+Research Ethics
+Respect for persons→ Respect individual autonomy and informed
+decision-making.
+Beneficence → Maximize potential benefits and minimize potential
+harms.
+Justice → Distribute the risks and benefits of research equitably.
+
+
+● These emerged from the Belmont Report
+                                   Examples:
+  Structural                       ● Poverty and unemployment
+ Violence and                      ● Inadequate housing
+                                   ● Limited healthcare access
+    Health                         ● Food and water insecurity
+                                   ● Racism and gender inequality
+                                   ● Unequal distribution of resources
+ What is structural violence?
+
+Social, economic, political, and
+                                   Distal vs. Proximal Interventions
+ cultural systems that prevent
+individuals or populations from    ● Distal: Address underlying social
+meeting their basic needs and        and economic conditions.
+  reaching their full potential.   ● Proximal: Address immediate
+                                     health needs and barriers to care.
+           Applying Proximal and Distal Interventions
+Proximal Interventions: Addressing Direct Causes
+
+→Improve access to adequate nutrition and food.
+
+→Treat childhood illnesses and infections.
+→Provide nutritional supplementation and
+therapeutic feeding.
+Distal Interventions: Addressing Underlying and
+Basic Causes
+
+→Improve access to clean water, sanitation, and
+healthcare infrastructure.
+→Strengthen community resources and social
+support systems.
+→Address broader economic, political, and social
+inequalities.
+Applying Structural                    Rural Haiti and Rwanda:
+                                       ● Limited access to healthcare and
+Violence to Clinical                     infrastructure.
+                                       ● Community-based healthcare
+     Medicine                            approaches.
+                                       ● Home-based care and community
+           Baltimore, US                 health workers.
+● Disparities in HIV/AIDS treatment.   ● Addressing transportation,
+                                         nutrition, sanitation, and
+● Differences in access to               medication access.
+  medications and preventive care.
+                                       Key takeaway: Health outcomes are
+● Racism, poverty, and lack of
+                                       influenced by both medical treatment
+  insurance contributed to unequal
+                                       and the conditions in which people live.
+  outcomes.
+Ethics in Global Health Research: Power, Equity, and
+                     Exploitation
+Challenges in Global Health Research     Moving Toward More Equitable
+                                         Research
+ ● Unequal power relationships
+   between researchers and                ● Community participation.
+   communities.                           ● Local and international research
+ ● Exploitation of vulnerable               oversight.
+   populations.                           ● Respect for cultural contexts.
+ ● Differences in access to research      ● Equitable access to research
+   benefits.                                findings and benefits.
+ ● Cultural and social considerations.    ● Responsible sharing of data,
+ ● Unequal control over research            patents, and medicines.
+   data and resources.
+                  17
+
+
+
+
+Questions?
+End of Module 7
+Intervention
+Design Module 9
+Materials:
+ ● Foundations of Global
+    Health: 271-283, 424-434,
+    446-452 (for Examples)
+ ● Redefining global health-
+    care delivery – Kim, Farmer,
+    Porter
+ ● Section 2: Types of
+    intervention and their
+    development
+ ● Recorded: Global health
+    intervention design (RHC)
+    and Global health delivery
+    models (RHC)
+            Global Health Delivery Models                               19
+
+
+
+
+Kim, Farmer, and Porter's framework identifies four components of
+effective global health delivery:
+1. Care delivery value chains: Coordinate prevention, diagnosis,
+treatment, and ongoing care.
+2. Shared delivery infrastructure: Integrate services, personnel, and
+facilities to reduce duplication.
+3. Aligning with external context: Address local barriers, social
+determinants, and economic conditions.
+4. Economic and social development: Use healthcare investments to
+promote health equity and community well-being.
+                                       20
+
+
+
+
+Types of Interventions: Preventative
+                                      21
+
+
+
+
+Types of Interventions: Therapeutic
+           PRECEDE-PROCEED Model
+PRECEDE – Before implementation
+
+1. Social assessment – Identify community needs and quality-of-life concerns.
+
+2. Epidemiological assessment – Identify health problems and population health data.
+3. Behavioral and environmental assessment – Identify contributing behaviors and environmental
+factors.
+4. Educational and ecological assessment – Identify factors that enable or reinforce change.
+5. Administrative and policy assessment – Identify available resources, services, and policies.
+PROCEED – Implementation and evaluation
+6. Implementation – Deliver the intervention.
+7. Process evaluation – Was the intervention delivered as planned?
+8. Impact evaluation – Did behaviors or environmental conditions change?
+
+9. Outcome evaluation – Did health outcomes improve?
+                         Evaluating Global
+                         Health Interventions
+When evaluating a potential intervention, consider:
+- Effectiveness: Does it improve health outcomes?
+- Accessibility: Can the intended population access it?
+- Cultural relevance: Does it align with local beliefs and practices?
+- Feasibility: Are sufficient resources, personnel, and infrastructure available?
+- Sustainability: Can the intervention continue long-term?
+- Equity: Does it reduce or worsen existing health disparities?
+                  24
+
+
+
+
+Questions?
+End of Module 9
+

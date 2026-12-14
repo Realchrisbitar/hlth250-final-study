@@ -1,0 +1,890 @@
+[
+  {
+    "item": "https://blackmamasmatter.org/",
+    "title": "Black Mamas Matter Alliance - Advancing Black Maternal Health, Rights &amp; Justice.",
+    "status": "ok",
+    "original": "readings/originals/blackmamasmatter-org.html",
+    "text": "readings/text/blackmamasmatter-org.md",
+    "reason": "text via pandoc (html to gfm)"
+  },
+  {
+    "item": "https://www.hhrjournal.org/2019/06/commentary-metoo-meets-global-health-a-call-to-action/",
+    "title": "COMMENTARY #MeToo Meets Global Health: A Call to Action &#8211; HHR Journal",
+    "status": "ok",
+    "original": "readings/originals/hhrjournal-org-2019-06-commentary-metoo-meets-global-health-a-call-to-action.html",
+    "text": "readings/text/hhrjournal-org-2019-06-commentary-metoo-meets-global-health-a-call-to-action.md",
+    "reason": "text via pandoc (html to gfm)"
+  },
+  {
+    "item": "https://www.thinkglobalhealth.org/article/white-supremacy-global-health",
+    "title": "White Supremacy in Global Health | Think Global Health",
+    "status": "ok",
+    "original": "readings/originals/thinkglobalhealth-org-article-white-supremacy-global-health.html",
+    "text": "readings/text/thinkglobalhealth-org-article-white-supremacy-global-health.md",
+    "reason": "text via pandoc (html to gfm)"
+  },
+  {
+    "item": "https://www.thenewhumanitarian.org/opinion/first-person/2020/08/18/MSF-Amsterdam-aid-institutional-racism",
+    "title": "",
+    "status": "failed",
+    "original": null,
+    "text": null,
+    "reason": "Cloudflare bot challenge, not cleared in Interceptor browser tab (retried at 25 s)"
+  },
+  {
+    "item": "https://www.cdc.gov/training-publichealth101/php/training/introduction-to-public-health.html",
+    "title": "Introduction to Public Health",
+    "status": "ok",
+    "original": "readings/originals/cdc-training-publichealth101-introduction-to-public-health.html",
+    "text": "readings/text/cdc-training-publichealth101-introduction-to-public-health.md",
+    "reason": "text via Interceptor browser capture (text --markdown); HTML saved from the rendered DOM"
+  },
+  {
+    "item": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11292357/",
+    "title": "Digital epidemiology: harnessing big data for early detection and monitoring of viral outbreaks - PMC",
+    "status": "ok",
+    "original": "readings/originals/pmc-ncbi-nlm-nih-gov-articles-pmc11292357.html",
+    "text": "readings/text/pmc-ncbi-nlm-nih-gov-articles-pmc11292357.md",
+    "reason": "text via pandoc (html to gfm)"
+  },
+  {
+    "item": "https://www.who.int/publications/i/item/9241545690",
+    "title": "25‎ questions and answers on health and human rights",
+    "status": "ok",
+    "original": "readings/originals/who-int-publications-i-item-9241545690.html",
+    "text": "readings/text/who-int-publications-i-item-9241545690.md",
+    "reason": "text via pandoc (html to gfm)"
+  },
+  {
+    "item": "https://www.gavi.org/",
+    "title": "Gavi, the Vaccine Alliance",
+    "status": "ok",
+    "original": "readings/originals/gavi-org.html",
+    "text": "readings/text/gavi-org.md",
+    "reason": "text via pandoc (html to gfm)"
+  },
+  {
+    "item": "https://www.worldbank.org/en/news/immersive-story/2018/12/07/lack-of-health-care-is-a-waste-of-human-capital-5-ways-to-achieve-universal-health-coverage-by-2030",
+    "title": "",
+    "status": "failed",
+    "original": null,
+    "text": null,
+    "reason": "HTTP 404 (dead link, confirmed with a second direct curl)"
+  },
+  {
+    "item": "https://www.who.int/health_financing/documents/health-expenditure-report-2019/en/",
+    "title": "",
+    "status": "failed",
+    "original": null,
+    "text": null,
+    "reason": "HTTP 404 (dead link, confirmed with a second direct curl)"
+  },
+  {
+    "item": "https://www.thenation.com/article/society/gates-covid-data-ihme/tnamp/?__twitter_impression=true&s=03",
+    "title": "",
+    "status": "failed",
+    "original": null,
+    "text": null,
+    "reason": "HTTP 404 (dead link, confirmed with a second direct curl)"
+  },
+  {
+    "item": "https://blogs.bmj.com/bmj/2020/11/24/welcome-back-to-global-health-america-an-open-letter-to-joe-biden-and-kamala-harris/",
+    "title": "Welcome back to global health, America: An open letter to Joe Biden and Kamala Harris - The BMJ",
+    "status": "ok",
+    "original": "readings/originals/blogs-bmj-com-bmj-2020-11-24-welcome-back-to-global-health-america-an-open-letter-to-.html",
+    "text": "readings/text/blogs-bmj-com-bmj-2020-11-24-welcome-back-to-global-health-america-an-open-letter-to-.md",
+    "reason": "text via pandoc (html to gfm)"
+  },
+  {
+    "item": "https://emory.kanopy.com/video/life-equation",
+    "title": "",
+    "status": "skipped",
+    "original": null,
+    "text": null,
+    "reason": "streaming video, login required"
+  },
+  {
+    "item": "https://drive.google.com/file/d/18yFpIoSRVlfJ-JsEvuZtjE-mixQj3VrV/view?usp=sharing",
+    "title": "",
+    "status": "skipped",
+    "original": null,
+    "text": null,
+    "reason": "Drive file is an mp4 video (public export returns video/mp4; virus-scan interstitial on the plain export); video is out of this helper's scope, needs the media helper for a transcript. Not kept in REPO."
+  },
+  {
+    "item": "https://www.cdc.gov/global-water-sanitation-hygiene/about/index.html",
+    "title": "About Global WASH",
+    "status": "ok",
+    "original": "readings/originals/cdc-global-water-sanitation-hygiene-about.html",
+    "text": "readings/text/cdc-global-water-sanitation-hygiene-about.md",
+    "reason": "text via Interceptor browser capture (text --markdown); HTML saved from the rendered DOM"
+  },
+  {
+    "item": "https://www.ncbi.nlm.nih.gov/books/NBK305514/",
+    "title": "Checking your browser - reCAPTCHA",
+    "status": "ok",
+    "original": "readings/originals/ncbi-nlm-nih-gov-books-nbk305514.html",
+    "text": "readings/text/ncbi-nlm-nih-gov-books-nbk305514.md",
+    "reason": "first curl pass hit a CAPTCHA page; text is the Interceptor-rendered page text (chapter 2 of the NCBI book; Chapter 1 and 3 links not followed); original is the rendered DOM"
+  },
+  {
+    "item": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3407641/",
+    "title": "Developing Targeted Health Service Interventions Using the PRECEDE-PROCEED Model: Two Australian Case Studies - PMC",
+    "status": "ok",
+    "original": "readings/originals/pmc-ncbi-nlm-nih-gov-articles-pmc3407641.html",
+    "text": "readings/text/pmc-ncbi-nlm-nih-gov-articles-pmc3407641.md",
+    "reason": "text via pandoc (html to gfm)"
+  },
+  {
+    "item": "https://zoom.us/my/cecilystudenthours",
+    "title": "",
+    "status": "skipped",
+    "original": null,
+    "text": null,
+    "reason": "office-hours zoom link"
+  },
+  {
+    "item": "https://www.cornell.edu/",
+    "title": "",
+    "status": "skipped",
+    "original": null,
+    "text": null,
+    "reason": "university home page"
+  },
+  {
+    "item": "https://hsph.harvard.edu/",
+    "title": "",
+    "status": "skipped",
+    "original": null,
+    "text": null,
+    "reason": "university home page"
+  },
+  {
+    "item": "https://pubmed.ncbi.nlm.nih.gov/24074322",
+    "title": "pubmed.ncbi.nlm.nih.gov",
+    "status": "ok",
+    "original": "readings/originals/pubmed-24074322.html",
+    "text": "readings/text/pubmed-24074322.md",
+    "reason": "PubMed page; full text from linked free PMC article PMC6860844 (fetched by curl, saved as readings/originals/pubmed-24074322-pmc.html)"
+  },
+  {
+    "item": "https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.unicef.org%2Fbangladesh%2Fen%2Fmaximising-growth-children%2Finfant-and-young-child-feeding&psig=AOvVaw2IDAg6t2R9hZjCoTwMJccl&ust=1597781015080000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCOjFmqWEo-sCFQAAAAAdAAAAABAD",
+    "title": "",
+    "status": "skipped",
+    "original": null,
+    "text": null,
+    "reason": "Google image-redirect link (google.com/url?sa=i)"
+  },
+  {
+    "item": "https://ciat.cgiar.org/",
+    "title": "",
+    "status": "skipped",
+    "original": null,
+    "text": null,
+    "reason": "org home page not quick: HTTP 403"
+  },
+  {
+    "item": "https://pubmed.ncbi.nlm.nih.gov/19646048",
+    "title": "pubmed.ncbi.nlm.nih.gov",
+    "status": "ok",
+    "original": "readings/originals/pubmed-19646048.html",
+    "text": "readings/text/pubmed-19646048.md",
+    "reason": "PubMed abstract page; no free PMC full text linked, abstract only"
+  },
+  {
+    "item": "http://www.scielo.org.co/scielo.php?pid=S0124-41082011000200007&script=sci_arttext",
+    "title": "Evaluación sensorial de tortas de camote (Ipomoea batatas), elaboradas con o sin hojas de camote, con niños en edad escolar en Nicaragua",
+    "status": "ok",
+    "original": "readings/originals/scielo-org-co-scielo.html",
+    "text": "readings/text/scielo-org-co-scielo.md",
+    "reason": "text via pandoc (html to gfm)"
+  },
+  {
+    "item": "https://ve.scielo.org/scielo.php?script=sci_arttext&pid=S0004-06222008000400009",
+    "title": "Efectos de la ingesta de maíz de alta calidad de proteína (QPM) versus maíz convencional en el crecimiento y la morbilidad de niños nicaragüenses desnutridos de",
+    "status": "ok",
+    "original": "readings/originals/ve-scielo-org-scielo.html",
+    "text": "readings/text/ve-scielo-org-scielo.md",
+    "reason": "text via pandoc (html to gfm)"
+  },
+  {
+    "item": "https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.flickr.com%2Fphotos%2Fciat%2F5037581781&psig=AOvVaw0dZS5_dPJEw_c972ZgRHU9&ust=1597781211794000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCLiXo5iFo-sCFQAAAAAdAAAAABAL",
+    "title": "",
+    "status": "skipped",
+    "original": null,
+    "text": null,
+    "reason": "Google image-redirect link (google.com/url?sa=i)"
+  },
+  {
+    "item": "http://www.ffinetwork.org/",
+    "title": "Food Fortification Initiative",
+    "status": "ok",
+    "original": "readings/originals/ffinetwork-org.html",
+    "text": "readings/text/ffinetwork-org.md",
+    "reason": "text via pandoc (html to gfm)"
+  },
+  {
+    "item": "https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.flickr.com%2Fphotos%2F41087279%40N00%2F36162658724%2F&psig=AOvVaw3gNEEb52ErfeTqYxFaz0ZF&ust=1597781552026000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCIiY1LCGo-sCFQAAAAAdAAAAABAD",
+    "title": "",
+    "status": "skipped",
+    "original": null,
+    "text": null,
+    "reason": "Google image-redirect link (google.com/url?sa=i)"
+  },
+  {
+    "item": "https://sph.emory.edu/profile/faculty/helena-pachon",
+    "title": "",
+    "status": "skipped",
+    "original": null,
+    "text": null,
+    "reason": "faculty profile page"
+  },
+  {
+    "item": "https://sph.emory.edu/",
+    "title": "",
+    "status": "skipped",
+    "original": null,
+    "text": null,
+    "reason": "university home page"
+  },
+  {
+    "item": "http://humanhealth.emory.edu/home",
+    "title": "",
+    "status": "skipped",
+    "original": null,
+    "text": null,
+    "reason": "university home page"
+  },
+  {
+    "item": "https://humanhealth.emory.edu/degreesandprograms/global-nutrition-in-peru.html",
+    "title": "",
+    "status": "skipped",
+    "original": null,
+    "text": null,
+    "reason": "university program page, not course reading"
+  },
+  {
+    "item": "https://www.upc.edu.pe/en/",
+    "title": "",
+    "status": "skipped",
+    "original": null,
+    "text": null,
+    "reason": "university home page"
+  },
+  {
+    "item": "https://scholar.google.com/citations?user=7oxVF-YAAAAJ&hl=en&oi=ao",
+    "title": "",
+    "status": "skipped",
+    "original": null,
+    "text": null,
+    "reason": "scholar.google page"
+  },
+  {
+    "item": "https://podcasts.apple.com/us/podcast/pin-38-helena-pach%C3%B3n/id1561653407?i=1000641276787",
+    "title": "",
+    "status": "skipped",
+    "original": null,
+    "text": null,
+    "reason": "podcast audio episode, no text copy"
+  },
+  {
+    "item": "https://drive.google.com/drive/folders/1PMHWfMG2YTDW0uLC3Y-zab-w33FS97A6?usp=sharing",
+    "title": "2026 Student Teams Folder  - Google Drive",
+    "status": "skipped",
+    "original": null,
+    "text": null,
+    "reason": "team challenge folder (student work): title '2026 Student Teams Folder  - Google Drive'; not fetched"
+  },
+  {
+    "item": "https://emory.zoom.us/launch/hub?type=recording&mid=%2BpM1dG%2BwT%2B%2BQ5CzW5esynQ%3D%3D&origin=https%3A%2F%2Femory.zoom.us%2Frecording%2Fdetail%3Fmeeting_id%3D%252BpM1dG%252BwT%252B%252BQ5CzW5esynQ%253D%253D",
+    "title": "",
+    "status": "skipped",
+    "original": null,
+    "text": null,
+    "reason": "zoom recording link, handled by media helper"
+  },
+  {
+    "item": "https://emory.zoom.us/launch/hub?type=recording&mid=QqZ2J3vwRcyM8yPwQihP%2FA%3D%3D&origin=https%3A%2F%2Femory.zoom.us%2Frecording%2Fdetail%3Fmeeting_id%3DQqZ2J3vwRcyM8yPwQihP%252FA%253D%253D",
+    "title": "",
+    "status": "skipped",
+    "original": null,
+    "text": null,
+    "reason": "zoom recording link, handled by media helper"
+  },
+  {
+    "item": "https://emory.zoom.us/launch/hub?type=recording&mid=LNgDpEeJRSeH0w0Zxke39A%3D%3D&origin=https%3A%2F%2Femory.zoom.us%2Frecording%2Fdetail%3Fmeeting_id%3DLNgDpEeJRSeH0w0Zxke39A%253D%253D",
+    "title": "",
+    "status": "skipped",
+    "original": null,
+    "text": null,
+    "reason": "zoom recording link, handled by media helper"
+  },
+  {
+    "item": "https://emory.zoom.us/launch/hub?type=recording&mid=R9YBJP8iQfSGtVxT1NhivA%3D%3D&origin=https%3A%2F%2Femory.zoom.us%2Frecording%2Fdetail%3Fmeeting_id%3DR9YBJP8iQfSGtVxT1NhivA%253D%253D",
+    "title": "",
+    "status": "skipped",
+    "original": null,
+    "text": null,
+    "reason": "zoom recording link, handled by media helper"
+  },
+  {
+    "item": "https://emory.zoom.us/launch/hub?type=recording&mid=Bu6WaycZQAmt4x2VSuZyWw%3D%3D&origin=https%3A%2F%2Femory.zoom.us%2Frecording%2Fdetail%3Fmeeting_id%3DBu6WaycZQAmt4x2VSuZyWw%253D%253D",
+    "title": "",
+    "status": "skipped",
+    "original": null,
+    "text": null,
+    "reason": "zoom recording link, handled by media helper"
+  },
+  {
+    "item": "https://emory.zoom.us/launch/hub?type=recording&mid=bjIcXF7TQTutXH5APB86oQ%3D%3D&origin=https%3A%2F%2Femory.zoom.us%2Frecording%2Fdetail%3Fmeeting_id%3DbjIcXF7TQTutXH5APB86oQ%253D%253D",
+    "title": "",
+    "status": "skipped",
+    "original": null,
+    "text": null,
+    "reason": "zoom recording link, handled by media helper"
+  },
+  {
+    "item": "https://emory.zoom.us/launch/hub?type=recording&mid=dHlAX7cgT7qciDGXBSNOFw%3D%3D&origin=https%3A%2F%2Femory.zoom.us%2Frecording%2Fdetail%3Fmeeting_id%3DdHlAX7cgT7qciDGXBSNOFw%253D%253D",
+    "title": "",
+    "status": "skipped",
+    "original": null,
+    "text": null,
+    "reason": "zoom recording link, handled by media helper"
+  },
+  {
+    "item": "https://emory.zoom.us/launch/hub?type=recording&mid=oL%2BFPKHAQg66mPMA5Tv8aQ%3D%3D&origin=https%3A%2F%2Femory.zoom.us%2Frecording%2Fdetail%3Fmeeting_id%3DoL%252BFPKHAQg66mPMA5Tv8aQ%253D%253D",
+    "title": "",
+    "status": "skipped",
+    "original": null,
+    "text": null,
+    "reason": "zoom recording link, handled by media helper"
+  },
+  {
+    "item": "https://emory.zoom.us/launch/hub?type=recording&mid=85Ajlp5SRA%2BU5IEy4LCDEg%3D%3D&origin=https%3A%2F%2Femory.zoom.us%2Frecording%2Fdetail%3Fmeeting_id%3D85Ajlp5SRA%252BU5IEy4LCDEg%253D%253D",
+    "title": "",
+    "status": "skipped",
+    "original": null,
+    "text": null,
+    "reason": "zoom recording link, handled by media helper"
+  },
+  {
+    "item": "https://emory.zoom.us/launch/hub?type=recording&mid=YWaiuFIcROavFe8J574O0A%3D%3D&origin=https%3A%2F%2Femory.zoom.us%2Frecording%2Fdetail%3Fmeeting_id%3DYWaiuFIcROavFe8J574O0A%253D%253D",
+    "title": "",
+    "status": "skipped",
+    "original": null,
+    "text": null,
+    "reason": "zoom recording link, handled by media helper"
+  },
+  {
+    "item": "https://emory.zoom.us/launch/hub?type=recording&mid=A9B3AdW6T8OXwDh2xGqMHQ%3D%3D&origin=https%3A%2F%2Femory.zoom.us%2Frecording%2Fdetail%3Fmeeting_id%3DA9B3AdW6T8OXwDh2xGqMHQ%253D%253D",
+    "title": "",
+    "status": "skipped",
+    "original": null,
+    "text": null,
+    "reason": "zoom recording link, handled by media helper"
+  },
+  {
+    "item": "https://emory.zoom.us/launch/hub?type=recording&mid=uAtANGgMTdGQ3IpIC30gRA%3D%3D&origin=https%3A%2F%2Femory.zoom.us%2Frecording%2Fdetail%3Fmeeting_id%3DuAtANGgMTdGQ3IpIC30gRA%253D%253D",
+    "title": "",
+    "status": "skipped",
+    "original": null,
+    "text": null,
+    "reason": "zoom recording link, handled by media helper"
+  },
+  {
+    "item": "https://emory.zoom.us/launch/hub?type=recording&mid=AMiu1x0NRLG6PI8FXhDCxA%3D%3D&origin=https%3A%2F%2Femory.zoom.us%2Frecording%2Fdetail%3Fmeeting_id%3DAMiu1x0NRLG6PI8FXhDCxA%253D%253D",
+    "title": "",
+    "status": "skipped",
+    "original": null,
+    "text": null,
+    "reason": "zoom recording link, handled by media helper"
+  },
+  {
+    "item": "https://emory.zoom.us/launch/hub?type=recording&mid=0PJHbO59Tw%2B9TOmeTFq32g%3D%3D&origin=https%3A%2F%2Femory.zoom.us%2Frecording%2Fdetail%3Fmeeting_id%3D0PJHbO59Tw%252B9TOmeTFq32g%253D%253D",
+    "title": "",
+    "status": "skipped",
+    "original": null,
+    "text": null,
+    "reason": "zoom recording link, handled by media helper"
+  },
+  {
+    "item": "https://emory.zoom.us/launch/hub?type=recording&mid=R%2FprMgxHTGCZNf7GBDQDvQ%3D%3D&origin=https%3A%2F%2Femory.zoom.us%2Frecording%2Fdetail%3Fmeeting_id%3DR%252FprMgxHTGCZNf7GBDQDvQ%253D%253D",
+    "title": "",
+    "status": "skipped",
+    "original": null,
+    "text": null,
+    "reason": "zoom recording link, handled by media helper"
+  },
+  {
+    "item": "https://emory.zoom.us/launch/hub?type=recording&mid=XQWvb2IXTuatR7LvCOTG3g%3D%3D&origin=https%3A%2F%2Femory.zoom.us%2Frecording%2Fdetail%3Fmeeting_id%3DXQWvb2IXTuatR7LvCOTG3g%253D%253D",
+    "title": "",
+    "status": "skipped",
+    "original": null,
+    "text": null,
+    "reason": "zoom recording link, handled by media helper"
+  },
+  {
+    "item": "https://emory.zoom.us/launch/hub?type=recording&mid=0KBCTu8nRDOuwN9Dby1sVw%3D%3D&origin=https%3A%2F%2Femory.zoom.us%2Frecording%2Fdetail%3Fmeeting_id%3D0KBCTu8nRDOuwN9Dby1sVw%253D%253D",
+    "title": "",
+    "status": "skipped",
+    "original": null,
+    "text": null,
+    "reason": "zoom recording link, handled by media helper"
+  },
+  {
+    "item": "https://www.un.org/en/climatechange/science/climate-issues/food",
+    "title": "Food and Climate Change: Healthy diets for a healthier planet | United Nations",
+    "status": "ok",
+    "original": "readings/originals/un-org-en-climatechange-science-climate-issues-food.html",
+    "text": "readings/text/un-org-en-climatechange-science-climate-issues-food.md",
+    "reason": "text via pandoc (html to gfm)"
+  },
+  {
+    "item": "https://www.cdc.gov/one-health/about/index.html",
+    "title": "About One Health",
+    "status": "ok",
+    "original": "readings/originals/cdc-one-health-about.html",
+    "text": "readings/text/cdc-one-health-about.md",
+    "reason": "text via Interceptor browser capture (text --markdown); HTML saved from the rendered DOM"
+  },
+  {
+    "item": "https://www.bdspublishing.com/webshop/chapters/crops/cereals/wheat/wheat-flour-fortification-and-human-health/",
+    "title": "Wheat flour fortification and human health",
+    "status": "ok",
+    "original": "readings/originals/bdspublishing-com-webshop-chapters-crops-cereals-wheat-wheat-flour-fortification-and-.html",
+    "text": "readings/text/bdspublishing-com-webshop-chapters-crops-cereals-wheat-wheat-flour-fortification-and-.md",
+    "reason": "text via pandoc (html to gfm)"
+  },
+  {
+    "item": "https://www.cdc.gov/evaluation/php/about/?CDC_AAref_Val=https://www.cdc.gov/evaluation/",
+    "title": "CDC Approach to Program Evaluation",
+    "status": "ok",
+    "original": "readings/originals/cdc-evaluation-php-about.html",
+    "text": "readings/text/cdc-evaluation-php-about.md",
+    "reason": "text via Interceptor browser capture (text --markdown); HTML saved from the rendered DOM"
+  },
+  {
+    "item": "https://link.springer.com/article/10.1186/s12961-025-01412-x",
+    "title": "Client Challenge",
+    "status": "ok",
+    "original": "readings/originals/link-springer-com-article-10-1186-s12961-025-01412-x.html",
+    "text": "readings/text/link-springer-com-article-10-1186-s12961-025-01412-x.md",
+    "reason": "first curl pass hit a JS wall or CAPTCHA; text is from the Interceptor-rendered DOM (saved as the original HTML) converted with pandoc"
+  },
+  {
+    "item": "https://www.uhc2030.org/advocacy/health-systems-strengthening/",
+    "title": "Health systems strengthening - UHC2030",
+    "status": "ok",
+    "original": "readings/originals/uhc2030-org-advocacy-health-systems-strengthening.html",
+    "text": "readings/text/uhc2030-org-advocacy-health-systems-strengthening.md",
+    "reason": "text via pandoc (html to gfm)"
+  },
+  {
+    "item": "https://link.springer.com/article/10.1186/s12939-025-02402-9#Sec3",
+    "title": "Client Challenge",
+    "status": "ok",
+    "original": "readings/originals/link-springer-com-article-10-1186-s12939-025-02402-9.html",
+    "text": "readings/text/link-springer-com-article-10-1186-s12939-025-02402-9.md",
+    "reason": "first curl pass hit a JS wall or CAPTCHA; text is from the Interceptor-rendered DOM (saved as the original HTML) converted with pandoc"
+  },
+  {
+    "item": "https://docs.google.com/forms/d/e/1FAIpQLSctDwJofeXBi53coR0noUQ0RByWvhYXQ3-mBzAmhAGGVNlWXw/viewform?usp=publish-editor",
+    "title": "",
+    "status": "skipped",
+    "original": null,
+    "text": null,
+    "reason": "Google Form"
+  },
+  {
+    "item": "https://drive.google.com/drive/folders/188Trkz03ANno0CcarsqXNa6VChAt7FJJ?usp=drive_link",
+    "title": "Global Health Expo_video - Google Drive",
+    "status": "skipped",
+    "original": null,
+    "text": null,
+    "reason": "Global Health Expo student video folder (student work): title 'Global Health Expo_video - Google Drive'; not fetched"
+  },
+  {
+    "item": "https://drive.google.com/drive/folders/16nKUwIDQUe6v7aI7iGjpGUG_N1-U-9Y2?usp=drive_link",
+    "title": "Global Health Expo_video - Google Drive",
+    "status": "skipped",
+    "original": null,
+    "text": null,
+    "reason": "Global Health Expo student video folder (student work): title 'Global Health Expo_video - Google Drive'; not fetched"
+  },
+  {
+    "item": "https://drive.google.com/drive/folders/1rYo4PC_piUDXAAOApSpjXTkuFRtZBh0d?usp=drive_link",
+    "title": "Global Health Expo_video - Google Drive",
+    "status": "skipped",
+    "original": null,
+    "text": null,
+    "reason": "Global Health Expo student video folder (student work): title 'Global Health Expo_video - Google Drive'; not fetched"
+  },
+  {
+    "item": "https://drive.google.com/drive/folders/1RkBKXIcGr4snICGMKNzFIQfOCaxucOSJ?usp=drive_link",
+    "title": "Global Health Expo_video - Google Drive",
+    "status": "skipped",
+    "original": null,
+    "text": null,
+    "reason": "Global Health Expo student video folder (student work): title 'Global Health Expo_video - Google Drive'; not fetched"
+  },
+  {
+    "item": "https://drive.google.com/drive/folders/1PdE8sIms2rhplEGVXcxEtIf7jXr3bEhI?usp=drive_link",
+    "title": "Global Health Expo_video - Google Drive",
+    "status": "skipped",
+    "original": null,
+    "text": null,
+    "reason": "Global Health Expo student video folder (student work): title 'Global Health Expo_video - Google Drive'; not fetched"
+  },
+  {
+    "item": "https://drive.google.com/drive/folders/1fq3c9CqoAnF2hR3_TM7yNkEH_W6Y3POF?usp=drive_link",
+    "title": "Global Health Expo_video - Google Drive",
+    "status": "skipped",
+    "original": null,
+    "text": null,
+    "reason": "Global Health Expo student video folder (student work): title 'Global Health Expo_video - Google Drive'; not fetched"
+  },
+  {
+    "item": "https://drive.google.com/drive/folders/1aBh5HsavQYMmL4kuZ4dt096zzJR3UPQH?usp=drive_link",
+    "title": "Global Health Expo_video - Google Drive",
+    "status": "skipped",
+    "original": null,
+    "text": null,
+    "reason": "Global Health Expo student video folder (student work): title 'Global Health Expo_video - Google Drive'; not fetched"
+  },
+  {
+    "item": "https://drive.google.com/drive/folders/1JicNurOEr8wXSzD38jTtRET-LpezzFmj?usp=drive_link",
+    "title": "Global Health Expo_video - Google Drive",
+    "status": "skipped",
+    "original": null,
+    "text": null,
+    "reason": "Global Health Expo student video folder (student work): title 'Global Health Expo_video - Google Drive'; not fetched"
+  },
+  {
+    "item": "https://drive.google.com/drive/folders/1ZYfRuN5fTnmWMyFckrfhD0gYeHQ0PtTC?usp=drive_link",
+    "title": "Global Health Expo_video - Google Drive",
+    "status": "skipped",
+    "original": null,
+    "text": null,
+    "reason": "Global Health Expo student video folder (student work): title 'Global Health Expo_video - Google Drive'; not fetched"
+  },
+  {
+    "item": "https://drive.google.com/drive/folders/1AA9cgCFcwKfZxxTehSaEs2INzAO9nwVd?usp=drive_link",
+    "title": "Global Health Expo_video - Google Drive",
+    "status": "skipped",
+    "original": null,
+    "text": null,
+    "reason": "Global Health Expo student video folder (student work): title 'Global Health Expo_video - Google Drive'; not fetched"
+  },
+  {
+    "item": "https://drive.google.com/drive/folders/1ESDnxL34lcIJmBOc-h5d0S5RzV8mseof?usp=drive_link",
+    "title": "Global Health Expo_video - Google Drive",
+    "status": "skipped",
+    "original": null,
+    "text": null,
+    "reason": "Global Health Expo student video folder (student work): title 'Global Health Expo_video - Google Drive'; not fetched"
+  },
+  {
+    "item": "https://drive.google.com/drive/folders/1KQhJqsnEQqbjhlsT5oL2obj9WdDDqbdX?usp=drive_link",
+    "title": "Global Health Expo_video - Google Drive",
+    "status": "skipped",
+    "original": null,
+    "text": null,
+    "reason": "Global Health Expo student video folder (student work): title 'Global Health Expo_video - Google Drive'; not fetched"
+  },
+  {
+    "item": "https://drive.google.com/drive/folders/1OQSTc45AKQXSo0tKAXbdg3okFrmh8Iec?usp=drive_link",
+    "title": "Global Health Expo_video - Google Drive",
+    "status": "skipped",
+    "original": null,
+    "text": null,
+    "reason": "Global Health Expo student video folder (student work): title 'Global Health Expo_video - Google Drive'; not fetched"
+  },
+  {
+    "item": "https://drive.google.com/drive/folders/1hUTDXAPL4JEsbT4hftFoBzK79cXlOKCe?usp=drive_link",
+    "title": "Global Health Expo_video - Google Drive",
+    "status": "skipped",
+    "original": null,
+    "text": null,
+    "reason": "Global Health Expo student video folder (student work): title 'Global Health Expo_video - Google Drive'; not fetched"
+  },
+  {
+    "item": "https://drive.google.com/drive/folders/1d_A4yL-r1z-gVICK-jn6Ryc_VievByC0?usp=drive_link",
+    "title": "Global Health Expo_video - Google Drive",
+    "status": "skipped",
+    "original": null,
+    "text": null,
+    "reason": "Global Health Expo student video folder (student work): title 'Global Health Expo_video - Google Drive'; not fetched"
+  },
+  {
+    "item": "https://drive.google.com/drive/folders/11v1Yptzm6gkhv93aWvJgDPkRGadDgHWQ?usp=drive_link",
+    "title": "Global Health Expo_video - Google Drive",
+    "status": "skipped",
+    "original": null,
+    "text": null,
+    "reason": "Global Health Expo student video folder (student work): title 'Global Health Expo_video - Google Drive'; not fetched"
+  },
+  {
+    "item": "https://drive.google.com/drive/folders/1i7ZCDSaY_1VAcafJ39R1DGzgbkDB2RpH?usp=drive_link",
+    "title": "Global Health Expo_video - Google Drive",
+    "status": "skipped",
+    "original": null,
+    "text": null,
+    "reason": "Global Health Expo student video folder (student work): title 'Global Health Expo_video - Google Drive'; not fetched"
+  },
+  {
+    "item": "https://drive.google.com/drive/folders/1PHe0y6Y8tXNrzwoIojztGpZN1NZxNzed?usp=drive_link",
+    "title": "Global Health Expo_video - Google Drive",
+    "status": "skipped",
+    "original": null,
+    "text": null,
+    "reason": "Global Health Expo student video folder (student work): title 'Global Health Expo_video - Google Drive'; not fetched"
+  },
+  {
+    "item": "https://drive.google.com/drive/folders/1QAXX4j0kw3jYgWAn4ARnSwKztBqDlpjR?usp=drive_link",
+    "title": "Global Health Expo_video - Google Drive",
+    "status": "skipped",
+    "original": null,
+    "text": null,
+    "reason": "Global Health Expo student video folder (student work): title 'Global Health Expo_video - Google Drive'; not fetched"
+  },
+  {
+    "item": "https://drive.google.com/drive/folders/1E7BRxb0_ZSfVdLiAArGHZhTQKqOigkDC?usp=drive_link",
+    "title": "Global Health Expo_video - Google Drive",
+    "status": "skipped",
+    "original": null,
+    "text": null,
+    "reason": "Global Health Expo student video folder (student work): title 'Global Health Expo_video - Google Drive'; not fetched"
+  },
+  {
+    "item": "https://drive.google.com/drive/folders/1b464zlD9PGlvKuyBY7-e8yaxHEN3W-lU?usp=drive_link",
+    "title": "Global Health Expo_video - Google Drive",
+    "status": "skipped",
+    "original": null,
+    "text": null,
+    "reason": "Global Health Expo student video folder (student work): title 'Global Health Expo_video - Google Drive'; not fetched"
+  },
+  {
+    "item": "https://www.who.int/health-topics/health-financing#tab=tab_1",
+    "title": "Health financing",
+    "status": "ok",
+    "original": "readings/originals/who-int-health-topics-health-financing.html",
+    "text": "readings/text/who-int-health-topics-health-financing.md",
+    "reason": "text via pandoc (html to gfm)"
+  },
+  {
+    "item": "https://www.hhrjournal.org/2019/06/ethically-managing-risks-in-global-health-fieldwork-human-rights-ideals-confront-real-world-challenges/",
+    "title": "Ethically Managing Risks in Global Health Fieldwork: Human Rights Ideals Confront Real World Challenges &#8211; HHR Journal",
+    "status": "ok",
+    "original": "readings/originals/hhrjournal-org-2019-06-ethically-managing-risks-in-global-health-fieldwork-human-righ.html",
+    "text": "readings/text/hhrjournal-org-2019-06-ethically-managing-risks-in-global-health-fieldwork-human-righ.md",
+    "reason": "text via pandoc (html to gfm)"
+  },
+  {
+    "item": "https://scholarblogs.emory.edu/converge/",
+    "title": "",
+    "status": "failed",
+    "original": null,
+    "text": null,
+    "reason": "HTTP 403 Forbidden in Interceptor browser tab too (retried at 15 s)"
+  },
+  {
+    "item": "https://sph.emory.edu/profile/faculty/deborah-mcfarland",
+    "title": "",
+    "status": "skipped",
+    "original": null,
+    "text": null,
+    "reason": "faculty profile page"
+  },
+  {
+    "item": "https://www.who.int/careers/en/",
+    "title": "",
+    "status": "skipped",
+    "original": null,
+    "text": null,
+    "reason": "careers/job board"
+  },
+  {
+    "item": "https://apps.sph.emory.edu/PHEC/?",
+    "title": "",
+    "status": "skipped",
+    "original": null,
+    "text": null,
+    "reason": "careers/job board"
+  },
+  {
+    "item": "https://www.pih.org/pages/employment",
+    "title": "",
+    "status": "skipped",
+    "original": null,
+    "text": null,
+    "reason": "careers/job board"
+  },
+  {
+    "item": "https://www.taskforce.org/careers/",
+    "title": "",
+    "status": "skipped",
+    "original": null,
+    "text": null,
+    "reason": "careers/job board"
+  },
+  {
+    "item": "https://gatesfoundation.wd1.myworkdayjobs.com/Gates",
+    "title": "",
+    "status": "skipped",
+    "original": null,
+    "text": null,
+    "reason": "careers/job board"
+  },
+  {
+    "item": "https://support.zoom.us/hc/en-us/articles/201362473-Local-recording",
+    "title": "",
+    "status": "skipped",
+    "original": null,
+    "text": null,
+    "reason": "Zoom/Microsoft support page"
+  },
+  {
+    "item": "https://support.microsoft.com/en-us/office/record-a-presentation-2570dff5-f81c-40bc-b404-e04e95ffab33",
+    "title": "",
+    "status": "skipped",
+    "original": null,
+    "text": null,
+    "reason": "Zoom/Microsoft support page"
+  },
+  {
+    "item": "https://support.microsoft.com/en-us/office/turn-your-presentation-into-a-video-c140551f-cb37-4818-b5d4-3e30815c3e83",
+    "title": "",
+    "status": "skipped",
+    "original": null,
+    "text": null,
+    "reason": "Zoom/Microsoft support page"
+  },
+  {
+    "item": "https://support.zoom.us/hc/en-us/articles/202291078-Sharing-a-Local-Recording",
+    "title": "",
+    "status": "skipped",
+    "original": null,
+    "text": null,
+    "reason": "Zoom/Microsoft support page"
+  },
+  {
+    "item": "https://docs.google.com/forms/d/e/1FAIpQLSctDwJofeXBi53coR0noUQ0RByWvhYXQ3-mBzAmhAGGVNlWXw/viewform?usp=header",
+    "title": "",
+    "status": "skipped",
+    "original": null,
+    "text": null,
+    "reason": "Google Form"
+  },
+  {
+    "item": "https://scholar.google.com/",
+    "title": "",
+    "status": "skipped",
+    "original": null,
+    "text": null,
+    "reason": "scholar.google page"
+  },
+  {
+    "item": "https://www-galileo-usg-edu.proxy.library.emory.edu/emu1/home",
+    "title": "",
+    "status": "skipped",
+    "original": null,
+    "text": null,
+    "reason": "library proxy/galileo"
+  },
+  {
+    "item": "https://guides.library.oregonstate.edu/c.php?g=285842&p=1906145",
+    "title": "Peer-review - Scholarly Articles: How can I tell? - LibGuides at Oregon State University",
+    "status": "ok",
+    "original": "readings/originals/guides-library-oregonstate-edu-c.html",
+    "text": "readings/text/guides-library-oregonstate-edu-c.md",
+    "reason": "text via pandoc (html to gfm)"
+  },
+  {
+    "item": "https://www.gatesfoundation.org/how-we-work/quick-links/grants-database",
+    "title": "Gates Foundation Committed Grants Database",
+    "status": "ok",
+    "original": "readings/originals/gatesfoundation-org-how-we-work-quick-links-grants-database.html",
+    "text": "readings/text/gatesfoundation-org-how-we-work-quick-links-grants-database.md",
+    "reason": "text via pandoc (html to gfm)"
+  },
+  {
+    "item": "https://www.gatesfoundation.org/How-We-Work/General-Information/Grant-Opportunities",
+    "title": "Grant opportunities | Gates Foundation funding",
+    "status": "ok",
+    "original": "readings/originals/gatesfoundation-org-how-we-work-general-information-grant-opportunities.html",
+    "text": "readings/text/gatesfoundation-org-how-we-work-general-information-grant-opportunities.md",
+    "reason": "text via pandoc (html to gfm)"
+  },
+  {
+    "item": "https://www.fic.nih.gov/Funding/Pages/Fogarty-Funding-Opps.aspx",
+    "title": "Fogarty Funding Opportunities - Dates and Deadlines - Fogarty International Center @ NIH",
+    "status": "ok",
+    "original": "readings/originals/fic-nih-gov-funding-pages-fogarty-funding-opps.html",
+    "text": "readings/text/fic-nih-gov-funding-pages-fogarty-funding-opps.md",
+    "reason": "text via pandoc (html to gfm)"
+  },
+  {
+    "item": "https://www.who.int/data/inequality-monitor/data",
+    "title": "Data",
+    "status": "ok",
+    "original": "readings/originals/who-int-data-inequality-monitor-data.html",
+    "text": "readings/text/who-int-data-inequality-monitor-data.md",
+    "reason": "text via pandoc (html to gfm)"
+  },
+  {
+    "item": "https://www.who.int/data/gho/gho-search",
+    "title": "",
+    "status": "failed",
+    "original": null,
+    "text": null,
+    "reason": "HTTP 404 (dead link, confirmed with a second direct curl)"
+  },
+  {
+    "item": "https://archive.cdc.gov/#/details?url=https://www.cdc.gov/globalhealth/infographics/cancer/cancer-registries_cost_infographic.html",
+    "title": "CDC Archive",
+    "status": "ok",
+    "original": "readings/originals/cdc-cancer-registries-cost-infographic.html",
+    "text": "readings/text/cdc-cancer-registries-cost-infographic.md",
+    "reason": "text via Interceptor browser capture (text --markdown); HTML saved from the rendered DOM; CDC archive page reached via the cdc.gov redirect; text is the archived page body"
+  },
+  {
+    "item": "http://www.healthdata.org/sites/default/files/files/infographics/GBD_IHME_poster_stories_front_FINAL_12.6.pdf",
+    "title": "",
+    "status": "ok",
+    "original": "readings/originals/healthdata-org-sites-default-files-files-infographics-gbd-ihme-poster-stories-front-f.pdf",
+    "text": "readings/text/healthdata-org-sites-default-files-files-infographics-gbd-ihme-poster-stories-front-f.md",
+    "reason": "text via OCR (tesseract, first 40 pages)"
+  },
+  {
+    "item": "https://www.health.harvard.edu/staying-healthy/herd-immunity-animation",
+    "title": "Herd Immunity Animation - Harvard Health",
+    "status": "ok",
+    "original": "readings/originals/health-harvard-edu-staying-healthy-herd-immunity-animation.html",
+    "text": "readings/text/health-harvard-edu-staying-healthy-herd-immunity-animation.md",
+    "reason": "text via pandoc (html to gfm)"
+  },
+  {
+    "item": "https://www.cdc.gov/museum/",
+    "title": "David J. Sencer CDC Museum",
+    "status": "ok",
+    "original": "readings/originals/cdc-museum.html",
+    "text": "readings/text/cdc-museum.md",
+    "reason": "text via Interceptor browser capture (text --markdown); HTML saved from the rendered DOM"
+  },
+  {
+    "item": "https://docs.google.com/forms/d/e/1FAIpQLSctDwJofeXBi53coR0noUQ0RByWvhYXQ3-mBzAmhAGGVNlWXw/viewform",
+    "title": "",
+    "status": "skipped",
+    "original": null,
+    "text": null,
+    "reason": "Google Form"
+  },
+  {
+    "item": "https://collegeconnect.emory.edu/register/self-cert-student-absence",
+    "title": "",
+    "status": "skipped",
+    "original": null,
+    "text": null,
+    "reason": "collegeconnect form"
+  }
+]

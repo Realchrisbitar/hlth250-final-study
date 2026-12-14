@@ -1,0 +1,241 @@
+                                                                                                                                           FEATURE
+
+
+
+
+                                                                                                                                                              BMJ: first published as 10.1136/bmj.o2932 on 19 December 2022. Downloaded from http://www.bmj.com/ on 20 December 2022 by guest. Protected by copyright.
+1 Centre for Development and the       CHRISTMAS 2022: THE SCIENTIST
+   Environment, University of Oslo
+
+2 Department of Social Anthropology,   Global health nonsense
+   University of Cambridge
+felix.stein@sum.uio.no
+                                       Global health discourse that either underinforms or misinforms its audience is “global health
+Cite this as: BMJ 2022;379:o2932       nonsense.” Such nonsense is widespread, and jeopardises improvement in global health governance,
+http://dx.doi.org/10.1136/bmj.o2932    argue Stein, Storeng, and de Bengy Puyvallée
+Published: 19 December 2022
+                                       Felix Stein, 1 , 2 Katerini Tagmatarchi Storeng, 1 Antoine de Bengy Puyvallée1
+                                        KEY MESSAGES                                                out nonsense because it stifles efforts to understand,
+                                                                                                    critically assess, and improve global health
+                                        • Spin, hyperbole, meaningless buzzwords, and               governance.
+                                          technocratic jargon have become increasingly
+                                          common in global health discourse. They are part of       Obfuscation
+                                          a broader phenomenon labelled “global health              Global health nonsense obfuscates reality, often by
+                                          nonsense”
+                                                                                                    relying on jargon. Take as an example the Access to
+                                        • Three main forms of global health nonsense are            Covid-19 Tools Accelerator (ACT-A), which brings
+                                          obfuscation, misrepresentation, and omission of           together leading global health agencies to speed up
+                                          relevant information
+                                                                                                    the development of and equitable access to covid-19
+                                        • Global health nonsense must be called out, because        diagnostics, therapeutics, and vaccines. Jargon
+                                          it stifles collective efforts to understand, critically   obscures the structure of this multibillion dollar
+                                          assess, and improve global health governance
+                                                                                                    health effort, describing ACT-A as an “accelerator,”
+                                                                                                    a “framework,” a “collaboration,” a “partnership,”
+                                       One of the most salient features of early 21st century       an “initiative,” or “a platform.” Jargon also obscures
+                                       global health discourse is that there is so much             how ACT-A works, given that it has a “facilitation
+                                       nonsense. Spin, hyperbole, meaningless buzzwords,            council,” “executive hub,” “pillars,” “health systems
+                                       and technocratic jargon have become common fare.             and response connector,” “pillar leads,” “principals,”
+                                       Nonsense is not necessarily marked by a will to              “partners,” “key delivery partners,” “co-hosts,”
+                                       deceive. Rather, it is characterised by a “lack of a         “co-conveners,” “co-chairs,” “sponsors,” and “special
+                                       connection to a concern with truth—[an] indifference         envoys.”9 Each “pillar,” in turn, has its own “agency
+                                       to how things really are.”1                                  leads,” “principals,” “coordinating committees,”
+                                       This kind of discourse is marked by its “unclarifiable       “workstreams,” and “workstream leads,” as well as
+                                       unclarity”2 and tends to be “pointless, unnecessary,         the occasional “shareholders council,” “engagement
+                                       or pernicious.”3 Whatever the intention behind               group,” “investors group,” and “consensus group.”9
+                                       nonsense may be, it usually underinforms or                  Many of these terms are “floating signifiers” that
+                                       misinforms its audience, without thereby relying on          obscure more than they elucidate,10 papering over
+                                       lies.                                                        the different interests, mandates, degrees of
+                                                                                                    legitimacy, and lines of accountability of ACT-A’s
+                                       Attempts to govern global health according to the            members.11 12 Lastly, jargon obscures what will
+                                       goals, actors, modalities, and concepts of                   become of ACT-A. While ACT-A promises to continue
+                                       financialised markets are partially to blame for the         to “support countries through the transition to long
+                                       spread of nonsense.4 Short term competitive funding          term covid-19 control,” most of its activities are now
+                                       rounds, the fetishisation of performance metrics, and        being “kept warm,” “kept on standby,” “sunset,” or
+                                       a focus on returns on investment increase pressure           “transitioned” to individual agencies.13 The extent
+                                       to constantly project success.5 As a result, global          to which these are euphemisms for a simple end to
+                                       health’s leading agencies routinely refer to                 ACT-A is unclear.
+                                       “accelerators,” “catalysts,” and “investment cases,”
+                                       emulating the hyperbolic self-praise of Silicon Valley.      Misrepresentation
+                                       Several observers have picked up on this trend and           Global health nonsense also misrepresents reality
+                                       made the case for more meaningful and self-aware             through words, diagrams, or metrics.14 A good
+                                       discourse. They provide sometimes humorous                   example is the number of vaccine doses delivered by
+                                       rejections of vacuous global health speak6 7 alongside       ACT-A’s “vaccine pillar” Covax. Covax initially
+                                       serious reflection on the way language recapitulates         promised to provide “access to at least two billion
+                                       and reinforces existing power hierarchies.8                  doses of safe and effective covid-19 vaccines to the
+                                       Nevertheless nonsense seems to be proliferating,             most vulnerable [by the end of 2021]”15 but ended up
+                                       perhaps because so many of us are implicated in              delivering less than half that (832.5 million).16 While
+                                       producing it. Taking global public-private                   it was accused of failing at its mission, Covax
+                                       partnerships in the response to the covid-19 pandemic        celebrated “700 million doses delivered,” and “one
+                                       as examples, three main forms of global health               billion doses delivered” in early 2022 as “historic”
+                                       nonsense are obfuscation, misrepresentation, and             successes, complete with videos of people fist
+                                       the omission of relevant information. We must call           pumping in joy over the arrival of vaccine shipments.
+
+the bmj | BMJ 2022;379:o2932 | doi: 10.1136/bmj.o2932                                                                                                     1
+    FEATURE
+
+
+Further, Covax and the countries that donated vaccines to it opted         preparedness, and response (FIF) would “complement” existing
+
+
+
+
+                                                                                                                                                         BMJ: first published as 10.1136/bmj.o2932 on 19 December 2022. Downloaded from http://www.bmj.com/ on 20 December 2022 by guest. Protected by copyright.
+to highlight whatever metric best portrayed their impact. They             global health institutions, “catalyse investments,” and “serve as
+sometimes emphasised “pledged doses” and sometimes “secured                an integrator” rather than a new silo.20 But he did not tackle concrete
+doses,” occasionally “ordered doses” and “delivered doses,” but            concerns that FIF competes with existing global health funds and
+all too rarely “administrated doses.” This led Politico to conclude        institutions, that it should broaden its base of participating
+that “a dose is not a dose” in the context of Covax’s vaccine rollout.17   countries,21 or that its claim to provide “catalytic” funding remains
+                                                                           to be substantiated.
+Another metric that subtly misrepresents reality in favour of global
+public-private partnerships like Gavi, the Vaccine Alliance and the        Conclusion
+Global Fund to Fight AIDS, Tuberculosis, and Malaria is the number
+                                                                           The examples of nonsense we have identified will be recognisable
+of “lives saved.” This emotionally appealing metric is characterised
+                                                                           to many in the global health community. A certain amount of
+by high uncertainty, is prone to overestimation, and tends to
+                                                                           obfuscation, misrepresentation, and omission may be unavoidable,
+misattribute positive health outcomes to individual programmes,
+                                                                           but it is not innocuous. By fostering “strategic ignorance,”22
+rather than the host of institutions and interventions involved in
+                                                                           nonsense stifles collective efforts to understand, assess, debate,
+bringing them about.18 It can even lead to double reporting as a
+                                                                           and improve global health governance. Indeed, our acceptance of
+person co-infected with AIDS and tuberculosis who receives
+                                                                           nonsense made it possible for global health leaders to at once claim
+treatment for both can be counted as though “two lives” had been
+                                                                           that we “accelerated vaccine equity” while also maintaining
+saved. As with Covax’s vaccine doses, “lives saved” blurs marketing
+                                                                           “vaccine apartheid.” Crucially, nonsense contributes to the inequity
+with unbiased reporting of global health results.19 It embellishes
+                                                                           laid bare in the global response to the covid-19 pandemic.
+the truth to reinforce vertical programming, distorting national
+health priorities and budgets in the process.18                            As global health research, publishing, and policy become more
+                                                                           reliant on a smaller number of funders, it gets increasingly difficult
+Omitting relevant information                                              to conduct and publish independent analyses of policy initiatives.23
+A final form of global health nonsense is to leave out relevant            Challenging the status quo can mean facing ridicule, censorship,
+information, such as frank discussions of political and economic           or exclusion from the centres of epistemic and economic power. For
+choices, challenges, and shortcomings. Leaders of high income              example, in a 2021 interview, Bill Gates, whose foundation funds
+countries and public-private partnerships repeatedly insisted on           all major ACT-A agencies, responded to the proposal of a temporary
+the importance of multilateralism, the urgency of global vaccine           waiver of intellectual property rights to increase access to covid-19
+equity, and the truism that “nobody is safe until everyone is safe.”       vaccines by calling it “the stupidest thing [he] ever heard.”24
+They often made such generic points instead of discussing concrete
+                                                                           We are all implicated in the nonsense that permeates global health:
+matters like vaccine hoarding; soaring prices for covid-19
+                                                                           policy makers, think tanks, consultants, non-governmental
+diagnostics, treatments, and vaccines; the limits of intellectual
+                                                                           organisations, and universities are increasingly compelled to project
+property in pandemic times; how publicly funded public–private
+                                                                           success to attract funding and garner influence. Stuck in a “success
+partnerships spend their budgets; or what exactly the public should
+                                                                           cartel,”19 we risk reinforcing the power asymmetries that undermine
+expect in return for subsidising the pharmaceutical industry in
+                                                                           health equity.23 25 All of us therefore need to find the courage to
+times of crisis.11
+                                                                           avoid, identify, and call out hogwash when we hear it. It’s time to
+Similarly, in the autumn of 2022, the head of the World Bank argued        cut the global health nonsense.
+that its new financial intermediary fund for pandemic prevention,
+
+
+
+
+2                                                                                                the bmj | BMJ 2022;379:o2932 | doi: 10.1136/bmj.o2932
+                                                                                                                                                                                             FEATURE
+
+
+
+
+                                                                                                                                                                                                                       BMJ: first published as 10.1136/bmj.o2932 on 19 December 2022. Downloaded from http://www.bmj.com/ on 20 December 2022 by guest. Protected by copyright.
+
+
+
+
+ | Buzzword Bingo: To support readers in calling out nonsense, we suggest they play Buzzword Bingo in their next global health meeting. Put a cross on the square when
+ you hear the terms in question. Whoever fills a horizontal, vertical, or full diagonal row first wins!
+
+
+                                                                                                              article and provided valuable empirical and conceptual input. All three authors collected data and
+FS is an economic anthropologist, who specialises in global health financing. He provided the basic           literature.
+structure of the article and drafted much of it. KTS is a medical anthropologist whose research focuses
+on the politics of global health. She brought the initiative for writing the article and co-drafted it. ABP   We have read and understood BMJ policy on declaration of interests and have the following interests
+is a politics and governance expert with a background in international relations. He helped draft the         to declare: none.
+
+
+the bmj | BMJ 2022;379:o2932 | doi: 10.1136/bmj.o2932                                                                                                                                                              3
+     FEATURE
+
+
+Provenance: not commissioned, externally peer reviewed.
+
+
+
+
+                                                                                                                                                                       BMJ: first published as 10.1136/bmj.o2932 on 19 December 2022. Downloaded from http://www.bmj.com/ on 20 December 2022 by guest. Protected by copyright.
+We would like to thank the Global Health Politics research group at the Centre for Development and
+the Environment, University of Oslo, for thoughtful comments on initial drafts of this article, particularly
+Desmond McNeill.
+
+1     Frankfurt HG. On Bullshit. Princeton University Press, 2005doi: 10.1515/9781400826537.
+2     Cohen GA. Deeper into bullshit. In: Buss S, Overton L, eds. Contours of agency: essays on themes
+      from Harry Frankfurt. MIT Press, 2002: -39.
+3     Graeber D. Bullshit Jobs. Penguin, 2018.
+4     Ruckert A, Labonté R. Public-private partnerships (PPPs) in global health: the good, the bad and
+      the ugly. Third World Q 2014;35:-614doi: 10.1080/01436597.2014.970870.
+5     McCoy D. Critical global health: responding to poverty, inequality and climate change. Int J Health
+      Policy Manag 2017;6:-41. doi: 10.15171/ijhpm.2016.157 pmid: 28949467
+6     Aidspan. Do Global Fund catalytic investments promote a resilient health system based on
+      improving community systems? 2021. www.aidspan.org/en/c/article/5910.
+7     Cornwall A. Introductory overview—buzzwords and fuzzwords: deconstructing development
+      discourse. In: Cornwall A, Eade D, eds. Deconstructing Development Discourse: Buzzwords and
+      fuzzwords. Practical Action Publishing, 2010: -18doi: 10.3362/9781780440095.001.
+8     Hommes F, Monzó HB, Ferrand RA, etal. The words we choose matter: recognising the importance
+      of language in decolonising global health. Lancet Glob Health 2021;9:-8.
+      doi: 10.1016/S2214-109X(21)00197-2 pmid: 34143986
+9     Dalberg. ACT-Accelerator Strategic Review. World Health Organization. 2021.
+      www.who.int/publications/m/item/act-accelerator-strategic-review
+10    Laclau E. Emancipation(s). Verso, 1996.
+11    Stein F. Risky business: COVAX and the financialization of global vaccine equity. Global Health
+      2021;17:. doi: 10.1186/s12992-021-00763-8 pmid: 34544439
+12    Storeng KT, de Bengy Puyvallée A, Stein F. COVAX and the rise of the ‘super public private
+      partnership’ for global health. Glob Public Health 2021;0:-17.
+      doi: 10.1080/17441692.2021.1987502 pmid: 34686103
+13    WHO. ACT-Accelerator Transition Plan (01 October 2022 to 31 March 2023). 2022.
+      www.who.int/publications/m/item/act-accelerator-transition-plan-(1-oct-2022-to-31-mar-2023)
+14    West JD, Bergstrom CT. Calling bullshit: the art of scepticism in a data-driven world. Penguin,
+      2020.
+15    WHO. Covax: the vaccines pillar of the Access to Covid-19 Tools (ACT) Accelerator. 2020.
+      www.who.int/publications/m/item/covax-the-vaccines-pillar-of-the-access-to-covid-19-tools-
+      (act)-accelerator
+16    Consultants O. External Evaluation of the Access To COVID-19 Tools Accelerator (ACT-A) World
+      Health Organization. 2022. www.who.int/publications/m/item/external-evaluation-of-the-access-
+      to-covid-19-tools-accelerator-(act-a).
+17    Politico. Tens of millions of Europe’s donated vaccines haven’t arrived. Who’s to blame? 2021.
+      www.politico.eu/article/millions-europe-donated-coronavirus-vaccines-arrival-blame.
+18    McCoy D, Jensen N, Kranzer K, Ferrand RA, Korenromp EL. Methodological and policy limitations
+      of quantifying the saving of lives: a case study of the Global Fund’s approach. PLoS Med
+      2013;10:e1001522. doi: 10.1371/journal.pmed.1001522 pmid: 24130461
+19    Rajkotia Y. Beware of the success cartel: a plea for rational progress in global health. BMJ Glob
+      Health 2018;3:e001197. doi: 10.1136/bmjgh-2018-001197 pmid: 30498593
+20    Malpass D. Remarks by President David Malpass at the Inaugural Governing Board Meeting of
+      the Financial Intermediary Fund for Pandemic Prevention, Preparedness, and Response. World
+      Bank. 2022. www.worldbank.org/en/news/statement/2022/09/08/remarks-by-president-david-
+      malpass-at-the-inaugural-governing-board-meeting-of-the-financial-intermediary-fund-fif-for-p.
+21    Reid-Henry S, Lidén J, Benn C, Saminarsih D, Herlinda O, Venegas MFB. A new paradigm is
+      needed for financing the pandemic fund. Lancet 2022;400:-6.
+      doi: 10.1016/S0140-6736(22)01239-9 pmid: 35779554
+22    McGoey L. The unknowers: how strategic ignorance rules the world. Zed Books,
+      2019doi: 10.5040/9781350225725.
+23    Storeng KT, Abimbola S, Balabanova D, etal. Action to protect the independence and integrity
+      of global health research. BMJ Glob Health 2019;4:e001746.
+      doi: 10.1136/bmjgh-2019-001746 pmid: 31297249
+24    Die Zeit. Bill Gates: Das ist das Dümmste, was ich je gehört habe. 2021. www.zeit.de/gesund-
+      heit/2021-10/bill-gates-corona-impfung-patente-patentrecht-stiftung-verteilung.
+25    Abimbola S, Asthana S, Montenegro C, etal. Addressing power asymmetries in global health:
+      Imperatives in the wake of the COVID-19 pandemic. PLoS Med 2021;18:e1003604.
+      doi: 10.1371/journal.pmed.1003604 pmid: 33886540
+
+
+
+
+4                                                                                                              the bmj | BMJ 2022;379:o2932 | doi: 10.1136/bmj.o2932
+

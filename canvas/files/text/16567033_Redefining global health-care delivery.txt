@@ -1,0 +1,697 @@
+         Health Policy
+
+
+
+                                    Redeﬁning global health-care delivery
+                                    Jim Yong Kim, Paul Farmer, Michael E Porter
+
+    Lancet 2013; 382: 1060–69       Initiatives to address the unmet needs of those facing both poverty and serious illness have expanded signiﬁcantly
+                 Published Online   over the past decade. But many of them are designed in an ad-hoc manner to address one health problem among
+                     May 20, 2013   many; they are too rarely assessed; best practices spread slowly. When assessments of delivery do occur, they are often
+       http://dx.doi.org/10.1016/
+                                    narrow studies of the cost-eﬀectiveness of a single intervention rather than the complex set of them required to
+        S0140-6736(13)61047-8
+                                    deliver value to patients and their families. We propose a framework for global health-care delivery and evaluation by
+         The World Bank Group,
+          Washington, DC, USA       considering eﬀorts to introduce HIV/AIDS care to resource-poor settings. The framework introduces the notion of
+          (J Y Kim MD); Harvard     care delivery value chains that apply a systems-level analysis to the complex processes and interventions that must
+   University, Harvard Medical      occur, across a health-care system and over time, to deliver high-value care for patients with HIV/AIDS and cooccurring
+ School, Brigham and Women’s
+                                    conditions, from tuberculosis to malnutrition. To deliver value, vertical or stand-alone projects must be integrated
+   Hospital, Partners In Health,
+               Boston, MA, USA      into shared delivery infrastructure so that personnel and facilities are used wisely and economies of scale reaped. Two
+    (P Farmer MD); and Harvard      other integrative processes are necessary for delivering and assessing value in global health: one is the alignment of
+       Business School, Harvard     delivery with local context by incorporating knowledge of both barriers to good outcomes (from poor nutrition to a
+   University, Boston, MA, USA
+                                    lack of water and sanitation) and broader social and economic determinants of health and wellbeing (jobs, housing,
+                 (M E Porter PhD)
+                                    physical infrastructure). The second is the use of eﬀective investments in care delivery to promote equitable economic
+            Correspondence to:
+   Paul Farmer, Harvard Medical
+                                    development, especially for those struggling against poverty and high burdens of disease. We close by reporting our
+   School, 641 Huntington Ave,      own shared experience of seeking to move towards a science of delivery by harnessing research and training to
+        Boston, MA 02115, USA       understand and improve care delivery.
+paul_farmer@hms.harvard.edu
+
+                                    Introduction                                                      questions about particular interventions (eg, the feasibility
+                                    Global health as an endeavour has expanded strikingly             of administration of a vaccine, and its cost-eﬀectiveness)
+                                    over the past two decades and oﬀers great promise to              rather than on the broader systems and conditions. These
+                                    improve lives in resource-poor settings. Broad public             bottlenecks and barriers—ranging from problems in
+                                    interest in the health and wellbeing of people in the             supply-chain management to an absence of trained
+                                    developing world, and of poor and marginalised                    personnel to questions of how components of a health
+                                    individuals in advanced economies, has grown. Complex             system best ﬁt together—are rooted in rapidly changing
+                                    diseases recently held to be untreatable, and thus                social context, as opposed to unalterable circumstance, and
+                                    universally fatal in such settings, are tackled with              thus amenable to improvement. All too often, and
+                                    increasing success. Scholarly work on or relevant to              especially in settings of poverty and social inequality,
+                                    global health is also growing rapidly. Funded research is         systems-level improvement does not occur. The price of
+                                    on the rise, focusing principally on basic-science dis-           failing to improve delivery is a worsening of health
+                                    covery, the development of new clinical resources (preven-        disparities both local and global. In many such settings,
+                                    tive, diagnostic, and therapeutic), and more recently             advances in health technologies beneﬁt largely a minority
+                                    evaluation of particular interventions. This focus on             well served by existing health systems.
+                                    technological solutions is a source of great optimism and           The present article is a call to harness existing resources
+                                    consistent with the ﬂow of funds that has supported               and dedicate new ones to the issues of global health-care
+                                    career advancement in academic medicine and in science            delivery. We deﬁne this term, and the new endeavour it
+                                    for the better part of a century. In our view, however, the       describes, in relation to the existing specialties of health
+                                    biggest obstacle facing global health is a failure of delivery.   care, global health care, and health-care delivery systems.
+                                    The gritty business of actually delivering health care in           Health care is almost too familiar a concept to require
+                                    developing countries has not attracted much academic              deﬁnition, but here we emphasise its inclusiveness: the
+                                    interest, even though improving capacity to deliver care          profession of health care includes many subspecialties
+                                    in these settings will save lives, leverage substantial and       of clinical medicine (from surgery to mental health,
+                                    growing philanthropic support of global health, and               delivered by a broad range of professionals), public health,
+                                    increase returns on existing and new investments in both          sanitary and nutritional support, and health infrastructure.
+                                    discovery and development of new resources.                         Global health care is understood to mean the provision
+                                      Knowledge about the delivery of health care to the poor         of a limited set of health services to underserved popu-
+                                    is highly fragmented around narrow topics reﬂecting               lations in resource-poor areas of the world. Although this
+                                    funding streams; the design of programmes in the ﬁeld is          pursuit was for decades termed “international health”, its
+                                    often ad hoc, and there are few mechanisms to capture             aspirations limited sharply because of scant resources,
+                                    what practitioners learn in the ﬁeld and thereby add to a         we take the term “global” to indicate applicability to the
+                                    shared store of knowledge about eﬀective care delivery in         human species as a whole.
+                                    settings of privation. What scant attention to research and         By health-care delivery we mean the eﬀective provision
+                                    teaching of health-care delivery exists is focused on speciﬁc     of services to people with diseases for which proven
+
+
+1060                                                                                                                      www.thelancet.com Vol 382 September 21, 2013
+                                                                                                                              Health Policy
+
+
+
+
+therapies exist. This provision is always local. It does a    pound or rand, etc) spent.1,2 The aimed-for product of a
+sick person no good to be living in a country with world-     delivery system is health, not treatment per se.
+class health-care facilities if ﬁnancial, social, or geo-     Quantiﬁcation of treatments received is a crude
+graphical obstacles render those facilities inaccessible.     mechanism of evaluation relating to the volume model
+Rational, inclusive eﬀorts to bring high-quality diagnostic   of health care. We deﬁne patient value as arising from
+and clinical services within ready reach of populations       the full cycle of care for the patient’s health problem (or
+previously considered (by purveyors of such services or       problem averted), along with its results, rather than the
+by those setting health policy) too remote, too “backward,”   sum of discrete interventions or services. Spending
+or too poor to make use of them. Considerations of equity     choices are better evaluated from the perspective of the
+and justice, though not always explicitly acknowledged,       overall value delivered by the entire cycle of care, rather
+have a powerful role in expanding access to health            than by narrow cost-eﬀectiveness studies that compare
+services (prevention, diagnosis, and care) to those in        isolated interventions, often out of epidemiological and
+great need of them. We here advocate study and improve-       social context.
+ment of such eﬀorts, and provide clinical, economic,            A strategic approach to global health delivery must also
+political and moral justiﬁcations for the endeavour we        move beyond the traditional debates about vertical ver-
+call global health-care delivery.                             sus horizontal programmes, or prevention versus care.
+  We also believe that this new specialty of global health    Clearly, neither a rigidly vertical nor a horizontal approach
+delivery will lead to innovations that could improve care     is likely to deliver as much value in an underserved setting
+delivery and outcomes in developed countries, includ-         as would a diagonal approach, seeking to integrate sound
+ing our own. We will illustrate by drawing on lessons         disease-based management into strong health systems
+learned in responding to AIDS.                                focused on the equitable delivery of high-quality care and
+                                                              eﬀective prevention.3–5 Wide adoption of such an integrated
+Reconceiving delivery, reimagining global health              approach, however, remains elusive. The current, frag-
+The prevailing goal of global health has been to increase     mented approach is costing us dearly in terms of
+access to goods and services that might improve health        duplication, ineﬃciency, poor use of human resources,
+outcomes. Access to care is not only crucial in view of       and high procurement costs. It is costing patients most of
+acute needs; health care planners are under a moral           all: they are dying of preventable diseases and suﬀering
+imperative to address disparities in access to life-saving    without therapies readily available elsewhere. A strategic
+preventives, such as vaccines, and to care for aﬄic-          approach to global health delivery will help us to move
+tions new and old. But experience since the Alma-Ata          from the fragmentation of services and providers
+Declaration of 1978, with its slogan of “health care for      registered in most developing (and many developed)
+all”, teaches us to look beyond facile notions of ready       countries towards integrated, eﬀective delivery systems
+access to a ﬁxed set or minimum package of services.          that provide value for patients.
+  The focus must shift to delivering value for patients.        Global health professionals understand well the
+How do we assess value in health care? Values are, as         realities of patient circumstances in resource-poor
+social scientists know, subjective and rooted in context.     settings, including barriers to adherence (poor nutrition,
+From the patient’s point of view, the value of a particular   limited patient transportation, social norms with adverse
+health service, if it forestalls certain death, may well      health impacts, among other endemic issues). Unless
+approach inﬁnity. From the point of view of the               these realities are addressed, delivery systems cannot
+managers of a national health-care system, the term           provide good value. Yet while such external constraints to
+value is trickier to deﬁne, since resource allocations        the provision of health care are well known, there is no
+inevitably involve trade-oﬀs. An increase in the budget       comprehensive body of knowledge on how to address
+of the tuberculosis control programme may entail a            them in practice. Since local conditions vary from
+corresponding reduction in cancer screening, say; an          country to country, and as markedly within countries, the
+unforeseen epidemic, such as HIV/AIDS, may play               specialty of global health delivery requires a rich set of
+havoc with expectations, as does the advent of promising      heuristics to enable the tailoring of delivery strategies to
+new technologies. From the clinician’s point of view, the     local circumstances.
+value of an intervention may not be limited to the              Many major global health organisations have recently
+speciﬁc ill it was designed to treat, as it might have        undertaken to evaluate the eﬀectiveness of their
+further beneﬁcial consequences (or baleful ones, in the       interventions—a welcome step.6 However, programme
+case of the withholding of an eﬀective intervention, or       measurement is not the same as outcomes measurement,
+the delivery of an ineﬀective or harmful one).                to say nothing of assessment of value. Nor is measure-
+  Without brushing aside any of these perspectives, and       ment focused on particular interventions suﬃcient.
+for the sake of a comparative framework that does not         Outcomes measurement concerns patients’ results
+ignore the term’s subjectivity, we deﬁne “value” for          (eg, survival rates, degree of recovery achieved, and
+global health-care delivery research as a measure of the      sustainability of recovery), not just programme results
+aggregate health outcomes achieved per dollar (or             (eg, process compliance, volume of treatment dispensed).
+
+
+www.thelancet.com Vol 382 September 21, 2013                                                                                                  1061
+       Health Policy
+
+
+
+
+                       It is the measure of patients’ results, not the programme             been done. Properly chosen and carefully evaluated inter-
+                       results, that determines success and failure, pinpoints               ventions clearly contribute to value. In this framework,
+                       possible eﬃciencies, and saves lives.                                 however, value is created and understood at four broader
+                         What has been missing, beyond adequate investment,                  levels (ﬁgure 1): ﬁrst, by integrating care for every
+                       is a focus on value, an overall strategic perspective and a           individual medical condition over the full cycle of care,
+                       broader normative framework for global health delivery.               using the concept of the care delivery value chain
+                       The framework outlined here also suggests an expanded                 (CDVC); second, by using shared delivery infrastructure
+                       approach to measurement. In a value-based delivery                    across medical conditions to capture synergies in
+                       system, the focus is on measuring overall patient health              preventing and treating related and concurrent medical
+                       outcomes by medical condition, and the cost of                        conditions and to better use personnel and facilities;
+                       achieving them. Comparative eﬀectiveness studies                      third, by incorporating knowledge of local patient and
+                       focused on the intervention level and evaluating speciﬁc              community constraints to delivering value in the design
+                       interventions have a role. However, our framework                     of CDVCs and shared delivery infrastructure; and fourth,
+                       stresses the need to understand the combined outcomes                 by designing health delivery systems to maximise their
+                       of a set of interventions over the care cycle and to                  contribution to equitable economic and community
+                       understand the overall value achieved. The investigation              development, thereby relaxing underlying constraints to
+                       of tradeoﬀs among interventions also has its place, as                health and to the delivery of high-value care.
+                       does the attempt to assign monetary value to the
+                       extension of life; in a systemic framework hinging on                 Care delivery value chains for medical conditions
+                       value to the patient, however, these are subordinate                  The core level of value creation is the prevention,
+                       issues that should not dominate all discussion of cost                diagnosis, and care for a particular medical condition
+                       and eﬀectiveness.                                                     or set of related conditions (eg, HIV/AIDS, tuberculosis,
+                                                                                             breast cancer, diabetes, major mental illness). The CDVC
+                       A strategic approach to global health delivery                        oﬀers a framework for the understanding, improvement,
+                       A strategic framework for global health delivery aims to              and integration of the set of activities involved in the full
+                       deﬁne the core principles that underpin a high-value                  cycle of care for any medical condition (ﬁgure 2). A
+                       delivery system and its component parts. It provides a                medical condition is not a single disease state, but the set
+                       common structure and language to use in accumulating                  of interrelated patient circumstances involved in the full
+                       knowledge about delivery. It informs value-based system               disease cycle across time, including common compli-
+                       design, management structures, and operational best                   cations and cooccurring conditions. The CDVC frame-
+                       practices to be disseminated among those responsible                  work conceives of the delivery of care (and the creation of
+                       for managing health-care systems as well as to funders                patient value) as an overall system, not a collection of
+                       and regulatory bodies evaluating new and existing                     discrete or free-standing vertical interventions. It is also a
+                       programmes. By focusing on the design and operation of                tool for understanding how to deliver integrated care at
+                       delivery systems in practice, greater attention is paid to            scale, moving beyond the pilots and demonstration
+                       developing systems that may be brought to scale.                      projects that have to date dominated global health. For
+                       The framework can also guide choices about appro-                     purely preventive services, the CDVC should be
+                       priate public policies, including ﬁnancing mechanisms,                constructed for distinct patient populations with distinct
+                       procurement policies, human resource development                      prevention and care challenges.7
+                       practices, and governance.                                              The cycle of care for a condition often begins with
+                         Traditionally, the basic unit of analysis in global health          prevention and screening and ends with ongoing disease
+                       delivery has been the intervention for a particular disease           management to reduce recurrence of disease and its
+                       state or set of symptoms. This accords with the way                   severity. The CDVC highlights questions such as how
+                       physicians are trained and the way clinical research has              each activity in the care cycle is best performed, and by
+                                                                                             whom; how the eﬀectiveness of one activity is aﬀected by
+                                                                                             others; what sets of activities are best performed within a
+                         I     Care delivery value chains for medical conditions
+                                                                                             single care centre and which are shared; how the patient
+                                                                                             is best reached over time; how patients should be
+                         II    Shared delivery infrastructure                                informed and engaged in their own care; and what
+                                                                                             patient overall outcomes and risk factors need to be
+                                                                                             measured to guide care decisions. Such a systemic view
+                         III   Aligning delivery with external context                       of cycle of care draws our attention to eﬀects invisible in
+                                                                                             a vertical analysis. Value created by one intervention can
+                               Leveraging the health-care delivery system for economic and   be lessened or negated by improperly delivered or ill-
+                         IV
+                               social development                                            advised interventions elsewhere in the care cycle.
+                                                                                             Investments in some activities often improve overall
+                       Figure 1: Framework for global health delivery                        value by reducing the cost or improving the
+
+
+1062                                                                                                             www.thelancet.com Vol 382 September 21, 2013
+                                                                                                                                                                                Health Policy
+
+
+
+
+  Informing        (eg, prevention and screening, education and counselling, pre-intervention educational programmes, patient compliance
+  and engaging     counselling and monitoring)
+
+                                                                                                                                                                    Patient
+  Measuring        (eg, tests, imaging, outcomes, patient records, management)
+                                                                                                                                                                    value
+
+  Accessing        (sites of care—eg, oﬃce visits, lab visits, hospital visits, patient transport, visiting nurses or health workers, remote consultation
+
+                   Monitoring and         Diagnosing               Preparing               Intervening             Recovering              Monitoring and managing
+                   preventing             • Medical history        • Choosing the          • Ordering and          rehabing                • Monitoring and managing
+                   • Medical history      • Specifying,              team                    administering         • Inpatient recovery      the patient’s condition
+                   • Screening              organising tests       • Pre-intervention        drug therapy          • Inpatient and         • Monitoring compliance   Health
+                   • Identifying risk     • Interpreting data        preparations          • Performing              outpatient              with therapy            outcomes
+                     factors              • Consultation           • Pre-treatment           procedures              rehab                 • Monitoring lifestyle    per unit
+                   • Prevention             with experts                                   • Performing            • Therapy ﬁne-           modiﬁcations             of cost
+                     programmes           • Determining the                                  counselling             tuning
+                                            treatment plan                                   therapy               • Developing a
+                                                                                                                    discharge plan
+
+
+
+
+Figure 2: Care delivery value chain
+
+
+eﬀectiveness—or both—of activities elsewhere in the                                         example, through nutritional interventions, aggressive
+care cycle. Overall, value arises from the integration of                                   prevention of and care for opportunistic infections,
+care across the entire chain, not just from improving                                       including tuberculosis) calls for a crucial set of activities
+each individual intervention or service. The CDVC                                           that may be scanted when the focus is only on testing or
+highlights that the value of the cycle of care is not simply                                enrolment in treatment. Fourth, improving adherence
+the sum of the parts, since improvements in discrete                                        to ﬁrst-line drug therapy can create substantial value by
+activities can often improve value system-wide.                                             maintaining the individual patient’s health and decreas-
+  The CDVC, then, is a resource for looking at global                                       ing infectiousness, but also contributes to value (for the
+health programmes in a new way. It enables the                                              individual patient and the system) by slowing the
+identiﬁcation and evaluation of innovations in care                                         emergence of drug resistance, thereby avoiding or
+delivery. It also highlights the need to integrate care for                                 delaying the need to move to much more costly second-
+commonly cooccurring conditions, driving up the                                             line therapies. Although data are only now emerging
+eﬀectiveness, and thus the value, of care. Well designed                                    for the role of compliance support in reducing drug
+and implemented CDVCs for each important medical                                            resistance, it seems clear that substantial investments
+condition that aﬀects individuals in a given setting can                                    to achieve greater adherence to therapy will be justiﬁed
+become the building blocks of a high-value global health                                    from an overall value perspective. Training and sup-
+delivery system. In developing a CDVC for HIV/AIDS or                                       port of community health workers, and the provision
+any other medical condition, the categories of activities                                   of community-based care, oﬀer one means of boost-
+are tailored to reﬂect understanding of the disease.                                        ing adherence.
+Figure 3 shows a simpliﬁed CDVC for HIV/AIDS in                                               The deployment of this analytic method is still recent
+resource-poor settings. In HIV/AIDS, delaying the                                           in settings of great poverty. In designing CDVCs for
+progression of disease requires an especially important                                     every medical condition, the task is to pull together
+category of activities that might be less important in                                      existing knowledge while identifying new opportunities
+other medical conditions. Ongoing disease management                                        to maximise value in responses to the range of local
+is another essential part of the care cycle shared by HIV/                                  conditions encountered in practice. Further research will
+AIDS and other chronic medical conditions.                                                  show, we expect, the power of this analytic method to
+  Viewing HIV/AIDS care from a CDVC perspective,                                            open bottlenecks, and to discover eﬃciencies and other
+rather than an intervention perspective, carries several                                    junctures of maximum impact.
+implications for design of delivery eﬀorts. First, the
+identiﬁcation and testing of the right populations to                                       Shared delivery infrastructure
+discover cases earlier in the course of disease improves                                    The second level of value creation in global health delivery
+value more than does the maximisation of the sheer                                          is shared delivery infrastructure, which distributes and
+number of individuals tested, regardless of their risk of                                   integrates care delivery for the range of conditions across
+infection. Second, early diagnosis can improve value by                                     sites of care. Shared delivery infrastructure includes
+improving the ability to forestall disease progression;                                     various common components: health clinics, district
+early initiation of therapy also acts as a preventive                                       hospitals, referral hospitals, and community-based care;
+measure.8 Third, slowing disease progression (for                                           many of these levels require laboratory services. There are
+
+
+www.thelancet.com Vol 382 September 21, 2013                                                                                                                                                    1063
+        Health Policy
+
+
+
+
+                  • Prevention counselling      • Explanation of diagnosis    • Explanation of the            • Explanation of              • Counselling about          • Explanation of the
+  Informing        on modes of                    and the implications          approach to forestalling        medication instructions       adherence;                   comorbid diagnoses
+  and engaging     transmission and             • Explaining the course of      progression                     and side-eﬀects               understanding factors        and the implications
+                   condom use                     HIV and the prognosis                                                                       for non-adherence          •End-of-life counselling
+
+                  • HIV testing                 • HIV testing for others      • CD4+ count monitoring         • HIV staging and             • HIV staging and            • HIV staging and
+                  • Screen for sexually           at risk                       (continuous staging)            medication response           medication response          medication response
+                    transmitted infections      • Clinical examination CD4+   • Regular primary care          • Highly frequent primary     • Regular primary care       • Regular primary care
+                  • Collect baseline              count and other labs          assessment                      care assessments              assessment                  assessment
+  Measuring         demographics                • Testing for common          • HIV testing for others at     • Assessing/managing          • Laboratory evaluation      • Laboratory evaluation
+                                                  co-morbidities such as        risk                            complications of therapy
+                                                  tuberculosis and sexually   • Laboratory evaluation         • HIV testing for others at
+                                                  transmitted diseases          for medication Initiation       risk (bi-annually)
+                                                • Pregnancy testing                                           • Laboratory evaluation
+
+                  • Testing centres             • Primary care clinics        • Primary care clinics          • Primary care clinics        • Primary care clinics       • HIV Staging and medication
+                  • High risk settings          • On-site laboratories at     • Laboratories (on-site at      • Laboratories (on-site at    • Laboratories (on-site at     response
+                  • Primary care clinics          primary care clinics          primary clinic)                 primary clinic)               primary clinic)            • Regular primary care
+                  • Prenatal services           • Testing centres             • Pharmacy                      • Pharmacy                    • Pharmacy                     assessment
+                                                • Prenatal clinics            • Food centres                  • Food centres                • Food centres               • Laboratory evaluation
+                                                                              • Community health              • Community health            • Community health           • Primary care clinics
+  Accessing                                                                     workers/home visits             workers/home visits           workers/home visits        • Pharmacy
+                                                                              • Support groups                • Support groups              • Support groups             • Laboratories (on-site at primary
+                                                                                                                                                                           clinic)
+                                                                                                                                                                         • Community health workers/
+                                                                                                                                                                           home visits
+                                                                                                                                                                         • Hospitals & hospice facilities
+                                                                                                                                                                         • Support groups
+                                                                                                                                                                         • Food centres
+
+
+                  Screening/preventing          Diagnosing/Staging            Delaying progression            Intitiating antiretroviral    Ongoing disease              Management of clinical
+                  • Connect patients with       • Formal diagnosis and        • Initiate therapies that can   therapy                       management                   deterioration
+                    primary care system           staging                       delay onset, including        • Initiate comprehensive      • Manage eﬀects of           • Identify clinical and laboratory
+                  • Identify high-risk          • Determine method of           vitamins and food               anti-retroviral therapy       associated illnesses         deterioration
+                    individuals                   transmission and others     • Treat comorbidities that        and assess medication       • Manage side-eﬀects         • Initiate second-line, third-line
+                  • Test at-risk individuals      at potential risk             aﬀect progression of            readiness                     of treatment                 drug therapies
+                  • Promote appropriate         • Identify others at risk       disease, especially           • Prepare patient for         • Determine supporting       • Manage acute illness and
+                    risk reduction strategies   • Screen for tuberculosis,      tuberculosis                    disease progression and       nutritional modiﬁcations     opportunistic infection either
+                  • Modify behavioural            syphilis, and other         • Improve patient                 side-eﬀects of associated   • Prepare patient for          through aggressive outpatient
+                    risk factors                  sexually transmitted          awareness of disease            treatment                     end-of-life management       management or
+                  • Create a medical record      diseases                       progression, prognosis,       • Manage secondary            • Provide primary care and     hospitalisation
+                  • Prevent mother-to-child     • Pregnancy testing and         and transmission                infections and                health maintenance         • Provide additional
+                    transmission of HIV           contraceptive counselling   • Connect patient to care         associated illnesses        • Provide psychosocial         community/social support
+                                                • Create management             team, including                                               support                      if needed
+                                                  plan, including               community health work                                                                    • Ensure access to hospice care
+                                                  scheduling of follow-up
+                                                  visits
+                                                • Formulate a treatment
+                                                  plan
+
+
+
+
+Figure 3: HIV/AIDS care delivery value chain in resource-poor settings
+Source Rhatigan J and colleagues7
+
+
+                                   also cross-cutting systems and processes, such as procure-                                  obstacles to accessing care. In such settings, functional
+                                   ment and human resource management and information                                          vertical programmes for speciﬁc conditions have often
+                                   systems, that link the components in a coherent delivery                                    shown a tendency to become miniature and semi-
+                                   platform. In advanced economies, providing integrated                                       autonomous health-care systems, expanding well beyond
+                                   care for high volumes of patients with a particular medical                                 the scope of the initial disease being addressed.
+                                   condition is often value-maximising.9 In resource-poor                                        Shared delivery infrastructure in resource poor settings
+                                   settings, however, individuals often present with multiple                                  can create patient value in four broad ways: (1) capturing
+                                   health problems; facilities, supplies, and personnel are                                    synergies in care for related pathologies; (2) improving
+                                   scarce; and patients face physical challenges and other                                     reach and access for patients; (3) enabling better utilisation
+
+
+1064                                                                                                                                                       www.thelancet.com Vol 382 September 21, 2013
+                                                                                                                                     Health Policy
+
+
+
+
+of scarce personnel and facilities; and (4) allowing care
+activities to take place in the most cost eﬀective setting         Panel: Strategic questions in shared delivery infrastructure design and operation
+while integrating care. At the disease level, connections          • What are the distinct types of facilities and service units needed to deliver the best
+are present across related or cooccurring conditions. This           overall value?
+is obvious to those who practice medicine among elderly            • What range of services should be oﬀered by every system component?
+people, who often face more than one chronic disorder. In          • How should every type of facility or service unit be distributed across geography,
+some regions in which we have worked, HIV/AIDS,                      balancing access, scale, and capabilities?
+malaria, tuberculosis, and other chronic infections, such          • How should patients be directed to the appropriate facility for their needs?
+as helminthiasis, often cooccur, especially among children         • How might facilities be better designed with patient and provider safety in mind?
+and young adults. Addressing these disorders together,             • How can community health workers help serve as a bridge between facilities and
+along with the anaemia and malnutrition they can cause               patients’ homes?
+or worsen, leads to improved eﬀectiveness of treatment             • How can care be better integrated across the care cycle?
+for each disorder.                                                 • What shared systems (eg, information technology, procurement) are needed to
+  In some cases, understanding and addressing such                   improve eﬃciency and enable coordination across facilities or system components?
+noxious synergies are imperative: treatment for HIV/               • How should scarce physicians, nurses, and other skilled personnel be best recruited,
+AIDS is not eﬀective unless active tuberculosis is                   trained, utilised, and retained from a systems perspective?
+diagnosed and treated simultaneously.10,11 Moreover, in
+patients with active tuberculosis and HIV infection,
+even brief delays in the initiation of antiretroviral therapy    infrastructure, for example, can avoid duplicative invest-
+are associated with increased mortality.12 Care must be          ments in stand-alone programmes funded to prevent
+taken to design or retroﬁt shared facilities and schedules       mother-to-child transmission of HIV rather than to
+to minimise the risks of exposure to airborne infectious         support family planning, prenatal care, and primary
+diseases, most notably tuberculosis, for all patients and        prevention and care.22
+staﬀ but especially for those with HIV infection. Shared            Shared infrastructure can also enhance use of staﬀ
+delivery infrastructure, if poorly designed, can increase        and reduce cost by simplifying supply chains for
+the risk of rapid nosocomial spread of tuberculosis,             medicines, reagents, and other supplies, and thereby
+including drug-resistant strains.13–15 Decreasing risks of       reap economies of scale. Community health workers
+such epidemics is another reason community-based                 can improve eﬃciency by addressing common disorders
+care of HIV/AIDS and tuberculosis increases value for            and helping to manage chronic disease closer to (and in)
+patients and their providers.16                                  patients’ homes; such task shifting can leverage the
+  Shared infrastructure can also improve the overall             time of scarce clinical staﬀ, but is also the best means of
+eﬀectiveness of primary prevention, screening, and care          improving clinical outcomes and thus value to patients
+as compared with vertical programmess and facilities.            and their families.23 We have also learned that education
+HIV/AIDS again provides a good example. Screening will           and counselling of new patients with HIV/AIDS in
+often be far more eﬃcient and eﬀective when integrated           groups (instead of individually), which patients them-
+into a primary care system that can surface individuals at       selves have requested in projects we have studied and
+risk than when done in stand-alone facilities, designed          implemented, makes better use of scarce medical
+and funded to do voluntary counselling and testing.              personnel and takes advantage of mutual patient
+Similarly, prevention of HIV transmission is more                encouragement and support to reinforce compliance
+eﬀective if other sexually transmitted infections are            with care.24 Finally, shared delivery infrastructure across
+diagnosed and treated eﬀectively.17,18                           conditions can enable care to occur at the most eﬀective
+  Shared delivery infrastructure across conditions, such         location. Most patients receive care at health clinics able
+as community health workers and health clinics, also             to provide the care at lower cost than if the same care
+improves access to patients for screening and care. For          took place in a district hospital.
+example, a decade of experience in developing countries             The panel shows the strategic questions in shared
+has shown that patients are more likely to seek or accept        delivery infrastructure design and operation. Many of the
+HIV screening when they have the ready option of                 components of shared delivery infrastructure, and their
+receiving care if they test positive.19–21 Integrating screen-   beneﬁts and challenges, are well known in the global
+ing into primary care also helps create an environment in        health specialty. Surprisingly, however, there is still too
+which supportive health professionals can encourage an           little research that pulls together all that is known about
+individual to be tested.                                         how to design, organise, operate, and manage every
+  Additionally, shared delivery infrastructure for               component to maximise value. There is even less work on
+multiple conditions and services enables better util-            how to meld these components into an integrated system.
+isation of scarce facilities and personnel than occurs           The emerging specialty of global health-care delivery
+with stand-alone disease-speciﬁc interventions, often            research seeks to pool knowledge about how to design,
+based largely on available funding. Delivering HIV/              organise, operate, integrate, and manage various com-
+AIDS care and maternal or child health care in shared            ponents of complex health systems in various settings
+
+
+www.thelancet.com Vol 382 September 21, 2013                                                                                                              1065
+       Health Policy
+
+
+
+
+                                                 Integrating delivery and context                              delivery itself. For example, providing nutritional support
+                                                                                                               is necessary to the success of drug therapy for any
+                                                           Broader                                             chronic and wasting disease, including AIDS. Curbing
+                                                   economic and social drivers                                 violence aﬀecting sex workers can increase condom use
+                                                                                                               and other behaviours beneﬁcial to HIV/AIDS preven-
+                                        Jobs                                           Housing                 tion.25 Community health workers can help overcome the
+                                                              Direct
+                                                       influences on health
+                                                                                                               constraints of transportation and education, enabling
+                                                 Water and                Access to
+                                                                                                               earlier detection of disease. Incentives for local healers
+                                                 sanitation              care facilities                       can turn an obstacle to reaching patients or keeping
+                            Education    Environmental         Care
+                                                                                                 Physical      them in care into an enabler. Integrating routine HIV
+                                                                              Violence        infrastructure
+                                             factors          delivery       and security                      screening into primary care facilities can reduce the
+                                                              system
+                                               Nutrition                                                       social stigma of presenting for screening for a sexually
+                                                                           Health
+                                                   Energy                 awareness                            transmitted disease.
+                           Communication
+                                                     Attitudes and support from
+                                                                                           Transportation        To identify contextual inﬂuences on care delivery, the
+                              systems
+                                                        family or community                                    starting point is an understanding of the social cir-
+                                                                                                               cumstances of patients and their families.26 Often there
+                                        Political stability                 Rule of law                        are multiple groupings of patients with diﬀerent circum-
+                                                                                                               stances who are best approached in diﬀerent ways, even
+                                                                                                               within a single city or region. For example, in HIV/AIDS
+                                                                                                               prevention, female sex workers face a very diﬀerent
+                                                                                                               challenge from male sex workers, whereas brothel-based
+                       Figure 4: Integrating delivery system and external context
+                                                                                                               workers diﬀer from those working on the street.27,28
+                                                                                                               In prevention, segmenting target groups is essential to
+                       each with particular constraints and opportunities, to                                  high-value approaches. In prevention as in care, context is
+                       maximise aggregate value for patients.                                                  always important and understanding social circumstances
+                                                                                                               is essential to high-value approaches.
+                       Integrating delivery and external context                                                 Many of the factors and determinants shown in ﬁgure 4
+                       In developing countries, circumstances that have some-                                  are well known, and the list is by no means exhaustive. A
+                       times been seen as external to health-care delivery—                                    key task of global health delivery research is to pool
+                       including nutrition, family and gender roles, trans-                                    knowledge about how to identify the locally salient
+                       portation and communication infrastructure, social                                      external constrains as well as synthesise the best learning
+                       disparities, and political violence—profoundly aﬀect                                    on how to address them (singly or in combination) in
+                       both the incidence and outcomes of health disorders and                                 seeking maximise value to patients and other bene-
+                       the eﬀectiveness and eﬃciency of care delivery.                                         ﬁciaries. These constrains will also change as social
+                         External inﬂuences on health care can be divided                                      circumstances change and as new technologies for
+                       broadly into those directly aﬀecting disease distribution                               prevention, diagnosis, and care continue to emerge.
+                       and outcome of care, such as nutrition, and those broader
+                       economic and social factors that underlie the more direct                               Health-care delivery systems and economic development
+                       inﬂuences, such as poverty and education (ﬁgure 4).                                     Many of the external contextual factors aﬀecting the
+                       Many of these inﬂuences are also important in advanced                                  incidence of illness and constraining the value of care
+                       economies, especially where populations are sharply                                     delivery are linked directly or indirectly to economic
+                       divided as regards income, education, or access to other                                development. Poverty causes poor nutrition, just as it
+                       essential goods and services.                                                           leads to inadequate transportation and housing and
+                         Direct contextual inﬂuences on health-care delivery can                               restricted access to clean water; these in turn predispose
+                       be grouped into: (1) those aﬀecting the incidence of                                    people to disease or challenge access to care, which
+                       diseases and injuries; (2) those aﬀecting the ability to                                further deepens their poverty. In our own work in
+                       access health-care services (eg, cost of care to patients,                              developing countries we have documented the enor-
+                       availability of insurance, ease of transportation, stigma,                              mous negative impact of illness on the economic
+                       alleged resistance from traditional healers); and (3) those                             wellbeing of individuals, their families and caregivers,
+                       aﬀecting the eﬀectiveness of care delivery itself, including                            and entire communities; we have also been fortunate to
+                       adherence to prescribed preventative measures and to                                    see the positive eﬀects of good prevention and care in
+                       therapies (eg, nutrition, adherence barriers, family                                    such settings. However, public spending on the health-
+                       support). These groupings have blurred boundaries, of                                   care delivery system has too often been seen as a drain
+                       course, but here we are seeking to understand how to                                    on the economy because it competes for resources with
+                       build value-based delivery systems that incorporate                                     other investments seen as having a more direct
+                       understanding of these external circumstances and con-                                  economic development impact.29 This perspective fails
+                       straints directly into the design and operation of care                                 to note that the catastrophic illness is, in many studies,
+
+
+1066                                                                                                                              www.thelancet.com Vol 382 September 21, 2013
+                                                                                                                               Health Policy
+
+
+
+
+the leading cause of tipping people from poverty into          approach to delivery are of course relevant in seeking to
+destitution.30 It also fails to recognise not only the         better address prevention and care for chronic disease of
+impact of health on productive work, but also the power        non-infectious aetiology. Such integration is moving
+of investments made in health-care delivery systems to         beyond policy discussions into practice. For example,
+catalyse and enhance economic development in low-              Rwanda is one of only two countries on the African
+income countries.                                              continent to achieve the goal of universal access to HIV/
+  Harnessing positive linkages with economic develop-          AIDS therapy, which it has accomplished through a
+ment is an essential component of designing value-             “diagonal approach” that has strengthened the full set of
+based systems of global health-care delivery. Such             components of its national health system, especially in
+systems directly catalyse economic development through         rural areas. Over the past decade, death during childbirth
+at least four primary mechanisms. The ﬁrst is obvious: a       has declined by more than 60 percent. Deaths attributed
+healthier population is more productive. The second is         to AIDS, tuberculosis, and malaria have dropped even
+employment. Health sector jobs often represent an              more steeply, as have deaths registered among children
+important employment opportunity that contributes to           under ﬁve. More than 93% of Rwandan infants are
+the formation of a middle class of individuals with            inoculated against eleven vaccine-preventable illnesses,
+improving skills and good incomes. Such jobs are not           up from 25% against ﬁve diseases in the year after the
+just those held by skilled health professionals, but also      1994 genocide. Rwanda is on-track to meet each of the
+much larger numbers of support staﬀ and community              health-related Millennium Development Goals by 2015.31
+health workers whose education and training takes less         It is also, and not co-incidentally, one of the fastest
+time. Third, health systems can drive economic                 growing economies in the region; the World Bank
+development through local procurement of goods,                estimates that a million Rwandans have been lifted out of
+services, and equipment including food, certain                poverty during the past decade.32
+supplies, support services, maintenance, construction            A policy focus is well represented in the published work
+services, and other health system inputs. Health-care          on topics including health-care ﬁnancing, insurance
+organisations that seek out local suppliers and build          systems, social safety nets, health-related human resource
+local capacity can hope for a double impact, as health         development, and drug pricing. Scholars in global health
+system procurement can stimulate business and cluster          have also addressed high-level policy topics, such as the
+development that goes well beyond the health sector.           nature of inputs to and outputs from health systems, the
+Fourth, the purposeful development of health-care              debate on vertical versus horizontal interventions, and
+delivery systems in poor communities can be a catalyst         diﬀusion of innovation and best practices. However, a
+for improving infrastructure—ie, cellular phone towers,        detailed understanding of value-based delivery systems
+internet access, electriﬁcation, clean water access, and       themselves has been largely absent. A value-based
+local transportation systems—that will likely have wider       delivery framework may guide the design of public
+economic beneﬁts. Economic development, in turn, is            policies in areas such as system conﬁguration and
+synergistic with the development of the health system          ﬁnancing, insurance design, stakeholder roles, non-
+and fundamental to the improvement of value in health          governmental organisation policies, and human resource
+care delivery over the long run.                               development. Here, research in global health-care
+                                                               delivery can lead to better implementation by showing,
+Implications for the development of a health system            through a rich and well-analysed body of examples, how
+The call for integration is common in policy discussions       to shape and improve public policy choices. This
+of global health, but the deﬁnition of integration has not     framework, and research and practice around it, aspires
+been clear. Our framework aims to make the notion of           to reverse the situation of long standing in which policy
+integration concrete, and reveals the need for it at various   too often acts largely to constrain what is possible, or even
+levels. First, integration is needed across interventions      imaginable, in health-care delivery for the poor.
+in the CDVC for each medical condition. Second,
+integration of prevention and care is needed for related       An action research and policy agenda
+diseases. Third, integration is needed across the care         Many individual elements we have described will be
+provided in components of delivery infrastructure, such        familiar to global health scholars and practitioners. Many
+as within and between health clinics and hospitals and         lessons have been learned in discrete areas. What we lack
+laboratories, and among providers, including physicians,       is a true ﬁeld. We need a clearing-house for information
+nurses, and community health workers. Fourth, delivery-        about programme design, best practices, lessons learned,
+system design must be integrated with a deeper know-           synergies, policy constraints, environmental determin-
+ledge of local context. Finally, health system development     ants, and other elements of global health-care delivery. In
+should be integrated with economic development to              an age of information, the collection of data can run
+enhance the value of resources devoted to each of them.        seamlessly from bedside to seminar room and back to
+  Many of the lessons learned in addressing a chronic          the ﬁeld. Every technique available for tracking patients
+infectious disease through a value-based, integrated           and aggregating data should be put to use, as should
+
+
+www.thelancet.com Vol 382 September 21, 2013                                                                                                   1067
+        Health Policy
+
+
+
+
+                                   qualitative methods drawing on patients’ and providers’           between research and practice, between government and
+                                   experience of delivery systems.                                   private industry, between health-care networks and those
+                                      We embarked several years ago on a research and                they are designed to serve.
+                                   teaching programme, called the Global Health Delivery
+                                   Project, to help ﬁll this gap between policy, research,           Conclusions
+                                   training, and delivery in settings of poverty. The project is a   Interest in improving health-care delivery for the world’s
+                                   joint eﬀort of Harvard Medical School, Brigham and                poorest inhabitants is greater than ever. There is a pressing
+                                   Women’s Hospital, Harvard Business School, Harvard                need to deﬁne a ﬁeld of global health delivery and, in so
+                                   School of Public Health, and Partners In Health (Boston,          doing, improve health outcomes among those who do not
+                                   MA, USA); it is supported by the schools and hospital             yet enjoy ready access to high-value health care. The future
+                                   involved, as well as by private philanthropy. A substantial       of this ﬁeld lies in bringing new disciplines, perspec-
+                                   body of open-source case studies examining care delivery          tives, and methodologies to bear, including management,
+                                   in response to various diseases has been developed,33 and a       anthropology, sociology, epidemiology, and economics and
+                                   family of complementary courses is being taught at                health policy, integrated into overall strategy.36 Oppor-
+                                   Harvard University, Dartmouth College, Columbia                   tunities for study and research—along with the funding to
+                                   University (New York, NY, USA), and by the Ministry of            support them—are steadily increasing. Universities,
+                                   Health and other partners in Rwanda. Courses in global            teaching hospitals and other health-care institutions can
+                                   health eﬀectiveness have already brought hundreds of              engage this agenda in new ways, and develop frameworks,
+                                   professionals together from two dozen countries together          knowledge, and practices that will beneﬁt patients and
+                                   to improve their own delivery eﬀorts, and are linked during       practitioners as well as the specialty as a whole.
+       For GHDonline see http://   and after by an online platform, GHDonline, which                    Donors and governments are sure to ask that real value
+                GHDonline.org      disseminates ﬁeld experience and clinical information to          be demonstrated for every dollar invested, and they are
+                                   nearly 10000 professionals from 2800 organizations across         right to do so. Assessing value comprehensively reveals
+                                   175 countries.34 At both Dartmouth and Harvard, new               the error of viewing investments in health care as a drain
+                                   masters-level programmes in Health Care Delivery Science          on the productive forces of an economy. Well designed
+                                   have been established, also with a strong focus on global         health-care delivery systems are powerful resources for
+                                   health delivery case-based teaching; enrolees are doing           economic development: a virtuous cycle of mutual
+                                   (and will disseminate) ﬁeld-based research exploring              reinforcement takes place between health system develop-
+                                   ranking delivery challenges. Articles and framework               ment and equitable and sustained economic growth. We
+                                   reports are beginning to appear, as are studies drawing on        contend, moreover, that it is often health interventions
+                                   mixed methods and including greater consideration of              that best prime the pump for this virtuous cycle. This is
+                                   social context, of implementation eﬀorts now underway in          especially true wherever people struggle with a heavy
+                                   settings of poverty. Executive courses for senior prac-           burden of disease that is readily prevented or cured.
+                                   titioners and decision makers have also been launched.            Eﬀective care delivery helps break the cycle of poverty and
+                                      The research and training components of these eﬀorts           disease. We will not end extreme poverty without sus-
+                                   are all linked to, and informed by, eﬀorts to deliver high-       tained investments in health-care delivery. If delivery
+                                   value health services. Because of this synergy, such              systems can be transformed around the principle of value,
+                                   initiatives will help constitute, we hope, no less than a         the promise of health and productivity for those now
+                                   new ﬁeld of research and practice seeking to explore the          facing both poverty and disease will not be squandered.
+                                   full complexity of building health systems and delivering         Contributors
+                                   care in resource-poor settings.35 With support from local         Together with their teams, JYK and PF worked with MEP, in Boston,
+                                   universities and teaching hospitals, such a knowledge             MA, USA, and Rwanda, to elaborate a framework MEP developed and
+                                                                                                     apply it to resource-poor settings. JYK led the drafting of the report. The
+                                   base can be built by practitioners working with non-              authors all participated in the edits and contributed equally to the
+                                   governmental organisations and within government                  ﬁnalisation of the report.
+                                   health systems. Donors should embrace the concept of              Conﬂicts of interest
+                                   improving global health care delivery and work to channel         We declare that we have no conﬂicts of interest.
+                                   resources to the highest value programmes and delivery            Acknowledgments
+                                   systems; students and trainees should adopt these new             We thank Joseph Rhatigan, Rebecca Weintraub, Jennifer F Baron,
+                                   ways of thinking as they prepare to become the next               Sachin Jain, Joia Mukherjee, and the other participants (case writers,
+                                   generation of global health practitioners and leaders.            administrators, faculty, and students) in the Global Health Delivery
+                                                                                                     Project and the Global Health Eﬀectiveness courses at Harvard, Boston,
+                                      Moving to high value global health delivery systems            MA, USA. Elizabeth Kersten and Carolyn Daly provided valuable research
+                                   will also require a supportive public policy environment.         assistance. We also thank Allan Brandt, João Biehl, and students in the
+                                   Public policy should enable high-value delivery for the           Future of Global AIDS Treatment Project, Princeton, NJ, USA, for helpful
+                                   poor, rather than to slow or disable it. Since health             comments. Haun Saussy and Cassia van der Hoof Holstein helped us to
+                                                                                                     edit this report and to reﬂect on all aspects of its content. Finally, we thank
+                                   ministers and other national policy makers are often the          The Pershing Square Foundation for its unstinting support of this
+                                   most important architects of overall system design, they          endeavour; and Wes Edens, Mala Gaonkar, and Bill Helman for making
+                                   too must contribute to eﬀorts to establish new links              possible the work of the Global Health Delivery Partnership.
+
+
+
+1068                                                                                                                           www.thelancet.com Vol 382 September 21, 2013
+                                                                                                                                                            Health Policy
+
+
+
+
+References                                                                   20   Warwick Z. The inﬂuence of antiretroviral therapy on the uptake of
+1    Porter ME, Teisberg EO. Redeﬁning health care. Boston: Harvard               HIV testing in Tutume, Botswana. Int J STD AIDS 2006; 17: 479–81.
+     Business School Press, 2006.                                            21   Levy N, Miksad R, Fein O. From treatment to prevention: the
+2    Porter ME. What is value in health care? N Engl J Med 2010;                  interplay between HIV/AIDS treatment availability and HIV/AIDS
+     363: 2477–81.                                                                prevention programming in Khayelitsha, South Africa.
+3    Sepulveda J. Forward. In: Jamison DT, Breman JG, Measham AR,                 J Urban Health 2005; 82: 498–509.
+     et al, eds. Disease control priorities in developing countries          22   Abrams EJ, Toro P, Wabwire D, Flam R, Musoke P, El-Sadr W.
+     (2nd edn). Washington, DC: Oxford University Press and the World             The MTCT-Plus initiative: engaging women and families in care
+     Bank, 2006; xiii–xv.                                                         through PMTCT services. In: Marlink RG, Teitelman S, eds. From
+4    Frenk, J. Reinventing primary health care: the need for systems              the ground up: building comprehensive HIV/AIDS care programs
+     integration. Lancet 2009; 374: 170–73.                                       in resource-limited settings (Vol 3). Washington, DC: Elizabeth
+5    Ooms G, Van Damme W, Baker B, Zeitz P, Schrecker T.                          Glaser Pediatric AIDS Foundation, 2009.
+     The ‘diagonal’ approach to Global Fund ﬁnancing: a cure for the         23   Rich ML, Miller AC, Niyigena P, et al. Excellent clinical outcomes
+     broader malaise of health systems? Global Health 2008, 4: 6.                 and high retention in care among adults in a community-based
+6    Murray C. A new institute for global health evaluations. Lancet 2007;        HIV treatment programs in rural Rwanda.
+     369: 1902.                                                                   J Acquir Immune Deﬁc Syndr 2012; 59: 35–42.
+7    Rhatigan J, Jain S, Mukherjee JS, Porter ME. Applying the care          24   Farmer P, Léandre F, Mukherjee JS, et al. Community-based
+     delivery value chain: HIV/AIDS care in resource poor settings. HBS           approaches to HIV treatment in resource-poor settings. Lancet 2001;
+     Working Paper 09-093. Boston: Harvard Business School Press,                 358: 404–09.
+     2009. http://www.hbs.edu/faculty/Publication%20Files/09-093.pdf         25   Jewkes R, Levin J, Penn-Kekana L. Gender inequalities, intimate
+     (accessed May 1, 2013).                                                      partner violence and HIV preventive practices: ﬁndings of a South
+8    Granich RM, Gilks CF, Dye C, De Cock K, Williams C. Universal                African cross-sectional study. Soc Sci Med 2003; 56: 125–34.
+     voluntary HIV testing with immediate antiretroviral therapy as a        26   Biehl J, Petryna A, eds. When people come ﬁrst: critical studies in
+     strategy for elimination of HIV transmission: a mathematical                 global health. Princeton (NJ): Princeton University Press, 2013.
+     model. Lancet 2009; 373: 48–57.                                         27   Avahan. The India AIDS Initiative: the business of HIV prevention
+9    Porter ME, Teisberg EO. Redeﬁning health care: creating                      at scate. New Dehli: The Bill & Melinda Gates Foundation, 2008.
+     value-based competition on results. Boston, MA: Harvard Business        28   Global Health Delivery Project. Avahan, the India AIDS initiative.
+     School Press, 2006: 167–179.                                                 Boston, MA: Harvard Business School Press, 2011.
+10 Mukadi YD, Maher D, Harries A. Tuberculosis case fatality rates in        29   Kim JY, Millen JV, Irwin A, Gershman J, eds. Dying for growth:
+     high HIV prevalence populations in sub-Saharan Africa. AIDS                  global inequality and the health of the poor. Monroe, ME: Common
+     2001; 15: 143–52.                                                            Courage Press, 2001.
+11 Dong K, Thabethe Z, Hurtado R, et al. Challenges to the success of        30   Krishna A. One illness away: why people become poor and how
+     HIV and tuberculosis care and treatment in the public health sector          they escape poverty. New York (NY) and Oxford: Oxford University
+     in South Africa. J Infect Dis 2007; 196: S491–96.                            Press, 2011.
+12 Blanc FX, Sok T, Laureillard D, et al. Earlier versus later start of      31   Farmer PE, Nutt CT, Wagner CM, et al. Reduced premature mortality
+     antiretroviral therapy in HIV-infected adults with tuberculosis.             in Rwanda: lessons from success. BMJ 2013; 346: f65.
+     N Engl J Med 2011; 365: 1471–81.                                        32   Ladipo O. One million more out of poverty in Rwanda. Africa can…
+13 Gandhi NR, Moll A, Sturm AW, et al. Extensively drug-resistant                 end poverty. The World Bank. Feb 2, 2012. http://blogs.worldbank.
+     tuberculosis as a cause of death in patients co-infected with                org/africacan/one-million-more-out-of-poverty-in-rwanda (accessed
+     tuberculosis and HIV in a rural area of South Africa. Lancet 2006;           May 1, 2013).
+     368: 1575–80.                                                           33   Global health Delivery Case Studies. GHDonline.
+14 Koenig SP, Riviere C, Leger P, et al. High mortality among patients            http://www.ghdonline.org/cases (accessed May 1, 2013).
+     with AIDS who received a diagnosis of tuberculosis in the ﬁrst          34   Kim JY, Rhatigan J, Jain SH, Weintraub R, Porter ME. From a
+     3 months of antiretroviral therapy. Clin Infect Dis 2009; 48: 829–31.        declaration of values to the creation of value in global health:
+15 Frieden TR, Fujiwara PI, Washko RM, Hamburg MA. Tuberculosis                   a report from Harvard University’s Global Health Delivery Project.
+     in New York City—turning the tide. N Engl J Med 1995; 333: 229–33.           Glob Public Health 2010; 5: 181–88.
+16 Mitnick C, Bayona J, Palacios E, et al. Community-based therapy for       35   Kim JY. Toward a global science of delivery. Voices on society: the art
+     multi-drug resistant tuberculosis in Lima, Peru. N Engl J Med 2003;          and science of delivery. New York: McKinsey & Company, 2013: 53–54.
+     348: 119–28.                                                            36   Kim JY. Delivering on development: harnessing knowledge to
+17 US Department of Health and Human Services, Centers for Disease                build prosperity and end poverty. Keynote speech to World
+     Control and Prevention. The role of STD detection and treatment in           Knowledge Forum. Seoul, Republic of Korea. Oct 8, 2012. http://
+     HIV prevention—CDC Fact Sheet. Oct 5, 2009. http://www.cdc.gov/              www.worldbank.org/en/news/speech/2012/10/08/delivering-
+     STD/hiv/STDFact-STD&HIV.htm#WhatIs (accessed Feb 22, 2013).                  developmentharnessing-knowledge-build-prosperity-end-poverty
+18 Wasserheit JN. Epidemiologic synergy: interrelationships between               (accessed May 1, 2013).
+     human immunodeﬁciency virus infection and other sexually
+     transmitted diseases. Sex Transm Dis 1992; 19: 61–77.
+19 Walton DA, Farmer PE, Lambert W, Léandre F, Koenig SP,
+     Mukherjee JS. Integrated HIV prevention and care strengthens
+     primary health care: lessons from rural Haiti. J Public Health Policy
+     2004; 25: 137–58.
+
+
+
+
+www.thelancet.com Vol 382 September 21, 2013                                                                                                                                1069
+

@@ -1,0 +1,977 @@
+
+
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge, chrome=1"><script type="text/javascript">(window.NREUM||(NREUM={})).init={"ajax":{"deny_list":["bam.eu01.nr-data.net"]},"feature_flags":["rum_v2"]};(window.NREUM||(NREUM={})).loader_config={"licenseKey":"40ca06c336","applicationID":"10389488","browserID":"10389548"};;/*! For license information please see nr-loader-rum-1.324.1.min.js.LICENSE.txt */
+(()=>{var e={8122(e,t,r){"use strict";r.d(t,{a:()=>i});var n=r(944);function i(e,t){try{if(!e||"object"!=typeof e)return(0,n.R)(3);if(!t||"object"!=typeof t)return(0,n.R)(4);const r=Object.create(Object.getPrototypeOf(t),Object.getOwnPropertyDescriptors(t)),a=0===Object.keys(r).length?e:r;for(let s in a)if(void 0!==e[s])try{if(null===e[s]){r[s]=null;continue}Array.isArray(e[s])&&Array.isArray(t[s])?r[s]=Array.from(new Set([...e[s],...t[s]])):e[s]instanceof Map||e[s]instanceof Set||e[s]instanceof Date||e[s]instanceof RegExp?r[s]=e[s]:"object"==typeof e[s]&&null!==t[s]&&"object"==typeof t[s]?r[s]=i(e[s],t[s]):r[s]=e[s]}catch(e){r[s]||(0,n.R)(1,e)}return r}catch(e){(0,n.R)(2,e)}}},2555(e,t,r){"use strict";r.d(t,{f:()=>s});var n=r(384),i=r(8122);const a={beacon:n.NT.beacon,errorBeacon:n.NT.errorBeacon,licenseKey:void 0,applicationID:void 0,sa:void 0,queueTime:void 0,applicationTime:void 0,ttGuid:void 0,user:void 0,account:void 0,product:void 0,extra:void 0,jsAttributes:{},userAttributes:void 0,atts:void 0,transactionName:void 0,tNamePlain:void 0};function s(e){try{return!!e.licenseKey&&!!e.errorBeacon&&!!e.applicationID}catch(e){return!1}}r.d(t,["D",0,e=>(0,i.a)(e,a)])},7699(e,t,r){"use strict";var n=r(860);const i=1e6,a={[n.K7.logging]:!0,[n.K7.genericEvents]:!0,[n.K7.jserrors]:!0,[n.K7.ajax]:!0};r.d(t,["It",0,i,"KC",0,a,"qh",0,"SESSION_ERROR","zd",0,5e5])},9324(e,t,r){"use strict";r.d(t,["xv",0,"1.324.1"])},981(e,t,r){"use strict";r.d(t,["R",0,{AJAX:"AjaxRequest",PA:"PageAction",UA:"UserAction",BP:"BrowserPerformance",WS:"WebSocket",SPV:"SecurityPolicyViolation",JSE:"JavaScriptError",LOG:"Log",PVE:"PageView",PVT:"PageViewTiming",SR:"SessionReplay",ST:"SessionTrace",BI:"BrowserInteraction"}])},6154(e,t,r){"use strict";var n=r(1863);const i="undefined"!=typeof window&&!!window.document,a="undefined"!=typeof WorkerGlobalScope&&("undefined"!=typeof self&&self instanceof WorkerGlobalScope&&self.navigator instanceof WorkerNavigator||"undefined"!=typeof globalThis&&globalThis instanceof WorkerGlobalScope&&globalThis.navigator instanceof WorkerNavigator),s=i?window:"undefined"!=typeof WorkerGlobalScope&&("undefined"!=typeof self&&self instanceof WorkerGlobalScope&&self||"undefined"!=typeof globalThis&&globalThis instanceof WorkerGlobalScope&&globalThis),o=Boolean("hidden"===s?.document?.visibilityState),c=""+s?.location,u=/iPad|iPhone|iPod/.test(s.navigator?.userAgent),d=u&&"undefined"==typeof SharedWorker,l=((()=>{const e=s.navigator?.userAgent?.match(/Firefox[/\s](\d+\.\d+)/);Array.isArray(e)&&e.length>=2&&e[1]})(),Date.now()-(0,n.t)());r.d(t,["OF",0,u,"RI",0,i,"WN",0,l,"bv",0,a,"gm",0,s,"m",0,c,"mw",0,o,"sb",0,d,"zk",0,()=>{const e=s?.performance?.getEntriesByType?.("navigation")?.[0];if(e&&e.responseStart>0&&e.responseStart<s.performance.now())return e}])},3241(e,t,r){"use strict";r.d(t,{W:()=>i});var n=r(6154);function i(e={}){try{n.gm.dispatchEvent(new CustomEvent("newrelic",{detail:e}))}catch(e){}}},1687(e,t,r){"use strict";r.d(t,{Ak:()=>o,Ze:()=>u,x3:()=>c});var n=r(3241),i=r(3606),a=r(860),s=r(2646);function o(e,t){if(!e)return;const r={staged:!1,priority:a.P3[t]||0};e.runtime.drainRegistry.get(t)||e.runtime.drainRegistry.set(t,r)}function c(e,t){if(!e)return;const r=e.runtime.drainRegistry;r&&(r.get(t)&&r.delete(t),l(e,t,!1),r.size&&d(e))}function u(e,t="feature",r=!1){if(e){if(!e.runtime.drainRegistry.get(t)||r)return l(e,t);e.runtime.drainRegistry.get(t).staged=!0,d(e)}}function d(e){if(!e)return;const t=Array.from(e.runtime.drainRegistry);t.every(([e,t])=>t.staged)&&(t.sort((e,t)=>e[1].priority-t[1].priority),t.forEach(([t])=>{e.runtime.drainRegistry.delete(t),l(e,t)}))}function l(e,t,r=!0){if(!e)return;const a=e.ee,o=i.i.handlers;if(a&&!a.aborted&&a.backlog&&o){if((0,n.W)({type:"lifecycle",name:"drain",feature:t}),r){const e=a.backlog[t],r=o[t];if(r){for(let t=0;e&&t<e.length;++t)f(e[t],r);Object.entries(r).forEach(([e,t])=>{Object.values(t||{}).forEach(t=>{t[0]?.on&&t[0].context()instanceof s.y&&!t[0].listeners(e).includes(t[1])&&t[0].on(e,t[1])})})}}a.isolatedBacklog||delete o[t],a.backlog[t]=null,a.emit("drain-"+t,[])}}function f(e,t){var r=e[1];Object.values(t[r]||{}).forEach(t=>{var r=e[0];if(t[0]===r){var n=t[1],i=e[3],a=e[2];n.apply(i,a)}})}},7836(e,t,r){"use strict";var n=r(384),i=r(8990),a=r(2646),s=r(5607);const o="nr@context:".concat(s.W),c=function e(t,r){var n={},s={},d={},l=!1;try{l=16===r.length&&u.initializedAgents?.[r]?.runtime.isolatedBacklog}catch(e){}var f={on:p,addEventListener:p,removeEventListener:function(e,t){var r=n[e];if(!r)return;for(var i=0;i<r.length;i++)r[i]===t&&r.splice(i,1)},emit:function(e,r,n,i,a){!1!==a&&(a=!0);if(c.aborted&&!i)return;t&&a&&t.emit(e,r,n);var o=g(n);m(e).forEach(e=>{e.apply(o,r)});var u=v()[s[e]];u&&u.push([f,e,r,o]);return o},get:h,listeners:m,context:g,buffer:function(e,t){const r=v();if(t=t||"feature",f.aborted)return;Object.entries(e||{}).forEach(([e,n])=>{s[n]=t,t in r||(r[t]=[])})},abort:function(){f._aborted=!0,Object.keys(f.backlog).forEach(e=>{delete f.backlog[e]})},isBuffering:function(e){return!!v()[s[e]]},debugId:r,backlog:l?{}:t&&"object"==typeof t.backlog?t.backlog:{},isolatedBacklog:l};return Object.defineProperty(f,"aborted",{get:()=>{let e=f._aborted||!1;return e||(t&&(e=t.aborted),e)}}),f;function g(e){return e&&e instanceof a.y?e:e?(0,i.I)(e,o,()=>new a.y(o)):new a.y(o)}function p(e,t){n[e]=m(e).concat(t)}function m(e){return n[e]||[]}function h(t){return d[t]=d[t]||e(f,t)}function v(){return f.backlog}}(void 0,"globalEE"),u=(0,n.Zm)();u.ee||(u.ee=c),r.d(t,["P",0,o,"ee",0,c])},2646(e,t,r){"use strict";r.d(t,{y:()=>n});class n{constructor(e){this.contextId=e}}},9908(e,t,r){"use strict";r.d(t,{d:()=>n,p:()=>i});var n=r(7836).ee.get("handle");function i(e,t,r,i,a){a?(a.buffer([e],i),a.emit(e,t,r)):(n.buffer([e],i),n.emit(e,t,r))}},3606(e,t,r){"use strict";r.d(t,{i:()=>a});var n=r(9908);a.on=s;var i=a.handlers={};function a(e,t,r,a){s(a||n.d,i,e,t,r)}function s(e,t,r,i,a){a||(a="feature"),e||(e=n.d);var s=t[a]=t[a]||{};(s[r]=s[r]||[]).push([e,i])}},3878(e,t,r){"use strict";function n(e,t){return{capture:e,passive:!1,signal:t}}function i(e,t,r=!1,i){window.addEventListener(e,t,n(r,i))}function a(e,t,r=!1,i){document.addEventListener(e,t,n(r,i))}r.d(t,{DD:()=>a,jT:()=>n,sp:()=>i})},5607(e,t,r){"use strict";const n=(0,r(9566).bz)();r.d(t,["W",0,n])},9566(e,t,r){"use strict";r.d(t,{LA:()=>s,bz:()=>a});var n=r(6154);function i(e,t){return e?15&e[t]:16*Math.random()|0}function a(){const e=n.gm?.crypto||n.gm?.msCrypto;let t,r=0;return e&&e.getRandomValues&&(t=e.getRandomValues(new Uint8Array(30))),"xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".split("").map(e=>"x"===e?i(t,r++).toString(16):"y"===e?(3&i()|8).toString(16):e).join("")}function s(e){const t=n.gm?.crypto||n.gm?.msCrypto;let r,a=0;t&&t.getRandomValues&&(r=t.getRandomValues(new Uint8Array(e)));const s=[];for(var o=0;o<e;o++)s.push(i(r,a++).toString(16));return s.join("")}},2614(e,t,r){"use strict";r.d(t,["BB",0,18e5,"Wt",0,"NRBA_SESSION::","iL",0,{SAME_TAB:"same-tab",CROSS_TAB:"cross-tab"},"tS",0,{STARTED:"session-started",PAUSE:"session-pause",RESET:"session-reset",RESUME:"session-resume",UPDATE:"session-update"},"wk",0,144e5])},1863(e,t,r){"use strict";function n(){return Math.floor(performance.now())}r.d(t,{t:()=>n})},944(e,t,r){"use strict";r.d(t,{R:()=>i});var n=r(3241);function i(e,t){"function"==typeof console.debug&&(console.debug("New Relic Warning: https://github.com/newrelic/newrelic-browser-agent/blob/main/docs/warning-codes.md#".concat(e),t),(0,n.W)({drained:null,type:"data",name:"warn",feature:"warn",data:{code:e,secondary:t}}))}},8990(e,t,r){"use strict";r.d(t,{I:()=>i});var n=Object.prototype.hasOwnProperty;function i(e,t,r){if(n.call(e,t))return e[t];var i=r();if(Object.defineProperty&&Object.keys)try{return Object.defineProperty(e,t,{value:i,writable:!0,enumerable:!1}),i}catch(e){}return e[t]=i,i}},6389(e,t,r){"use strict";function n(e,t=500,r={}){const n=r?.leading||!1;let i;return(...r)=>{n&&void 0===i&&(e.apply(this,r),i=setTimeout(()=>{i=clearTimeout(i)},t)),n||(clearTimeout(i),i=setTimeout(()=>{e.apply(this,r)},t))}}function i(e){let t=!1;return(...r)=>{t||(t=!0,e.apply(this,r))}}r.d(t,{J:()=>i,s:()=>n})},1910(e,t,r){"use strict";r.d(t,{i:()=>a});var n=r(944);const i=new Map;function a(...e){return e.every(e=>{if(i.has(e))return i.get(e);const t="function"==typeof e?e.toString():"",r=t.includes("[native code]"),a=t.includes("nrWrapper");return r||a||(0,n.R)(64,e?.name||t),i.set(e,r),r})}},5289(e,t,r){"use strict";r.d(t,{GG:()=>s,Qr:()=>c,sB:()=>o});var n=r(3878),i=r(6389);function a(){return"undefined"==typeof document||"complete"===document.readyState}function s(e,t){if(a())return e();const r=(0,i.J)(e),s=setInterval(()=>{a()&&(clearInterval(s),r())},500);(0,n.sp)("load",r,t)}function o(e){if(a())return e();(0,n.DD)("DOMContentLoaded",e)}function c(e){if(a())return e();(0,n.sp)("popstate",e)}},384(e,t,r){"use strict";r.d(t,{Zm:()=>c,bQ:()=>d,dV:()=>u,pV:()=>l});var n=r(6154),i=r(1863),a=r(944),s=r(1910);const o={beacon:"bam.nr-data.net",errorBeacon:"bam.nr-data.net"};function c(){return n.gm.NREUM||(n.gm.NREUM={}),void 0===n.gm.newrelic&&(n.gm.newrelic=n.gm.NREUM),n.gm.NREUM}function u(){let e=c();return e.o||(e.o={ST:n.gm.setTimeout,SI:n.gm.setImmediate||n.gm.setInterval,CT:n.gm.clearTimeout,XHR:n.gm.XMLHttpRequest,REQ:n.gm.Request,EV:n.gm.Event,PR:n.gm.Promise,MO:n.gm.MutationObserver,FETCH:n.gm.fetch,WS:n.gm.WebSocket},(0,s.i)(...Object.values(e.o))),e}function d(e,t){let r=c();r.initializedAgents??={},t.initializedAt={ms:(0,i.t)(),date:new Date},r.initializedAgents[e]=t,2===Object.keys(r.initializedAgents).length&&(0,a.R)(69)}function l(){return function(){let e=c();const t=e.info||{};e.info={beacon:o.beacon,errorBeacon:o.errorBeacon,...t}}(),function(){let e=c();const t=e.init||{};e.init={...t}}(),u(),function(){let e=c();const t=e.loader_config||{};e.loader_config={...t}}(),c()}r.d(t,["NT",0,o])},2843(e,t,r){"use strict";r.d(t,{G:()=>a,u:()=>i});var n=r(3878);function i(e,t=!1,r,i){(0,n.DD)("visibilitychange",function(){if(t)return void("hidden"===document.visibilityState&&e());e(document.visibilityState)},r,i)}function a(e,t,r){(0,n.sp)("pagehide",e,t,r)}},9300(e,t,r){"use strict";r(860).K7.ajax;r.d(t,["mo",0,{NONE:"none",FAILURES:"failures",ALL:"all"}])},3969(e,t,r){"use strict";const n=r(860).K7.metrics;r.d(t,["TZ",0,n,"XG",0,"storeEventMetrics","xV",0,"storeSupportabilityMetrics"])},6630(e,t,r){"use strict";const n=r(860).K7.pageViewEvent;r.d(t,["T",0,n])},782(e,t,r){"use strict";const n=r(860).K7.pageViewTiming;r.d(t,["T",0,n])},4234(e,t,r){"use strict";r.d(t,{W:()=>i});var n=r(1687);class i{constructor(e,t){this.agentRef=e,this.ee=e?.ee,this.featureName=t,this.blocked=!1}deregisterDrain(){(0,n.x3)(this.agentRef,this.featureName)}}},7767(e,t,r){"use strict";var n=r(6154);r.d(t,["V",0,e=>n.RI&&!0===e?.privacy.cookies_enabled])},8362(e,t,r){"use strict";r.d(t,{d:()=>a});var n=r(9566),i=r(1741);class a extends i.W{agentIdentifier=(0,n.LA)(16)}},1741(e,t,r){"use strict";r.d(t,{W:()=>a});var n=r(944),i=r(4261);class a{#e(e,...t){if(this[e]!==a.prototype[e])return this[e](...t);(0,n.R)(35,e)}addPageAction(e,t){return this.#e(i.hG,e,t)}register(e){return this.#e(i.eY,e)}recordCustomEvent(e,t){return this.#e(i.fF,e,t)}setPageViewName(e,t){return this.#e(i.Fw,e,t)}setCustomAttribute(e,t,r){return this.#e(i.cD,e,t,r)}noticeError(e,t){return this.#e(i.o5,e,t)}setUserId(e,t=!1){return this.#e(i.Dl,e,t)}setApplicationVersion(e){return this.#e(i.nb,e)}setErrorHandler(e){return this.#e(i.bt,e)}addRelease(e,t){return this.#e(i.k6,e,t)}log(e,t){return this.#e("log",e,t)}start(){return this.#e("start")}finished(e){return this.#e(i.BL,e)}recordReplay(){return this.#e(i.CH)}pauseReplay(){return this.#e(i.Tb)}addToTrace(e){return this.#e(i.U2,e)}setCurrentRouteName(e){return this.#e(i.PA,e)}interaction(e){return this.#e(i.dT,e)}wrapLogger(e,t,r){return this.#e(i.Wb,e,t,r)}measure(e,t){return this.#e(i.V1,e,t)}consent(e){return this.#e(i.Pv,e)}}},4261(e,t,r){"use strict";r.d(t,["BL",0,"finished","CH",0,"recordReplay","Dl",0,"setUserId","Fw",0,"setPageViewName","PA",0,"setCurrentRouteName","Pv",0,"consent","Tb",0,"pauseReplay","U2",0,"addToTrace","V1",0,"measure","Wb",0,"wrapLogger","bt",0,"setErrorHandler","cD",0,"setCustomAttribute","dT",0,"interaction","eY",0,"register","fF",0,"recordCustomEvent","hG",0,"addPageAction","k6",0,"addRelease","nb",0,"setApplicationVersion","o5",0,"noticeError"])},1738(e,t,r){"use strict";r.d(t,{U:()=>l,Y:()=>d});var n=r(3241),i=r(9908),a=r(1863),s=r(944),o=r(3969),c=r(8362),u=r(860);function d(e,t,r,a){const d=a||r;!d||d[e]&&d[e]!==c.d.prototype[e]||(d[e]=function(){(0,i.p)(o.xV,["API/"+e+"/called"],void 0,u.K7.metrics,r.ee),(0,n.W)({drained:!!r.runtime?.activatedFeatures,type:"data",name:"api",feature:"api-"+e,data:{}});try{return t.apply(this,arguments)}catch(e){(0,s.R)(23,e)}})}function l(e,t,r,n,s){const o=e.info;null===r?delete o.jsAttributes[t]:o.jsAttributes[t]=r,(s||null===r)&&(0,i.p)("api-"+n,[(0,a.t)(),t,r],void 0,"session",e.ee)}},8374(e,t,r){r.nc=(()=>{try{return document?.currentScript?.nonce}catch(e){}return""})()},860(e,t,r){"use strict";const n="events",i="jserrors",a="browser/blobs",s="browser/logs",o={ajax:"ajax",genericEvents:"generic_events",jserrors:i,logging:"logging",metrics:"metrics",pageAction:"page_action",pageViewEvent:"page_view_event",pageViewTiming:"page_view_timing",sessionReplay:"session_replay",sessionTrace:"session_trace",softNav:"soft_navigations"},c={[o.pageViewEvent]:1,[o.pageViewTiming]:2,[o.metrics]:3,[o.jserrors]:4,[o.softNav]:5,[o.ajax]:6,[o.sessionTrace]:7,[o.sessionReplay]:8,[o.logging]:9,[o.genericEvents]:10},u={[o.pageViewEvent]:"rum",[o.pageViewTiming]:n,[o.ajax]:n,[o.softNav]:n,[o.metrics]:i,[o.jserrors]:i,[o.sessionTrace]:a,[o.sessionReplay]:a,[o.logging]:s,[o.genericEvents]:"ins"};r.d(t,["$J",0,u,"K7",0,o,"P3",0,c,"XX",0,i,"Yy",0,s,"df",0,a,"hg",0,"connect"])}};const t={};function r(n){const i=t[n];if(void 0!==i)return i.exports;const a=t[n]={exports:{}};return e[n](a,a.exports,r),a.exports}r.m=e,r.d=(e,t)=>{if(Array.isArray(t))for(var n=0;n<t.length;){var i=t[n++],a=t[n++];r.o(e,i)?0===a&&n++:0===a?Object.defineProperty(e,i,{enumerable:!0,value:t[n++]}):Object.defineProperty(e,i,{enumerable:!0,get:a})}else for(var i in t)r.o(t,i)&&!r.o(e,i)&&Object.defineProperty(e,i,{enumerable:!0,get:t[i]})},r.f={},r.e=e=>Promise.all(Object.keys(r.f).reduce((t,n)=>(r.f[n](e,t),t),[])),r.u=e=>"nr-rum-1.324.1.min.js",r.o=(e,t)=>Object.prototype.hasOwnProperty.call(e,t),(()=>{const e={},t="NRBA-1.324.1.PROD:";r.l=(n,i,a,s)=>{if(e[n])return void e[n].push(i);let o,c;if(void 0!==a){const e=document.getElementsByTagName("script");for(var u=0;u<e.length;u++){const r=e[u];if(r.getAttribute("src")==n||r.getAttribute("data-webpack")==t+a){o=r;break}}}if(!o){c=!0;var d={296:"sha512-zuv39xzZ8AH/HwpVrtkixvcBuOFo2ydcFzMtXjx+3Iwr5g++inX+6YDH7J/8fOCAtBetz8aDyaYCRkGy2nnG/w=="};o=document.createElement("script"),o.charset="utf-8",r.nc&&o.setAttribute("nonce",r.nc),o.setAttribute("data-webpack",t+a),o.src=n,0!==o.src.indexOf(window.location.origin+"/")&&(o.crossOrigin="anonymous"),d[s]&&(o.integrity=d[s])}e[n]=[i];const l=(t,r)=>{o.onerror=o.onload=null,clearTimeout(f);const i=e[n];if(delete e[n],o.parentNode?.removeChild(o),i?.forEach(e=>e(r)),t)return t(r)},f=setTimeout(l.bind(null,void 0,{type:"timeout",target:o}),12e4);o.onerror=l.bind(null,o.onerror),o.onload=l.bind(null,o.onload),c&&document.head.appendChild(o)}})(),r.r=e=>{Symbol.toStringTag&&Object.defineProperty(e,Symbol.toStringTag,{value:"Module"}),Object.defineProperty(e,"__esModule",{value:!0})},r.p="https://js-agent.newrelic.com/",(()=>{const e={374:0,840:0};r.f.j=(t,n)=>{let i=r.o(e,t)?e[t]:void 0;if(0!==i)if(i)n.push(i[2]);else{const a=new Promise((r,n)=>i=e[t]=[r,n]);n.push(i[2]=a);const s=r.p+r.u(t),o=new Error,c=n=>{if(r.o(e,t)&&(i=e[t],0!==i&&(e[t]=void 0),i)){const e=n&&("load"===n.type?"missing":n.type),r=n&&n.target&&n.target.src;o.message="Loading chunk "+t+" failed: ("+e+": "+r+")",o.name="ChunkLoadError",o.type=e,o.request=r,i[1](o)}};r.l(s,c,"chunk-"+t,t)}};const t=(t,n)=>{let[i,a,s]=n;var o,c,u=0;if(i.some(t=>0!==e[t])){for(o in a)r.o(a,o)&&(r.m[o]=a[o]);if(s)s(r)}for(t&&t(n);u<i.length;u++)c=i[u],r.o(e,c)&&e[c]&&e[c][0](),e[c]=0},n=self["webpackChunk:NRBA-1.324.1.PROD"]=self["webpackChunk:NRBA-1.324.1.PROD"]||[];n.forEach(t.bind(null,0)),n.push=t.bind(null,n.push.bind(n))})(),(()=>{"use strict";r(8374);var e=r(8362),t=r(860);const n=Object.values(t.K7);var i=r(384),a=r(1741);var s=r(2555),o=r(981);t.K7.genericEvents,o.R.PA,o.R.UA,o.R.BP;const c={RESOURCES:"experimental.resources",REGISTER:"register"};var u=r(9300);const d=e=>{if(!e||"string"!=typeof e)return!1;try{document.createDocumentFragment().querySelector(e)}catch{return!1}return!0};var l=r(2614),f=r(944),g=r(8122);const p="[data-nr-mask]",m=e=>(0,g.a)(e,(()=>{const e={feature_flags:[],experimental:{register:!1,resources:!1,iframe_bridge:!1,iframe_domains:[]},mask_selector:"*",block_selector:"[data-nr-block]",mask_input_options:{color:!1,date:!1,"datetime-local":!1,email:!1,month:!1,number:!1,range:!1,search:!1,tel:!1,text:!1,time:!1,url:!1,week:!1,textarea:!1,select:!1,password:!0}};return{ajax:{deny_list:void 0,block_internal:!0,enabled:!0,autoStart:!0,capture_payloads:u.mo.NONE},api:{register:{get enabled(){return e.feature_flags.includes(c.REGISTER)||e.experimental.register},set enabled(t){e.experimental.register=t},duplicate_data_to_container:!1,get allow_iframe_bridge(){return e.feature_flags.includes(c.IFRAME_BRIDGE)||e.experimental.iframe_bridge},set allow_iframe_bridge(t){e.experimental.iframe_bridge=t},get iframe_domains(){return e.experimental.iframe_domains},set iframe_domains(t){Array.isArray(t)?e.experimental.iframe_domains=t:(0,f.R)(1,t)}}},browser_consent_mode:{enabled:!1},distributed_tracing:{enabled:void 0,exclude_newrelic_header:void 0,cors_use_newrelic_header:void 0,cors_use_tracecontext_headers:void 0,allowed_origins:void 0},get feature_flags(){return e.feature_flags},set feature_flags(t){e.feature_flags=t},generic_events:{enabled:!0,autoStart:!0},harvest:{interval:30},jserrors:{enabled:!0,autoStart:!0},logging:{enabled:!0,autoStart:!0},metrics:{enabled:!0,autoStart:!0},obfuscate:void 0,page_action:{enabled:!0},page_view_event:{enabled:!0,autoStart:!0},page_view_timing:{enabled:!0,autoStart:!0},performance:{capture_marks:!1,capture_measures:!1,capture_detail:!0,resources:{get enabled(){return e.feature_flags.includes(c.RESOURCES)||e.experimental.resources},set enabled(t){e.experimental.resources=t},asset_types:[],first_party_domains:[],ignore_newrelic:!0}},privacy:{cookies_enabled:!0},proxy:{assets:void 0,beacon:void 0},session:{expiresMs:l.wk,inactiveMs:l.BB},session_replay:{autoStart:!0,enabled:!1,preload:!1,collect_fonts:!1,inline_images:!1,fix_stylesheets:!0,mask_all_inputs:!0,get mask_text_selector(){return e.mask_selector},set mask_text_selector(t){d(t)?e.mask_selector="".concat(t,",").concat(p):""===t||null===t?e.mask_selector=p:(0,f.R)(5,t)},get block_class(){return"nr-block"},get ignore_class(){return"nr-ignore"},get mask_text_class(){return"nr-mask"},get block_selector(){return e.block_selector},set block_selector(t){d(t)?e.block_selector+=",".concat(t):""!==t&&(0,f.R)(6,t)},get mask_input_options(){return e.mask_input_options},set mask_input_options(t){t&&"object"==typeof t?e.mask_input_options={...t,password:!0}:(0,f.R)(7,t)}},session_trace:{enabled:!0,autoStart:!0},soft_navigations:{enabled:!0,autoStart:!0},ssl:void 0,user_actions:{enabled:!0,elementAttributes:["id","className","tagName","type"]},web_sockets:{enabled:!1}}})());var h=r(6154),v=r(9324);let b=0;const y={buildEnv:"PROD",distMethod:"CDN",version:v.xv,originTime:h.WN},_={consented:!1},w={activatedFeatures:void 0,appMetadata:{},configured:!1,get consented(){return this.session?.state?.consent||_.consented},set consented(e){_.consented=e},customTransaction:void 0,denyList:[],disabled:!1,drainRegistry:new Map,connector:void 0,harvester:void 0,v2Target:void 0,isolatedBacklog:!1,isRecording:!1,loaderType:void 0,maxBytes:3e4,obfuscator:void 0,onerror:void 0,ptid:void 0,releaseIds:{},session:void 0,timeKeeper:void 0,registeredEntities:[],jsAttributesMetadata:{bytes:0},get harvestCount(){return++b},listeningForIframeMessages:!1},R="BA";var A=r(7836),x=r(3241);const E={accountID:void 0,trustKey:void 0,agentID:void 0,licenseKey:void 0,applicationID:void 0,xpid:void 0};var S=r(9908);const k="newrelic-iframe-";function T(e,t={},n,o){let{init:c,info:u,loader_config:d,runtime:l={},exposed:f=!0}=t;if(!u){const e=(0,i.pV)();c=e.init,u=e.info,d=e.loader_config}var p;e.init=m(c||{}),e.loader_config=(p=d||{},(0,g.a)(p,E)),u.jsAttributes??={},h.bv&&(u.jsAttributes.isWorker=!0),e.info=(0,s.D)(u);const v=e.init;e.runtime??=(e=>{const t=(0,g.a)(e,w),r=Object.keys(y).reduce((e,t)=>(e[t]={value:y[t],writable:!1,configurable:!0,enumerable:!0},e),{});return Object.defineProperties(t,r)})(l),e.runtime.v2Target??={type:R,instance:e.agentIdentifier,get id(){return e.runtime.appMetadata?.agents?.[0]?.entityGuid},get attributes(){return{"entity.guid":this.id,appId:e.info.applicationID}}},v.proxy.assets&&(e=>{const t=e.startsWith("http");e+="/",r.p=t?e:"https://"+e})(v.proxy.assets),e.runtime.configured||(Object.defineProperty(e,"beacons",{get:()=>[e.info.beacon,e.info.errorBeacon,e.init.proxy.assets,e.init.proxy.beacon].filter(Boolean)}),Object.defineProperty(e.runtime,"denyList",{get:()=>[...e.init.ajax.deny_list||[],...e.init.ajax.block_internal?e.beacons:[]]}),e.runtime.ptid=e.agentIdentifier,function(e){const t=(0,i.pV)();Object.getOwnPropertyNames(a.W.prototype).forEach(r=>{const n=a.W.prototype[r];if("function"!=typeof n||"constructor"===n)return;let i=t[r];e[r]&&!1!==e.exposed&&"micro-agent"!==e.runtime?.loaderType&&(t[r]=(...t)=>{const n=e[r](...t);return i?i(...t):n})})}(e),e.runtime.loaderType=n,e.ee=A.ee.get(e.agentIdentifier),e.exposed=f,(0,x.W)({drained:!!e.runtime.activatedFeatures,type:"lifecycle",name:"initialize",feature:void 0,data:e.config}),e.init.api.register.allow_iframe_bridge&&h.gm.addEventListener("message",t=>{"string"==typeof t.data?.type&&t.data.type.startsWith(k)&&(0,S.p)("iframe-message",[t],void 0,"IFRAME",e.ee)}),e.runtime.configured=!0)}var j=r(1863),P=r(4261),N=r(1738);var O=r(1687),M=r(4234),I=r(5289),D=r(7767);function V(e){return!!(0,i.dV)().o.MO&&(0,D.V)(e)&&!0===e?.session_trace.enabled}var W=r(6389),B=r(7699);const C=new WeakSet,K=new WeakMap;class U extends M.W{constructor(e,t){super(e,t),this.abortHandler=void 0,this.featAggregate=void 0,this.loadedSuccessfully=void 0,this.onAggregateImported=new Promise(e=>{this.loadedSuccessfully=e}),this.deferred=Promise.resolve(),!1===e.init[this.featureName].autoStart?this.deferred=new Promise((t,r)=>{this.ee.on("manual-start-all",(0,W.J)(()=>{(0,O.Ak)(e,this.featureName),t()}))}):(0,O.Ak)(e,t)}importAggregator(e,t,n={}){if(this.featAggregate)return;const i=async()=>{if(await this.deferred,this.#t(e),!(0,s.f)(e.info))return(0,f.R)(43),e.ee.abort(),void this.loadedSuccessfully(!1);try{await async function(e,t,n){if(K.has(e))return K.get(e);const i=(async()=>{if((0,D.V)(e.init))try{const{setupAgentSession:t}=await r.e(296).then(r.bind(r,1768));t(e)}catch(e){(0,f.R)(20,e),t.emit("internal-error",[e]),(0,S.p)(B.qh,[e],void 0,n,t)}if(e.init.api.register.allow_iframe_bridge)try{const{setupIframeMFEMessageListener:t}=await Promise.resolve().then(function(){const e=new Error("Cannot find module '../../loaders/configure/iframe-message-handler'");throw e.code="MODULE_NOT_FOUND",e});t(e)}catch(e){(0,f.R)(23,e)}const[{Connector:i},{Harvester:a}]=await Promise.all([r.e(296).then(r.bind(r,6589)),r.e(296).then(r.bind(r,5237))]);e.runtime.connector=new i(e),e.runtime.harvester=new a(e);const s=Object.values(e.features).filter(t=>e.runtime.drainRegistry.has(t.featureName));Promise.all(s.map(e=>e.onAggregateImported)).then(()=>e.runtime.harvester.startTimer())})();K.set(e,i),await i}(e,this.ee,this.featureName)}catch(e){return(0,f.R)(79,e),this.ee.abort(),void this.loadedSuccessfully(!1)}try{if(!this.#r(this.featureName,e.runtime.session,e.init))return this.abortHandler?.(),(0,O.Ze)(this.agentRef,this.featureName),void this.loadedSuccessfully(!1);const{Aggregate:r}=await t();this.featAggregate=new r(e,n),e.runtime.harvester.initializedAggregates.push(this.featAggregate),this.loadedSuccessfully(!0)}catch(e){(0,f.R)(34,e),this.abortHandler?.(),(0,O.Ze)(this.agentRef,this.featureName,!0),this.loadedSuccessfully(!1)}};h.RI?(0,I.GG)(()=>i(),!0):i()}#r(e,r,n){if(this.blocked)return!1;switch(e){case t.K7.sessionReplay:return V(n)&&!!r;case t.K7.sessionTrace:return!!r;default:return!0}}#t(e){if(!C.has(e)&&(C.add(e),!(0,s.f)(e.info))){const t=(0,i.pV)();let r={...t.info?.jsAttributes};try{r={...r,...e.info?.jsAttributes}}catch(e){}T(e,{...t,info:{...t.info,jsAttributes:r},runtime:e.runtime},e.runtime.loaderType)}}}var L=r(6630);class F extends U{static featureName=L.T;constructor(e){var t;super(e,L.T),this.setupInspectionEvents(),t=e,(0,N.Y)(P.Fw,function(e,r){"string"==typeof e&&("/"!==e.charAt(0)&&(e="/"+e),t.runtime.customTransaction=(r||"http://custom.transaction")+e,(0,S.p)("api-"+P.Fw,[(0,j.t)()],void 0,void 0,t.ee))},t),this.importAggregator(e,()=>e.init.feature_flags.includes("rum_v2")?r.e(296).then(r.bind(r,908)):r.e(296).then(r.bind(r,7927)))}setupInspectionEvents(){const e=(e,t)=>{e&&(0,x.W)({timeStamp:e.timeStamp,loaded:"complete"===e.target.readyState,type:"window",name:t,data:e.target.location+""})};(0,I.sB)(t=>{e(t,"DOMContentLoaded")}),(0,I.GG)(t=>{e(t,"load")}),(0,I.Qr)(t=>{e(t,"navigate")}),this.ee.on(l.tS.UPDATE,(e,t)=>{(0,x.W)({type:"lifecycle",name:"session",data:t})})}}class G extends e.d{constructor(e){var t;(super(),h.gm)?(this.features={},(0,i.bQ)(this.agentIdentifier,this),this.desiredFeatures=new Set(e.features||[]),this.desiredFeatures.add(F),T(this,e,e.loaderType||"agent"),t=this,(0,N.Y)(P.cD,function(e,r,n=!1){if("string"==typeof e){if(["string","number","boolean"].includes(typeof r)||null===r)return(0,N.U)(t,e,r,P.cD,n);(0,f.R)(40,typeof r)}else(0,f.R)(39,typeof e)},t),function(e){(0,N.Y)(P.Dl,function(t,r=!1){if("string"!=typeof t&&null!==t)return void(0,f.R)(41,typeof t);const n=e.info.jsAttributes["enduser.id"];r&&null!=n&&n!==t?(0,S.p)("api-setUserIdAndResetSession",[t],void 0,"session",e.ee):(0,N.U)(e,"enduser.id",t,P.Dl,!0)},e)}(this),function(e){(0,N.Y)(P.nb,function(t){if("string"==typeof t||null===t)return(0,N.U)(e,"application.version",t,P.nb,!1);(0,f.R)(42,typeof t)},e)}(this),function(e){(0,N.Y)("start",function(){e.ee.emit("manual-start-all")},e)}(this),function(e){(0,N.Y)(P.Pv,function(t=!0){if("boolean"==typeof t){if((0,S.p)("api-"+P.Pv,[t],void 0,"session",e.ee),e.runtime.consented=t,t){const t=e.features.page_view_event;t.onAggregateImported.then(e=>{const r=t.featAggregate;e&&!r.sentRum&&r.sendRum?.()})}}else(0,f.R)(65,typeof t)},e)}(this),this.run()):(0,f.R)(21)}get config(){return{info:this.info,init:this.init,loader_config:this.loader_config,runtime:this.runtime}}get api(){return this}run(){try{const e=function(e){const t={};return n.forEach(r=>{t[r]=!!e[r]?.enabled}),t}(this.init),r=[...this.desiredFeatures],i=this.init.feature_flags.includes("rum_v2");r.sort((e,r)=>t.P3[e.featureName]-t.P3[r.featureName]),r.forEach(r=>{if(!e[r.featureName]&&(i||r.featureName!==t.K7.pageViewEvent))return;const n=function(e){switch(e){case t.K7.ajax:return[t.K7.jserrors];case t.K7.sessionTrace:return[t.K7.ajax,t.K7.pageViewEvent];case t.K7.sessionReplay:return[t.K7.sessionTrace];case t.K7.pageViewTiming:return[t.K7.pageViewEvent];default:return[]}}(r.featureName).filter(e=>!(e in this.features));n.length>0&&(0,f.R)(36,{targetFeature:r.featureName,missingDependencies:n}),this.features[r.featureName]=new r(this)})}catch(e){(0,f.R)(22,e);for(const e in this.features)this.features[e].abortHandler?.();const t=(0,i.Zm)();delete t.initializedAgents[this.agentIdentifier]?.features,delete this.sharedAggregator;return t.ee.get(this.agentIdentifier).abort(),!1}}}var H=r(2843),z=r(782);class Y extends U{static featureName=z.T;constructor(e){super(e,z.T),h.RI&&((0,H.u)(()=>(0,S.p)("docHidden",[(0,j.t)()],void 0,z.T,this.ee),!0),(0,H.G)(()=>(0,S.p)("winPagehide",[(0,j.t)()],void 0,z.T,this.ee)),this.importAggregator(e,()=>r.e(296).then(r.bind(r,9981))))}}var Z=r(3969);class q extends U{static featureName=Z.TZ;constructor(e){super(e,Z.TZ),this.importAggregator(e,()=>r.e(296).then(r.bind(r,9623)))}}new G({features:[F,Y,q],loaderType:"lite"})})()})();</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="The BMJ - Helping doctors make better decisions.">
+  <link rel="profile" href="http://gmpg.org/xfn/11">
+  <link rel="pingback" href="https://blogs.bmj.com/bmj/xmlrpc.php">
+  <style> a.optanon-show-settings {
+    display: none !important;
+      }   
+    </style>
+
+
+<!-- OneTrust Cookies Consent Notice start -->
+
+<script src="https://cookie-cdn.cookiepro.com/scripttemplates/otSDKStub.js"  type="text/javascript" charset="UTF-8" data-domain-script="565e50dd-f6e9-46d6-91cd-5c40a270264f" ></script>
+  <script type="text/javascript">
+  function OptanonWrapper() { }
+  </script>
+<!-- <script src="https://cookie-cdn.cookiepro.com/scripttemplates/otSDKStub.js" type="text/javascript" charset="UTF-8" data-domain-script="565e50dd-f6e9-46d6-91cd-5c40a270264f"></script>
+<script type="text/javascript">
+function OnetrustAdsConsent(){
+if(googletag.apiReady){
+
+googletag.pubads().disableInitialLoad();
+
+if(OptanonActiveGroups.match(/,4,/)){
+googletag.pubads().setRequestNonPersonalizedAds(0);
+googletag.pubads().refresh();
+}
+else{
+googletag.pubads().setRequestNonPersonalizedAds(1);
+googletag.pubads().refresh();
+}
+}
+else{
+OnetrustAdsConsent();
+}   
+}
+function OptanonWrapper(){
+OnetrustAdsConsent();
+}
+</script> -->
+<!-- OneTrust Cookies Consent Notice end -->
+
+
+
+
+  <meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' />
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-N6KC289');</script>
+<!-- End Google Tag Manager -->
+		
+	<!-- This site is optimized with the Yoast SEO plugin v29.0 - https://yoast.com/product/yoast-seo-wordpress/ -->
+	<title>Welcome back to global health, America: An open letter to Joe Biden and Kamala Harris - The BMJ</title>
+	<link rel="canonical" href="https://blogs.bmj.com/bmj/2020/11/24/welcome-back-to-global-health-america-an-open-letter-to-joe-biden-and-kamala-harris/" />
+	<meta property="og:locale" content="en_US" />
+	<meta property="og:type" content="article" />
+	<meta property="og:title" content="Welcome back to global health, America: An open letter to Joe Biden and Kamala Harris - The BMJ" />
+	<meta property="og:description" content="The pandemic is deepening existing inequalities, including gender inequality, say Roopa Dhatt, Samira Ouedraogo, Sarah Hillware, and Ann Keeling, but the US can help build a more equal world Dear [...]More..." />
+	<meta property="og:url" content="https://blogs.bmj.com/bmj/2020/11/24/welcome-back-to-global-health-america-an-open-letter-to-joe-biden-and-kamala-harris/" />
+	<meta property="og:site_name" content="The BMJ" />
+	<meta property="article:publisher" content="https://www.facebook.com/bmjdotcom/" />
+	<meta property="article:published_time" content="2020-11-24T16:39:17+00:00" />
+	<meta property="article:modified_time" content="2020-12-07T16:45:24+00:00" />
+	<meta property="og:image" content="https://blogs.bmj.com/bmj/files/2020/11/joe_biden_kamala_harris_PA-56515147.jpg" />
+	<meta property="og:image:width" content="540" />
+	<meta property="og:image:height" content="350" />
+	<meta property="og:image:type" content="image/jpeg" />
+	<meta name="author" content="kellybrendel" />
+	<meta name="twitter:card" content="summary_large_image" />
+	<meta name="twitter:creator" content="@bmj_latest" />
+	<meta name="twitter:site" content="@bmj_latest" />
+	<meta name="twitter:label1" content="Written by" />
+	<meta name="twitter:data1" content="kellybrendel" />
+	<meta name="twitter:label2" content="Est. reading time" />
+	<meta name="twitter:data2" content="7 minutes" />
+	<script type="application/ld+json" class="yoast-schema-graph">{"@context":"https:\/\/schema.org","@graph":[{"@type":"Article","@id":"https:\/\/blogs.bmj.com\/bmj\/2020\/11\/24\/welcome-back-to-global-health-america-an-open-letter-to-joe-biden-and-kamala-harris\/#article","isPartOf":{"@id":"https:\/\/blogs.bmj.com\/bmj\/2020\/11\/24\/welcome-back-to-global-health-america-an-open-letter-to-joe-biden-and-kamala-harris\/"},"author":{"name":"kellybrendel","@id":"https:\/\/blogs.bmj.com\/bmj\/#\/schema\/person\/2f5d00af43c46d10571af966eebdbbe5"},"headline":"Welcome back to global health, America: An open letter to Joe Biden and Kamala Harris","datePublished":"2020-11-24T16:39:17+00:00","dateModified":"2020-12-07T16:45:24+00:00","mainEntityOfPage":{"@id":"https:\/\/blogs.bmj.com\/bmj\/2020\/11\/24\/welcome-back-to-global-health-america-an-open-letter-to-joe-biden-and-kamala-harris\/"},"wordCount":1380,"commentCount":0,"publisher":{"@id":"https:\/\/blogs.bmj.com\/bmj\/#organization"},"image":{"@id":"https:\/\/blogs.bmj.com\/bmj\/2020\/11\/24\/welcome-back-to-global-health-america-an-open-letter-to-joe-biden-and-kamala-harris\/#primaryimage"},"thumbnailUrl":"https:\/\/blogs.bmj.com\/bmj\/files\/2020\/11\/joe_biden_kamala_harris_PA-56515147.jpg","articleSection":["Global health","US healthcare"],"inLanguage":"en-US","potentialAction":[{"@type":"CommentAction","name":"Comment","target":["https:\/\/blogs.bmj.com\/bmj\/2020\/11\/24\/welcome-back-to-global-health-america-an-open-letter-to-joe-biden-and-kamala-harris\/#respond"]}]},{"@type":"WebPage","@id":"https:\/\/blogs.bmj.com\/bmj\/2020\/11\/24\/welcome-back-to-global-health-america-an-open-letter-to-joe-biden-and-kamala-harris\/","url":"https:\/\/blogs.bmj.com\/bmj\/2020\/11\/24\/welcome-back-to-global-health-america-an-open-letter-to-joe-biden-and-kamala-harris\/","name":"Welcome back to global health, America: An open letter to Joe Biden and Kamala Harris - The BMJ","isPartOf":{"@id":"https:\/\/blogs.bmj.com\/bmj\/#website"},"primaryImageOfPage":{"@id":"https:\/\/blogs.bmj.com\/bmj\/2020\/11\/24\/welcome-back-to-global-health-america-an-open-letter-to-joe-biden-and-kamala-harris\/#primaryimage"},"image":{"@id":"https:\/\/blogs.bmj.com\/bmj\/2020\/11\/24\/welcome-back-to-global-health-america-an-open-letter-to-joe-biden-and-kamala-harris\/#primaryimage"},"thumbnailUrl":"https:\/\/blogs.bmj.com\/bmj\/files\/2020\/11\/joe_biden_kamala_harris_PA-56515147.jpg","datePublished":"2020-11-24T16:39:17+00:00","dateModified":"2020-12-07T16:45:24+00:00","breadcrumb":{"@id":"https:\/\/blogs.bmj.com\/bmj\/2020\/11\/24\/welcome-back-to-global-health-america-an-open-letter-to-joe-biden-and-kamala-harris\/#breadcrumb"},"inLanguage":"en-US","potentialAction":[{"@type":"ReadAction","target":["https:\/\/blogs.bmj.com\/bmj\/2020\/11\/24\/welcome-back-to-global-health-america-an-open-letter-to-joe-biden-and-kamala-harris\/"]}]},{"@type":"ImageObject","inLanguage":"en-US","@id":"https:\/\/blogs.bmj.com\/bmj\/2020\/11\/24\/welcome-back-to-global-health-america-an-open-letter-to-joe-biden-and-kamala-harris\/#primaryimage","url":"https:\/\/blogs.bmj.com\/bmj\/files\/2020\/11\/joe_biden_kamala_harris_PA-56515147.jpg","contentUrl":"https:\/\/blogs.bmj.com\/bmj\/files\/2020\/11\/joe_biden_kamala_harris_PA-56515147.jpg","width":540,"height":350,"caption":"In this image from the Biden Campaign video feed, United States President-elect Joe Biden, left meets US Vice President-elect Kamala Harris, left, on stage prior to making remarks to the nation after being declared the victor of the 2020 US presidential election from the Chase Center in Wilmington, Delaware on Saturday, November 7, 2020. (Photo by Biden Campaign via CNP\/Sipa USA)"},{"@type":"BreadcrumbList","@id":"https:\/\/blogs.bmj.com\/bmj\/2020\/11\/24\/welcome-back-to-global-health-america-an-open-letter-to-joe-biden-and-kamala-harris\/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https:\/\/blogs.bmj.com\/bmj\/"},{"@type":"ListItem","position":2,"name":"Latest Articles","item":"https:\/\/blogs.bmj.com\/bmj\/latest-articles\/"},{"@type":"ListItem","position":3,"name":"Welcome back to global health, America: An open letter to Joe Biden and Kamala Harris"}]},{"@type":"WebSite","@id":"https:\/\/blogs.bmj.com\/bmj\/#website","url":"https:\/\/blogs.bmj.com\/bmj\/","name":"The BMJ","description":"Helping doctors make better decisions.","publisher":{"@id":"https:\/\/blogs.bmj.com\/bmj\/#organization"},"potentialAction":[{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https:\/\/blogs.bmj.com\/bmj\/?s={search_term_string}"},"query-input":{"@type":"PropertyValueSpecification","valueRequired":true,"valueName":"search_term_string"}}],"inLanguage":"en-US"},{"@type":"Organization","@id":"https:\/\/blogs.bmj.com\/bmj\/#organization","name":"The BMJ","url":"https:\/\/blogs.bmj.com\/bmj\/","logo":{"@type":"ImageObject","inLanguage":"en-US","@id":"https:\/\/blogs.bmj.com\/bmj\/#\/schema\/logo\/image\/","url":"https:\/\/blogs.bmj.com\/bmj\/files\/2018\/05\/The-BMJ-logo.jpg","contentUrl":"https:\/\/blogs.bmj.com\/bmj\/files\/2018\/05\/The-BMJ-logo.jpg","width":852,"height":568,"caption":"The BMJ"},"image":{"@id":"https:\/\/blogs.bmj.com\/bmj\/#\/schema\/logo\/image\/"},"sameAs":["https:\/\/www.facebook.com\/bmjdotcom\/","https:\/\/x.com\/bmj_latest"]},{"@type":"Person","@id":"https:\/\/blogs.bmj.com\/bmj\/#\/schema\/person\/2f5d00af43c46d10571af966eebdbbe5","name":"kellybrendel","image":{"@type":"ImageObject","inLanguage":"en-US","@id":"https:\/\/secure.gravatar.com\/avatar\/4e35f22486ccca5430679be45c0b31ada51650038ef38f08b0d342bd1af4c377?s=96&d=mm&r=g","url":"https:\/\/secure.gravatar.com\/avatar\/4e35f22486ccca5430679be45c0b31ada51650038ef38f08b0d342bd1af4c377?s=96&d=mm&r=g","contentUrl":"https:\/\/secure.gravatar.com\/avatar\/4e35f22486ccca5430679be45c0b31ada51650038ef38f08b0d342bd1af4c377?s=96&d=mm&r=g","caption":"kellybrendel"},"url":"https:\/\/blogs.bmj.com\/bmj\/author\/kellybrendel\/"}]}</script>
+	<!-- / Yoast SEO plugin. -->
+
+
+<link rel='dns-prefetch' href='//fonts.googleapis.com' />
+<link rel='dns-prefetch' href='//cdn.openshareweb.com' />
+<link rel='dns-prefetch' href='//cdn.shareaholic.net' />
+<link rel='dns-prefetch' href='//www.shareaholic.net' />
+<link rel='dns-prefetch' href='//analytics.shareaholic.com' />
+<link rel='dns-prefetch' href='//recs.shareaholic.com' />
+<link rel='dns-prefetch' href='//partner.shareaholic.com' />
+<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://blogs.bmj.com/bmj/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fblogs.bmj.com%2Fbmj%2F2020%2F11%2F24%2Fwelcome-back-to-global-health-america-an-open-letter-to-joe-biden-and-kamala-harris%2F" />
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://blogs.bmj.com/bmj/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fblogs.bmj.com%2Fbmj%2F2020%2F11%2F24%2Fwelcome-back-to-global-health-america-an-open-letter-to-joe-biden-and-kamala-harris%2F&#038;format=xml" />
+<!-- Shareaholic - https://www.shareaholic.com -->
+<link rel='preload' href='//cdn.shareaholic.net/assets/pub/shareaholic.js' as='script'/>
+<script data-no-minify='1' data-cfasync='false'>
+_SHR_SETTINGS = {"endpoints":{"local_recs_url":"https:\/\/blogs.bmj.com\/bmj\/wp-admin\/admin-ajax.php?action=shareaholic_permalink_related","ajax_url":"https:\/\/blogs.bmj.com\/bmj\/wp-admin\/admin-ajax.php","share_counts_url":"https:\/\/blogs.bmj.com\/bmj\/wp-admin\/admin-ajax.php?action=shareaholic_share_counts_api"},"site_id":"41d885e9519acbd8bf011edf5827bc42","url_components":{"year":"2020","monthnum":"11","day":"24","hour":"17","minute":"39","second":"17","post_id":"49098","postname":"welcome-back-to-global-health-america-an-open-letter-to-joe-biden-and-kamala-harris","category":"global-health"}};
+</script>
+<script data-no-minify='1' data-cfasync='false' src='//cdn.shareaholic.net/assets/pub/shareaholic.js' data-shr-siteid='41d885e9519acbd8bf011edf5827bc42' async ></script>
+
+<!-- Shareaholic Content Tags -->
+<meta name='shareaholic:site_name' content='The BMJ' />
+<meta name='shareaholic:language' content='en-US' />
+<meta name='shareaholic:url' content='https://blogs.bmj.com/bmj/2020/11/24/welcome-back-to-global-health-america-an-open-letter-to-joe-biden-and-kamala-harris/' />
+<meta name='shareaholic:keywords' content='cat:global health, cat:us healthcare, type:post' />
+<meta name='shareaholic:article_published_time' content='2020-11-24T17:39:17+01:00' />
+<meta name='shareaholic:article_modified_time' content='2020-12-07T17:45:24+01:00' />
+<meta name='shareaholic:shareable_page' content='true' />
+<meta name='shareaholic:article_author_name' content='kellybrendel' />
+<meta name='shareaholic:site_id' content='41d885e9519acbd8bf011edf5827bc42' />
+<meta name='shareaholic:wp_version' content='9.7.13' />
+<meta name='shareaholic:image' content='https://blogs.bmj.com/bmj/files/2020/11/joe_biden_kamala_harris_PA-56515147.jpg' />
+<!-- Shareaholic Content Tags End -->
+<style id="wp-img-auto-sizes-contain-inline-css">
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
+</style>
+<style id="wp-emoji-styles-inline-css">
+
+	img.wp-smiley, img.emoji {
+		display: inline !important;
+		border: none !important;
+		box-shadow: none !important;
+		height: 1em !important;
+		width: 1em !important;
+		margin: 0 0.07em !important;
+		vertical-align: -0.1em !important;
+		background: none !important;
+		padding: 0 !important;
+	}
+/*# sourceURL=wp-emoji-styles-inline-css */
+</style>
+<style id="wp-block-library-inline-css">
+:root{--wp-block-synced-color:#7a00df;--wp-block-synced-color--rgb:122,0,223;--wp-bound-block-color:var(--wp-block-synced-color);--wp-editor-canvas-background:#ddd;--wp-admin-theme-color:#007cba;--wp-admin-theme-color--rgb:0,124,186;--wp-admin-theme-color-darker-10:#006ba1;--wp-admin-theme-color-darker-10--rgb:0,107,160.5;--wp-admin-theme-color-darker-20:#005a87;--wp-admin-theme-color-darker-20--rgb:0,90,135;--wp-admin-border-width-focus:2px}@media (min-resolution:192dpi){:root{--wp-admin-border-width-focus:1.5px}}.wp-element-button{cursor:pointer}:root .has-very-light-gray-background-color{background-color:#eee}:root .has-very-dark-gray-background-color{background-color:#313131}:root .has-very-light-gray-color{color:#eee}:root .has-very-dark-gray-color{color:#313131}:root .has-vivid-green-cyan-to-vivid-cyan-blue-gradient-background{background:linear-gradient(135deg,#00d084,#0693e3)}:root .has-purple-crush-gradient-background{background:linear-gradient(135deg,#34e2e4,#4721fb 50%,#ab1dfe)}:root .has-hazy-dawn-gradient-background{background:linear-gradient(135deg,#faaca8,#dad0ec)}:root .has-subdued-olive-gradient-background{background:linear-gradient(135deg,#fafae1,#67a671)}:root .has-atomic-cream-gradient-background{background:linear-gradient(135deg,#fdd79a,#004a59)}:root .has-nightshade-gradient-background{background:linear-gradient(135deg,#330968,#31cdcf)}:root .has-midnight-gradient-background{background:linear-gradient(135deg,#020381,#2874fc)}:root{--wp--preset--font-size--normal:16px;--wp--preset--font-size--huge:42px}.has-regular-font-size{font-size:1em}.has-larger-font-size{font-size:2.625em}.has-normal-font-size{font-size:var(--wp--preset--font-size--normal)}.has-huge-font-size{font-size:var(--wp--preset--font-size--huge)}:root .has-text-align-center{text-align:center}:root .has-text-align-left{text-align:left}:root .has-text-align-right{text-align:right}.has-fit-text{white-space:nowrap!important}#end-resizable-editor-section{display:none}.aligncenter{clear:both}.items-justified-left{justify-content:flex-start}.items-justified-center{justify-content:center}.items-justified-right{justify-content:flex-end}.items-justified-space-between{justify-content:space-between}.screen-reader-text{word-wrap:normal!important;border:0;clip-path:inset(50%);height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute;width:1px;word-break:normal!important}.screen-reader-text:focus{background-color:#ddd;clip-path:none;color:#444;display:block;font-size:1em;height:auto;left:5px;line-height:normal;padding:15px 23px 14px;text-decoration:none;top:5px;width:auto;z-index:100000}html :where(.has-border-color){border-style:solid}html :where([style^=border-color],[style*=";border-color"],[style*="; border-color"]){border-style:solid}html :where([style^=border-top-color],[style*=";border-top-color"],[style*="; border-top-color"]){border-top-style:solid}html :where([style^=border-right-color],[style*=";border-right-color"],[style*="; border-right-color"]){border-right-style:solid}html :where([style^=border-bottom-color],[style*=";border-bottom-color"],[style*="; border-bottom-color"]){border-bottom-style:solid}html :where([style^=border-left-color],[style*=";border-left-color"],[style*="; border-left-color"]){border-left-style:solid}html :where([style^=border-width],[style*=";border-width"],[style*="; border-width"]){border-style:solid}html :where([style^=border-top-width],[style*=";border-top-width"],[style*="; border-top-width"]){border-top-style:solid}html :where([style^=border-right-width],[style*=";border-right-width"],[style*="; border-right-width"]){border-right-style:solid}html :where([style^=border-bottom-width],[style*=";border-bottom-width"],[style*="; border-bottom-width"]){border-bottom-style:solid}html :where([style^=border-left-width],[style*=";border-left-width"],[style*="; border-left-width"]){border-left-style:solid}html :where(img[class*=wp-image-]){height:auto;max-width:100%}:where(figure){margin:0 0 1em}html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:var(--wp-admin--admin-bar--height,0px)}@media screen and (max-width:600px){html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:0px}}
+
+/*# sourceURL=/wp-includes/css/dist/block-library/common.min.css */
+</style>
+<style id="classic-theme-styles-inline-css">
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+/*# sourceURL=/wp-includes/css/classic-themes.min.css */
+</style>
+
+<style id="global-styles-inline-css">
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}.wp-block-button{--wp--preset--dimension--25: 25%;--wp--preset--dimension--50: 50%;--wp--preset--dimension--75: 75%;--wp--preset--dimension--100: 100%;}:where(body) { margin: 0; }:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}body{padding-top: 0px;padding-right: 0px;padding-bottom: 0px;padding-left: 0px;}:root :where(.wp-element-button, .wp-block-button__link){background-color: #32373c;border-width: 0;color: #fff;font-family: inherit;font-size: inherit;font-style: inherit;font-weight: inherit;letter-spacing: inherit;line-height: inherit;padding-top: calc(0.667em + 2px);padding-right: calc(1.333em + 2px);padding-bottom: calc(0.667em + 2px);padding-left: calc(1.333em + 2px);text-decoration: none;text-transform: inherit;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}
+/*# sourceURL=global-styles-inline-css */
+</style>
+
+<link rel='stylesheet' id='what-im-reading-frontend-css' href='https://blogs.bmj.com/bmj/wp-content/plugins/what-im-reading/assets/css/what-im-reading.css?ver=1.0' media='all' />
+<link rel='stylesheet' id='child-understrap-styles-css' href='https://blogs.bmj.com/bmj/wp-content/themes/understrap-child/css/child-theme.min.css?ver=7.1.5' media='all' />
+<link rel='stylesheet' id='child-understrap-font-styles-css' href='https://blogs.bmj.com/bmj/wp-content/themes/understrap-child/css/fonts.css?ver=7.1.5' media='all' />
+<link rel='stylesheet' id='google-fonts-css' href='//fonts.googleapis.com/css?family=Yanone+Kaffeesatz%3A200%2C300%2C400%2C700&#038;&#038;ver=7.1.5#038;ver=4.5.4' media='all' />
+<script id="my-script-js" src="https://blogs.bmj.com/bmj/wp-content/themes/understrap-child/js/jquery.matchHeight-min.js?ver=1"></script>
+<script id="jquery-core-js" src="https://blogs.bmj.com/bmj/wp-includes/js/jquery/jquery.min.js?ver=3.7.1"></script>
+<script id="jquery-migrate-js" src="https://blogs.bmj.com/bmj/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1"></script>
+<script id="popper-scripts-js" src="https://blogs.bmj.com/bmj/wp-content/themes/understrap/js/popper.min.js?ver=7.1.5"></script>
+<link rel="https://api.w.org/" href="https://blogs.bmj.com/bmj/wp-json/" /><link rel="alternate" title="JSON" type="application/json" href="https://blogs.bmj.com/bmj/wp-json/wp/v2/posts/49098" /><style id="wp-custom-css">
+/*
+You can add your own CSS here.
+
+Click the help icon above to learn more.
+*/
+.entry-title{
+font-weight:normal;
+}
+.entry-footer .posted-on:before, .entry-meta .posted-on:before{
+	content:"";
+}
+
+.search.search-results .site-main .post .entry-summary{
+margin-left:0;
+}
+
+</style>
+
+
+ <!-- Start GPT Tag -->
+<script async='async' src='https://www.googletagservices.com/tag/js/gpt.js'></script>
+<script>
+  var gptadslots = [];
+  var googletag = googletag || {cmd:[]};
+</script>
+<script>
+  googletag.cmd.push(function() {
+    //Adslot 1 declaration
+    gptadslots.push(googletag.defineSlot('/21798771943/Blogs.bmj.com_Top', [[728,90],[970,250],[970,90],[468,60],[320,50],[320,100],'fluid'], 'div-gpt-ad-2855127-1')
+                             .addService(googletag.pubads()));
+
+    googletag.pubads().enableSingleRequest();
+    googletag.pubads().setTargeting('url', window.parent.location.pathname);
+    googletag.pubads().collapseEmptyDivs();
+    googletag.enableServices();
+  });
+</script>
+<!-- End GPT Tag --></head>
+
+<body class="wp-singular post-template-default single single-post postid-49098 single-format-standard wp-custom-logo wp-theme-understrap wp-child-theme-understrap-child group-blog">
+
+  <div class="hfeed site" id="page">
+
+    <!-- ******************* The Navbar Area ******************* -->
+    <div class="wrapper-fluid wrapper-navbar" id="wrapper-navbar">
+
+      <a class="skip-link screen-reader-text sr-only" href="#content">Skip to content</a>
+	
+	<!-- ******************* LEADERBOARD - remove to include file !!! ******************* -->
+	<div class="ad-leaderboard hidden-sm-down" style="display: block; background-color: #f1f1f1; text-align: center; padding: 1.52rem 0;">
+           <div id='div-gpt-ad-2855127-1'>
+           <script>
+              googletag.cmd.push(function() { googletag.display('div-gpt-ad-2855127-1'); });
+          </script>
+</div>
+             </div>
+    <!-- ******************* END LEADERBOARD - remove to include file !!! ******************* -->
+
+
+	  <nav class="navbar navbar-dark bg-primary site-navigation" itemscope="itemscope" itemtype="http://schema.org/SiteNavigationElement">
+
+        <div class="container" id="content">
+
+          <div class="navbar-header">
+
+            <!-- .navbar-toggle is used as the toggle for collapsed navbar content -->
+            <button class="navbar-toggler hidden-md-up" type="button" data-toggle="collapse" data-target=".exCollapsingNavbar" aria-controls="exCollapsingNavbar" aria-expanded="false" aria-label="Toggle navigation"></button>
+
+            <!-- Your site title as branding in the menu -->
+            <a href="https://blogs.bmj.com/bmj/" class="navbar-brand custom-logo-link" rel="home"><img width="460" height="76" src="https://blogs.bmj.com/bmj/files/2017/02/thebmj-logo@2x.png" class="img-fluid" alt="The BMJ" decoding="async" srcset="https://blogs.bmj.com/bmj/files/2017/02/thebmj-logo@2x.png 460w, https://blogs.bmj.com/bmj/files/2017/02/thebmj-logo@2x-300x50.png 300w" sizes="(max-width: 460px) 100vw, 460px" /></a><!-- end custom logo -->
+
+          </div>
+
+          <!-- The WordPress Menu goes here -->
+          <div class="collapse navbar-toggleable-sm exCollapsingNavbar"><ul id="main-menu" class="nav navbar-nav"><li id="menu-item-38376" class="menu-item menu-item-type-post_type menu-item-object-page current_page_parent nav-item menu-item-38376"><a title="Latest" href="https://blogs.bmj.com/bmj/latest-articles/" class="nav-link">Latest</a></li>
+<li id="menu-item-38377" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children nav-item menu-item-38377 dropdown"><a title="Authors" href="#" data-toggle="dropdown" class="nav-link dropdown-toggle">Authors <span class="caret"></span></a>
+<ul class=" dropdown-menu" role="menu">
+	<li id="menu-item-38378" class="menu-item menu-item-type-taxonomy menu-item-object-category nav-item menu-item-38378"><a title="Columnists" href="https://blogs.bmj.com/bmj/category/columnists/" class="nav-link">Columnists</a></li>
+	<li id="menu-item-38379" class="menu-item menu-item-type-taxonomy menu-item-object-category nav-item menu-item-38379"><a title="Guest writers" href="https://blogs.bmj.com/bmj/category/guest-bloggers/" class="nav-link">Guest writers</a></li>
+	<li id="menu-item-38380" class="menu-item menu-item-type-taxonomy menu-item-object-category nav-item menu-item-38380"><a title="Editors at large" href="https://blogs.bmj.com/bmj/category/editors-at-large/" class="nav-link">Editors at large</a></li>
+	<li id="menu-item-38382" class="menu-item menu-item-type-post_type menu-item-object-page nav-item menu-item-38382"><a title="A to Z" href="https://blogs.bmj.com/bmj/topic-index/" class="nav-link">A to Z</a></li>
+</ul>
+</li>
+<li id="menu-item-38383" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children nav-item menu-item-38383 dropdown"><a title="Topics" href="#" data-toggle="dropdown" class="nav-link dropdown-toggle">Topics <span class="caret"></span></a>
+<ul class=" dropdown-menu" role="menu">
+	<li id="menu-item-38384" class="menu-item menu-item-type-taxonomy menu-item-object-category nav-item menu-item-38384"><a title="NHS" href="https://blogs.bmj.com/bmj/category/nhs/" class="nav-link">NHS</a></li>
+	<li id="menu-item-38385" class="menu-item menu-item-type-taxonomy menu-item-object-category current-post-ancestor current-menu-parent current-post-parent nav-item menu-item-38385"><a title="US healthcare" href="https://blogs.bmj.com/bmj/category/us-health-care/" class="nav-link">US healthcare</a></li>
+	<li id="menu-item-38386" class="menu-item menu-item-type-taxonomy menu-item-object-category nav-item menu-item-38386"><a title="South Asia" href="https://blogs.bmj.com/bmj/category/india/" class="nav-link">South Asia</a></li>
+	<li id="menu-item-38387" class="menu-item menu-item-type-taxonomy menu-item-object-category nav-item menu-item-38387"><a title="China" href="https://blogs.bmj.com/bmj/category/china/" class="nav-link">China</a></li>
+	<li id="menu-item-38388" class="menu-item menu-item-type-taxonomy menu-item-object-category nav-item menu-item-38388"><a title="Patient and public perspectives" href="https://blogs.bmj.com/bmj/category/patient-perspectives/" class="nav-link">Patient and public perspectives</a></li>
+	<li id="menu-item-38389" class="menu-item menu-item-type-post_type menu-item-object-page nav-item menu-item-38389"><a title="More ..." href="https://blogs.bmj.com/bmj/topic-index/" class="nav-link">More &#8230;</a></li>
+</ul>
+</li>
+</ul></div> 
+        </div> <!-- .container -->
+
+      </nav><!-- .site-navigation -->
+     </div><!-- .wrapper-navbar end -->
+
+    
+    <!---  Custom PHP for The BMJ site link -->
+
+
+<div id="content" class="container-fluid hidden-md-up bmjMob">		
+  <div class="bmj_text">
+    <p>
+        <a href="//bmj.com/thebmj">Access thebmj.com - <img alt="The BMJ logo" title="The BMJ" src="/bmj/files/2017/02/thebmj_logo.png"></a> 
+    </p> 
+  </div>
+</div>
+
+
+    
+    
+
+   
+<div class="wrapper" id="single-wrapper">
+
+	<div class="container" id="content" tabindex="-1">
+
+		<div class="row">
+
+			<!-- Do the left sidebar check -->
+			
+
+
+<div class="col-md-8 content-area" id="primary">
+			<main class="site-main" id="main">
+
+				
+					<article class="post-49098 post type-post status-publish format-standard has-post-thumbnail hentry category-global-health category-us-health-care" id="post-49098">
+
+	<header class="entry-header">
+
+		<h2 class="entry-title">Welcome back to global health, America: An open letter to Joe Biden and Kamala Harris</h2>
+		<div class="entry-meta">
+
+			<span class="posted-on"><span><time class="entry-date published" datetime="2020-11-24T17:39:17+01:00">November 24, 2020</time> 
+    <!--- Time updated (edited on) commented out by request (moconnor-bmj)--->
+    <!---<time class="updated" datetime="2020-12-07T17:45:24+01:00"> Edited December 7, 2020</time>--></span></span>
+  <!--- Author byline commented out by request (moconnor-bmj)--->
+  <!---<span class="byline"> by <span class="author vcard"><a class="url fn n" href="https://blogs.bmj.com/bmj/author/kellybrendel/">kellybrendel</a></span></span>--->
+		</div><!-- .entry-meta -->
+
+	</header><!-- .entry-header -->
+
+	<!--<img width="540" height="350" src="https://blogs.bmj.com/bmj/files/2020/11/joe_biden_kamala_harris_PA-56515147.jpg" class="attachment-large size-large wp-post-image" alt="" decoding="async" fetchpriority="high" srcset="https://blogs.bmj.com/bmj/files/2020/11/joe_biden_kamala_harris_PA-56515147.jpg 540w, https://blogs.bmj.com/bmj/files/2020/11/joe_biden_kamala_harris_PA-56515147-300x194.jpg 300w" sizes="(max-width: 540px) 100vw, 540px" />-->
+
+	<div class="entry-content">
+
+		<div style='display:none;' class='shareaholic-canvas' data-app='share_buttons' data-title='Welcome back to global health, America: An open letter to Joe Biden and Kamala Harris' data-link='https://blogs.bmj.com/bmj/2020/11/24/welcome-back-to-global-health-america-an-open-letter-to-joe-biden-and-kamala-harris/' data-app-id-name='post_above_content'></div><p class="standfirst">The pandemic is deepening existing inequalities, including gender inequality, say Roopa Dhatt, Samira Ouedraogo, Sarah Hillware, and Ann Keeling, but the US can help build a more equal world</p>
+<p><span id="more-49098"></span></p>
+<p><b>Dear Joe Biden and Kamala Harris </b></p>
+<p><span style="font-weight: 400">You will be taking charge of the US administration at a critical time for both the US and the world. The global covid-19 pandemic has infected more than </span><a href="https://coronavirus.jhu.edu/"><span style="font-weight: 400">50 million people</span></a><span style="font-weight: 400"> and 12 million Americans, caused the deaths of more than one million people, and is far from over. As we grieve lost family and friends, frontline health and other key workers battle stress and exhaustion, and the livelihoods of millions have been destroyed; this is the right time for America to rejoin the global community in health and lead the way.  </span></p>
+<p><span style="font-weight: 400">The pandemic is deepening existing inequalities, including gender inequality, and that makes us all more vulnerable. We propose seven areas for action</span> <span style="font-weight: 400">where the US can lead and offer support in building a stronger and more equal world:</span></p>
+<p><span style="font-weight: 400">First, make good on your promise to reverse moves to withdraw America from </span><a href="https://www.who.int/"><span style="font-weight: 400">the World Health Organization (WHO).</span></a><span style="font-weight: 400"> In this pandemic and beyond, the world needs a strong coordinating body with a clear mandate in global health security. US citizens cannot be safe from covid-19 until it is eradicated everywhere. Countries with vulnerable health systems and resource constraints will be unable to vaccinate their citizens unless the vaccine is free of cost or heavily subsidised. We ask you to lead the way in managing the pandemic in the US and also, </span><a href="https://phr.org/our-work/resources/implications-of-u-s-withdrawal-from-the-world-health-organization/"><span style="font-weight: 400">through active membership of WHO</span></a><span style="font-weight: 400"> and other multilateral bodies, to ensure that any vaccines, treatments, and diagnostics reach even the most marginalized women and girls. </span></p>
+<p><span style="font-weight: 400">Second, the pandemic has shown that we all rely for our health and lives on health and social care workers, the majority of whom are women. Health and social care workers have been applauded for their service and sacrifice and have put themselves in harm’s way, many working without adequate personal protective equipment. Moreover, in many countries frontline female health workers are underpaid or even unpaid. Women in the health and social workforce now need a </span><a href="https://covid5050.org/report/"><span style="font-weight: 400">new social contract</span></a><span style="font-weight: 400">, which ensures that they are paid fairly and have decent work conditions. This is everybody’s problem since there is a looming global shortage of </span><a href="https://c8fbe10e-fb87-47e7-844b-4e700959d2d4.filesusr.com/ugd/ffa4bc_1fd58cb6a73449b682d188ac54d30a94.pdf"><span style="font-weight: 400">40 million health and social care workers</span></a><span style="font-weight: 400">.</span></p>
+<p><span style="font-weight: 400">We at </span><a href="https://www.womeningh.org/"><span style="font-weight: 400">Women in Global Health</span></a><span style="font-weight: 400">, a global movement of 24 chapters with 35 000 supporters from more than 90 countries, ask America to lead the way and promote a new social contract for women in health and social care</span> <span style="font-weight: 400">in the US and to support low and middle income countries to do the same. With </span><a href="https://www.womeningh.org/gender-equity-hub"><span style="font-weight: 400">gender equity in the health workforce</span></a><span style="font-weight: 400">, women will deliver a strong foundation for health systems and, therefore, for everyone’s health. </span></p>
+<p><span style="font-weight: 400">Third, although women make up 70% of the health and social care workforce and 90% of nurses and midwives, women hold only </span><a href="https://c8fbe10e-fb87-47e7-844b-4e700959d2d4.filesusr.com/ugd/ffa4bc_1fd58cb6a73449b682d188ac54d30a94.pdf"><span style="font-weight: 400">25% of senior leadership posts</span></a><span style="font-weight: 400">. The same pattern has been repeated in decision making for covid-19, with 85% of 115 national covid-19 taskforces </span><a href="https://gh.bmj.com/content/5/10/e003549"><span style="font-weight: 400">having a majority of men as members</span></a><span style="font-weight: 400">. Although women are experts in the health systems they deliver, their knowledge, expertise, and talent are marginalized in health leadership, with serious consequences for women and for health systems. </span></p>
+<p><span style="font-weight: 400">Some decisions made in response to covid-19 have cost the lives of women. </span><a href="https://www.guttmacher.org/journals/ipsrh/2020/04/estimates-potential-impact-covid-19-pandemic-sexual-and-reproductive-health"><span style="font-weight: 400">One projection estimates</span></a><span style="font-weight: 400"> that a 10% decline in </span><a href="https://www.guttmacher.org/article/2020/03/covid-19-outbreak-potential-fallout-sexual-and-reproductive-health-and-rights"><span style="font-weight: 400">maternal and reproductive health services</span></a><span style="font-weight: 400"> in low and middle income countries during the pandemic could lead to an additional 1.7 million women experiencing major obstetric complications while not receiving the care they need, resulting in 28 000 additional maternal deaths and 168 000 additional newborn deaths. </span><span style="font-weight: 400">We ask America to lead the way in ensuring that women have </span><span style="font-weight: 400">an equal say</span><span style="font-weight: 400"> in decision making in the US and global covid-19 taskforces, along with any bodies planning post-pandemic reconstruction. </span></p>
+<p><span style="font-weight: 400">Fourth, the lives of women and adolescent girls are also lost when sexual and reproductive health and rights are curtailed. The current administration reimposed “the </span><a href="https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(19)31355-8/fulltext"><span style="font-weight: 400">Global Gag Rule</span></a><span style="font-weight: 400">,” which </span><span style="font-weight: 400">bans foreign NGOs receiving US government funding from using money from any source to provide abortion services, counselling, or referrals, or to advocate for liberalisation of their country&#8217;s abortion laws. The current administration went even further in applying these restrictions to nearly all US federal global health assistance, affecting </span><a href="https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(19)31355-8/fulltext"><span style="font-weight: 400">around US$9 bn US foreign assistance.</span></a><span style="font-weight: 400"> In practice, the lack of access to contraception and safe abortion </span><span style="font-weight: 400">increases the number of unwanted pregnancies, unsafe abortions, and, therefore, deaths among women and adolescent girls.</span><span style="font-weight: 400"> </span></p>
+<p><span style="font-weight: 400">We ask America to lead the way in ensuring sexual and reproductive health and rights are realised, especially for women and adolescent girls</span><b>,</b><span style="font-weight: 400"> in the US and globally. We ask you to end the </span><a href="https://www.guttmacher.org/gpr/2020/04/unprecedented-expansion-global-gag-rule-trampling-rights-health-and-free-speech?gclid=CjwKCAiA2O39BRBjEiwApB2IksLR6o--7CXi4cnEcbvalqQ5yh3Pezd68mNap0tczoA7hrjxjs-4XhoCYekQAvD_BwE"><span style="font-weight: 400">Global Gag Rule</span></a><span style="font-weight: 400"> permanently so it is not reintroduced by a future administration.</span></p>
+<p><span style="font-weight: 400">Fifth,</span> <span style="font-weight: 400">restore US funding to the </span><a href="https://www.unfpa.org/"><span style="font-weight: 400">United Nations Population Fund (UNFPA)</span></a><span style="font-weight: 400">, especially since the pandemic threatens to reverse gains for women in their maternal health and sexual and reproductive health and rights. UNFPA provides critical support to governments in this area, including in humanitarian contexts, benefitting the most vulnerable women and adolescent girls and their newborn infants. With </span><a href="https://www.cdc.gov/media/releases/2019/p0905-racial-ethnic-disparities-pregnancy-deaths.html"><span style="font-weight: 400">maternal death rates</span></a><span style="font-weight: 400"> in the US scandalously high (two to three times higher) among low income </span><span style="font-weight: 400">Black and Latina women</span><span style="font-weight: 400">, this is an area where America can lead the way both at home and globally. Women and adolescent girls can have no right to health without sexual and reproductive health and rights and access to safe abortion.</span></p>
+<p><span style="font-weight: 400">Sixth, above all else, the pandemic has demonstrated the case for universal health coverage (UHC) as the foundation for global health security. People in lower income groups are least likely to have health insurance, most likely to be working in frontline roles and living in crowded housing, and to have underlying health conditions. All these factors increase their risk of infection and death. In the US, data show </span><a href="https://covidtracking.com/race"><span style="font-weight: 400">significantly higher covid-19 death rates</span></a><span style="font-weight: 400"> among Black and Latina people compared with white and Asian people.</span><span style="font-weight: 400"> Racial and ethnic disparities have also been found in other countries. </span></p>
+<p><span style="font-weight: 400">In 2019 the world’s governments met at the </span><a href="https://www.un.org/pga/73/event/universal-health-coverage/"><span style="font-weight: 400">UN High Level Meeting on UHC</span></a><span style="font-weight: 400"> and agreed to achieve universal health coverage by 2030. Countries were behind reaching this goal even before the pandemic and will now need leadership and support to accelerate progress. UHC has yet to be realised in America, but the US can lead the way both at home and globally to achieve universal health coverage. This will transform the health and lives of the poorest people, particularly women and girls, and increase global health security for future health emergencies.</span></p>
+<p><span style="font-weight: 400">Seventh, in the year that the </span><a href="https://blacklivesmatter.com/"><span style="font-weight: 400">Black Lives Matter</span></a><span style="font-weight: 400"> movement sent the issue of racial inequality to the top of the political agenda in America and highlighted racial and ethnic inequalities across the world, we celebrate Kamala Harris as the first woman—and a woman of color—to be elected to the executive branch in the US. She will be an inspiring role model for girls and women all over the world. It will, however, take deliberate action at all levels to reverse centuries of systemic discrimination. America can lead the way in taking an intersectional lens to address systemic inequalities at home and starting a global conversation that leads to transformative change. </span></p>
+<p><span style="font-weight: 400">We welcome America back into the global health community. Expectations are high and the need is great. We want you to lead change for women and girls in the US and beyond and to champion gender equality and equal leadership for women at all levels of health. Millions of women work in global health and they need decent work and an equal say in decision making so that they can use their talent and expertise to achieve global health security and health for all.</span></p>
+<p><em><span style="font-weight: 400"><strong>Roopa Dhatt</strong>, executive director, Women in Global Health. Twitter <a href="https://twitter.com/RoopaDhatt">@RoopaDhatt</a></span></em></p>
+<p><strong>Competing interests:</strong> None declared.</p>
+<p><em><span style="font-weight: 400"><strong>Samira Ouedraogo</strong>, researcher , Chair of Women in Global Health Francophone West Africa, Burkina Faso. Twitter <a href="https://twitter.com/SamyOuedraogo">@SamyOuedraogo</a></span></em></p>
+<p><strong>Competing interests:</strong> None declared.</p>
+<p><em><span style="font-weight: 400"><strong>Sarah Hillware</strong>, deputy director, Women in Global Health, </span><span style="font-weight: 400">USA. Twitter <a href="https://twitter.com/SarahHillware">@SarahHillware </a></span></em></p>
+<p><strong>Competing interests:</strong> None declared.</p>
+<p><em><span style="font-weight: 400"><strong>Ann Keeling</strong>, senior fellow, Women in Global Health, UK. Twitter <a href="https://twitter.com/annvkeeling">@annvkeeling</a></span></em></p>
+<p><strong>Competing interests:</strong> Dr Keeling reports personal fees from the World Health Organization outside the submitted work.</p>
+<div style='display:none;' class='shareaholic-canvas' data-app='share_buttons' data-title='Welcome back to global health, America: An open letter to Joe Biden and Kamala Harris' data-link='https://blogs.bmj.com/bmj/2020/11/24/welcome-back-to-global-health-america-an-open-letter-to-joe-biden-and-kamala-harris/' data-app-id-name='post_below_content'></div>
+		
+	</div><!-- .entry-content -->
+
+	<footer class="entry-footer">
+
+		<span class="cat-links"><a href="https://blogs.bmj.com/bmj/category/global-health/" rel="category tag">Global health</a>, <a href="https://blogs.bmj.com/bmj/category/us-health-care/" rel="category tag">US healthcare</a></span>
+	</footer><!-- .entry-footer -->
+
+</article><!-- #post-## -->
+
+						
+		<div class="row">
+			<div class="col-md-12">
+				<nav class="navigation post-navigation">
+					<h1 class="sr-only">Post navigation</h1>
+					<div class="nav-links">
+						<div class="nav-previous"><a href="https://blogs.bmj.com/bmj/2020/11/24/chris-thomas-its-time-to-save-our-medical-research-charities/" rel="prev"><i class="fa fa-angle-double-left" aria-hidden="true"></i>
+&nbsp;Chris Thomas: It’s time to save our medical research charities</a></div><div class="nav-next"><a href="https://blogs.bmj.com/bmj/2020/11/25/americas-public-health-experts-must-engage-communities-in-the-covid-19-response/" rel="next">America’s public health experts must engage communities in the covid-19 response&nbsp;<i class="fa fa-angle-double-right" aria-hidden="true"></i>
+</span></a></div>					</div><!-- .nav-links -->
+				</nav><!-- .navigation -->
+			</div>
+		</div>
+		
+					
+				
+			</main><!-- #main -->
+
+					<div id="disqus_thread"></div>
+
+<!-- More aggressive CSS to block all Disqus ads -->
+<style>
+/* Primary ad blocking - hide all common ad containers */
+#disqus_thread [class*="promoted"],
+#disqus_thread [class*="discovery"],
+#disqus_thread [class*="ad-unit"],
+#disqus_thread [class*="advertisement"],
+#disqus_thread [class*="promo"],
+#disqus_thread [class*="sponsor"],
+#disqus_thread [data-role*="promoted"],
+#disqus_thread [data-role*="discovery"],
+#disqus_thread .disqus-footer-ads,
+#disqus_thread .promoted-discovery,
+#disqus_thread .promoted-discovery-box,
+#disqus_thread .discovery-item,
+#disqus_thread .discovery-promoted,
+#disqus_thread .promoted-by {
+    display: none !important;
+    visibility: hidden !important;
+    height: 0 !important;
+    width: 0 !important;
+    overflow: hidden !important;
+    opacity: 0 !important;
+    position: absolute !important;
+    left: -9999px !important;
+}
+
+/* Block iframe ads */
+#disqus_thread iframe[src*="ads"],
+#disqus_thread iframe[src*="doubleclick"],
+#disqus_thread iframe[src*="googlesyndication"],
+#disqus_thread iframe[src*="googletagmanager"],
+#disqus_thread iframe[src*="amazon-adsystem"] {
+    display: none !important;
+    visibility: hidden !important;
+}
+
+/* Block div containers that commonly contain ads */
+#disqus_thread div[id*="ad"],
+#disqus_thread div[class*="ad"],
+#disqus_thread div[data-*="ad"] {
+    display: none !important;
+}
+
+/* Additional cleanup for any remaining promotional content */
+#disqus_thread [href*="utm_source"],
+#disqus_thread [href*="ref=disqus"] {
+    display: none !important;
+}
+</style>
+
+<script>
+    // More aggressive ad blocking script
+    var disqus_config = function () {
+        this.page.url = 'https://blogs.bmj.com/bmj/2020/11/24/welcome-back-to-global-health-america-an-open-letter-to-joe-biden-and-kamala-harris/';  
+        this.page.identifier = '49098'; 
+        
+        // Try to disable ads through configuration
+        this.page.clean = true;
+        this.page.ads_enabled = false;
+        this.page.ads = false;
+        this.callbacks = {
+            onReady: [function() {
+                // Remove ads after Disqus loads
+                setTimeout(removeDisqusAds, 500);
+                setTimeout(removeDisqusAds, 2000);
+                setTimeout(removeDisqusAds, 5000);
+            }]
+        };
+    };
+    
+    function removeDisqusAds() {
+        console.log('Attempting to remove Disqus ads...');
+        
+        // More comprehensive ad selectors
+        var adSelectors = [
+            // Promoted content
+            '[class*="promoted"]',
+            '[class*="discovery"]',
+            '[data-role*="promoted"]',
+            '[data-role*="discovery"]',
+            
+            // Ad containers
+            '[class*="ad-unit"]',
+            '[class*="advertisement"]',
+            '[class*="promo"]',
+            '[class*="sponsor"]',
+            
+            // Specific Disqus ad classes
+            '.disqus-footer-ads',
+            '.promoted-discovery',
+            '.promoted-discovery-box',
+            '.discovery-item',
+            '.discovery-promoted',
+            '.promoted-by',
+            
+            // Generic ad patterns
+            'div[id*="ad"]',
+            'div[class*="ad"]',
+            'iframe[src*="ads"]',
+            'iframe[src*="doubleclick"]',
+            'iframe[src*="googlesyndication"]',
+            
+            // Links with tracking
+            'a[href*="utm_source"]',
+            'a[href*="ref=disqus"]'
+        ];
+        
+        var removedCount = 0;
+        
+        adSelectors.forEach(function(selector) {
+            var elements = document.querySelectorAll('#disqus_thread ' + selector);
+            elements.forEach(function(element) {
+                if (element && element.style.display !== 'none') {
+                    element.style.display = 'none';
+                    element.style.visibility = 'hidden';
+                    element.style.height = '0';
+                    element.style.width = '0';
+                    element.style.overflow = 'hidden';
+                    element.style.position = 'absolute';
+                    element.style.left = '-9999px';
+                    element.remove();
+                    removedCount++;
+                }
+            });
+        });
+        
+        // Also check for elements with "ad" in their text content
+        var allElements = document.querySelectorAll('#disqus_thread *');
+        allElements.forEach(function(element) {
+            var text = element.textContent || element.innerText || '';
+            if (text.toLowerCase().includes('sponsored') || 
+                text.toLowerCase().includes('promoted') ||
+                text.toLowerCase().includes('advertisement')) {
+                element.style.display = 'none';
+                removedCount++;
+            }
+        });
+        
+        if (removedCount > 0) {
+            console.log('Removed ' + removedCount + ' ad elements');
+        }
+    }
+    
+    // Load Disqus
+    (function() {
+        var d = document, s = d.createElement('script');
+        s.src = 'https://EXAMPLE.disqus.com/embed.js';
+        s.setAttribute('data-timestamp', +new Date());
+        (d.head || d.body).appendChild(s);
+    })();
+    
+    // Set up continuous ad removal
+    document.addEventListener('DOMContentLoaded', function() {
+        // Run ad removal multiple times
+        setTimeout(removeDisqusAds, 1000);
+        setTimeout(removeDisqusAds, 3000);
+        setTimeout(removeDisqusAds, 5000);
+        
+        // Set up interval for continuous monitoring
+        setInterval(removeDisqusAds, 2000);
+        
+        // Set up mutation observer for dynamic content
+        var observer = new MutationObserver(function(mutations) {
+            var shouldRemoveAds = false;
+            mutations.forEach(function(mutation) {
+                if (mutation.addedNodes.length > 0) {
+                    mutation.addedNodes.forEach(function(node) {
+                        if (node.nodeType === 1) { // Element node
+                            var className = node.className || '';
+                            var id = node.id || '';
+                            if (className.includes('promoted') || 
+                                className.includes('discovery') || 
+                                className.includes('ad') ||
+                                id.includes('ad')) {
+                                shouldRemoveAds = true;
+                            }
+                        }
+                    });
+                }
+            });
+            
+            if (shouldRemoveAds) {
+                setTimeout(removeDisqusAds, 100);
+            }
+        });
+        
+        // Start observing
+        var disqusContainer = document.getElementById('disqus_thread');
+        if (disqusContainer) {
+            observer.observe(disqusContainer, {
+                childList: true,
+                subtree: true,
+                attributes: true,
+                attributeFilter: ['class', 'id']
+            });
+        }
+    });
+</script>
+
+<noscript>
+    Please enable JavaScript to view the 
+    <a href="https://disqus.com/?ref_noscript" rel="nofollow">
+        comments powered by Disqus.
+    </a>
+</noscript>
+
+		</div><!-- #primary -->
+
+		<!-- Do the right sidebar check -->
+		
+			
+<div class="col-md-4 widget-area" id="right-sidebar" role="complementary">
+	<aside id="text-3" class="widget widget_text">			<div class="textwidget"><h4>Comment and opinion from The BMJ's international community of readers, authors, and editors</h4></div>
+		</aside><aside id="text-4" class="widget widget_text">			<div class="textwidget">  <div class="link_wrapper">
+<div class="bmj_text">
+    <p>
+        <a href="https://www.bmj.com/">Access bmj.com <br /><img alt="The BMJ logo" title="The BMJ" src="/bmj/files/2017/02/thebmj_logo.png"></a> 
+    </p> 
+  </div>
+  </div></div>
+		</aside><aside id="search-3" class="widget widget_search"><form method="get" id="searchform" action="https://blogs.bmj.com/bmj/" role="search">
+	<label class="assistive-text" for="s">Search</label>
+	<div class="input-group">
+		<input class="field form-control" id="s" name="s" type="text"
+			placeholder="Search BMJ Opinion">
+		<span class="input-group-btn">
+			<input class="submit btn btn-primary" id="searchsubmit" name="submit" type="submit"
+			value="Search">
+	</span>
+	</div>
+</form>
+</aside><aside id="custom_html-2" class="widget_text widget widget_custom_html"><div class="textwidget custom-html-widget"><!-- Start GPT Tag -->
+<script async src='https://securepubads.g.doubleclick.net/tag/js/gpt.js'></script>
+<script>
+  window.googletag = window.googletag || {cmd: []};
+  googletag.cmd.push(function() {
+    googletag.defineSlot('/21798771943/BLOGS-MPU1', [[300,250],[300,600],[300,300],[600,600]], 'div-gpt-ad-7537527-1')
+             .addService(googletag.pubads());
+    googletag.defineSlot('/21798771943/BLOGS-MPU2', [[300,250],[300,600],[300,300],[600,600]], 'div-gpt-ad-7537527-2')
+             .addService(googletag.pubads());
+
+    googletag.pubads().enableSingleRequest();
+    googletag.pubads().setTargeting('url', window.parent.location);
+    googletag.pubads().collapseEmptyDivs();
+    googletag.enableServices();
+  });
+</script>
+<!-- End GPT Tag -->
+
+<!-- GPT AdSlot 1 for Ad unit 'BLOGS-MPU1' ### Size: [[300,250],[300,600],[300,300],[600,600]] -->
+<div id='div-gpt-ad-7537527-1'>
+<script>
+    googletag.cmd.push(function() { googletag.display('div-gpt-ad-7537527-1'); });
+</script>
+</div>
+<!-- End AdSlot 1 --></div></aside><aside id="widget_tptn_pop-2" class="widget tptn_posts_list_widget"><h3 class="widget-title">Most Read</h3><div class="tptn_posts_daily  tptn_posts_widget tptn_posts_widget-widget_tptn_pop-2    tptn-text-only" data-tptn-source="top10"><ul><li><span class="tptn_after_thumb"><a href="https://blogs.bmj.com/bmj/2014/07/11/halima-khan-people-powered-health-one-year-on/"     class="tptn_link"><span class="tptn_title">Halima Khan: People powered health—one year on</span></a></span></li><li><span class="tptn_after_thumb"><a href="https://blogs.bmj.com/bmj/2014/07/09/lavanya-malhotra-sex-education-in-india/"     class="tptn_link"><span class="tptn_title">Lavanya Malhotra: Sex education in India</span></a></span></li><li><span class="tptn_after_thumb"><a href="https://blogs.bmj.com/bmj/2011/01/10/tony-falconer-on-leading-healthier-lives/"     class="tptn_link"><span class="tptn_title">Tony Falconer on leading healthier lives</span></a></span></li></ul><div class="tptn_clear"></div></div><br /><!-- Cached output. Cached time is 3600 seconds --></aside><aside id="custom_html-3" class="widget_text widget widget_custom_html"><div class="textwidget custom-html-widget"><!-- GPT AdSlot 2 for Ad unit 'BLOGS-MPU2' ### Size: [[300,250],[300,600],[300,300],[600,600]] -->
+<div id='div-gpt-ad-7537527-2'>
+<script>
+    googletag.cmd.push(function() { googletag.display('div-gpt-ad-7537527-2'); });
+</script>
+</div>
+<!-- End AdSlot 2 --></div></aside><aside id="categories-3" class="widget widget_categories"><h3 class="widget-title">Categories</h3>
+			<ul>
+					<li class="cat-item cat-item-18894"><a href="https://blogs.bmj.com/bmj/category/authors-perspective/">Author&#039;s perspective</a>
+</li>
+	<li class="cat-item cat-item-8464"><a href="https://blogs.bmj.com/bmj/category/bmj-clinical-evidence/">BMJ Clinical Evidence</a>
+</li>
+	<li class="cat-item cat-item-14774"><a href="https://blogs.bmj.com/bmj/category/brexit/">Brexit</a>
+</li>
+	<li class="cat-item cat-item-2334"><a href="https://blogs.bmj.com/bmj/category/china/">China</a>
+</li>
+	<li class="cat-item cat-item-1871"><a href="https://blogs.bmj.com/bmj/category/christmas-appeal/">Christmas appeal</a>
+</li>
+	<li class="cat-item cat-item-266"><a href="https://blogs.bmj.com/bmj/category/climate-change/">Climate change</a>
+</li>
+	<li class="cat-item cat-item-14777"><a href="https://blogs.bmj.com/bmj/category/columnists/">Columnists</a>
+<ul class='children'>
+	<li class="cat-item cat-item-18906"><a href="https://blogs.bmj.com/bmj/category/columnists/abraar-karan/">Abraar Karan</a>
+</li>
+	<li class="cat-item cat-item-18927"><a href="https://blogs.bmj.com/bmj/category/columnists/andy-cowper/">Andy Cowper</a>
+</li>
+	<li class="cat-item cat-item-5751"><a href="https://blogs.bmj.com/bmj/category/columnists/billy-boland/">Billy Boland</a>
+</li>
+	<li class="cat-item cat-item-18929"><a href="https://blogs.bmj.com/bmj/category/columnists/charlotte-squires/">Charlotte Squires</a>
+</li>
+	<li class="cat-item cat-item-18928"><a href="https://blogs.bmj.com/bmj/category/columnists/chris-ham/">Chris Ham</a>
+</li>
+	<li class="cat-item cat-item-18886"><a href="https://blogs.bmj.com/bmj/category/columnists/daniel-sokol/">Daniel Sokol</a>
+</li>
+	<li class="cat-item cat-item-2253"><a href="https://blogs.bmj.com/bmj/category/columnists/david-kerr/">David Kerr</a>
+</li>
+	<li class="cat-item cat-item-5739"><a href="https://blogs.bmj.com/bmj/category/columnists/david-lock/">David Lock</a>
+</li>
+	<li class="cat-item cat-item-5759"><a href="https://blogs.bmj.com/bmj/category/columnists/david-oliver/">David Oliver</a>
+</li>
+	<li class="cat-item cat-item-5731"><a href="https://blogs.bmj.com/bmj/category/columnists/desmond-oneill/">Desmond O&#039;Neill</a>
+</li>
+	<li class="cat-item cat-item-1576"><a href="https://blogs.bmj.com/bmj/category/columnists/douglas-noble/">Douglas Noble</a>
+</li>
+	<li class="cat-item cat-item-5596"><a href="https://blogs.bmj.com/bmj/category/columnists/edzard-ernst/">Edzard Ernst</a>
+</li>
+	<li class="cat-item cat-item-197"><a href="https://blogs.bmj.com/bmj/category/columnists/from-the-other-side/">From the other side</a>
+</li>
+	<li class="cat-item cat-item-18883"><a href="https://blogs.bmj.com/bmj/category/columnists/gerd-gigerenzer/">Gerd Gigerenzer</a>
+</li>
+	<li class="cat-item cat-item-18893"><a href="https://blogs.bmj.com/bmj/category/columnists/giles-maskell/">Giles Maskell</a>
+</li>
+	<li class="cat-item cat-item-18923"><a href="https://blogs.bmj.com/bmj/category/columnists/harlan-krumholz/">Harlan Krumholz</a>
+</li>
+	<li class="cat-item cat-item-18905"><a href="https://blogs.bmj.com/bmj/category/columnists/hilda-bastian/">Hilda Bastian</a>
+</li>
+	<li class="cat-item cat-item-18884"><a href="https://blogs.bmj.com/bmj/category/columnists/iain-chalmers/">Iain Chalmers</a>
+</li>
+	<li class="cat-item cat-item-915"><a href="https://blogs.bmj.com/bmj/category/columnists/james-rafterys-nice-blogs/">James Raftery&#039;s NICE blogs</a>
+</li>
+	<li class="cat-item cat-item-5762"><a href="https://blogs.bmj.com/bmj/category/columnists/jeff-aronsons-words/">Jeff Aronson&#039;s Words</a>
+</li>
+	<li class="cat-item cat-item-5746"><a href="https://blogs.bmj.com/bmj/category/columnists/jim-murray/">Jim Murray</a>
+</li>
+	<li class="cat-item cat-item-954"><a href="https://blogs.bmj.com/bmj/category/columnists/julian-sheather/">Julian Sheather</a>
+</li>
+	<li class="cat-item cat-item-18925"><a href="https://blogs.bmj.com/bmj/category/columnists/julie-k-silver/">Julie K Silver</a>
+</li>
+	<li class="cat-item cat-item-5732"><a href="https://blogs.bmj.com/bmj/category/columnists/kieran-walsh/">Kieran Walsh</a>
+</li>
+	<li class="cat-item cat-item-1404"><a href="https://blogs.bmj.com/bmj/category/columnists/liz-wager/">Liz Wager</a>
+</li>
+	<li class="cat-item cat-item-18930"><a href="https://blogs.bmj.com/bmj/category/columnists/margaret-mccartney/">Margaret McCartney</a>
+</li>
+	<li class="cat-item cat-item-2813"><a href="https://blogs.bmj.com/bmj/category/columnists/marge-berer/">Marge Berer</a>
+</li>
+	<li class="cat-item cat-item-14776"><a href="https://blogs.bmj.com/bmj/category/columnists/martin-mckee/">Martin McKee</a>
+</li>
+	<li class="cat-item cat-item-1567"><a href="https://blogs.bmj.com/bmj/category/columnists/martin-mcshane/">Martin McShane</a>
+</li>
+	<li class="cat-item cat-item-5742"><a href="https://blogs.bmj.com/bmj/category/columnists/mary-e-black/">Mary E Black</a>
+</li>
+	<li class="cat-item cat-item-18926"><a href="https://blogs.bmj.com/bmj/category/columnists/mary-higgins/">Mary Higgins</a>
+</li>
+	<li class="cat-item cat-item-18885"><a href="https://blogs.bmj.com/bmj/category/columnists/matt-morgan/">Matt Morgan</a>
+</li>
+	<li class="cat-item cat-item-5763"><a href="https://blogs.bmj.com/bmj/category/columnists/metaphor-watch/">Metaphor watch</a>
+</li>
+	<li class="cat-item cat-item-2087"><a href="https://blogs.bmj.com/bmj/category/columnists/muir-gray/">Muir Gray</a>
+</li>
+	<li class="cat-item cat-item-5753"><a href="https://blogs.bmj.com/bmj/category/columnists/neal-maskrey/">Neal Maskrey</a>
+</li>
+	<li class="cat-item cat-item-18896"><a href="https://blogs.bmj.com/bmj/category/columnists/neena-modi/">Neena Modi</a>
+</li>
+	<li class="cat-item cat-item-18889"><a href="https://blogs.bmj.com/bmj/category/columnists/nick-hopkinson/">Nick Hopkinson</a>
+</li>
+	<li class="cat-item cat-item-5730"><a href="https://blogs.bmj.com/bmj/category/columnists/paul-glasziou/">Paul Glasziou</a>
+</li>
+	<li class="cat-item cat-item-5685"><a href="https://blogs.bmj.com/bmj/category/columnists/penny-campling/">Penny Campling</a>
+</li>
+	<li class="cat-item cat-item-18895"><a href="https://blogs.bmj.com/bmj/category/columnists/peter-brindley/">Peter Brindley</a>
+</li>
+	<li class="cat-item cat-item-5680"><a href="https://blogs.bmj.com/bmj/category/columnists/pritpal-s-tamber/">Pritpal S Tamber</a>
+</li>
+	<li class="cat-item cat-item-18888"><a href="https://blogs.bmj.com/bmj/category/columnists/rachel-clarke/">Rachel Clarke</a>
+</li>
+	<li class="cat-item cat-item-18900"><a href="https://blogs.bmj.com/bmj/category/columnists/richard-lehman/">Richard Lehman</a>
+</li>
+	<li class="cat-item cat-item-955"><a href="https://blogs.bmj.com/bmj/category/columnists/richard-smith/">Richard Smith</a>
+</li>
+	<li class="cat-item cat-item-1718"><a href="https://blogs.bmj.com/bmj/category/columnists/sandra-lako/">Sandra Lako</a>
+</li>
+	<li class="cat-item cat-item-18898"><a href="https://blogs.bmj.com/bmj/category/columnists/sharon-roman/">Sharon Roman</a>
+</li>
+	<li class="cat-item cat-item-18890"><a href="https://blogs.bmj.com/bmj/category/columnists/sian-griffiths/">Sian Griffiths</a>
+</li>
+	<li class="cat-item cat-item-1230"><a href="https://blogs.bmj.com/bmj/category/columnists/siddhartha-yadav/">Siddhartha Yadav</a>
+</li>
+	<li class="cat-item cat-item-5752"><a href="https://blogs.bmj.com/bmj/category/columnists/simon-chapman/">Simon Chapman</a>
+</li>
+	<li class="cat-item cat-item-18882"><a href="https://blogs.bmj.com/bmj/category/columnists/tara-lamont/">Tara Lamont</a>
+</li>
+	<li class="cat-item cat-item-2246"><a href="https://blogs.bmj.com/bmj/category/columnists/tiago-villanueva/">Tiago Villanueva</a>
+</li>
+	<li class="cat-item cat-item-18924"><a href="https://blogs.bmj.com/bmj/category/columnists/tom-jefferson/">Tom Jefferson</a>
+</li>
+	<li class="cat-item cat-item-1753"><a href="https://blogs.bmj.com/bmj/category/columnists/tracey-koehlmoos/">Tracey Koehlmoos</a>
+</li>
+	<li class="cat-item cat-item-14769"><a href="https://blogs.bmj.com/bmj/category/columnists/william-cayley/">William Cayley</a>
+</li>
+</ul>
+</li>
+	<li class="cat-item cat-item-18932"><a href="https://blogs.bmj.com/bmj/category/covid-19-known-unknowns-webinars/">Covid-19 known unknowns webinars</a>
+</li>
+	<li class="cat-item cat-item-116"><a href="https://blogs.bmj.com/bmj/category/editors-at-large/">Editors at large</a>
+<ul class='children'>
+	<li class="cat-item cat-item-5720"><a href="https://blogs.bmj.com/bmj/category/editors-at-large/anita-jain/">Anita Jain</a>
+</li>
+	<li class="cat-item cat-item-18892"><a href="https://blogs.bmj.com/bmj/category/editors-at-large/anya-de-iongh/">Anya de Iongh</a>
+</li>
+	<li class="cat-item cat-item-14751"><a href="https://blogs.bmj.com/bmj/category/editors-at-large/birte-twisselmann/">Birte Twisselmann</a>
+</li>
+	<li class="cat-item cat-item-18908"><a href="https://blogs.bmj.com/bmj/category/editors-at-large/carl-heneghan/">Carl Heneghan</a>
+</li>
+	<li class="cat-item cat-item-1752"><a href="https://blogs.bmj.com/bmj/category/editors-at-large/david-payne/">David Payne</a>
+</li>
+	<li class="cat-item cat-item-1287"><a href="https://blogs.bmj.com/bmj/category/editors-at-large/domhnall-macauley/">Domhnall MacAuley</a>
+</li>
+	<li class="cat-item cat-item-18899"><a href="https://blogs.bmj.com/bmj/category/editors-at-large/elizabeth-loder/">Elizabeth Loder</a>
+</li>
+	<li class="cat-item cat-item-1691"><a href="https://blogs.bmj.com/bmj/category/editors-at-large/fiona-godlee/">Fiona Godlee</a>
+</li>
+	<li class="cat-item cat-item-1580"><a href="https://blogs.bmj.com/bmj/category/editors-at-large/georg-roggla/">Georg Röggla</a>
+</li>
+	<li class="cat-item cat-item-5713"><a href="https://blogs.bmj.com/bmj/category/editors-at-large/juliet-dobson/">Juliet Dobson</a>
+</li>
+	<li class="cat-item cat-item-18921"><a href="https://blogs.bmj.com/bmj/category/editors-at-large/paul-simpson/">Paul Simpson</a>
+</li>
+	<li class="cat-item cat-item-18931"><a href="https://blogs.bmj.com/bmj/category/editors-at-large/peter-doshi/">Peter Doshi</a>
+</li>
+	<li class="cat-item cat-item-5738"><a href="https://blogs.bmj.com/bmj/category/editors-at-large/readers-editor/">Readers&#039; editor</a>
+</li>
+	<li class="cat-item cat-item-18891"><a href="https://blogs.bmj.com/bmj/category/editors-at-large/robin-baddeley/">Robin Baddeley</a>
+</li>
+	<li class="cat-item cat-item-2275"><a href="https://blogs.bmj.com/bmj/category/editors-at-large/sally-carter/">Sally Carter</a>
+</li>
+	<li class="cat-item cat-item-1751"><a href="https://blogs.bmj.com/bmj/category/editors-at-large/tessa-richards/">Tessa Richards</a>
+</li>
+	<li class="cat-item cat-item-5750"><a href="https://blogs.bmj.com/bmj/category/editors-at-large/the-bmj-today/">The BMJ today</a>
+</li>
+</ul>
+</li>
+	<li class="cat-item cat-item-3128"><a href="https://blogs.bmj.com/bmj/category/featured/">Featured</a>
+</li>
+	<li class="cat-item cat-item-18881"><a href="https://blogs.bmj.com/bmj/category/from-the-archive/">From the archive</a>
+</li>
+	<li class="cat-item cat-item-263"><a href="https://blogs.bmj.com/bmj/category/global-health/">Global health</a>
+<ul class='children'>
+	<li class="cat-item cat-item-18904"><a href="https://blogs.bmj.com/bmj/category/global-health/global-health-disruptors/">Global health disruptors</a>
+</li>
+</ul>
+</li>
+	<li class="cat-item cat-item-223"><a href="https://blogs.bmj.com/bmj/category/guest-bloggers/">Guest writers</a>
+<ul class='children'>
+	<li class="cat-item cat-item-2148"><a href="https://blogs.bmj.com/bmj/category/guest-bloggers/kings-fund/">The King&#039;s fund</a>
+</li>
+</ul>
+</li>
+	<li class="cat-item cat-item-165"><a href="https://blogs.bmj.com/bmj/category/junior-doctors/">Junior doctors</a>
+</li>
+	<li class="cat-item cat-item-765"><a href="https://blogs.bmj.com/bmj/category/literature-and-medicine/">Literature and medicine</a>
+</li>
+	<li class="cat-item cat-item-5760"><a href="https://blogs.bmj.com/bmj/category/medical-ethics-2/">Medical ethics</a>
+</li>
+	<li class="cat-item cat-item-750"><a href="https://blogs.bmj.com/bmj/category/msf/">MSF</a>
+</li>
+	<li class="cat-item cat-item-236"><a href="https://blogs.bmj.com/bmj/category/nhs/">NHS</a>
+</li>
+	<li class="cat-item cat-item-5744"><a href="https://blogs.bmj.com/bmj/category/open-data/">Open data</a>
+</li>
+	<li class="cat-item cat-item-18887"><a href="https://blogs.bmj.com/bmj/category/partnership-in-practice/">Partnership in practice</a>
+</li>
+	<li class="cat-item cat-item-5749"><a href="https://blogs.bmj.com/bmj/category/patient-perspectives/">Patient and public perspectives</a>
+</li>
+	<li class="cat-item cat-item-18933"><a href="https://blogs.bmj.com/bmj/category/peoples-covid-inquiry/">People&#039;s covid inquiry</a>
+</li>
+	<li class="cat-item cat-item-111"><a href="https://blogs.bmj.com/bmj/category/richard-lehmans-weekly-review-of-medical-journals/">Richard Lehman&#039;s weekly review of medical journals</a>
+</li>
+	<li class="cat-item cat-item-447"><a href="https://blogs.bmj.com/bmj/category/india/">South Asia</a>
+</li>
+	<li class="cat-item cat-item-224"><a href="https://blogs.bmj.com/bmj/category/students/">Students</a>
+</li>
+	<li class="cat-item cat-item-5756"><a href="https://blogs.bmj.com/bmj/category/too-much-medicine/">Too much medicine</a>
+</li>
+	<li class="cat-item cat-item-1"><a href="https://blogs.bmj.com/bmj/category/uncategorized/">Uncategorized</a>
+</li>
+	<li class="cat-item cat-item-18897"><a href="https://blogs.bmj.com/bmj/category/unreported-trial-of-the-week/">Unreported trial of the week</a>
+</li>
+	<li class="cat-item cat-item-1357"><a href="https://blogs.bmj.com/bmj/category/us-health-care/">US healthcare</a>
+</li>
+	<li class="cat-item cat-item-18902"><a href="https://blogs.bmj.com/bmj/category/weekly-research-reviews/">Weekly review of medical journals</a>
+</li>
+	<li class="cat-item cat-item-18907"><a href="https://blogs.bmj.com/bmj/category/wellbeing/">Wellbeing</a>
+</li>
+			</ul>
+
+			</aside><aside id="text-5" class="widget widget_text"><h3 class="widget-title">BMJ CAREERS</h3>			<div class="textwidget"><p><iframe id="mdgxWidgetiFrame" style="width: 100%; margin-top: 5px; border: 1px solid #ccc; height: 400px; background: 0;" src="https://jobs.bmj.com/widget/bootstrap/job/#i=205" frameborder="0"></iframe></p>
+</div>
+		</aside>
+</div><!-- #secondary -->
+
+		
+	</div><!-- .row -->
+
+</div><!-- Container end -->
+
+</div><!-- Wrapper end -->
+
+
+
+
+	<!-- ******************* The Footer Full-width Widget Area ******************* -->
+
+	<div class="wrapper" id="wrapper-footer-full">
+
+		<div class="container" id="footer-full-content" tabindex="-1">
+
+			<div class="row">
+
+				<div id="text-6" class="footer-widget widget_text widget-count-1 col-md-12">			<div class="textwidget"><div class="container">
+<div class="row">
+<div class="col-md-12">
+<h3>Information for Authors</h3>
+
+<p>BMJ Opinion provides comment and opinion written by The BMJ's international community of readers, authors, and editors.</p>
+
+<p>We welcome submissions for consideration. Your article should be clear, compelling, and appeal to our international readership of doctors and other health professionals. The best pieces make a single topical point. They are well argued with new insights.</p>
+
+<p>For more information on how to submit, please see our <a href="http://www.bmj.com/about-bmj/resources-authors/article-types">instructions for authors.</a></p>
+
+
+</div>
+</div>
+</div></div>
+		</div><!-- .footer-widget -->
+			</div>
+
+		</div>
+
+	</div><!-- #wrapper-footer-full -->
+
+
+<div class="wrapper" id="wrapper-footer">
+
+	<div class="container" id="content">
+
+		<div class="row">
+
+			<div class="col-md-12">
+
+				<footer class="site-footer" id="colophon" role="contentinfo">
+
+					<div class="bmj-footer">
+						<div class="legal">
+							<ul>
+								<li><a href="http://group.bmj.com/group/contact/">Contact us</a>  </li>
+								<li><a href="http://group.bmj.com/group/about/legal/terms/">Website terms &amp; conditions</a>  </li>
+								<li><a href="https://www.bmj.com/company/your-privacy/">Privacy policy</a>  </li>
+								<li><a href="http://group.bmj.com/group/about/revenue-sources">Revenue sources</a> </li>
+								<li><a title="Home page" href="/">Home</a>  </li>
+								<li><a href="javascript:scrollTo(0,0);">Top</a></li>
+							</ul>
+							<div class=""><p>&copy; BMJ Publishing Group Limited 2026. All rights reserved.</p></div>
+                                                         <!-- CookiePro Cookies Settings button start -->
+                                                         <button id="ot-sdk-btn" class="ot-sdk-show-settings"> Cookie Settings</button>
+                                                          <!-- CookiePro Cookies Settings button end -->
+
+						</div>
+					</div>
+
+					<!--<div class="site-info">
+						<a href="http://wordpress.org/">Proudly powered by WordPress</a>
+						<span class="sep"> | </span>
+						Theme: UnderStrap Child by <a href="http://understrap.com/">understrap.com</a>.						(Version: 0.1.5)
+					</div> .site-info -->
+
+				</footer><!-- #colophon -->
+
+			</div><!--col end -->
+
+		</div><!-- row end -->
+
+	</div><!-- container end -->
+
+</div><!-- wrapper end -->
+
+</div><!-- #page -->
+
+<script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/bmj/*"},{"not":{"href_matches":["/bmj/wp-*.php","/bmj/wp-admin/*","/bmj/files/*","/bmj/wp-content/*","/bmj/wp-content/plugins/*","/bmj/wp-content/themes/understrap-child/*","/bmj/wp-content/themes/understrap/*","/bmj/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-N6KC289"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+		<script id="nohighlights-js" src="https://blogs.bmj.com/bmj/wp-content/plugins/hypothesis/js/nohighlights.js?ver=0.7.5"></script>
+<script id="showhighlights-js" src="https://blogs.bmj.com/bmj/wp-content/plugins/hypothesis/js/showhighlights.js?ver=0.7.5"></script>
+<script id="disqus_count-js-extra">
+var countVars = {"disqusShortname":"bmjblogs"};
+//# sourceURL=disqus_count-js-extra
+</script>
+<script id="disqus_count-js" src="https://blogs.bmj.com/bmj/wp-content/plugins/disqus-comment-system/public/js/comment_count.js?ver=3.1.6"></script>
+<script id="tptn_tracker-js-extra">
+var ajax_tptn_tracker = {"ajax_url":"https://blogs.bmj.com/bmj/wp-admin/admin-ajax.php","top_ten_id":"49098","top_ten_sitewide_context":"","top_ten_blog_id":"20","activate_counter":"11","top_ten_debug":"0","tracker_type":"ajaxurl","tptn_rnd":"1522073309"};
+//# sourceURL=tptn_tracker-js-extra
+</script>
+<script id="tptn_tracker-js" src="https://blogs.bmj.com/bmj/wp-content/plugins/top-10/includes/js/top-10.min.js?ver=4.7.5"></script>
+<script id="child-understrap-scripts-js" src="https://blogs.bmj.com/bmj/wp-content/themes/understrap-child/js/child-theme.min.js?ver=0.1.0"></script>
+<script async data-wp-strategy="async" fetchpriority="low" id="comment-reply-js" src="https://blogs.bmj.com/bmj/wp-includes/js/comment-reply.min.js?ver=7.1.5"></script>
+<script id="wp-emoji-settings" type="application/json">
+{"baseUrl":"https://s.w.org/images/core/emoji/17.0.2/72x72/","ext":".png","svgUrl":"https://s.w.org/images/core/emoji/17.0.2/svg/","svgExt":".svg","source":{"concatemoji":"https://blogs.bmj.com/bmj/wp-includes/js/wp-emoji-release.min.js?ver=7.1.5"}}
+</script>
+<script type="module">
+/*! This file is auto-generated */
+var e="script#wp-emoji-settings",t=document.querySelector(e);if(!(t instanceof HTMLScriptElement))throw new Error("Element missing: "+e);const r=JSON.parse(t.text),s=(window._wpemojiSettings=r,"wpEmojiSettingsSupports"),o=["flag","emoji"];function i(e){try{var t={supportTests:e,timestamp:(new Date).valueOf()};sessionStorage.setItem(s,JSON.stringify(t))}catch(e){}}function c(e,t,n){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);t=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(n,0,0);const r=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);return t.every((e,t)=>e===r[t])}function p(e,t){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);var n=e.getImageData(16,16,1,1);for(let e=0;e<n.data.length;e++)if(0!==n.data[e])return!1;return!0}function u(e,t,n,r){switch(t){case"flag":return n(e,"\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f","\ud83c\udff3\ufe0f\u200b\u26a7\ufe0f")?!1:!n(e,"\ud83c\udde8\ud83c\uddf6","\ud83c\udde8\u200b\ud83c\uddf6")&&!n(e,"\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f","\ud83c\udff4\u200b\udb40\udc67\u200b\udb40\udc62\u200b\udb40\udc65\u200b\udb40\udc6e\u200b\udb40\udc67\u200b\udb40\udc7f");case"emoji":return!r(e,"\ud83e\u1fac8")}return!1}function f(e,t,n,r){let a;const s=(a="undefined"!=typeof WorkerGlobalScope&&self instanceof WorkerGlobalScope?new OffscreenCanvas(300,150):document.createElement("canvas")).getContext("2d",{willReadFrequently:!0}),o=(s.textBaseline="top",s.font="600 32px Arial",{});return e.forEach(e=>{o[e]=t(s,e,n,r)}),o}function a(e){var t=document.createElement("script");t.src=e,t.defer=!0,document.head.appendChild(t)}r.supports={everything:!0,everythingExceptFlag:!0},new Promise(t=>{let n=function(){try{var e=JSON.parse(sessionStorage.getItem(s));if("object"==typeof e&&"number"==typeof e.timestamp&&(new Date).valueOf()<e.timestamp+604800&&"object"==typeof e.supportTests)return e.supportTests}catch(e){}return null}();if(!n){if("undefined"!=typeof Worker&&"undefined"!=typeof OffscreenCanvas&&"undefined"!=typeof URL&&URL.createObjectURL&&"undefined"!=typeof Blob)try{var e="postMessage("+f.toString()+"("+[JSON.stringify(o),u.toString(),c.toString(),p.toString()].join(",")+"));",r=new Blob([e],{type:"text/javascript"});const a=new Worker(URL.createObjectURL(r),{name:"wpTestEmojiSupports"});return void(a.onmessage=e=>{i(n=e.data),a.terminate(),t(n)})}catch(e){}i(n=f(o,u,c,p))}t(n)}).then(e=>{for(const n in e)r.supports[n]=e[n],r.supports.everything=r.supports.everything&&r.supports[n],"flag"!==n&&(r.supports.everythingExceptFlag=r.supports.everythingExceptFlag&&r.supports[n]);var t;r.supports.everythingExceptFlag=r.supports.everythingExceptFlag&&!r.supports.flag,r.supports.everything||((t=r.source||{}).concatemoji?a(t.concatemoji):t.wpemoji&&t.twemoji&&(a(t.twemoji),a(t.wpemoji)))});
+//# sourceURL=https://blogs.bmj.com/bmj/wp-includes/js/wp-emoji-loader.min.js
+</script>
+
+<script type="text/javascript">window.NREUM||(NREUM={});NREUM.info={"beacon":"bam.eu01.nr-data.net","licenseKey":"40ca06c336","applicationID":"10389488","transactionName":"MhBSZQoZDEEFAhBeDQtacVIMEQ1cSxINWQUJEA==","queueTime":0,"applicationTime":188,"atts":"HldRE0IDH08=","errorBeacon":"bam.eu01.nr-data.net","agent":""}</script></body>
+
+</html>

@@ -1,0 +1,115 @@
+            The independent source for health policy research, polling, and news.
+
+
+
+
+The Trump Administration’s Foreign Aid Review:
+Reorganization of U.S. Global Health Programs
+August 2026
+
+Starting on the first day of his second term, President Trump issued several executive actions that have fundamentally
+changed foreign assistance. These included: an executive order which called for a 90-day review of foreign aid; a
+subsequent “stop-work order” that froze all payments and services for work already underway; the dissolution of
+USAID, including the reduction of most staff and contractors; and the cancellation of most foreign assistance awards.
+Although a waiver to allow life-saving humanitarian assistance was issued, it was limited to certain services only and
+difficult for program implementers to obtain. Since then, responsibility for remaining global health programs has been
+transferred to the State Department. While there have been several legal challenges to these actions, there has been
+limited legal remedy to date. As a result, U.S. global health programs were disrupted and, in some cases, ended.
+Changes to the Department of Health and Human Services, including proposed cuts and reorganization, are also likely
+to affect these programs. This fact sheet is part of a series on the status of U.S. global health programs. Editorial
+Note: Originally published in May 2025, this resource has been updated as new information became available.
+
+
+Background on U.S. Global Health Programs
+• Historically, U.S. global health programs have been overseen and managed by three main federal departments
+   and agencies: the State Department, USAID (now dissolved), and CDC.
+   o The State Department is home to the Bureau of Global Health Security and Diplomacy (GHSD), which leads
+        and oversees PEPFAR (which receives direct appropriations from Congress) as well as global health security
+        and, more recently, other global health programs.
+   o USAID, an independent agency established by Congress, had housed and managed most other U.S. bilateral
+        global health programs (before its dissolution in 2025), including TB, malaria, maternal and child health, and
+        nutrition, receiving direct appropriations from Congress for these efforts. Because the State Department had
+        not historically served as an implementing agency, USAID also managed more than half of PEPFAR’s funding,
+        through State Department transfers and direct appropriations from Congress.
+   o CDC has global programs for HIV, TB, polio, and global health security, which receive direct Congressional
+        appropriations and also manages and implements PEPFAR funding transferred by State and USAID.
+• To carry out global health programs, federal agencies had funded other organizations, including non-profits, foreign
+   governments, and international and multilateral health organizations, such as the Global Fund to Fight AIDS,
+   Tuberculosis and Malaria (Global Fund) and Gavi, the Vaccine Alliance.
+• Prior to the start of the Trump administration, U.S. funding for global health, across multiple federal agencies and
+   for bilateral and multilateral programs, including global health research, had totaled $12.0 billion in FY 2025.
+
+Current Status of U.S. Global Health Programs
+The following administration actions have or are likely to have a significant impact on the structure and operations of
+U.S global health programs:
+• Stop-work order: The stop-work order, as part of the foreign aid review, initially froze all bilateral global health
+    programming and services, halting existing work in the field (it was not applied to the Global Fund or Gavi).
+    Because it halted payments, many implementers had to terminate staff and end some services.
+• Limited waivers: Certain bilateral global health programs received waivers to allow “life-saving services” to
+    continue, including a limited set of PEPFAR services and TB, malaria, maternal and child health, nutrition and
+    infectious disease outbreak response services. Even with these waivers, services remained disrupted, and
+    implementers faced challenges in getting permission to resume programming and difficulties in getting paid.
+• Dissolution of USAID: Because USAID was the main implementing agency for global health efforts, its
+    dissolution and loss of most of its staff reduced program implementation capacity and operations. Announcements
+    of reductions at CDC could further affect global health efforts.
+• Cancelled awards: In early 2025, it was reported that the administration canceled 86% of USAID awards. KFF
+    analysis found that of the 770 global health awards identified, 80% were listed as terminated, totaling $12.7 billion
+    in unobligated funding.
+•   Other executive orders and actions: In addition to the foreign aid review, several other orders and actions have
+    or will likely affect global health, including: a review of international organization participation, the reinstatement
+    and further expansion of the Mexico City Policy (now under a broader umbrella called the Promoting Human
+    Flourishing in Foreign Assistance (PHFFA) Policy) and withholding of UNFPA funding, and withdrawal from the
+    World Health Organization.
+•   Legal actions: In response to two lawsuits filed against the administration’s actions, a federal judge issued a
+    preliminary injunction ordering the government to pay for work completed by February 13, 2025, although not all
+    payments have been made and the court did not stop the government from canceling awards. The government
+    appealed the ruling, and after several subsequent rulings in the case, the Supreme Court ultimately allowed the
+    government to rescind (cancel) a portion of expiring global health funds before the end of the fiscal year. Further
+    proceedings have been stayed, pending the outcome of a separate case.
+•   Reorganization: The administration moved to restructure and/or reduce global health efforts as follows:
+    o On March 28, 2025, Secretary of State Rubio announced that the State Department and USAID had notified
+         Congress of their intent to “restructure certain Department bureaus and offices that would implement programs
+         and functions realigned from USAID” as follows:
+         ­ Proposing legislation to abolish USAID as an independent agency.
+         ­ Separating almost all USAID personnel from federal service within the current fiscal year.
+         ­ Identifying USAID programs that “continue to advance the Administration’s foreign policy objectives,”
+               including a subset of global health activities to be transferred to GHSD. These include programs that help
+               reduce health disparities, deliver lifesaving vaccines, promote maternal and child health, and control
+               malaria, TB, and other diseases.
+    o On April 22, 2025, Secretary Rubio announced a reorganization of the State Department to “empower the
+         Department from the ground up, from the bureaus to the embassies”, including removing redundant offices
+         and non-statutory programs that are “misaligned with America’s core national interests.” On May 29, 2025, the
+         State Department notified Congress with further details, including that GHSD would be reorganized to include
+         three major divisions: Health Programs (with the Office of Health Programs and the Office of Program
+         Transition and Supply Chain), Health Policy and Diplomacy (with the Office of Health Diplomacy and the Office
+         of Program Planning and Evaluation), and Global Health Security (with the Office of Outbreak Detection and
+         Response). With the dissolution of USAID in July 2025, U.S. global health programs were moved to the State
+         Department.
+•   America First Global Health Strategy: In September 2025, the administration released the America First Global
+    Health Strategy, its roadmap for future U.S. government global health engagement, with 3 broad pillars – making
+    America safer, stronger, and more prosperous – and focusing on HIV, TB, malaria, polio, and global health
+    security. Per the strategy, the U.S. is negotiating bilateral, multi-year agreements with countries receiving U.S.
+    global health assistance. The agreements include co-investment by countries and aim to transition the majority of
+    countries to full self-reliance by the end of the agreement period. The U.S. will provide 100% of current levels of
+    funding for health commodities and frontline healthcare workers for HIV, TB, malaria, and polio through FY 2026
+    and reduced funding thereafter (and rapidly reduce funding for activities other than health commodities and
+    frontline health personnel). Global health security activities focus on surveillance, data sharing and laboratory
+    capacity, to enable early detection and rapid containment of outbreaks originating outside the U.S. A KFF analysis
+    of the MOUs finds that the administration plans to reduce funding to countries by billions over the next five years,
+    relative to the prior five-year period.
+•   Funding: While the Trump administration has requested significantly less funding for global health in its budget
+    requests, Congress has continued to appropriate funding at close to prior year levels, including $11.3 billion in FY
+    2026.
+
+What to Watch
+•   Implementation of the America First Global Health Strategy bilateral, multi-year agreements with selected
+    countries (see KFF tracker)
+•   Status of U.S. funding appropriated by Congress for global health programs
+•   Impact of the new policies on U.S. funding and programs, including the PHFFA Policy
+•   Impact of U.S. changes to global health programs on health outcomes
+
+
+
+
+                                                            2
+

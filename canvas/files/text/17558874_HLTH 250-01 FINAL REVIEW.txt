@@ -1,0 +1,500 @@
+Fall 2026            HLTH 250 - 01
+
+
+
+
+             final
+            Review
+Topics
+     Week 5: Human Right & Social
+     Determinants of Health (SDOH)
+
+     Week 8: Water, Sanitation, & Health
+     (WASH)
+
+     Week 12: Program Evaluation
+Week 5
+
+
+
+
+ Health as a
+ human right
+  Understanding Human rights & Social
+  Determinants of Health (SDOH)
+
+ Textbook alignment: Pages 462-469 & 229-251
+   LEARNING
+   OBJECTIVES
+
+                                                 05
+                                    04
+             02        03           ANALYZING
+                                                 UNDERSTANDING
+                                                 CULTURAL
+                                                 DETERMINISM
+
+01           THE 5
+                       MAP
+                       UPSTREAM
+                       VS.
+                                    STRUCTURAL
+                                    VIOLENCE
+EXPLAINING
+THE
+             SDOH      DOWNSTREAM
+STRUCTURAL   PILLARS
+SHIFTS
+                paradigm shift
+            in global health
+PARADIGM SHIFT           HEALTH & WEALTH       WHO COMMISSION
+                                                   MODEL
+Public health
+                         Historical colonial   Socio-political
+evolving from
+                         economies and         contexts, social
+reating diseases as
+                         global capitalist     position, and material
+purely mechanistic
+                         systems pattern       circumstances
+and individualistic to
+                         health disparities    directly dictate
+examining
+                         across core vs.       population wellness
+population-level
+                         peripheral nations    and health
+structural patterns
+                                               distribution
+               INFRASTRUTURE & BUILT ENVIRONMENT
+               Physical surroundings, roads for supply distribution,
+               electrical grids, and home construction
+
+               ECONOMIC STABILITY
+               Household wage labor, agricultural seasonality, trade
+5 PILLARS OF   relationships, and urban vs. rural economic disparities
+SOCIAL
+               EDUCATION
+DETERMINANTS   Attainment levels, guaranteed vs. delivered free schooling,
+OF HEALTH,     ancillary costs (uniforms/supplies), and economic transition
+SDOH           SOCIAL & COMMUNITY CONTEXT
+               Community social position, collective advocacy, and
+               social cohesion
+               HEALTH & HEALTHCARE
+               Physical facility access, financial affordability, and
+               practical care-seeking pathways
+      ANALYTICAL FRAMEWORKS
+             & MODELS
+             UPSTREAM                            DOWNSTREAM
+ 01          FACTORS                   02          FACTORS
+
+       Structural drivers including
+       national screening
+                                        Immediate access barriers
+       programs, education              (e.g., lack of chemotherapy
+       access, air quality policies,    access) and clinical
+       and cancer registries            morbidity/mortality rates
+
+            SYNDEMIC
+03            MODEL                    04           SOCIAL
+                                               ECOLOGICAL MODEL
+
+
+      Disparity conditions that             Mapping determinants
+      promote the clustering                across 5 scales: Individual,
+      and adverse interaction of            Interpersonal,
+      two or more diseases                  Organizational, Community,
+      within a population                   and Public Policy
+anthropological critiques
+       & care pathways
+    Critique of           Hierarchy             Medical
+     Cultural
+   Determinism:           of Resort             Pluralism
+
+ Rejecting the idea
+                        The logical,          The simultaneous
+ that culture
+                        stepwise sequence     utilization of
+ deterministically
+                        of care-seeking       multiple healing
+ dictates behavior
+                        actions individuals   traditions (e.g.,
+  Structural
+                        follow in a given     ethnomedicine
+ inequalities must
+                        social settings       combined with
+ not be blamed on
+                        behavior              biomedicine)
+ cultural differences
+                           Health as a Human Right
+                                 & Triple A-Q
+
+         01                            02                     03                      04
+
+Universal Legal                Generations of
+ Guarantees                                               Triple A-Q            Alma-Ata &
+                                  Rights                  Standard                 UHC
+                                                                                Alma-Ata (1978)
+Human rights generate         Categorizing health as a     Availability,
+explicit obligations for           2nd generation                            established health as a
+                                                          Accessibility,
+governments to act or            redistributive right                      fundamental right, aligning
+                                                         Acceptability &     with the SDG target of
+ refrain from acting          (alongside housing and
+                                     sanitation)            Quality        Universal Health Coverage
+                                                                                (UHC) by 2030
+              ENFORCEMENT TACTICS
+              Leveraging Information Politics (raising awareness),
+              Accountability Politics (UN treaty body reviews), and
+              Leverage Politics (economic carrots and sticks)
+
+RIGHTS
+ENFORCEMENT   RE-FRAMING IPV
+& INTIMATE    Framing IPV as a systemic human rights
+PARTNER       violation rather than solely a private or clinical
+              issue
+VIOLENCE
+              RIGHTS-BASED INTERVENTION
+              Balancing technology (e.g., safety decision aids in
+              Brazil) with survivor privacy, agency, and cultural
+              context
+                REVIEW
+Intersecting SDOH & Rights   Applying the 5 pillars and human rights treaties (e.g., CEDAW)
+                             to specific health topics
+
+
+
+    Regional Applications    Analyzing global case studies such as Cancer in South Africa,
+                             Maternal & Child Health in Cambodia, or Trauma in Brazil
+
+
+
+        Exam Application     Be prepared to map upstream structural drivers, evaluate
+                             human rights obligations, and analyze care-seeking logic in
+                             short-answer prompts
+Week 8
+
+
+
+
+ WASH
+ STRATEGIES
+  Understanding Wash, Sanitation, &
+  Hygiene Strategies
+
+ Textbook alignment: CH. 14-15 (128-142)
+LEARNING
+OBJECTIVES
+     Define WASH and explain             Explain why community
+01   its importance to health       04   participation and culturally
+     and well-being                      responsive approaches matter
+                                         in WASH interventions.
+
+02   Identify health, social, and        Develop meaningful questions
+     structural impacts of          05   to better understand affected
+     inadequate WASH access.             communities' needs
+
+     Describe how disasters can          Apply WASH concepts to a
+03   disrupt water, sanitation,     06   real-world disaster and
+     and hygiene systems.                identify potential relief needs.
+  WATER SAFETY
+quality vs. quantity
+         components of water safety
+
+ Water Quality    Preventing exposure to pathogens and
+                  harmful substances
+
+
+Water Quantity    Sufficient volume required for drinking, cooking,
+                  hygiene, and daily tasks
+
+
+                  Sufficient volume required for drinking,
+   Overall Idea   cooking, hygiene, and daily tasks.
+               F-DIAGRAM PATHWAY
+               Feces ⟶ Water, Soil, Flies, Fingers ⟶ Food ⟶ Host
+
+
+
+FECAL-ORAL     SANITATION BARRIERS
+TRANSMISSION   Contain human waste safely at the source
+
+&
+INTERVENTION   WATER QUALITY BARRIERS
+BARRIERS       Treat contaminated drinking water
+
+
+               HYGIENE BARRIER
+               Handwashing & Food protection stop contact
+               transmission
+           Diarrheal Burden
+               & Treatment
+                    Health Impacts of Poor Wash
+
+
+
+  HEALTH RISK            PRIMARY SOLUTION         BROADER EFFECTS
+
+Diarrhea,                 Oral                    Impacts
+dehydration,              Rehydration             mental well-
+fluid/electrolyte         Therapy (ORT)           being, school
+loss, and growth          restores lost           performance,
+                          fluids and              and human
+stunting
+                          electrolytes            dignity
+Structural determinants
+     & climate threats
+ Structural              Climate             Household
+  Drivers              Disruptions        Recontamination
+
+
+
+
+Poverty, rural vs.   Drought, severe
+                                         Water safe at
+urban division,      storms, saltwater
+                                         treatment often
+geography, and       intrusion, and
+                                         gets contaminated
+political-economic   increased disease
+                                         during storage
+systems              spread
+                    THE “PAPER”GAP
+                    Taps and pipes installed on paper did not reduce
+                    diarrhea because water was untreated
+LESSONS FROM THE
+FIELD:
+INFRASTRUCTURE &    COMMUNITY ENGAGEMENT
+BUILT ENVIRONMENT
+                    Interventions fail without local trust, cultural
+The Guatemalan      responsiveness, and user adoption
+Highland Lesson
+
+                    SURVEILLANCE
+                    Tools like SaniPath help pinpoint actual exposure risks
+                    in urban/healthcare environments
+EMERGENCY RESPONSE &
+  NEEDS ASSESSMENT
+                      Floods, earthquakes, and typhoons destroy existing
+Disaster Disruption   WASH systems
+
+
+
+Key Relief Question   What is happening? Who is affected? What barriers
+                      exist? What do people need?
+
+
+
+Needs Assessment      Using open-ended qualitative interviews to guide
+                      emergency aid
+Week 12
+
+
+
+
+ Global Health
+ Program
+ evaluation
+ Textbook alignment: Pgs. 368-376
+             APPLY
+                Apply the elements of a
+                SMART objective
+
+
+
+
+LEARNING         DIFFERENTIATE
+OBJECTIVES          Differentiate among process,
+                    outcome, impact and effect
+                    evaluations
+
+
+               DESIGN
+                 Design key components of
+                 process, outcome and impact
+                 evaluations
+                 PROGRAM EVALUATION VS. RESEARCH
+                   Research: Generates generalizable scientific
+                   knowledge
+                   Program Evaluation: Focuses on decision-making to
+                   continuously improve specific programs, demonstrate
+                   accountability, and optimize resource allocation
+
+                 PROGRAM EVALUATION VS. SURVEILLANCE
+PROGRAM
+EVALUATION VS.     Surveillance: Ongoing, systematic collection and
+RELATED HEALTH     interpretation of population health data
+ACTIVITIES         Evaluation: Uses surveillance as a data source, but
+                   actively investigates why specific trends occur
+
+                 PROGRAM EVALUATION VS. PERFORMANCE
+                 MONITORING
+                   Performance Monitoring: Tracks progress toward pre-
+                   established targets (outputs)
+                   Evaluation: Examines the underlying mechanisms behind
+                   performance changes
+                         SMART
+                       FRAMEWORK
+                    Specific     Clearly states what the intervention
+                                 intends to achieve
+                Measurable       Establishes quantifiable metrics to
+                                 determine success
+                 Achievable      Grounded in realistic landscape analysis
+
+                    Relevant     Aligns with target population needs and health
+                                 priorities
+
+                Time-bound       Defines a specific time frame for completion
+
+
+SDGs vs. Project Objectives: Visionary goals like the Sustainable Development Goals
+(SDGs) set broad global agendas, whereas project interventions require concrete
+SMART objectives to evaluate effectiveness
+EVALUATION
+FRAMEWORK
+CDC Evaluation Framework
+
+Iterative & Non-Linear: Evaluation is an ongoing
+feedback loop rather than a rigid linear process
+
+Stakeholder Engagement: Begins at the top (12 o'clock
+position) with engaging key stakeholders and co-
+designing the evaluation focus
+EVALUATION
+FRAMEWORK
+PRECEDE – PROCEED FRAMEWORK
+
+PHASE 6
+IMPLEMENTATION
+
+PHASE 7
+PROCESS EVALUATION: (assessing implementation fidelity)
+
+PHASE 8
+IMPACT EVALUATION: (evaluating behavioral & environmental changes)
+
+PHASE 9
+OUTCOME EVALUATION: (measuring ultimate quality-of-life and health effects)
+PROCESS EVALUATION
+ WHEN ASKING: *WAS THE PROGRAM DELIVERED AS INTENDED ACCORDING TO THE
+                           ORIGINAL PLAN?*
+
+                        KEY FOCUS AREA:
+
+
+
+     Examines the content, quality,
+    quantity, timing, and structure of
+                activities
+   PROCESS EVALUATION
+    WHEN ASKING: *WAS THE PROGRAM DELIVERED AS INTENDED ACCORDING TO THE
+                              ORIGINAL PLAN?*
+
+                       PRIMARY DATA SOURCES
+
+
+   Internal project                             Staff management
+calendars and activity                            and participant
+         logs                                     feedback forms
+
+
+  Training materials                         Service Supply chain
+                                              tracking and drug
+     and session                                 stockout logs
+     attendance                                 utilization rates
+OUTCOME EVALUATION
+    WHEN ASKING: “DID THE TARGET POPULATION EXPERIENCE INTENDED CHANGES IN
+                  KNOWLEDGE, BEHAVIOR, OR CLINICAL MARKERS”
+
+                            KEY FOCUS AREA:
+
+
+ Changes in knowledge,                              Short-to-medium
+attitudes, intentions, and                         term organizational
+ health behaviors (e.g.,
+condom uptake or water                                or institutional
+  treatment practices)                                    changes
+ OUTCOME EVALUATION
+    WHEN ASKING: “DID THE TARGET POPULATION EXPERIENCE INTENDED CHANGES IN
+                  KNOWLEDGE, BEHAVIOR, OR CLINICAL MARKERS”
+
+                        PRIMARY DATA SOURCES
+
+
+
+Population surveys and                          Physiological
+ baseline-to-endline                          markers and health
+    comparisons                                    metrics
+
+
+Key informant interviews                            Service
+   (health providers,                          utilization rates
+  community leaders)
+    IMPACT EVALUATION
+       WHEN ASKING: “DID THE PROGRAM ACHIEVE ITS ULTIMATE, BIG-PICTURE
+                         POPULATION HEALTH GOALS?
+
+                           KEY FOCUS AREA:
+
+
+
+ Distal health outcomes                         Establishing attribution
+(e.g., reduction in overall                        and comparative
+HIV transmission rates or                       estimates of outcomes
+   under-5 mortality)                           without the intervention
+IMPACT EVALUATION
+       WHEN ASKING: “DID THE PROGRAM ACHIEVE ITS ULTIMATE, BIG-PICTURE
+                         POPULATION HEALTH GOALS?
+
+            PRIMARY DATA SOURCES & CHALLENGES
+
+
+     Epidemiologic                          Policy documents
+  indicators (disease                           reflecting
+incidence, prevalence,                       institutionalized
+    mortality rates)                             changes
+
+    Attribution Challenge: Long-term confounding
+     factors make proving pure causality difficult,
+       but impact data is critical for policy and
+                  funding decisions
+     THE EVALUATION
+        PYRAMID
+                                       PROGRAM DESIGN & SMART
+                CONCEPTUALIZATION
+01
+                                       OBJECTIVE SETTING
+
+
+
+
+                PROCESS                IMPLEMENTATION
+      02
+                EVALUATION
+                                       ASSESSMENT
+
+
+
+
+                EFFECTS             GROUPING OUTCOME &
+           03   EVALUATION          NEAR IMPACT
+                                    EVALUATIONS
+             EVALUATES PROGRAMMATIC RESULTS
+             AGAINST MONETARY EXPENDITURES
+             (COST-EFFECTIVENESS, COST-BENEFIT
+             ANALYSIS)
+
+
+
+
+ECONOMIC         ESSENTIAL BOTTLENECK FOR
+
+EVALUATION       SCALING UP INTERVENTIONS
+
+
+
+
+             EMPHASIZES ALTERNATIVE DELIVERY
+             STRUCTURES, SUCH AS PUBLIC-PRIVATE-
+             PHILANTHROPIC PARTNERSHIPS AND
+             SOCIAL ENTERPRISES (E.G., ECOFILTER)
+

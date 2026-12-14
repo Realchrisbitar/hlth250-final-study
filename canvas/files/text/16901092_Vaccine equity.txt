@@ -1,0 +1,247 @@
+                                                                                                                                 ll
+                                                                                                                            OPEN ACCESS
+
+
+
+Commentary
+Vaccine equity: Past, present, and future
+Rieke van der Graaf,1 Joyce L. Browne,2 and Amrish Y. Baidjoe3,4,5,*
+1University Medical Centre Utrecht, Julius Centre of Primary Care and Health Sciences, Department of Medical Humanities, Utrecht, the
+
+Netherlands
+2University Medical Centre Utrecht, Julius Centre of Primary Care and Health Sciences, Department of Epidemiology and Global Health,
+
+Utrecht, the Netherlands
+3Médecins Sans Frontiers, Luxembourg Operational Research Unit (LuxOR), Luxembourg
+4Médecins Sans Frontiers, Operational Centre Brussels, Brussels, Belgium
+5London School of Hygiene and Tropical Medicine, Department of Infectious disease epidemiology, Keppel Street, London WC1E 7HT, UK
+
+*Correspondence: amrish.baidjoe@luxembourg.msf.org
+ https://doi.org/10.1016/j.xcrm.2022.100551
+
+
+The term ‘‘vaccine equity’’ primarily points to the enormous imbalance in global COVID-19 vaccine distribu-
+tion. Vaccine equity should adopt a normative approach toward ‘‘health equity,’’ and various stakeholders
+across the vaccine life cycle must practice it. The momentum gathered during this pandemic must be
+used to correct these structural imbalances.
+
+
+Background                                      collective would provide countries with          vaccines with less wealthy nations. The
+Although two-thirds of the world’s popula-      more opportunities to secure vaccines            enormous gap observed on vaccine
+tion received at least one of the nearly 10     and ensure equitable access to and allo-         dashboards are a driving moral force as
+billion administered COVID-19 vaccines          cation of COVID-19 vaccines.2 However,           they display the persisting disparities be-
+up to January 2022, less than 10% of peo-       this hope was short-lived: rich nations          tween those fully vaccinated and boosted
+ple living in low-income countries received     ignored their pledged obligations toward         in rich nations and lagging protection in
+one.1 The United Nations Development            COVAX by first securing vaccines for their       less wealthy nations.1 The second key
+Programme defines ‘‘vaccine equity’’ as         own populations and half-heartedly deliv-        recurring theme in the vaccine equity
+the ‘‘[allocation of vaccines] across all       ering on their promises. Since its incep-        debate focuses on the responsibilities
+countries based on needs and regardless         tion, COVAX targets for vaccine coverage         of pharmaceutical companies, the
+of their economic status.’’1 It has been        have consistently been unfulfilled, and          holders of patents and know-how, to
+one of COVID-19’s greatest challenges,          accelerated efforts will be required to          ensure feasible prices, availability, and
+and dignitaries from leading global institu-    achieve the current goal of 70% COVID-           manufacturing capability in low-re-
+tions, such as the United Nations, WHO,         19 immunization coverage by mid-2022.3           sources settings.4 These two approaches
+and UNICEF, have consistently called for           The term ‘‘vaccine equity’’ is relatively     to vaccine equity are essential compo-
+more equitable vaccine distribution since       new, and its use exponentially increased         nents in political and governance for
+the vaccine became available. While these       when it was turned into a hashtag (#Vacci-       global health debates. The inequitable
+calls for vaccine equity started early in the   neEquity) for social media in 2021. As a ral-    situation we face can be directly tied to in-
+pandemic and persisted, they failed to          lying cry, #VaccineEquity called on govern-      tellectual property rules under the Trade-
+achieve an adequate effect. Currently,          ments, manufacturers, and other key              Related Aspects of Intellectual Property
+booster and child vaccination campaigns         stakeholders to do what’s fair. However,         Rights (TRIPS), World Trade Organization
+are well on their way in most high-income       by primarily focusing on the national or su-     (WTO)-negotiated waivers, and the func-
+countries, but many low- and middle-in-         pranational levels, the use of the term ‘‘vac-   tioning of the COVID-19 Technology
+come countries (LMIC) in sub-Saharan Af-        cine equity’’ thus far has moved responsibil-    Access Pool (C-TAP) and its mRNA tech-
+rica, parts of Asia, Eastern Europe, and        ity away from individual actors in the           nology transfer hub in South Africa.5 While
+Latin America are still unable to ensure        research and development (R&D) process           essential, we also believe it is important to
+optimal protection against severe disease       and their spheres of influence. In this com-     recognize the larger and pre-existing
+and mortality among their most at-risk pop-     mentary, we will explore what constitutes        inequitable patterns in the vaccine, medi-
+ulations.                                       vaccine equity, building on its philosophical,   cines, and diagnostics life cycle that re-
+   To promote vaccine equity, the COVID-        historical, and sociological underpinnings       sulted in the current inequitable access
+19 Vaccines Global Access Facility (CO-         and propose how to situate vaccine equity        and allocation of vaccines.
+VAX) was established in April 2020 by an        in the broader context of health equity.
+alliance led by WHO (World Health                                                                Philosophical, sociological, and
+Organization), GAVI (Global Alliance for        Vaccine equity reconsidered                      historical roots of the equity
+Vaccines and Immunisation), and CEPI            The call for vaccine equity currently            concept
+(Collaboration for Epidemic Preparedness        often translates into the message that           The call for vaccine equity is only the most
+Innovations). The hope was that this global     high-resource nations must share more            recent exponent of a philosophical,
+
+
+                                                                Cell Reports Medicine 3, 100551, March 15, 2022 ª 2022 The Author(s). 1
+                      This is an open access article under the CC BY-NC-ND license (http://creativecommons.org/licenses/by-nc-nd/4.0/).
+           ll
+      OPEN ACCESS                                                                                                  Commentary
+
+historical, and sociological tradition to         to at least the colonial and transatlantic     invites the question: What are the bottle-
+analyze structural drivers of health differ-      slave trade eras and how these shaped          necks that prevent us from achieving
+ences. WHO defines health equity as ‘‘the         the current world order and divisions of       vaccine equity?
+absence of unfair and avoidable or remedi-        resources and power.10 The pandemic,              In sum, we consider vaccine equity pri-
+able differences in health among popula-          but also other social justice movements        marily as a normative concept that should
+tion groups defined socially, economically,       of the past few years such as Black Lives      be situated in the context of global and
+demographically, or geographically.’’6            Matter and an increased attention to di-       social justice. So interpreted, vaccine eq-
+Health equity can be presented in the             versity, equity, and inclusion (DEI), have     uity calls for a concerted international
+form of a normative claim (i.e., a standard       put a spotlight on these patterns, arguably    effort to take a broad egalitarian perspec-
+that determines what should be done) to           amplified them, and converged on issues        tive to vaccine equity. Such a movement
+improve or restore health or health out-          at the intersection of injustice and power     must pay close attention to the historical
+comes in situations of global or social           imbalances.11 From more recent history,        and socio-political dimensions that have
+injustice, and also in the form of an empir-      the vaccine equity debate is colored by        led to the current vaccine allocation
+ical claim on the status of observed ineq-        large-scale disease outbreaks such as          imbalance and should specifically target
+uities. In the latter, one measures equity        HIV (1990s), Ebola (especially the 2015–       these background injustices to correct
+through quantitative indicators with a            2016 West African outbreak), and Zika          the current imbalance and prevent
+predefined cut off to set the bar of accept-      and the resulting moral distress among         widening the gap.
+able and unacceptable health disparities          global health equity proponents. Similar
+and differences in health outcomes that           patterns of inequitable allocation of          ‘‘Vaccines AND...’’: Equitable
+do not necessarily address underlying             research and development (R&D) prior-          access to essential medicines,
+drivers.7 A combination of both claims is         ities, resources, and patents character-       diagnostics, and vaccines
+included in the Sustainable Development           ized the global responses to these health      The pandemic has been referred to as a
+Goals’ aspiration to ‘‘leave no one behind,’’     crises. In addition, comparable research       magnifier of existing health inequities, an
+with a commitment for disaggregated data          ethics dilemmas related to post-trial ac-      observation often found during crisis.
+collection to measure impact across rele-         cess, patents, and manufacturing know-         Similarly, the call for vaccine equity is
+vant inequity dimensions.                         how sharing were voiced. In the words          illustrative of the broader inequities in
+    Health equity is a widely studied             of political philosopher Thomas Pogge,         availability, accessibility, acceptability,
+concept in philosophy.8 For the purposes          ‘‘By seeing the problem of poverty merely      and quality (AAAQ) of medicines, diag-
+of this commentary, we use the broad              in terms of assistance, we overlook that       nostics, and vaccines. These inequities
+view of egalitarian interpretations of global     our enormous economic advantage is             do not suddenly arise during the procure-
+and social justice as a starting point. Ac-       deeply tainted by how it was accumulated       ment process, but are present across the
+cording to this view, we ought to address         over the course of one historical process      research and development continuum,
+health inequalities, and it morally matters       that has devastated the societies and cul-     from research priority setting and funding,
+when these inequalities exist beyond do-          tures of four continents.’’12 If we consider   to human and technical capacity, models
+mestic borders. This means we have a              vaccine (in)equity a consequence of past       of intellectual property and patents, and
+normative reason to act that goes beyond          injustices, then according to Pogge, we        local manufacturing capabilities at market
+mere humanitarian assistance. Social jus-         also have a moral duty to restore these in-    entry. Figure 1 summarizes how vaccine
+tice scholars take political and socio-eco-       justices.                                      equity results from addressing both up-
+nomic circumstances that contribute to               The work of Ilona Kickbusch provides a      stream and downstream inequities result-
+or reduce health equity into account. Fabi-       political-sociological basis to evaluate the   ing from historical, socio-economic, and
+enne Peter aptly phases how background            global health governance response to the       political background injustices along the
+injustices influence health inequities when       pandemic. She argues with her colleague        continuum of vaccine, medicine, and di-
+she writes: ‘‘social inequalities in health are   Anna Hozscheiter that ‘‘geopolitics today      agnostics life cycle. We conceptualize
+wrong not simply because actual health            is not about a new cold war, but about es-     vaccine equity in the form of questions
+outcomes deviate from some pattern of             tablishing a new technological order, in       along the spectrum, allowing for reflection
+health outcomes that is considered ideal,         which claims to power are inseparable          checkpoints by actors in the process to
+but rather because, and insofar as, they          from technology, science, ownership of         identify possible emergence of inequities.
+are the expression and project of unjust          data, and authority in the digital world—      Importantly, equitable conduct does not
+economic, social, and political institu-          bringing with them new dimensions of           only occur at the ‘‘macro’’ level of health
+tions.’’9 This notion of health equity also       inequality.’’13 As a consequence, an effi-     systems in society. Instead, as a norma-
+means that arbitrarily set empirical cut          cient pandemic response requires a             tive principle, vaccine equity should guide
+offs are in and of themselves meaningless         global governance response that is able        behavior of every actor from the micro
+if they do not consider strategic targets on      to meet the challenge. Pre-covid existing      level (e.g., a scientists involved in the
+a pathway toward progressive realization          policy instruments, such as the Interna-       design of a phase II trial who can make a
+of health equity—the norm to which we             tional Health Regulations, but also new        deliberate effort to include a diverse
+aspire.                                           approaches WHO developed like COVAX,           population), to the meso level (e.g., orga-
+    The historical roots of health inequity       have so far been inadequate to guarantee       nizing community campaigns to dispel
+date back centuries. They can be traced           an equitable response. This logically          mis- and disinformation), to the macro
+
+
+2 Cell Reports Medicine 3, 100551, March 15, 2022
+                                                                                                                                   ll
+Commentary                                                                                                                   OPEN ACCESS
+
+
+
+
+Figure 1. Vaccine equity is the process and result of the incorporation of historical, sociological, political, and economical considerations in
+the continuum of vaccine, medicine, and diagnostics life cycle
+
+
+level involving national, regional, and in-      one might also consider the derived pat-         persons recognize similarity in a relevant
+ternational governing bodies. In addition,       ents and products to be a ‘‘public good’’        respect.’’14 If rich nations share vaccines
+health equity thinking can be expanded           when there has been a public investment          with less wealthy ones from a genuine sol-
+to other commodities for an effective            in R&D in terms of resources, public pre-        idarity intention, they ‘‘recognize similar-
+pandemic response that is adaptive to            clinical development efforts, and publicly       ity’’ in that we are all in this pandemic
+local contexts and possibilities. Examples       funded mitigation of risk by industry.           together because ‘‘no one is safe, until
+include: making basic water, sanitation,         More importantly, in a moral and historical      we are all safe.’’15 At the same time, the
+and hygiene measures available for all,          sense, equating donation with diminishing        frequency with which vaccines were
+ensuring community consultation to               vaccine inequity denies the privileged po-       shared at the moment they were about
+address needs or concerns to reduce              sition of rich nations to be able to make        to expire or after having first been
+vaccine hesitancy, and making relevant           deals with industry. Therefore, from a           hoarded, calls into question the notion
+data easily shareable across countries           global justice perspective, we could also        that rich countries were willing to perform
+and settings.                                    take a principled approach in which              acts of genuine solidarity at much cost.16
+                                                 buyers and producers of vaccines do              And if we were to interpret a commitment
+Donation and solidarity                          not own and donate them—this model is            to solidarity comprehensively, for rich na-
+Analyzing vaccine equity from its roots          similar to the COVID-19 Technology Ac-           tions, this would start high upstream in the
+and within its life cycle and health systems     cess Pool (CTAP). Sending vaccines to            vaccine life cycle and not merely at the
+context also illustrates why attempts to         less wealthy countries would not then be         moment where the cost to these nations
+reduce vaccine equity to conversations           a form of charity. Rather, global justice re-    became virtually absent.
+about donation and solidarity are prob-          quires a united effort to equally share ac-
+lematic from an ethical perspective. In          cess to vaccines from the start with a           Vaccine equity: From the past to the
+philosophy, ideas about donation are             view to avoid facing the inequitable situa-      future
+strongly related to the Lockean idea of          tions that result from downstream dona-          We think there is momentum to turn vac-
+property rights. According to John Locke         tion.                                            cine equity into a more holistic concept
+(1632–1704), people own property when               Similarly, vaccine equity is sometimes        that does justice to its philosophical, so-
+they themselves put labor into a resource.       simplified to a call for solidarity. Although    cio-economic, and historical dimensions.
+In a legal sense, it might be correct that       solidarity is an essential prerequisite for      Doing so would incorporate the full vac-
+pharmaceutical companies and the coun-           vaccine equity, it should be clear what is       cine life cycle and take the health systems
+tries that have invested to develop and          meant by this term. According to Barbara         context in which vaccines are provided
+produce the vaccines ‘‘own’’ them and            Prainsack and Alena Buyx, solidarity is          into account. Instead of one-size-fits-all
+may decide whether and when the vac-             ‘‘an enacted commitment to accept costs          or one-actor-does-it-all approaches to
+cines should be given away. However,             to assist others with whom a person or           vaccine equity, we hope our model
+
+
+                                                                                        Cell Reports Medicine 3, 100551, March 15, 2022 3
+             ll
+      OPEN ACCESS                                                                                                                    Commentary
+
+appeals to more actors in the vaccine life                2. GAVI. COVAX explained | Gavi, the Vaccine             nizing global health: what should be
+cycle, from those in the lab to those who                    Alliance, Accessed 2022 Feb 1. https://www.           the target of this movement and where
+                                                             gavi.org/vaccineswork/covax-explained.                does it lead us? Global Health Research and
+put needles in arms, to consider what
+                                                          3. World Health Organisation. Achieving 70%              Policy 7. https://pubmed.ncbi.nlm.nih.gov/35
+they can do to prevent or diminish vaccine                                                                         067229/.
+                                                             COVID-19 Immunization Coverage by Mid-
+equity, to discuss it with their colleagues
+                                                             2022, Accessed 2022 Feb 1. https://www.
+and peers, and to inspire their students.                    who.int/news/item/23-12-2021-achieving-70-        12. Pogge, T.W. (2004). ‘‘Assisting’’ the global
+As we enter the third year of the COVID                      covid-19-immunization-coverage-by-mid-2022.           poor. In The Ethics of Assistance: Morality
+pandemic, it is time to learn from the                                                                             and the Distant Needy, D.K. Chatterjee, ed.
+                                                          4. Perehudoff, K., Thoen, E., and Boulet, P.
+past, acknowledge the consequence of                                                                               (Cambridge University Press), pp. 260–288,
+                                                             (2021). Overriding drug and medical technol-
+                                                                                                                   Available from: https://www.cambridge.org/
+vaccine inequity and how it represents                       ogy patents for pandemic recovery: a legiti-
+                                                                                                                   core/books/ethics-of-assistance/assisting-
+health inequity in the present, and                          mate move for high-income countries, too.
+                                                                                                                   the-global-poor/218E85C9448589F67E27E
+consider what various actors across the                      BMJ Global Health 6, e005518. https://gh.
+                                                                                                                   C7053EC24FE.
+                                                             bmj.com/content/6/4/e005518.
+spectrum can do to diminish vaccine
+                                                          5. Médecins Sans Frontières Access Campaign.
+inequity in the future.                                                                                        13. Kickbusch, I., and Holzscheiter, A. (2021). Can
+                                                             Sharing mRNA vaccine technologies to                  geopolitics derail the pandemic treaty? BMJ
+                                                             save lives | Médecins Sans Frontières               375, e069129. https://www.bmj.com/content/
+ACKNOWLEDGMENTS
+                                                             Access Campaign, Accessed 2022 Feb 1.                 375/bmj-2021-069129.
+                                                             https://msfaccess.org/sharing-mrna-vaccine-
+The authors would like to express their apprecia-
+                                                             technologies-save-lives.
+tion to the suggestions of Dr. Judith van de Kamp                                                              14. Prainsack, B., and Buyx, A. (2017). What is Soli-
+about the historical context on health inequities         6. World Health Organisation. Health Equity–             darity? Solidarity in Biomedicine and Beyond
+and would like to thank all global actors who                Global, Accessed 2022 Feb 1. https://www.             (Cambridge University Press), pp. 43–72.
+continue to tirelessly address matters of unequal            who.int/health-topics/health-equity#tab=tab_1.        https://www.cambridge.org/core/books/soli
+access to health both in speech as well in practice.      7. McCartney, G., Popham, F., McMaster, R.,              darity-in-biomedicine-and-beyond/what-is-
+                                                             and Cumbers, A. (2019). Defining health               solidarity/F5C1D90952F1ABE6498D0119C
+AUTHOR CONTRIBUTIONS                                         and health inequalities. Public Health 172,           8D2A3B9.
+                                                             22–30.
+Conceptualization, R.v.d.G., J.L.B., A.Y.B.; Writing –                                                         15. Ghebreyesus, T. (2020). WHO Director-Gen-
+                                                          8. Anand Sudhir (2006). Peter Fabienne, Sen
+original draft, R.v.d.G.; Writing – original figure,                                                               eral’s opening remarks at the media briefing
+                                                             Amartya. Public Health, Ethics, and Equity -
+J.L.B.; Writing – Review & Editing, R.v.d.G., J.L.B.,        Paperback - Sudhir Anand; Fabienne Peter              on COVID-19 - 18, August 2020. https://www.
+and A.Y.B.                                                   (Amartya Sen - Oxford University Press).              who.int/director-general/speeches/detail/
+                                                                                                                   who-director-general-s-opening-remarks-
+                                                          9. PETER F. Health Equity and Social Justice
+DECLARATION OF INTERESTS                                                                                           at-the-media-briefing-on-covid-19—18-
+                                                             (2001). J. Appl. Philos. 18, 159–170. http://
+                                                                                                                   august-2020.
+R.v.d.G., J.L.B., and A.Y.B. declare no competing            www.jstor.org/stable/24354092.
+interests.                                               10. McCleery, I. (2015). What is ‘‘colonial’’ about   16. Guarascio, F. (2022). Poorer nations reject over
+                                                             medieval colonial medicine? Iberian health in         100 mln COVID-19 vaccine doses as many
+REFERENCES                                                   global context. J. Medieval Iberian Studies 7,        near expiry (Reuters). https://www.reuters.
+                                                             151–175. https://pubmed.ncbi.nlm.nih.gov/             com/business/healthcare-pharmaceuticals/
+ 1. UNDP. Global Dashboard for Vaccine Equity -              26550030/.                                            more-than-100-million-covid-19-vaccines-
+    UNDP Data Futures Platform, Accessed 2022            11. Kwete, X., Tang, K., Chen, L., Ren, R., Chen,         rejected-by-poorer-nations-dec-unicef-
+    Feb 1. https://data.undp.org/vaccine-equity/.            Q., Wu, Z., Cai, Y., and Li, H. (2022). Decolo-       2022-01-13/.
+
+
+
+
+4 Cell Reports Medicine 3, 100551, March 15, 2022
+

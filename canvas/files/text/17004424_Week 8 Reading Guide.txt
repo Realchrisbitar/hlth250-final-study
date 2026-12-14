@@ -1,0 +1,348 @@
+Chapter 14 — Hygiene, Sanitation, and Water
+
+Understanding WASH
+
+1. WASH stands for ____________________________________________________,
+__________________________________________, and
+______________________________________________________________________.
+
+2. WASH is important because it helps prevent the spread of diseases transmitted through
+the ____________________________________________________________ - route.
+
+3. Diarrheal disease is a major contributor to the global burden of disease. The authors
+identify it as the fifth-largest contributor to __________.
+
+4. Children, particularly those who are __________, are especially vulnerable to death from
+diarrheal disease.
+
+5. Children with diarrhea often die from __________ caused by fluid loss rather than from the
+infection itself.
+
+6. Oral rehydration therapy (ORT) helps treat diarrhea by replacing lost
+____________________________________________________________ and restoring the appropriate
+____________________________________________________________ balance.
+
+7. Although ORT can save lives, improving water and sanitation infrastructure addresses
+the _____________________________________________ cause of many diarrheal infections.
+
+Fecal–Oral Transmission
+
+8. Fecal–oral transmission occurs when disease-causing organisms from one person’s
+______________________________ enter another person’s ____________________.
+9. The major pathways of fecal–oral transmission are known as the Four Fs:
+           ●​ ____________________________________________________________
+           ●​ ____________________________________________________________
+           ●​ ____________________________________________________________
+           ●​ ____________________________________________________________
+10. Poor sanitation allows fecal matter to contaminate drinking water, food, and the
+____________________________________________________________.
+11. Open defecation refers to disposing of human feces in places such as fields, forests, or
+other ____________________________________________________________
+spaces.
+12. Inadequate sanitation can increase disease transmission because flies may carry
+germs from ____________________________________________________________
+ to ____________________________________________________________
+.
+13. Improved sanitation facilities help prevent disease by safely separating human
+_______________________________________________________ from human contact.
+14. In urban areas, fecal contamination may occur through open
+_______________________________________________________ and inadequately treated
+_______________________________________________________.
+
+Types of WASH-Related Diseases
+
+15. Waterborne diseases are transmitted through
+_______________________________________________________ water.
+
+16. Water-washed diseases occur when people do not have enough water to maintain
+adequate _______________________________________________________.
+
+17. One example of a water-washed disease is
+_______________________________________________________, an eye infection that can lead to vision
+impairment or blindness after repeated infections.
+
+18. Hookworm is an example of a soil-transmitted
+_______________________________________________________ infection.
+
+19. Hookworm transmission can occur when larvae in contaminated soil enter a person
+through their _______________________________________________________.
+
+20. Sanitation improvements can help interrupt the life cycle of intestinal
+_______________________________________________________.
+
+Health and Economic Benefits
+
+21. Improving WASH can prevent diseases beyond diarrhea, including polio, hepatitis A,
+and _____________________________________________.
+
+22. Handwashing with soap can reduce the risk of diarrheal, respiratory, and
+_______________________________________________________ infections.
+
+23. Repeated diarrheal infections can contribute to childhood
+_______________________________________________________, making children more susceptible to
+other illnesses.
+24. Poor sanitation can affect educational outcomes through stunting, delayed school
+entry, and impaired _______________________________________________________ function.
+
+25. Collecting water from distant sources can take time away from education,
+employment, and other _______________________________________________________ activities.
+
+26. The authors argue that WASH investments can contribute to health
+_______________________________________________________ by weakening the connection between
+poverty and disease.
+
+27. WASH interventions can provide benefits beyond health, including economic,
+environmental, and quality-of-_______________________________________________________
+improvements.
+
+Discussion and Application
+
+28. Why do the authors describe water, sanitation, and hygiene as “forgotten foundations
+of health”?
+
+
+
+29. Why might water and sanitation be a top priority for people living in poverty?
+
+
+
+30. Explain one way that improved sanitation can prevent disease.
+
+
+
+31. Why is access to water quantity just as important as water quality?
+
+
+
+32. What are some challenges associated with encouraging consistent handwashing?
+
+
+
+
+Chapter 15 — Water Insecurity
+
+A. Key Concepts
+1. Water insecurity occurs when people do not have reliable access to enough
+_______________________________________________________.
+
+2. Water insecurity can affect physical health, hygiene, and
+_______________________________________________________ health.
+
+3. Having access to water is not only about whether water exists, but also whether it is
+_______________________________________________________ and
+_______________________________________________________ when needed.
+
+4. A lack of water can make it difficult for people to maintain adequate __________ practices.
+
+5. Water insecurity can be connected to broader issues such as poverty, infrastructure,
+and _______________________________________________________.
+
+B. Social and Mental Health Impacts
+
+6. Limited access to water can create stress because people must spend time and effort
+_______________________________________________________ water.
+
+7. Water insecurity can affect people's ability to maintain personal
+_______________________________________________________ and dignity.
+
+8. When people lack sufficient water, blaming them for poor hygiene ignores the role of
+_______________________________________________________ barriers.
+
+9. Shame-based interventions may negatively affect people who already experience
+_______________________________________________________ and limited resources.
+
+10. Public health programs should consider the social and cultural
+_______________________________________________________ of the communities they serve.
+
+
+
+
+Understanding the Effectiveness of WASH Interventions Reading
+
+Study Background and Purpose
+
+1. WASH interventions can reduce _______________________________________________________
+disease, but some large-scale trials have found less-than-expected health benefits.
+2. The study focused on the WASH Benefits trial conducted in
+_______________________________________________________.
+
+3. The researchers examined the effectiveness of interventions involving water,
+sanitation, hygiene, and _______________________________________________________.
+
+4. The study used a _______________________________________________________-randomized
+controlled trial as its empirical foundation.
+
+5. The researchers developed a mechanistic disease transmission model to simulate
+_______________________________________________________ scenarios.
+
+6. The model was designed to explore how different contextual and intervention factors
+influence WASH _______________________________________________________.
+
+B. The Four Interventions
+
+Complete the table using the study's descriptions.
+
+
+    Intervention                            What it involved
+
+
+
+ Water (W)             Household water __________
+
+
+
+ Sanitation (S)        An improved __________
+
+
+
+ Hygiene (H)           Handwashing with __________ and water
+
+
+
+ Nutrition (N)         Supplementary nutrition __________
+
+
+7. The study evaluated interventions individually and in
+_______________________________________________________.
+
+8. The combined WSH intervention included water, sanitation, and
+_______________________________________________________.
+9. The WSHN intervention included all four interventions, including __________.
+
+
+
+
+The Six Factors Affecting Effectiveness
+
+
+         Factor                                       Meaning
+
+
+
+ 1. Preexisting WASH        The extent to which people already have comparable WASH
+ conditions                 __________.
+
+
+
+ 2. Disease transmission    The baseline __________ burden or pressure.
+ potential
+
+
+
+ 3. Intervention            Whether interventions are delivered and actually __________.
+ compliance
+
+
+
+ 4. Intervenable fraction The proportion of transmission occurring through pathways
+                          that interventions can __________.
+
+
+
+ 5. Intervention efficacy   How much an intervention reduces __________ or
+                            transmission.
+
+
+
+ 6. Community coverage The fraction of the __________ receiving the intervention.
+
+
+
+Understanding the Results
+
+10. The authors found that the impact of WASH interventions depends on both
+intervention-level factors and the broader __________.
+11. Increasing community coverage had the greatest impact on intervention effectiveness
+among the counterfactual scenarios examined.
+
+12. In the study's 20% coverage scenario, median effectiveness increased by 34.0
+percentage points in the WSH arm and __________ percentage points in the WSHN arm.
+
+13. The effectiveness of individual-level WASH improvements can be reduced when
+community coverage is __________.
+
+14. The authors found that individual interventions had complementary but not __________
+effects when combined.
+
+15. Intervention effectiveness may be reduced when some disease transmission occurs
+through pathways that are not __________ by the intervention.
+
+16. The study suggests that future WASH interventions need to address community
+coverage and transmission through __________ pathways.
+
+Research Methods and Interpretation
+
+17. RCT stands for_____________________________________________ trial.
+
+18. A counterfactual scenario asks what might have happened if
+_______________________________________________________ had been different.
+
+19. The researchers used a susceptible–infectious–susceptible (SIS) model to represent
+infection and _______________________________________________________.
+
+20. One limitation of applying trial findings to other settings is that populations may differ
+in disease burden, transmission pathways, and intervention
+_______________________________________________________.
+
+21. Why might an intervention that works in one community have different results in
+another?
+
+22. What does the study suggest about the importance of reaching people beyond the
+households enrolled in a trial?
+
+
+
+
+CDC — About Global Water, Sanitation, and Hygiene (WASH)
+A. Why Global WASH Matters
+
+1. WASH stands for _______________________________________________________,
+_______________________________________________________, and
+_______________________________________________________.
+
+2. Access to safe water, sanitation, and hygiene can reduce illness and
+_______________________________________________________ from disease.
+
+3. Improved WASH can also help reduce
+_______________________________________________________ and support economic growth.
+
+4. Unsafe water, inadequate sanitation, and poor hygiene contribute to diseases such as
+diarrhea, cholera, and _______________________________________________________ fever.
+
+5. Children under five are especially vulnerable to illnesses associated with inadequate
+_______________________________________________________.
+
+B. Water and Sanitation
+
+6. Water can become contaminated by harmful germs, parasites, or toxic
+_______________________________________________________.
+
+7. Sources of contamination include human or animal waste, pesticides, and __________
+waste._____________________________________________
+
+8. Proper sanitation helps prevent human waste from contaminating the
+_______________________________________________________ and water supply.
+
+9. Sanitation facilities should hygienically separate human
+_______________________________________________________ from human contact.
+
+10. Safely managed drinking water must be accessible on premises, available when
+needed, and free from fecal and priority
+_______________________________________________________ contamination.
+
+C. Hygiene and Disease Prevention
+
+11. Hand hygiene is one of the most effective ways to prevent the spread of
+_______________________________________________________.
+12. Handwashing with soap and water can help prevent diarrheal and
+_______________________________________________________ diseases.
+
+13. Hygiene education programs are more likely to be successful when they reflect local
+social and cultural _______________________________________________________.
+
+14. A major challenge to good hygiene in resource-limited settings is lack of access to
+_______________________________________________________.
+
+15. Improving access to water and educating communities about water use are important
+for improving ______________________________________________________.
+

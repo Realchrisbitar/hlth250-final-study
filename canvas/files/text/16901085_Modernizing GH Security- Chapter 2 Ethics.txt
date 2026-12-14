@@ -1,0 +1,902 @@
+                                                                     C H A P T E R
+
+
+                                                                          2
+            Ethics and global health security
+    Senait Kebede1, Lisa M. DeTora2, a, Perihan Elif Ekmekci3,
+      Tewodros A. Wassie4, Caroline Baer5, David Addiss6,
+            Francis P. Crawley7 and Barbara E. Bierer8
+     1
+       Hubert Department of Global Health, Rollins School of Public Health, Emory University,
+      Atlanta, GA, United States; 2Writing Studies and Rhetoric, Hofstra University, Hempstead,
+     NY, United States; 3TOBB University of Economics and Technology, International Chair in
+       Bioethics/WMA Cooperation Center, Ankara, Turkey; 4International Health Consultancy,
+    LLC, Atlanta, GA, United States; 5Public Health Practice, LLC, Atlanta, GA, United States;
+    6
+      Focus Area for Compassion and Ethics (FACE), The Task Force for Global Health, Decatur,
+    GA, United States; 7Good Clinical Practice Alliance e Europe (GCPA) & Strategic Initiative
+        for Developing Capacity in Ethical Review (SIDCER), Brussels, Belgium; 8Brigham and
+              Women’s Hospital and Harvard Medical School, Boston, MA, United States
+
+
+                                                                      Introduction
+
+   The WHO deﬁnes global health security (GHS) as the activities needed to prevent, detect,
+and respond to “acute public health events” that pose dangers across national boundaries.1,2
+The International Health Regulations (IHR), which is legally binding in 194 WHO member
+states and 2 additional countries, was designed to coordinate, report, and respond to poten-
+tial international health threats of signiﬁcant concern. Following a severe acute respiratory
+syndrome coronavirus (SARS-CoV-1) outbreak in 2003, an IHR update emphasized the
+need to address emerging and reemerging infections detected by national health authorities
+without too much interference in international travel or trade.3 During the COVID-19
+pandemic, greater IHR adherence was associated with lower disease incidence and mortality
+in a cross-sectional analysis of 114 countries.4 However, both the IHR and an associated GHS
+Index that ranks IHR compliance have certain limitations,5,6 including the lack of an explicit
+ethics framework to guide decision-making.7
+
+a
+    Co-ﬁrst author.
+
+
+
+Modernizing Global Health Security to Prevent, Detect, and Respond
+https://doi.org/10.1016/B978-0-323-90945-7.00018-X                        19         Copyright © 2024 Elsevier Inc. All rights reserved.
+20                                    2. Ethics and global health security
+
+
+   As with other international and national documents rooted in human rights or interna-
+tional law, the IHR mentions ethical principles like respect for persons, dignity, and human
+rights. However, the IHR is largely silent regarding the concept of ethics more generally or
+how to address ethical concerns during public health emergencies. The words “ethics” and
+“values” are not even mentioned in the IHR. However, ethical frameworks exist for public
+health, for research, and for healthcare delivery. Existing regulations, by not explaining
+how to balance these frameworks, seem to presume that individual actors and ﬁelds will
+manage their own ethical decision-making. In practice, speciﬁc ethical guidelines are devel-
+oped for individual outbreaks or pandemic events; however, each pandemic or epidemic
+has had new features that required ethical guidance. The complexities of GHS and the IHR
+require an overall framework to balance potentially competing ethical frameworks, an imple-
+mentation guide, and a mechanism for ongoing review, discussion, and revision. Consider-
+ations outlined below will be important for formulating this framework (Table 2.1).
+   One reason a framework is needed to balance existing ethical frameworks is a persistent
+global imbalance of power and access to resources. Existing public health and research struc-
+tures are governed by policies and interests that can support or undermine the independence
+needed for local health security. For instance, public health interventions, healthcare provi-
+sion, and medical research may rely on external sources of funding and evaluation.8,9 Power
+asymmetries often result in certain people, institutions, and organizations being perceived as
+objects of charity rather than full partners. This circumstance can affect groups within com-
+munities or entire nations. Understanding power relationships will be vital to ensure long-
+term sustainable GHS.
+   Ethical considerations during pandemics impact many activities, including public health
+interventions, research, and healthcare delivery. Each of these activities has existing ethical
+codes and/or guidelines. In emergency situations, conﬂicts may arise between individual
+rights and collective beneﬁts. Existing ethical guidelines for public health emergencies often
+presume preparation time, the availability of outside aid, and good quality research
+data.10e12 COVID-19 revealed a lack of comprehensive guidance for maintaining ethical stan-
+dards in situations of uncertainty or while preparing for outbreak response. Responses to
+COVID-19 worsened existing social and economic inequalities and left public health ofﬁcials
+susceptible to criticism.13 While ethical obligations remain unchanged (except, perhaps in
+gaining importance) during pandemics or epidemics,14 recent public health emergencies
+have thrown into sharp relief gaps and inconsistencies within and across existing ethical
+frameworksdexposing tensions between fundamental human rights and the need to control
+disease transmission and curtail morbidity and mortality.15 No uniﬁed guideline explains
+how to balance ethics in research and public health decision-making during health emergen-
+cies in the context of GHS.9,16,17 We outline some gaps in the published literature and then
+suggest a process to develop a GHS ethics framework modeled on existing work in public
+health emergencies12 that integrates existing ethics frameworks for clinical research, public
+health, health emergencies, and global health.
+
+
+
+
+                 I. International regulatory environment to prevent, detect, and respond
+                                                    Introduction                                               21
+TABLE 2.1       Selected ethical guidelines and frameworks.
+Ethical frameworks/Guidelines            Organization                      Link
+
+International Health Regulations 2005    WHO                               https://apps.who.int/iris/bitstream/
+(IHR)                                                                      handle/10665/246107/9789241580496-
+                                                                           eng.pdf
+Human genome editing: a framework        WHO                               https://www.who.int/publications/i/
+for governance                                                             item/9789240030060
+Public health guidance for community- US CDC                               https://www.cdc.gov/sars/guidance/
+level preparedness and response to                                         core/index.html
+severe acute respiratory syndrome
+(SARS)
+Genomic sequencing of SARS-CoV-2: a WHO                                    https://www.who.int/publications/i/
+guide to implementation for maximum                                        item/9789240018440
+impact on public health
+Ethical standards for research during WHO                                  https://www.who.int/blueprint/
+public health emergencies: Distilling                                      priority-diseases/key-action/
+existing guidance to support COVID-19                                      liverecovery-save-of-ethical-standards-
+R&D                                                                        for-research-during-public-health-
+                                                                           emergencies.pdf
+Guidance for managing ethical issues in WHO                                https://apps.who.int/iris/handle/
+infectious disease outbreaks                                               10665/250580
+Guidelines on ethical issues in public   WHO                               https://apps.who.int/iris/bitstream/
+health surveillance                                                        handle/10665/255721/9789241512657-
+                                                                           eng.pdf?sequence¼1
+
+Ethical considerations in developing a   WHO                               https://www.who.int/csr/resources/
+public health response to pandemic                                         publications/WHO_CDS_EPR_GIP_
+inﬂuenza                                                                   2007_2c.pdf
+Ethical considerations to guide the use of WHO                             https://www.who.int/publications/i/
+digital proximity tracking technologies                                    item/WHO-2019-nCoV-Ethics_
+for COVID-19 contact tracing                                               Contact_tracing_apps-2020.1
+Ethical considerations for use of        WHO                               https://apps.who.int/mediacentre/
+unregistered interventions for Ebola                                       news/statements/2014/ebola-ethical-
+virus disease (EVD)                                                        review-summary/en/index.html
+International ethical guidelines for     Council for International         https://www.who.int/docs/default-
+health-related research involving        Organizations of Medical Sciences source/ethics/web-cioms-ethicalg
+humans                                   (CIOMS) in collaboration with     uidelines.pdf?sfvrsn¼f62ee074_0
+                                         WHO
+Guidance for research ethics committees WHO                                https://www.who.int/publications/i/
+for rapid review of research during                                        item/9789240006218
+public health emergencies
+
+                                                                                                       (Continued)
+
+
+
+
+                      I. International regulatory environment to prevent, detect, and respond
+22                                               2. Ethics and global health security
+
+TABLE 2.1        Selected ethical guidelines and frameworks.dcont’d
+Ethical frameworks/Guidelines                 Organization                              Link
+
+The Belmont report: Ethical principles        National Commission for the               https://www.hhs.gov/ohrp/
+and guidelines for the protection of          Protection of Human Subjects of           regulations-and-policy/belmont-
+human subjects of research                    Biomedical and Behavioral                 report/read-the-belmont-report/index.
+                                              Research                                  html
+Nagoya protocol on access and beneﬁt- Secretary-General of the United                   https://www.cbd.int/abs/
+sharing                               Nations
+World Medical Association Declaration World Medical Association                         https://pubmed.ncbi.nlm.nih.gov/
+of Helsinki: ethical principles for medical                                             24141714/
+research involving human subjects
+
+For an integrated example, see: Emergency Ethics: Public Health Preparedness and Response. Oxford UP. https://doi.org/10.1093/med/
+9780190270742.001.0001.
+
+
+
+
+                                      Literature review and gap analysis
+
+No ethics framework for GHS has to date been published
+    While many articles indexed in PubMed and PMC discuss ethics in connection with GHS,
+no overarching framework or consolidated guidelines for GHS ethics have appeared. This
+literature is dominated by papers that borrow the research principles of beneﬁcence, auton-
+omy, and justice outlined in the Belmont Report, rather than referring to published literature
+for public health ethics or health emergency ethics.18 Among the most common topics are the
+ethical design of research protocols, equitable access to healthcare, fair allocation of scarce re-
+sources, effective responses among healthcare workers, community engagement, and the
+need for better deﬁnitions of GHS.19,20 Research ethics is reviewed in connection informed
+consent,21 randomized controlled trials,22e24 and attitudes toward dual-use research during
+health emergencies.25 Other papers discuss ethical issues regarding vaccines,26 laboratory
+research, big data, vulnerable populations,27,28 data and sample sharing, biosecurity, risk
+perception, privacy and conﬁdentiality, fear, One Health, the handling of infectious disease
+isolates, the GHS Index, and mass gatherings.29 Many papers consider speciﬁc prior out-
+breaks or epidemics, especially in Africa, and may be overlooked as a source of general
+advice.
+    Like the literature on GHS and ethics, the indexed literature on global health ethics lacks a
+consistent, coherent overall framework. Instead, this literature mainly discusses speciﬁc
+topics such as vaccine distribution or travel restrictions, largely from the perspective of au-
+thors in high-income countries and in the context of the principles outlined in the Belmont
+Report.30,31 Deﬁnitions of global health also vary across this literature.32
+    The existing indexed literature before identifying gaps and suggesting a future vision will
+be reviewed in the following sections.
+
+
+
+
+                        I. International regulatory environment to prevent, detect, and respond
+                                       Literature review and gap analysis                    23
+
+The indexed literature discusses moral failings regarding GHS
+    Some indexed literature on GHS and ethics reveals concerns about moral failure, as
+evident during the 2014 Ebola outbreak and COVID-19.19,32,33 Emergencies may prompt in-
+dividuals and public health authorities to forget their ethical and moral responsibilities or to
+adopt inappropriately paternalistic behavior, thus undermining the autonomy of the less
+powerful.12,34 Physicians, researchers, and public health ofﬁcials retain ethical obligations
+across all conditions and urgencies under which they practice.35 Physicians working in pan-
+demics and other emergency situations may lack supplies, protective equipment, or other re-
+sources required to adhere to current best practices for patient care.12 While guides to health
+emergency ethics exist,12 each emergency situation presents unanticipated challenges in man-
+aging conﬂicts between the need to protect individuals and communities, to provide care,
+and to protect health workers.
+    During the 2014 Ebola outbreaks, the international community showed a limited capacity
+to prevent or mitigate the public health emergency, a problem only compounded by failures
+of transparency and community engagement.33 A similar pattern of failure was repeated dur-
+ing COVID-19, revealing divisions between national and regional resources as well as be-
+tween communities and individuals that prevented proper protections and impeded access
+to needed healthcare interventions.32 Privileged persons and communities may resist even
+limited personal inconveniences to protect public health, and less privileged persons and
+groups may be put in life-threatening danger by measures to protect the preferences of larger
+or more afﬂuent communities.19 Some public health measures, such as shelter-in-place orders,
+may excessively burden vulnerable persons while other protective measures, such as social
+distancing, may not be effectively implemented for certain groups (e.g., those living in deten-
+tion centers, prisons, multigenerational housing, or refugee camps).36 As shown during
+COVID-19, a hasty response, however robust, once an emerging infectious agent is detected
+does not resolve underlying public health issues. Hasty responses may even exacerbate pre-
+existing inequities in access to healthcare and likely will not overcome a lack of capacity for
+early public health surveillance.37 Any community lacking adequate investment in healthcare
+endangers GHS, reinforcing a moral argument against deprioritizing the protection and care
+of any region or group.19
+    Karan calls for a new concept of global health beneﬁcence, one that expands the research
+principle of doing good beyond research and across national borders, to ensure GHS and
+overcome past moral failings.32 Karan also suggests adapting the concept of beneﬁcence to
+address preexisting disparities within and between nations. This paper suggests practical
+measures: supporting stronger health systems; improved surveillance and laboratory capac-
+ities to enable early warning and response; and better funding.34 Investment in primary and
+routine healthcare infrastructure is needed to ensure trust between governments, public
+health workers and facilities, and local communities. Permanent healthcare infrastructure
+systems that can mitigate disease outbreaks before they endanger other communities are ur-
+gently needed.32
+
+
+
+
+                  I. International regulatory environment to prevent, detect, and respond
+24                                     2. Ethics and global health security
+
+
+Existing ethics frameworks conﬂict in a GHS context
+   Ethics guidelines and/or frameworks exist for research, clinical care, public health, and
+public health emergencies. The ethical concepts and principles in these existing frameworks
+should form the basis for a balanced ethics framework and guidance for GHS similar to
+frameworks for emergency ethics.12 Well-recognized principles of clinical research ethics
+(such as autonomy, social justice, beneﬁcence, and nonmaleﬁcence)31,32 emphasized in the
+indexed literature on GHS and ethics were not originally conceived in terms of public health
+concerns or health security.32 Foundational bioethical documents, including the Nuremberg
+Code,39 the Declaration of Helsinki,40 and the Belmont Report,31,38 responded to research abu-
+ses of human subjects,41 focusing, therefore, on protecting individual research participants.42
+In healthcare settings, patients’ rights and the right to health found in the WHO Constitu-
+tion43 focus on the right of individuals not to be exploited or harmed, and even to be helped,
+by the medical community and/or the state. Members of the medical community should be
+protected as well. Prior public health emergencies like the 2014 Ebola outbreaks revealed the
+limitations of these individualistic values, particularly in the context of ongoing failures to
+address existing healthcare disparities.32
+   Public health measures often leverage government intervention to achieve future-oriented
+outcomes, which can create ethical conﬂicts and tensions44 between individual rights and the
+responsibility to protect communities and nations.45 Upshur41,46 and Childress et al.47 outline
+principles and offer heuristics for decision-making that balance individual and public health
+concerns. Upshur also suggests principles such as transparency of decision-making before
+undertaking public health interventions, identifying the least restrictive means of protecting
+public health, determining which harms to individuals are justiﬁed (and why) in this pursuit,
+and providing reciprocity or reasonable compensation for individuals who experience such
+harms.41,46 Public health interventions should not infringe on fundamental human rights as
+expressed in international constitutional laws. Ideally, the interests of all groups will be
+considered before public health measures are implemented.
+   Childress and colleagues emphasize that no algorithmic solution to public health ethics
+will ever exist. Ongoing evaluation and intellectual engagement will always be necessary
+to maintain morally, and ethically, justiﬁable public health practices.47 These authors empha-
+size transparent communication and the need to consider both community and individual
+values, engaging with stakeholders rather than delivering dicta. Harms should be avoided
+actively. Distributive justice and transparency are necessary in the allocation of resources,
+as is procedural justice in determining the methods for decision-making. Individual rights
+must be respected, including those of autonomy, privacy, and conﬁdentiality. Trust must
+be developed and maintained through honesty, transparency in science and decision-
+making, as well as in the promises and commitments made to the public.
+   In the setting of healthcare delivery, clinical and public health ethics should be at the core
+of decision-making during emergencies, whether by physicians, researchers, public health
+workers, or policymakers.9,16 Unger et al.16 see challenges to this kind of thoughtful
+decision-making as arising in part from corporate health insurance algorithms that ignore pa-
+tient interests and limit physician autonomy in healthcare delivery. Drawing on published
+ethical tenets for medical care and public health, the authors suggest expanding existing
+ethical concepts, such as beneﬁcence, medical, and public health engagement, to better
+
+
+
+                  I. International regulatory environment to prevent, detect, and respond
+                                       Literature review and gap analysis                       25
+promote health equality as well as community and individual participation. The authors
+encourage physicians to remain aware of public health ethics but focus on their duties to pa-
+tients and communities through professional excellence, nonmaleﬁcence, and healthcare de-
+livery informed by scientiﬁc excellence as opposed to algorithms.9,16 During pandemics,
+healthcare workers often work in unhealthy conditions, exposed to disease risk and other
+personal harms, which can be worsened by poor policy decisions or misinformation spread
+through the media. Ethics guidance for GHS and pandemic responses must address these
+concerns, not only for individual healthcare providers but also proactively for health systems
+and communities.
+   Emergency Ethics: Public Health Preparedness and Response provides a helpful guide to ethics
+frameworks for preparedness, social justice, stockpiling, protecting vulnerable populations,
+engagement with the public, and research, as well as civic, personal, and professional ethical
+obligations.12 The authors also provide an overall framework for decision-making during
+public health emergencies. Speciﬁc advice includes recommendations to be concrete in ethical
+thinking, to enumerate ethical values affected in a given situation, to evaluate the response
+after the emergency has abated, and to resist unwarranted urgency.12 A successful implemen-
+tation of ethics in all settings, from the global to the individual health practitioner, is needed
+to ensure GHS. Ethics frameworks must also account for differences across national bound-
+aries and navigate foreign health policies that might emphasize national security concerns
+rather than support global health initiatives.15 The Nagoya Protocol on Access to Genetic Re-
+sources and the Fair and Equitable Sharing of Beneﬁts Arising from their Utilization to the Conven-
+tion on Biological Diversity,48 which entered into force for its signatories in 2014, by its very
+existence hints at a need for greater attention to ethics in decision-making, beneﬁt sharing,
+and social justice in the context of global disease surveillance (see Boxes 2.1 and 2.2). Surveil-
+lance burdens in countries already facing serious public health challenges also may create
+tensions between healthcare delivery to residents and the protection of health that can affect
+GHS.49 Being explicit about the frameworks that undergird international regulatory and legal
+agreements of relevance to GHS can provide a crucial bridge for more effective, cooperative,
+and ethical responses to global health threats.
+
+
+The legacy of colonialism: impact on GHS and ethics
+   GHS requires cooperation among nations and international organizations and also from
+communities and individuals. However, cooperation implies the interaction of equal part-
+ners. An unfortunate legacy of past colonialism and military conﬂict informs current power
+imbalances and other inequities, which negatively impacts the spirit of trust necessary to
+ensure GHS.8,9,50 COVAX, a pillar of the Access to COVID-19 Tools Accelerator, should
+have ensured access to COVID-19 vaccines to all people without reference to wealth, but vac-
+cine distribution instead favored the afﬂuent.51 COVID-19 responses illuminate a persistent
+legacy of colonialism that undermines agreements by governments, other organizations,
+and communities.52 With the growing call for equity in global health, existing health struc-
+tures and professionals must examine power asymmetry and its impact on health practice
+and GHS, to determine appropriate moral and ethics frameworks. Thus, calls have been
+made to “decolonize” global health.8
+
+
+
+
+                  I. International regulatory environment to prevent, detect, and respond
+26                                       2. Ethics and global health security
+
+
+
+
+                                                    BOX 2.1
+
+                                            Case study 1
+     Case study of Asian Avian                                   Trust began to erode in April 2006. Data
+     Inﬂuenza: Trust in international                        from Indonesian samples were presented
+     collaboration                                           publicly with little advance notice to the
+                                                             country, and coauthorship was offered only
+     Background                                              late in manuscript preparation. While
+        The Asian Avian Inﬂuenza A H5N1 virus                Indonesia deposited the then-available viral
+     is contagious and deadly among domestic                 sequences in a public databank, it decided to
+     poultry, other birds (and some animals).                test subsequent biospecimens itself and not to
+     H5N1 is endemic in some areas, most                     participate in the WHO system for case
+     commonly Southeast and East Asia. While                 conﬁrmation (although it continued to pro-
+     rare, cross-species transmission to humans              vide viral isolates for risk assessment). Later
+     can result in severe disease, pneumonia, res-           that year, an Australian company announced
+     piratory failure, and death, most typically in          its intention to develop and commercialize a
+     younger people. The ﬁrst human case was                 vaccine against H5N1 virus, using an Indo-
+     reported in 1997, and several outbreaks have            nesian viral strain. In January 2007, in the
+     occurred since.                                         absence of any international commitment to
+        In July 2005, Indonesia reported its ﬁrst            beneﬁt sharing, Indonesia decided to with-
+     case of human H5N1 and, consistent with                 hold further specimens.64
+     prevailing surveillance practices, sent clinical            The sovereign decision to withhold speci-
+     samples to two World Health Organization                mens from the global community that feared
+     (WHO) reference laboratories for conﬁrma-               an emerging pandemic prompted interna-
+     tion and risk assessment. From the ﬁrst                 tional attention to structuring a resolution.
+     isolation until December 2007, 116 cases were           On the one hand, data and specimen sharing
+     reported, some clustered, with an 81% case              of emerging viral threats is necessary to
+     fatality rate. In accordance with the 2005 In-          enable pandemic preparedness, and on the
+     ternational Health Regulations (IHR) and in             other, a system of fair reciprocity that results
+     deference to public health concerns,                    in health equity and global health security
+     Indonesia routinely shared early biological             must also result.65
+     specimens, particularly because it initially
+     did not have the capacity to detect H5N1                Observations
+     virus. Indonesia understood that neither the               Resource poor countries have few mech-
+     samples nor the viral genetic sequence would            anisms to ensure fair and equitable access to
+     be shared without their express permission,             medicines and vaccines for their populations.
+     and that there would be fair and equitable                 The breakdown of trust in international
+     beneﬁt sharing, consistent with Article 1963 of         collaboration can lead to signiﬁcant harm.
+     the principles of the multilateral Convention
+     on Biological Diversity treaty.
+
+
+
+
+                    I. International regulatory environment to prevent, detect, and respond
+                                         Literature review and gap analysis                                   27
+
+
+                                            BOX 2.1 (cont'd)
+
+
+    Key issues                                                  Meetings and negotiation resulted in
+       Whether viral isolates, capable of global            tentative agreements
+    transmission, are owned by any country is a                 What didn’t work?
+    topic of continued debate.                                  The commitment to consent and permis-
+       A transparent system that endorses data              sion of the contributing country for use, dis-
+    and biospecimen sharing for public health               tribution, and commercialization of viral
+    must be balanced by fair and equitable                  sequences was abrogated.
+    beneﬁt sharing for contributors.                            High resource countries and manufac-
+       Global health security depends upon                  turers failed to consider the needs of resource
+    timeliness and trust.                                   poor countries to partake in access to medi-
+                                                            cine and vaccines.
+    Interventions
+       Multiple international meetings of desig-            Recommendations
+    nated representatives were necessary to                    An international agreement, based on
+    advance any resolution to enable progress.              foundational ethical principles and address-
+                                                            ing global health security, should be devel-
+    Lessons learned
+                                                            oped, signed by all parties, and implemented.
+       What worked?
+                                                               A deﬁned process for timely resolution of
+       Unilateral action by a resource poor
+                                                            conﬂicts, misunderstandings, and challenges
+    country led to change and international
+                                                            should be developed.
+    recognition
+
+
+
+
+   The concept of GHS emerged from deﬁnitions of global health and tropical medicine estab-
+lished by groups whose membership came disproportionately from developed nations and
+powerful institutions.9,16 Access to medical care and public health beneﬁts arising from
+biomedical discoveries have been controlled and limited by those in power, frequently at
+the expense of vulnerable populations. Dramatic inequities in power and wealth threaten
+the goal of GHS. Indeed, existing ethics frameworks and agreements can perpetuate these im-
+balances, even when their stated aim is to address inequity.8,53 Imbalances like these also un-
+dermine attempts to develop an ethics framework upon which global health, and GHS,
+should rest. Even the evidence base for international health projects is dominated by funding
+and research from a limited number of powerful government and nongovernment organiza-
+tions,8 which may drown out or seek to control the voices of those often most affected by
+public health emergencies. The need exists to recognize the effects of past colonialism and
+decolonize global health at all levels, from the ethical to the pragmatic, if GHS is to be
+achieved.8 Thus, any ethics framework for GHS must seek to include and protect vulnerable
+and marginalized populations. Equity matters in pandemic preparedness and control; we
+have an ethical obligation to work toward greater equity worldwide.
+
+
+
+
+                    I. International regulatory environment to prevent, detect, and respond
+28                                        2. Ethics and global health security
+
+
+
+
+                                                     BOX 2.2
+
+                                             Case study 2
+     Successful surveillance                                  decision-makers and staff involved in sur-
+     implementation in low-resource                           veillance activities at various levels. The ca-
+     setting66                                                pacity of current surveillance systems was
+                                                              assessed, potential synergies were identiﬁed,
+     Background                                               and roles were clearly deﬁned. Following the
+        The IHR core surveillance and response                assessment, national action plan and relevant
+     capacity requirement entail that member                  tools were developed. Epidemiological and
+     states develop and maintain capabilities to              laboratory surveillance data were collected,
+     detect, assess, and report disease events to             processed, and reported to national and
+     WHO within 48 h of conﬁrmation. The WHO                  global levels in line with the WHO quality
+     consultation on the pandemic inﬂuenza A                  standards. To ensure sustainability, inﬂuenza
+     H1N1 2009 that affected over 214 countries               surveillance activity was implemented using
+     and caused over 18,449 deaths concluded                  Integrated     Disease     Surveillance    and
+     that the world was unprepared to respond to              Response (IDSR) infrastructure that promotes
+     pandemics partly due to inadequate global                integration of resources through the coordi-
+     surveillance and response capacity. Technical            nation and streamlining of common surveil-
+     and ﬁnancial support was provided for                    lance activities.
+     Strengthening Inﬂuenza Sentinel Surveillance                Advisory and technical support were
+     in Africa (SISA) project, which took place in            focused and provided with deliberate effort
+     2011.67                                                  to promote national leadership and full
+     Observations                                             engagement of local professionals for speciﬁc
+        Of the eight countries included in the                interim targets. Stable funding sources were
+     project, Sierra Leone was unique in having no            identiﬁed, with external support, to cover
+     inﬂuenza surveillance activity already in                core functions. Communication was a critical
+     place. Support was provided to implement                 element for success. Review meetings, budget
+     inﬂuenza sentinel surveillance (ISS) and                 updates, and resource assessments took place
+     improve epidemiological and virological data             on an ongoing basis. Updates were provided
+     collection and reporting through global da-              regularly to all stakeholders. Staff were
+     tabases. The health system in Sierra Leone               motivated      through      recognition    and
+     had only a small, trained workforce and                  nonmonetary incentives. National ownership
+     additional burdens to overcome, including a              was encouraged through early engagement
+     recently ended civil war and a lack of basic             of and routine communication with decision-
+     resources and infrastructure.                            makers.
+
+     Interventions                                            Lessons learned
+        The process began with engagement at                     The successful implementation of an ISS
+     national level to ensure the participation,              system in Sierra Leone was the result of many
+     trust, and conﬁdence in collaboration of                 factors, including the following:
+
+
+
+
+                     I. International regulatory environment to prevent, detect, and respond
+                                             Vision for the future                                            29
+
+
+                                          BOX 2.2 (cont'd)
+
+
+    • A systematic approach, national owner-                  stakeholders is critical for pandemics
+      ship, appropriate timing, and external                  response.
+      support are essential for rapid imple-
+                                                          Recommendations
+      mentation of surveillance activities for
+                                                          • Partners engagement that recognizes
+      early detection and data generation dur-
+                                                            local leadership, expertise, and knowl-
+      ing pandemics.
+                                                            edge yields better outcome.
+    • Monitoring with regular communication,
+                                                          • Clear communication and understanding
+      training/capacity building, and staff
+                                                            by participants of each other’s capabil-
+      recognition promotes motivation.
+                                                            ities, roles, and responsibilities are critical
+    • Improved relationship between decision-
+                                                            for efﬁcient implementation of activities.
+      makers, public health agencies, technical
+      experts, academics, and other
+
+
+
+
+                                      Vision for the future
+
+   A need to strengthen healthcare ethics always exists. Although ethics guidelines exist for
+the responsible conduct of health-related research,31,40 public health measures,16,46,47 and
+resource allocation in pandemic or epidemic situations,12 these existing guidelines have lim-
+itations. Existing guidelines should be evaluated and amended by appropriate groups to ac-
+count for situations of uncertainty like those encountered during recent epidemics and
+COVID-19. In addition to the ethical considerations reviewed above as related to public
+health and research ethics, guidelines for GHS ethics should consider nonpharmaceutical in-
+terventions; the ability of countries to manufacture and distribute needed medical supplies,
+vaccines, and medicines; equity and access; resource allocation; funding; and protection of
+healthcare workers and the public. Data and biospecimen sharing, publication ethics, access
+to the published literature, and effective communication with various stakeholders also
+should be included in this new ethics framework. Attention should be paid to addressing
+the needs of marginalized groups and ensuring inclusivity by seeking out input from margin-
+alized groups rather than simply delivering information. We believe that the WHO should
+exhibit leadership in this area.
+   A successful GHS ethics framework must balance multiple existing ethics frameworks and
+value systems. As suggested by Childress et al.,47 no algorithmic solutions for ethics in com-
+plex situations like public health will ever exist. The same is true for GHS: ongoing evaluation
+and intellectual engagement will always be necessary, not only because ethics must be
+considered in different situations but also because inconsistencies between the ethics frame-
+works of different disciplinary and practical ﬁelds must be balanced.12,47 An understanding
+of power relationships will be necessary and may be complicated by factors such as differ-
+ences in language, values, religious beliefs, gender, citizenship status, or even access to
+
+
+
+                  I. International regulatory environment to prevent, detect, and respond
+30                                     2. Ethics and global health security
+
+
+education and health information.54 Past histories of conﬂict and colonization also may affect
+GHS. Initiatives like One Health,55 which broadens the frame of ethical considerations to
+address the interface of human health, animal health, and the environment, include the hu-
+mane treatment of animals, food resources, safety and security, and the environmental haz-
+ards including chemicals and air pollution. Various good practice guidelines for clinical
+research,56 laboratory practice (especially regarding data and biospecimen sharing and the
+humane treatment of animals),57 and publications of such research58 should be better inte-
+grated into responses to health emergencies. Ideally, in any proposed model for GHS ethics,
+the more vulnerable or marginalized the population, the more attention should be paid to
+ensuring beneﬁcence and limiting harms.
+   An ethics framework for GHS can contribute to ongoing efforts to decolonize global
+health, or begin to undo the damage of past colonialism. Such efforts will require assessing
+current power dynamics and moving toward a more balanced, ethical, and equitable
+approach to healthcare, research, and public health interventions.8 An effective ethics frame-
+work for GHS must be compatible with current efforts to decolonize global health8 and to
+move from unbalanced systems and dynamics toward an equitable approach for global
+health. Funding and aid often foster dependencies that also operate to undermine the
+good. A prevailing prescriptive top-down approach, in which funders dictate priorities,
+does not advance health security (or GHS) or foster independence and self-reliance in local
+communities. A robust ethics framework for GHS should include requirements for sustained
+and meaningful community engagement that also supports independence.
+   We envision a future in which a transparent and explicit discussion of ethical principles
+informs the actions taken and decisions made in the various domains of GHS and global
+health, such as (but not limited to): clinical care, public health interventions, resource alloca-
+tion, and research. Communities will be meaningfully engaged in these endeavors and
+marginalized groups will be included. Adjustments to interventions and other plans will
+be made in response to feedback and changing situations, in order to limit harms to individ-
+uals, communities, and larger groups. Prior political histories will be examined to identify the
+causes of health inequalities and better address them. The public will have access to scientif-
+ically sound publications as well as research results and data, and health information will be
+made clear and accessible for audiences with differing access to health and scientiﬁc literacy.
+Technological advancements in communication and collaboration at distance can help foster
+communication and inclusivity.
+   Governments and regulators should transparently explain their decision-making, enumer-
+ating the ethical principles that informed any decision; such transparency should promote
+feedback and allow for revision of existing ethical principles when necessary. Scientiﬁc infor-
+mation and data should also be made available. The public posting of clinical trial results is
+legally required in the European Union, using language that is accessible to the public. This
+trend should continue more broadly, as should the use of plain language summaries of man-
+uscripts in biomedical journals. Plan S,59 which was implemented by some granting bodies to
+ensure that research results are freely available to the public, should encourage all researchers
+to use open access options. Anonymized and appropriately redacted data should be available
+for all marketed medicinal products, or products in widespread emergency use, for all indi-
+cations, so that scientists, patients, and communities have access to the research that informed
+
+
+
+
+                  I. International regulatory environment to prevent, detect, and respond
+                                             Vision for the future                            31
+the introduction of the product into the public health space. Greater investment in equitable
+access to the technology needed to access medical and scientiﬁc information is also needed.
+   Guidelines for transparency, publication management, peer review, editing, and even
+developing plain language summaries should present a coherent ethics framework that re-
+ﬂects public health needs and interests. To help the public understand this information,
+appropriate working groups should be identiﬁed to develop accessible communications for
+various audiences, including the public. To encourage manufacturers to consider the broader
+ethical impacts of their work, it may be helpful if responsible health authorities began to
+require a more considered ethics statement, in the spirit of the beneﬁts and risks conclusions
+of the Common Technical Document,60 that outlines the speciﬁc ethics framework(s) used in
+development program as part of regulatory submissions. Communication strategies should
+follow culture-centered approaches, which begin with authentic stakeholder engagement
+and consider how access to healthcare and personal agency can be promoted to overcome
+existing inequities.61e63
+   GHS will be impossible unless international organizations, regions, countries, and commu-
+nities address the expectations of their people regarding healthcare infrastructure and deliv-
+ery of care. Independent decision-making is required to meet the needs of diverse
+populations and individual citizens as well as to build healthcare infrastructure, develop
+appropriate science and research, and garner and distribute resources appropriately. Further,
+investments are needed in ethics education and infrastructures, including for ethics commit-
+tees, to assure respect for regional, national, and local values and perspectives. These perspec-
+tives must be acknowledged in decisions on health-related science, research, and medical
+interventions. Attention to training and education is needed at various relevant tiers such
+as preservice and in-service training for health professionals.
+   Different sectors and groups will naturally prioritize different activities. For instance,
+frontline healthcare workers retain a duty of care even in uncertain circumstances while
+research ethics committees must ensure that research studies are justiﬁed and well designed,
+however urgent the medical situation is. Our vision is that working groups of affected stake-
+holders will set reasonable ethical priorities for these sectors and groups, which will then be
+communicated honestly and clearly, debated openly, and subject to potential reconsideration
+and revision, if necessary. The working groups should be inclusive and representative of the
+structures and the heterogeneity of the populations affected. As many stakeholders as
+possible should be included and consulted to ensure that marginalized and previously colo-
+nized groups are not overlooked. Working groups should seek input broadly before making
+suggestions and include marginalized groups in their consultations. The areas to be
+addressed will include, but are not limited to: pandemic preparedness, nonpharmaceutical
+public health interventions, supply chain security, pharmaceutical and medical device
+manufacturing, access to healthcare, protection of healthcare workers, epidemiologic surveil-
+lance, access to vaccines and medicines, research conduct and integrity, corporate proﬁts on
+medicinal products during public health emergencies, and impacts on day-to-day life. In
+practice, gaps will be inevitable during health emergencies; for this reason, it will be vital
+for local governments and communities to have an opportunity to contextualize, communi-
+cate, and seek adjustments to public health interventions to avoid any compounding of
+harms.
+
+
+
+
+                  I. International regulatory environment to prevent, detect, and respond
+32                                    2. Ethics and global health security
+
+
+   Our vision will not be possible unless all people responsible for promoting GHS, from
+healthcare workers to corporations to national health authorities to the public, make a
+commitment to ongoing improvements, evaluation, and transparency in ethical thinking
+and decision-making. A good starting point will be the inclusion of a speciﬁc, considered,
+and evidence-based ethics framework in all healthcare delivery and public health policy
+statements as well as other forms of health documentation. Heuristics should be in place
+to help decision-makers consider ethical issues, including the short- and long-term beneﬁts
+and harms of suggested interventions and applicable ethical principles. The development
+of GHS policies, planning, and implementation of activities for pandemic preparedness
+and response should be based on values and ethical principles. These ethical principles
+should be derived from research ethics, medical ethics, public health ethics, and the ethics
+of public health emergencies while also adapted for GHS. Outcomes should support a just,
+inclusive, and comprehensive framework that embodies the principle of “health for all.”
+All existing GHS working groups and associated organizations should develop and add
+an ethics framework to their core documents, a framework aligned with IHR ethics recom-
+mendations as they are developed.
+   An honest and objective assessmentdinvolving the relevant stakeholdersdis needed to
+identify shortcomings and reﬁne approaches to achieve GHS. The following recommenda-
+tions should be considered.
+
+
+                                    Recommended actions
+
+• The IHR requires a single, consolidated, coherent framework for ethics in GHS, epi-
+  demics, pandemics, and international public health emergencies. Associated guidance
+  should provide speciﬁc examples and sufﬁcient nuance to guide practical application.
+  The international community should identify standing working groups to the WHO to
+  develop and continually evaluate such ethics frameworks and guidance in general and
+  adapted to speciﬁc situations. These frameworks should explain how to balance and
+  apply existing ethics guidelines within the context of GHS.
+• The working group(s) should include various stakeholders, including groups from front-
+  line healthcare providers to persons at health authorities, local governments, and com-
+  munity members, and patients. Representation from marginalized and vulnerable
+  groups is necessary within the working groups.
+• The working groups should identify and design a speciﬁc approach to GHS ethics that
+  balances existing ethical frameworks for research, public health, and health emergencies
+  to create frameworks for ethical conduct and decision-making that are suitable for un-
+  predictable or changing circumstances. Frameworks should be sufﬁciently ﬂexible to
+  limit harms in changing circumstances and should follow the “living document” model
+  of the Declaration of Helsinki and be subject to ongoing evaluation and revision.
+
+
+
+
+                 I. International regulatory environment to prevent, detect, and respond
+                                                      References                                                  33
+
+Considerations for the suggested actions
+• Data and biospecimen sharing, principles of reciprocity, and commitments to integrity
+  and the responsible conduct of research and transparency should be considered. Socio-
+  economic vulnerabilities should be accounted for to limit harmful consequences, like im-
+  pacts on livelihood, which also have important health consequences.
+• The ethics framework suggested by the working groups should indicate how various ac-
+  tors (such as healthcare providers, national laboratory managers, and regulators) should
+  prioritize actions, including resource allocation, with speciﬁc reference to existing ethics
+  and codes of conduct. Attention must be paid to the role of various corporate entities,
+  including healthcare insurance companies and pharmaceutical manufacturers, as well as
+  to the government sector.
+• All frameworks developed by these groups should be reviewed and revised on a regu-
+  lar, ongoing basis and not only in response to emergencies. A standing analysis and
+  adjudication board, able to do posthoc assessments of speciﬁc interventions and events,
+  would also be advisable.
+• Measures for transparent communication, information sharing, and access are also
+  needed for all the actions suggested. These communication measures might take a
+  culture-centered approach to address existing imbalances of power and access to
+  different kinds of resources that can impact day-to-day health as well as health
+  emergencies.
+
+
+References
+ 1. International Health Regulations. 2nd ed. 2005. https://www.who.int/publications/i/item/9789241580410.
+    (Accessed 06.06.2021).
+ 2. WHO Health security. https://www.who.int/health-topics/health-security/#tab¼tab_1. (Accessed 06.06.2021).
+ 3. US CDC. International Health Regulations (IHR) last reviewed; 2019 (Accessed 06.06.2021) https://www.cdc.gov/
+    globalhealth/healthprotection/ghs/ihr/index.html.
+ 4. Wong MC, Huang J, Wong SH, Yuen-Chun Teoh J. The potential effectiveness of the WHO International Health
+    Regulations capacity requirements on control of the COVID-19 pandemic: a cross-sectional study of 114 coun-
+    tries. J R Soc Med. 2021;114(3):121e131. https://doi.org/10.1177/0141076821992453.
+ 5. Tabbaa D. International Health Regulations and COVID-19 pandemic, challenges and gaps. Vet Ital.
+    2020;56(4):237e244. https://doi.org/10.12834/VetIt.2335.13296.1.
+ 6. Ravi SJ, Meyer D, Cameron E, Nalabandian M, Pervaiz B, Nuzzo JB. Establishing a theoretical foundation for
+    measuring global health security: a scoping review. BMC Publ Health. 2019;19(1):954. https://doi.org/
+    10.1186/s12889-019-7216-0.
+ 7. Global Health Security Index. 2021. https://www.ghsindex.org. (Accessed 06.06.2021).
+ 8. Eichbaum QG, Adams LV, Evert J, Ho MJ, Semali IA, van Schalkwyk SC. Decolonizing global health education:
+    rethinking institutional partnerships and approaches. Acad Med. 2021;96(3):329e335. https://doi.org/10.1097/
+    ACM.0000000000003473.
+ 9. Holst J. Global Health e emergence, hegemonic trends and biomedical reductionism. Glob Health. 2020;16(1):42.
+    https://doi.org/10.1186/s12992-020-00573-4.
+10. WHO Research ethics in international epidemic response: WHO technical consultation, Geneva, Switzerland,
+    2009: meeting report. https://apps.who.int/iris/handle/10665/70739. (Accessed 06.06.2021).
+11. WHO Ethical issues in pandemic inﬂuenza planning. https://www.who.int/teams/health-ethics-governance/
+    emergencies-and-outbreaks/pandemic-inﬂuenza. (Accessed 06.06.2021).
+12. Jennings B, Arras JD, Barrett DH, Ellis BA. Emergency Ethics: Public Health Preparedness and Response. Oxford Uni-
+    versity Press; 2016.
+
+
+
+
+                      I. International regulatory environment to prevent, detect, and respond
+34                                           2. Ethics and global health security
+
+13. Gopalan PD, Joubert IA, Paruk F, et al. The Critical Care Society of Southern Africa guidelines on the allocation
+    of scarce critical care resources during the COVID-19 public health emergency in South Africa. S Afr Med J.
+    2020;110(8):700e703.
+14. Wynia MK. Ethics and public health emergencies: encouraging responsibility. Am J Bioeth. 2007;7(4):1e4.
+    https://doi.org/10.1080/15265160701307613.
+15. Lencucha R. Cosmopolitanism and foreign policy for health: ethics for and beyond the state. BMC Int Health Hum
+    Right. 2013;13:29. https://doi.org/10.1186/1472-698X-13-29.
+16. Unger JP, Morales I, De Paepe P, Roland M. In defence of a single body of clinical and public health, medical
+    ethics. BMC Health Serv Res. 2020;20(Suppl 2):1070. https://doi.org/10.1186/s12913-020-05887-y.
+17. Ho A, Dascalu I. Global disparity and solidarity in a pandemic. Hastings Cent Rep. 2020;50(3):65e67. https://
+    doi.org/10.1002/hast.1138.
+18. Robson G, Gibson N, Thompson A, Benatar S, Denburg A. Global health ethics: critical reﬂections on the con-
+    tours of an emerging ﬁeld, 1977e2015. BMC Med Ethics. 2019;20(1):53. https://doi.org/10.1186/s12910-019-
+    0391-9.
+19. Yimer B, Ashebir W, Wolde A, Teshome M. COVID-19 and global health security: overview of the global health
+    security alliance, COVID-19 response, African countries’ approaches, and ethics. Disaster Med Public Health Prep.
+    2020:1e5. https://doi.org/10.1017/dmp.2020.360.
+20. Straetemans M, Buchholz U, Reiter S, Haas W, Krause G. Prioritization strategies for pandemic inﬂuenza vaccine
+    in 27 countries of the European Union and the Global Health Security Action Group: a review. BMC Publ Health.
+    2007;7:236. https://doi.org/10.1186/1471-2458-7-236.
+21. Walsh K. Case reports on dangerous infectious diseases: a review of patient consent. BMJ Mil Health.
+    2020;166(3):179e180. https://doi.org/10.1136/jramc-2018-000949.
+22. Adebamowo C, Bah-Sow O, Binka F, et al. Randomised controlled trials for Ebola: practical and ethical issues.
+    Lancet. 2014;384(9952):1423e1424. https://doi.org/10.1016/S0140-6736(14)61734-7.
+23. Lanini S, Ioannidis JPA, Vairo F, et al. Non-inferiority versus superiority trial design for new antibiotics in an era
+    of high antimicrobial resistance: the case for post-marketing, adaptive randomized controlled trials. Lancet Infect
+    Dis. 2019;19(12):e444ee451. https://doi.org/10.1016/S1473-3099(19)30284-1.
+24. North CM, Dougan ML, Sacks CA. Improving clinical trial enrollment e in the Covid-19 era and beyond. N Engl
+    J Med. 2020;383(15):1406e1408. https://doi.org/10.1056/NEJMp2019989.
+25. Sarwar S, Ilyas S, Khan BA, et al. Awareness and attitudes of research students toward dual-use research of
+    concern in Pakistan: a cross-sectional questionnaire. Health Secur. 2019;17(3):229e239. https://doi.org/
+    10.1089/hs.2019.0002.
+26. Ismail SJ, Hardy K, Tunis MC, Young K, Sicard N, Quach C. A framework for the systematic consideration of
+    ethics, equity, feasibility, and acceptability in vaccine program recommendations. Vaccine.
+    2020;38(36):5861e5876. https://doi.org/10.1016/j.vaccine.2020.05.051.
+27. Krubiner CB, Faden RR, Karron RA, et al. Pregnant women & vaccines against emerging epidemic threats: ethics
+    guidance for preparedness, research, and response. Vaccine. 2021;39(1):85e120. https://doi.org/10.1016/
+    j.vaccine.2019.01.011.
+28. Matlin SA, Depoux A, Schütte S, Flahault A, Saso L. Migrants’ and refugees’ health: towards an agenda of so-
+    lutions. Publ Health Rev. 2018;39(1). https://doi.org/10.1186/s40985-018-0104-9.
+29. Memish ZA, Al-Rabeeah AA. Public health management of mass gatherings: the Saudi Arabian experience with
+    MERS-CoV. Bull World Health Organ. 2013;91(12). https://doi.org/10.2471/BLT.13.132266, 899e899A.
+30. Salm M, Ali M, Minihane M, Conrad P. Deﬁning global health: ﬁndings from a systematic review and thematic
+    analysis of the literature. BMJ Glob Health. 2021;6(6), e005292. https://doi.org/10.1136/bmjgh-2021-005292.
+31. Adashi EY, Walters LB, Menikoff JA. The Belmont report at 40: reckoning with time. Am J Publ Health.
+    2018;108(10):1345e1348. https://doi.org/10.2105/AJPH.2018.304580.
+32. Karan A. How should global health security priorities be set in the global north and west? AMA J Ethics.
+    2020;22(1):E50eE54. https://doi.org/10.1001/amajethics.2020.50.
+33. Smith MJ, Upshur REG. Ebola and learning lessons from moral failures: who cares about ethics? Publ Health
+    Ethics. 2015;8(3):305e318. https://doi.org/10.1093/phe/phv028.
+34. Thomson S, Ip EC. COVID-19 emergency measures and the impending authoritarian pandemic. J Law Biosci.
+    2020;7(1):lsaa064. https://doi.org/10.1093/jlb/lsaa064.
+
+
+
+
+                      I. International regulatory environment to prevent, detect, and respond
+                                                       References                                                   35
+35. Lillywhite L. Medical services policy in respect of detainees: evolution and outstanding issues. BMJ Mil Health.
+    2021;167(1):23e26. https://doi.org/10.1136/jramc-2019-001156.
+36. Erfani P, Uppal N, Lee CH, Mishori R, Peeler KR. COVID-19 testing and cases in immigration detention centers,
+    AprileAugust 2020. JAMA. 2021;325(2):182e184. https://doi.org/10.1001/jama.2020.21473.
+37. Hellewell J, Abbott S, Gimma A, et al. Feasibility of controlling COVID-19 outbreaks by isolation of cases and
+    contacts. Lancet Global Health. 2020;8(4):e488ee496. https://doi.org/10.1016/S2214-109X(20)30074-7.
+38. Beauchamp T, Childress J. Principles of biomedical ethics: marking its fortieth anniversary. Am J Bioeth.
+    2019;19(11):9e12. https://doi.org/10.1080/15265161.2019.1665402.
+39. Moreno JD, Schmidt U, Joffe S. The Nuremberg code 70 years later. JAMA. 2017;318(9):795e796. https://
+    doi.org/10.1001/jama.2017.10265.
+40. World Medical Association. World Medical Association Declaration of Helsinki: ethical principles for medical
+    research involving human subjects. JAMA. November 27, 2013;310(20):2191e2194. https://doi.org/10.1001/
+    jama.2013.281053. PMID: 24141714.
+41. International Ethical Guidelines for Health-Related Research Involving Humans. 4th ed. Geneva: Council for Interna-
+    tional Organizations of Medical Sciences (CIOMS); 2016.
+42. van Delden JJM, van der Graaf R. Revised CIOMS international ethical guidelines for health-related research
+    involving humans. JAMA. 2017;317(2):135e136. https://doi.org/10.1001/jama.2016.18977.
+43. International Health Conference. Constitution of the World Health Organization. 1946. Bull World Health Organ.
+    2002;80(12):983e984.
+44. Faden RR, Shebaya S, Siegel AW. Distinctive challenges of public health ethics. In: The Oxford Handbook of Public
+    Health Ethics. 2019.
+45. Meier BM, Evans DP, Phelan A. Rights-based approaches to preventing, detecting, and responding to infectious
+    disease. Infect Dis N Millennium. 2020:217e253. https://doi.org/10.1007/978-3-030-39819-4_10.
+46. Upshur RE. Principles for the justiﬁcation of public health intervention. Can J Public Health. 2002;93(2):101e103.
+    https://doi.org/10.1007/BF03404547.
+47. Childress JF, Faden RR, Gaare RD, et al. Public health ethics: mapping the terrain. J Law Med Ethics.
+    2002;30(2):170e178. https://doi.org/10.1111/j.1748-720x.2002.tb00384.x.
+48. The Nagoya Protocol on Access and Beneﬁt-sharing. https://www.cbd.int/abs/. (Accessed 07.06.2021).
+49. Youde J. Biopolitical Surveillance and Public Health in International Politics. Springer; 2010 (Accessed 07.06.2021)
+    https://link.springer.com/chapter/10.1057%2F9780230104785_7.
+50. Juran L, Trivedi J, Kolivras KN. Considering the “public” in public health: popular resistance to the Smallpox
+    Eradication Programme in India. Indian J Med Ethics. 2017;2(2):104e111. https://doi.org/10.20529/
+    ijme.2017.025.
+51. Gavi. COVAX Explained; 2020 (Accessed 11.01.2021) https://www.gavi.org/vaccineswork/covax-explained.
+52. Time, COVAX Was a Great Idea, But Is Now 500 Million Doses Short of Its Vaccine Distribution Goals. What
+    Exactly Went Wrong? 2021. https://time.com/6096172/covax-vaccines-what-went-wrong/. (Accessed
+    11.01.2021).
+53. Foucault M. The Birth of the Clinic. 3rd ed. Routledge; 2003. https://doi.org/10.4324/9780203715109.
+54. Witter S, Govender V, Ravindran TKS, Yates R. Minding the gaps: health ﬁnancing, universal health coverage
+    and gender. Health Policy Plan. 2017;32(suppl_5):v4ev12. https://doi.org/10.1093/heapol/czx063.
+55. WHO. One Health; 2007 (Accessed 06.12.2021) https://www.who.int/news-room/q-a-detail/one-health.
+56. Corneli A, Forrest A, Swezey T, Lin L, Tenaerts P. Stakeholders’ recommendations for revising good clinical
+    practice. Contemp Clin Trials Commun. 2021;22, 100776. https://doi.org/10.1016/j.conctc.2021.100776.
+57. Bolon B, Baze W, Shilling CJ, Keatley KL, Patrick DJ, Schafer KA. Good laboratory practice in the academic
+    setting: fundamental principles for nonclinical safety assessment and GLP-compliant pathology support when
+    developing innovative biomedical products. ILAR J. 2018;59(1):18e28. https://doi.org/10.1093/ilar/ily008.
+58. Battisti WP, Wager E, Baltzer L, et al. Good publication practice for communicating company-sponsored medical
+    research: GPP3. Ann Intern Med. 2015;163(6):461e464. https://doi.org/10.7326/M15-0288.
+59. Plan S Making full and immediate Open Access a reality. https://www.coalition-s.org. (Accessed 08.09.2021).
+60. a ICH. ICH M4E(R2). Revision of M4E Guideline on Enhancing the Format and Structure of Beneﬁt-Risk Information in
+    ICH Efﬁcacy M4E; 2016. https://database.ich.org/sites/default/ﬁles/M4E_R2__Guideline.pdf. Accessed
+    August 21, 2022;
+    b Dutta MJ. Communicating Health: A Culture-Centered Approach. Polity; 2008.
+
+
+
+
+                      I. International regulatory environment to prevent, detect, and respond
+36                                          2. Ethics and global health security
+
+61. Dutta MJ. Decolonizing communication for social change: a culture-centered approach. Commun Theor.
+    2015;25(2):123e143.
+62. Dutta MJ. Culture-centered approach in addressing health disparities: communication infrastructures for sub-
+    altern voices. Commun Methods Meas. 2018;12(4):239e259.
+63. Convention on Biological Diversity. Article 19. Handling of Biotechnology and Distribution of its Beneﬁts; 2006
+    (Accessed 08.01.2021) https://www.cbd.int/convention/articles/?a¼cbd-19.
+64. Sedyaningsih ER, Isfandari S, Soendoro T, Supari SF. Towards mutual trust, transparency and equity in virus
+    sharing mechanism: the avian inﬂuenza case of Indonesia. Ann Acad Med Singapore. 2008;37(6):482e488.
+65. CIDRAP. Indonesia details reasons for withholding H5N1 viruses; July 15, 2008 (Accessed 08.01.2021) https://www.
+    cidrap.umn.edu/news-perspective/2008/07/indonesia-details-reasons-withholding-h5n1-viruses.
+66. Kebede S, Conteh IN, Steffen CA, et al. Establishing a national inﬂuenza sentinel surveillance system in a limited
+    resource setting, experience of Sierra Leone. Health Res Pol Syst. 2013;11(22). https://doi.org/10.1186/1478-4505-
+    11-22.
+67. Steffen C, Debellut F, Gessner BD, et al. Improving inﬂuenza surveillance in sub-Saharan Africa. Bull World
+    Health Organ. 2012;90(4):301e305. https://doi.org/10.2471/BLT.11.098244.
+
+
+
+
+                      I. International regulatory environment to prevent, detect, and respond
+

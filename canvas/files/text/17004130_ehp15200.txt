@@ -1,0 +1,1295 @@
+Research
+
+Understanding the Effectiveness of Water, Sanitation, and Hygiene Interventions: A
+Counterfactual Simulation Approach to Generalizing the Outcomes of Intervention
+Trials
+Andrew F. Brouwer,1 Mondal H. Zahid,1 Marisa C. Eisenberg,1 Benjamin F. Arnold,2,3 Sania Ashraf,4
+Jade Benjamin-Chung,5,6 John M. Colford Jr.,7 Ayse Ercumen,8 Stephen P. Luby,9 Amy J. Pickering,10
+Mahbubur Rahman,11,12 Alicia N.M. Kraay,13 Joseph N.S. Eisenberg,1* and Matthew C. Freeman14*
+1
+  Department of Epidemiology, University of Michigan, Ann Arbor, Michigan, USA
+2
+  Francis I. Proctor Foundation, University of California, San Francisco, San Francisco, California, USA
+3
+  Department of Ophthalmology, University of California, San Francisco, San Francisco, California, USA
+4
+  Environmental Interventions Unit, Infectious Disease Division, The International Centre for Diarrhoeal Disease Research, Bangladesh (icddr,b), Dhaka, Bangladesh
+5
+  Department of Epidemiology and Population Health, Stanford University, Stanford, California, USA
+6
+  Chan Zuckerberg Biohub, San Francisco, California, USA
+7
+  School of Public Health, University of California Berkeley, Berkeley, California, USA
+8
+  Department of Forestry and Environmental Resources, North Carolina State University, Raleigh, North Carolina, USA
+9
+  Division of Infectious Diseases and Geographic Medicine, Stanford University, Stanford, California, USA
+
+
+
+
+                                                                                                                                                                     Downloaded from pubs.​acs.​org/​evhpaz/​article-pdf/​doi/​10.​1289/​EHP15200/​66002761/​ehp15200.​pdf by guest on 22 September 2026
+10
+   Department of Civil and Environmental Engineering, University of California Berkeley, Berkeley, California, USA
+11
+   Environmental Health and WASH, Health System and Population Studies Division, International Center for Diarrhoeal Disease Research, Bangladesh
+(icddr,b), Dhaka, Bangladesh
+12
+   Global Health and Migration Unit, Department of Women’s and Children’s Health, Uppsala University, Uppsala, Sweden
+13
+   Institute for Disease Modeling, Global Health Division of the Bill & Melinda Gates Foundation, Seattle, Washington, USA
+14
+   Rollins School of Public Health, Emory University, Atlanta, Georgia, USA
+
+
+BACKGROUND: While water, sanitation, and hygiene (WASH) interventions can reduce diarrheal disease, many large-scale trials have not found the
+expected health gains for young children in low-resource settings. Evidence-based guidance is needed to improve interventions and remove barriers
+to diarrheal disease reduction.
+OBJECTIVES: We aimed to estimate how sensitive WASH intervention eﬀectiveness was to underlying contextual and intervention factors in the
+WASH Beneﬁts (WASH-B) Bangladesh cluster-randomized controlled trial.
+METHODS: The investigators measured diarrheal prevalence in children enrolled in the WASH-B trial at three time points approximately 1 year apart
+(n = 17,187 observations). We developed a susceptible–infectious–susceptible model with transmission across multiple environmental pathways and
+evaluated each of four interventions [water (W), sanitation (S), hygiene (H), and nutrition (N) applied individually and in combination], compliance
+with interventions, and the impact of individuals not enrolled in the study. Leveraging a set of mechanistic parameter combinations ﬁt to the WASH-B
+Bangladesh trial using a hybrid Bayesian sampling-importance resampling and maximum-likelihood estimation approach, we simulated trial outcomes
+under counterfactual scenarios to estimate how changes in six WASH factors (preexisting WASH conditions, disease transmission potential, intervention
+compliance, intervenable fraction of transmission, intervention eﬃcacy, and community coverage) impacted intervention eﬀectiveness.
+RESULTS: Increasing community coverage had the greatest impact on intervention eﬀectiveness (e.g., median increases in eﬀectiveness of 34.0 and
+45.5 percentage points in the WSH and WSHN intervention arms when increasing coverage to 20%). The eﬀect of community coverage on eﬀective-
+ness depended on how much transmission was along pathways not modiﬁed by the interventions. Intervention eﬀectiveness was reduced by lower lev-
+els of preexisting WASH conditions or increased baseline disease burden. Individual interventions had complementary but not synergistic eﬀects
+when combined.
+DISCUSSION: To realize the expected health gains, future WASH interventions must address community coverage and transmission along pathways
+not traditionally covered by WASH. The eﬀectiveness of individual-level WASH improvements is reduced more the further the community is from
+achieving the coverage needed for herd protection. https://doi.org/10.1289/EHP15200
+
+
+Introduction                                                                       ﬂuids, fomites, food, ﬂies, and fauna, as summarized in the classic
+Enteric diseases, primarily spread through contact with fecal con-                 “F-diagram.”6 Studying and preventing diarrheal disease is com-
+tamination in the environment (e.g., water, surfaces, and food), are               plicated because a diverse array of pathogens can cause similar
+one of the leading causes of morbidity and mortality in young chil-                symptoms,7,8 pathogens can exploit multiple transmission path-
+dren.1 Nearly 500,000 children under 5 years of age die from diar-                 ways, and asymptomatic infections can contribute to the commu-
+rheal disease globally each year,2,3 and it is hypothesized that                   nity pathogen burden.9
+repeated subclinical infections may lead to stunted growth.4 Much                      Diarrheal disease is greatly reduced in communities with robust
+of this burden is in low- and middle-income countries (LMICs).5                    water, sanitation, and hygiene (WASH) infrastructure, with mutu-
+Enteric pathogens are transmitted by myriad pathways, including                    ally reinforcing levels of community and individual protection.10
+
+
+  *
+    These authors contributed equally to this work.                                  Received 20 April 2024; Revised 3 December 2024; Accepted 4 December
+  Address correspondence to Andrew F. Brouwer, Department of Epidemiology,         2024; Published 20 December 2024.
+University of Michigan, 1415 Washington Heights, Ann Arbor, MI 48109 USA.            Note to readers with disabilities: EHP strives to ensure that all journal
+Telephone: (734) 764-7373. Email: brouweaf@umich.edu                               content is accessible to all readers. However, some ﬁgures and Supplemental
+  Supplemental Material is available online (https://doi.org/10.1289/EHP15200).    Material published in EHP articles may not conform to 508 standards due to
+  A.N.M.K.’s contributions were directly funded by the Bill & Melinda Gates        the complexity of the information being presented. If you need assistance
+Foundation and not as part of the foundation grant to the authors. All other       accessing journal content, please contact ehpsubmissions@niehs.nih.gov. Our
+authors declare no conﬂicts of interest.                                           staﬀ will work with you to assess and meet your accessibility needs within 3
+  Conclusions and opinions are those of the individual authors and do not          working days.
+necessarily reﬂect the policies or views of EHP Publishing or the National
+Institute of Environmental Health Sciences.
+
+
+Environmental Health Perspectives                                          127003-1                                                     132(12) December 2024
+Household-level WASH improvements can result in considerable              an intervention arm compared to the control arm, depends on six
+reductions in diarrheal disease burden in LMICs, and many WASH            WASH factors:
+interventions—such as improved latrines and handwashing with                 • Preexisting WASH conditions: Our model accounts for the
+soap—have demonstrable eﬃcacy to reduce fecal exposure.11 A                    fact that a fraction of the population may have already had
+recent meta-analysis by Wolf et al. of WASH intervention random-               WASH infrastructure comparable to that provided by an
+ized controlled trials (RCTs) highlighted that WASH interventions              intervention trial.
+reduce diarrhea in children in low-resource settings.11 However,             • Disease transmission potential: Our model accounts for the base-
+there is substantial heterogeneity in the eﬀect estimates across the           line disease prevalence through the basic reproduction number
+studies, and many large-scale trials reported less-than-expected or            R0 , a summary measure of the disease transmission potential.
+null results.12–18 In particular, the results of the WASH Beneﬁts              Note that, given the values of the other WASH factors, there is a
+(WASH-B) Bangladesh and Kenya trials and the Sanitation                        one-to-one correspondence between the disease prevalence and
+Hygiene Infant Nutrition Eﬃcacy (SHINE) trial, all of which                    the basic reproduction number. In this counterfactual analysis,
+found no impact of WASH on linear growth but some mixed                        we parameterized the model using the baseline disease preva-
+eﬀects on diarrhea, were particular subjects of substantial dis-               lence rather than R0 , as it is what intervention trials measure.
+cussion in the literature.19–23 The suboptimal performance of                • Intervention compliance: Our model accounts for both inter-
+the interventions in these trials is likely due to a combination of            vention ﬁdelity (whether the intervention was delivered) and
+                                                                               adherence (whether participants used the intervention), deﬁn-
+
+
+
+
+                                                                                                                                                   Downloaded from pubs.​acs.​org/​evhpaz/​article-pdf/​doi/​10.​1289/​EHP15200/​66002761/​ehp15200.​pdf by guest on 22 September 2026
+multiple factors, including incomplete blocking of all transmis-
+sion pathways (low intervenable fraction, also called complete-                ing compliance as the fraction of participants assigned to and
+ness), inadequate community coverage of the intervention, or a                 using an intervention.
+lack of intervention compliance or eﬃcacy.20,24 Additionally, a              • Intervenable fraction of transmission: Any individual inter-
+community’s preexisting WASH conditions and baseline dis-                      vention targets at least one, but often not all, of the transmis-
+ease burden can also impact the real-world intervention eﬀec-                  sion pathways that pathogens exploit. Our model accounts
+tiveness.20,24 Assessing which factors are the largest barriers to             for how much transmission was along pathways that the
+diarrheal disease reduction will aid policymakers, practitioners, and          intervention attenuated (even if imperfectly) and how much
+researchers in deciding how best to invest in WASH programs and                even a perfect intervention would not have aﬀected. The
+design the next generation of programs and trials.19–25                        intervenable fraction will diﬀer for diﬀerent pathogens and
+    RCTs are considered the gold-standard for estimating causal                thus will depend on the distribution of pathogens in the local
+relationships, and they are rigorous assessments of a particular inter-        context of a given trial.
+vention within a particular context at a particular point in time. But,      • Intervention eﬃcacy: Our model accounts for the fact that
+their ﬁndings do not necessarily generalize to other contexts or con-          interventions do not result in perfect reduction of transmis-
+ditions—e.g., diﬀerent populations, disease burdens, pathogens,                sion or shedding.
+transmission pathways, and intervention ﬁdelity and adherence—               • Community coverage fraction: Intervention trials typically
+when there are eﬀect modiﬁers that vary across ﬁeld settings and               only provide the intervention to a subset of the population.
+intervention implementations.21,24 Mechanistic infectious disease              Our model accounts for the fact that only a fraction of the
+transmission models, unlike meta-analyses, have the potential                  population may be enrolled in a trial.
+to generalize ﬁndings by directly accounting for these location-              In this analysis, we use a multi-intervention version of the
+speciﬁc contexts and conditions, exploring counterfactual ques-           model to investigate outcomes in the WASH-B Bangladesh RCT
+tions through simulation of alternate scenarios, and developing           speciﬁcally. In prior work, we demonstrated how to ﬁnd mecha-
+location-speciﬁc programmatic targets. This approach is used              nistic parameter sets that were consistent with individual-level
+extensively in other contexts to assess public health interven-           diarrheal outcomes.31 Here, we used these mechanistic parameter
+tions or counterfactual conditions.26–28 A mechanistic, counter-          sets to simulate what intervention eﬀectiveness would have been
+factual approach could lead to better-targeted public health WASH         in each of the WASH-B Bangladesh trial arms under each of six
+interventions, policy recommendations, and ﬁeld trials.29,30              counterfactuals corresponding to the six WASH factors above,
+    The aims of this work are to evaluate hypotheses about what           accounting for uncertainty in the parameters underlying the real
+led to the suboptimal reductions in diarrhea among intervention           data (original scenario). By simulating what the intervention
+households in an RCT (WASH-B Bangladesh) using a compart-                 eﬀectiveness would have been in the trial under alternate circum-
+mental transmission model and to provide a framework to support           stances, we evaluated the extent to which each factor may have
+improved planning of WASH interventions and context-speciﬁc               contributed to the observed outcomes.
+WASH programming. We previously developed a model frame-
+work accounting for multiple environmental transmission path-             Data
+ways, shared environments, preexisting WASH conditions, and               The WASH-B Bangladesh trial was a cluster-randomized trial of
+adherence to multiple interventions and applied it to the empirical       the eﬀectiveness of water, sanitation, hygiene, and nutrition
+trial data.31 In this analysis, we leverage that framework to gener-      interventions, alone and in combination, on diarrhea prevalence
+ate thousands of combinations of coverage, intervention eﬃcacy,           and linear growth.15 The study followed one or more target chil-
+and transmission pathway strengths that could reasonably underlie         dren born after enrollment, as well as any other children in the
+the trial results and then simulate how intervention eﬀectiveness         compound who were under age 3 at Enrollment. The investigators
+would have been diﬀerent under alternate scenarios.                       measured (child–guardian-reported, past-seven-day, all-cause) diar-
+                                                                          rheal prevalence in these children at three time points approxi-
+Methods                                                                   mately 1 year apart (enrollment, year 1, and year 2), comparing
+                                                                          mean diarrheal prevalence in years 1 and 2 in each arm to the con-
+Summary of Approach                                                       trol arm. Households in the study area were typically organized
+In prior work, we developed a general compartmental transmis-             into compounds in which a patrilineal family shared a common
+sion model framework to explain the outcomes of an RCT.31                 space and resources, such as a water source and latrine. A total of
+This model framework accounted for how the eﬀectiveness of an             5,551 compounds were enrolled, contingent on having a pregnant
+intervention, i.e., the observed reduction in diarrhea prevalence in      woman in her second trimester residing in the compound during
+
+
+Environmental Health Perspectives                                   127003-2                                            132(12) December 2024
+the enrollment period. These compounds were grouped into 720              or preexisting WASH condition. Analogously, we denoted the
+clusters. Each cluster was assigned to one of seven arms testing com-     fraction of the population that was infected analogously by Ii .
+binations of four interventions: water chlorination (W), a double-pit,    Each cluster was simulated separately. The populations with reg-
+pour-ﬂush improved latrine (S), handwashing with soap and water           ular and attenuated exposure were modeled in every cluster simu-
+(H), and supplementary nutrition sachets (N). The control arm (C)         lation, accounting for the fraction of the population a) enrolled in
+consisted of 180 compounds, while 90 were assigned to each of the         the study [the community coverage (x)], b) with preexisting
+water (W); sanitation (S); handwashing (H); nutrition (N); combined       WASH conditions ðq0 Þ, and c) complying with the intervention
+water, sanitation, and handwashing (WSH); and all interventions           ðqÞ. Note that q0 and q were vectors of length 16 that each sum to
+(WSHN) arms. Intervention compliance, as deﬁned by the investiga-         1; i.e., everyone was categorized into one of the 16 exposure
+tors, was high—80% or higher in years 1 and 2 in all arms that            groups. For each cluster, the overall fraction of the population in
+received the corresponding intervention.15,32 Speciﬁc details on trial    each exposure group (n) was given by the vector:
+design, interventions, and results are published elsewhere.15,33 We
+assessed whether any individual was using an intervention or a sub-                              n = ð1 − xÞq0 + xq:                      (1)
+stantively equivalent preexisting WASH condition through four indi-
+                                                                               That is, the fraction of the population enrolled in the study
+cators deﬁned and assessed by the investigators at each time point:
+                                                                          ðxÞ followed the intervention compliance distribution of expo-
+detection of free chlorine in drinking water (W), observation of a la-
+                                                                          sure groups ðqÞ, and the fraction of the population not enrolled
+
+
+
+
+                                                                                                                                                 Downloaded from pubs.​acs.​org/​evhpaz/​article-pdf/​doi/​10.​1289/​EHP15200/​66002761/​ehp15200.​pdf by guest on 22 September 2026
+trine with a functional water seal (S), observation of a handwashing
+                                                                          ð1 − xÞ followed the preexisting WASH condition distribution of
+station with soap and water (H), and caregiver report of child con-
+                                                                          exposure groups ðq0 Þ. In the control arm, q = q0 .
+sumption of at least 50% of nutrition sachets consumed (N). The W
+                                                                               In this model, the environment was partitioned into the three
+and H interventions were intended for the households of the target
+                                                                          environmental pathways: water ðEw Þ, fomites and hands ðEf Þ, and
+children, but we were not able to determine the household of each
+                                                                          all other pathways ðEo Þ. We assumed that chlorination reduced
+child within the compound. For this analysis, we assumed that nontar-
+                                                                          transmission along the water pathway, sanitation reduced shedding
+get children were covered by the interventions; we expect any misspe-
+                                                                          into the water pathway, handwashing reduced transmission along
+ciﬁcation to attenuate the estimated eﬃcacy of the W and H
+                                                                          the fomite pathway, and nutrition reduced susceptibility (transmis-
+interventions.15 We removed individuals with negative reported ages
+                                                                          sion) for all three pathways. For each of the three pathways j, an
+(n = 2), missing reported diarrhea (n = 2,745), or missing any of the
+                                                                          environmental compartment Ej was characterized by shedding into
+four use indicators (n = 2,660), which left 17,187 individual observa-
+                                                                          the environment ðaj Þ, the decay of pathogens in the environment
+tions (76% of the original sample) over the three surveys. The WASH
+                                                                          ðnj Þ, and the transmission of pathogens from the environment to
+Beneﬁts Bangladesh data is publicly available at https://osf.io/tprw2/.
+                                                                          susceptible individuals ðbj Þ. The relative magnitude of shedding
+                                                                          into Ej and relative transmission from Ej for the attenuated com-
+Ethics                                                                    pared to the exposed populations were given by /aj and /bj ,
+This secondary analysis of publicly available data was determined         respectively. We also accounted for the possibility that the preex-
+to be not regulated as human subjects research by the University of       isting conditions were less eﬃcacious than the RCT intervention.
+Michigan institutional review board (HUM00260701).                        Once infected, individuals cleared the infection at rate c.
+                                                                               The SISE-RCT parameters are given in Table 1, and the
+Model                                                                     model diagram of the multi-intervention SISE-RCT is given in
+Our compartmental transmission model, denoted SISE-RCT, is a              Figure 1, although only two of the sixteen diﬀerent exposure
+susceptible–infectious–susceptible (SIS) model with transmission          populations are shown. The full equations are given below
+through environmental (E) compartments and simulated to steady            (Equation 2). A transmission term bj Ej denotes transmission
+state to approximate an RCT.31 The SISE-RCT model accounts                from the environmental pathway j. The transmission term bj Ej
+for the six key mechanistic factors underlying the WASH RCT               was attenuated by /bj only for people in an attenuated expo-
+outcomes described above.                                                 sure group ðSi Þ using an intervention or preexisting condition
+     As discussed in the Data section above, the WASH-B Bangladesh        that reduced transmission from pathway j, and contamination
+trial included 720 clusters of households, each assigned to one of        of that environmental pathway was attenuated by /aj only for
+seven arms (control, W, S, H, N, WSH, WSHN). We extended the              infectious people in an exposure group ðIi Þ using an intervention
+single-intervention SISE-RCT model to a multi-intervention model          or preexisting condition that reduced shedding into pathway j. In
+by accounting for transmission across three environmental pathways        the following equations, the subscripts w, f, and o represent the
+(water, fomites and hands, and all others combined), four interven-       water, fomites and hands, and other pathways, respectively. The
+tions applied individually (W, S, H, N) and in combination (WSH,          subscripts 0, W, S, H, N, and any combinations represent the expo-
+WSHN), and individual-level compliance with interventions or preex-       sure groups as deﬁned above. Parameters, q and q0 do not show
+isting conditions. In brief, we modeled each of the 720 clusters with     up in these equations but were accounted for in the constraints, as
+susceptible and infectious compartments for each of 24 = 16 combina-      discussed below. For brevity, we omit the dS  dt equations, each of
+                                                                                                                          i
+
+
+tions of interventions/conditions depending on household compliance;      which is given by dt = − dt for the corresponding subpopulation.
+                                                                                             dSi     dIi
+
+i.e., in every cluster, we modeled the infection prevalence for each                    dI0                      
+combination of having or not having each intervention or equivalent                        = bw Ew + bf Ef + bo Eo S0 − cI0 ,
+preexisting WASH condition. For example, for a cluster in the WSH                       dt
+arm, we estimated how many people were not using any interventions,
+how many were using W only, how many were using S only, and etc.,
+and what the infection prevalence was among each group given their              dIW                                
+                                                                                    = ubw ,W × bw Ew + bf Ef + bo Eo SW − cIW ,
+collective interaction through the shared environments.                          dt
+     Speciﬁcally, for a given cluster, we denoted the fraction of the
+population that was susceptible to infection and was using inter-
+vention(s) or preexisting WASH condition(s) i in f0,W, S, H, N,                         dIS                      
+                                                                                           = bw Ew + bf Ef + bo Eo SS − cIS ,
+WS, . . . , WSHNg as Si , where 0 indicates the use of no intervention                  dt
+
+Environmental Health Perspectives                                   127003-3                                           132(12) December 2024
+Table 1. Parameters of the SISE-RCT model.                                                              Attenuated exposure population
+Parameter                          Definition                           Median value
+q0               Baseline WASH conditions (fraction of                        —
+                                                                                                                              Recovery
+                    individuals in the community with
+                    intervention-level WASH                                                              Si          Transmission                 Ii
+                    infrastructure)
+q                Compliance (fraction of individuals in                       —
+                    intervention arm using intervention)                                       Pathogen                                                     Pathogen
+R0               Transmission potential (basic reproduc-                   1.10                 pick-up                                                     shedding
+                    tion number)
+pc              Baseline disease prevalencea                              6.9%
+R0,w =R0         Fraction of transmission along the water                  0.23
+                    pathway
+R0,f =R0         Fraction of transmission along the                        0.25
+                                                                                                                                Environmental
+R0,f =R0
+                    fomite and hands pathway
+                 Fraction of transmission on pathways                      0.52
+                                                                                                 Ew                  Ef           pathways                  Eo
+                    not intervened on (i.e., 1 minus the
+                    intervenable fraction)
+1 − ua                                                                                                                                                         Pathogen
+
+
+
+
+                                                                                                                                                                               Downloaded from pubs.​acs.​org/​evhpaz/​article-pdf/​doi/​10.​1289/​EHP15200/​66002761/​ehp15200.​pdf by guest on 22 September 2026
+                 Intervention efficacy for reducing shed-                  0.23 (S)
+                    ding (S, sanitation intervention)                                                                                                           decay
+1 − ub           Intervention efficacy for reducing trans-            0.44 (W), 0.33
+                    mission (W, water; H, hygiene; N,                    (H), 0.16 (N)
+                    nutrition interventions)
+x                Community coverage fraction (fraction                     5.4%
+                    of community included in the inter-
+                    vention trial)                                                                       S0                                       I0
+Note: The SISE-RCT model is a compartmental susceptible–infectious–susceptible
+(SIS) model with transmission through environmental (E) compartments and simulated
+to steady state to approximate a randomized controlled trial (RCT). The median value
+column denotes the median values for the multi-intervention model. Parameters q0 and
+                                                                                                          Regular exposure population 0
+q do not have median values because they are determined by the data. —, no data;             Figure 1. SISE-RCT model diagram with one attenuated exposure population
+WASH, water, sanitation, and hygiene.
+a                                                                                            and a regular exposure population interacting through shared environments.
+ Baseline disease prevalence is technically a model output, but we treat it as a parameter
+because it has a 1-to-1 correspondence with R0 given the other parameters.                   The SISE-RCT model is a compartmental susceptible–infectious–susceptible
+                                                                                             (SIS) model with transmission through environmental (E) compartments and
+                                                                                             simulated to steady state to approximate a randomized controlled trial (RCT).
+                                                                                             The black lines denote infection and recovery, the blue lines denote shedding
+           dIH                                                                             from infectious individuals into environmental compartments, the gray lines
+               = bw Ew + ubf ,H × bf Ef + bo Eo SH − cIH ,                                   denote pick-up of pathogens from the environment by susceptible individuals,
+            dt
+                                                                                             and the orange lines denote environmental pathogen decay. Si and Ii denote sus-
+                                                                                             ceptible and infectious fraction of the attenuated exposure population, and S0
+           dIN                              
+               = ub,N × bw Ew + bf Ef + bo Eo SH − cIH ,                                     and I0 denote susceptible and infectious fraction of the regular exposure popu-
+            dt                                                                               lation. Ew , Ef , and Eo denote environmental pathways for water, fomites and
+                                                                                             hands, and all other pathways. This ﬁgure was adapted from Figure 2 of
+       dIWS                                                                                Brouwer et al.31 In this multi-intervention analysis, we included 15 diﬀerent
+           = ubw ,W × bw Ew + bf Ef + bo Eo SWS − cIWS ,                                     attenuated exposure populations alongside the regular exposure population, all
+        dt                                                                                   interacting through the shared environments.
+
+      dIWH                                        
+          = ubw ,W × bw Ew + ubf ,H × bf Ef + bo Eo SWH − cIWH ,                                                                                  
+       dt                                                                                    dIWHN
+                                                                                                   = ub,N × ubw ,W × bw Ew + ubf ,H × bf Ef + bo Eo SWHN − cIWHN ,
+                                                                                               dt
+      dIWN                                       
+           = ub,N × ubw ,W × bw Ew + bf Ef + bo Eo SWN − cIWN ,                                  dISHN                                       
+       dt                                                                                              = ub,N × bw Ew + ubf ,H × bf Ef + bo Eo SSHN − cISHN ,
+                                                                                                   dt
+         dISH                               
+             = bw Ew + ubf ,H × bf Ef + bo Eo SSH − cISH ,
+          dt                                                                                 dIWSHN                                                
+                                                                                                    = ub,N × ubw ,W × bw Ew + ubf ,H × bf Ef + bo Eo SWSH − cIWSH ,
+                                                                                             dt
+         dISN
+              = ub,N × bw Ew + bf Ef + bo Eo SSN − cISN ,
+          dt
+                                                                                                       dEw       X                   X 
+    dIHN                                                                                                 = aw             Ii + ua,S        Ii − nw Ew ,
+         = ub,N × bw Ew + ubf ,H × bf Ef + bo Eo SHN − cIHN ,                                           dt       S not in i           S in i
+     dt
+
+     dIWSH                                                                                                         dEf      X 
+          = ubw ,W × bw Ew + ubf ,H × bf Ef + bo Eo SWSH − cIWSH ,                                                       = af    Ii − nf Ef ,
+       dt                                                                                                             dt       i
+
+
+                                                                                                                    dEo      X 
+     dIWSN                                                                                                            = ao    Ii − no Eo :                            (2)
+           = ub,N × ubw ,W × bw Ew + bf Ef + bo Eo SWSN − cIWSN ,                                                    dt
+       dt                                                                                                                     i
+
+
+
+
+Environmental Health Perspectives                                                     127003-4                                                   132(12) December 2024
+    To ﬁnd the steady state values (denoted by *) for the human                  eﬀectiveness for that arm was deﬁned as e = ðpc − p Þ=pc ,
+compartments in the intervention arm, we set the above equations                 namely the fractional reduction in prevalence in the intervention
+to 0 and simpliﬁed:                                                              arm relative to the control arm.
+                                                                                      In summary, the model included 18 parameters: a) the overall
+               0 = ðR0,w E w + R0,f E f + R0,o E o ÞS0 − I0 ,                  basic reproduction number R0 , which deﬁnes the transmission
+                                                                                 potential in the control arm at baseline; b) two parameters partition-
+      0 = ðubw ,W × R0,w E w + R0,f E f + R0,o E o ÞSW − IW
+                                                           
+                                                             ,                   ing R0 into the strengths of the drinking water R0,w , fomite and
+                                                                                 hands R0,f , and all other transmission pathways R0,o ; c) eight rela-
+                                                                                 tive reproduction numbers accounting for systematic diﬀerences in
+               0 = ðR0,w E w + R0,f E f + R0,o E o ÞSS − IS ,                  disease pressure over the trial time periods (enrollment, year 1, and
+                                                                                 year 2) and across arms independently; d) the community coverage
+       0 = ðR0,w E w + ubf ,H × R0,f E f + R0,o E o ÞSH − IH ,                 x; and e) eﬃcacy parameters deﬁning the eﬀect of each intervention
+                                                                                 (four) or preexisting WASH condition (two) on the transmission
+       0 = ub,N × ðR0,w E w + R0,f E f + R0,o E o ÞSN − IN ,                   pathways the W intervention (chlorination) reduced transmis-
+                                                                                 sion via the water pathway ubw ,W , the S intervention (latrine with
+                                                                                 water seal) reduced shedding into the shared water environment
+     0 = ðubw ,W × R0,w E w + R0,f E f + R0,o E o ÞSWS − IWS
+                                                           
+                                                              ,                  with diﬀerent eﬃcacy for preexisting conditions u aw ,S and the
+
+
+
+
+                                                                                                                                                                Downloaded from pubs.​acs.​org/​evhpaz/​article-pdf/​doi/​10.​1289/​EHP15200/​66002761/​ehp15200.​pdf by guest on 22 September 2026
+                                                                                 trial intervention uaw ,S , the H intervention (handwashing with
+    0 = ðubw ,W × R0,w E w + ubf ,H × R0,f E f + R0,o E o ÞSWH − IWH
+                                                                   
+                                                                      ,          soap and water) reduced transmission via the fomite pathway
+                                                                                 with diﬀerent eﬃcacy for preexisting conditions u bf ,H and trial
+                                                                                 intervention ubf ,H , and the N intervention (nutrition supplemen-
+    0 = ub,N × ðubw ,W × R0,w E w + R0,f E f + R0,o E o ÞSWN − IWN
+                                                                 
+                                                                    ,            tation) reduced susceptibility to all transmission ub,N ). In
+                                                                                 Equation 3, the basic reproduction number parameters were
+                                                                                 adjusted by the time and arm-speciﬁc and relative basic repro-
+      0 = ðR0,w E w + ubf ,H × R0,f E f + R0,o E o ÞSSH − ISH
+                                                            
+                                                               ,                 duction numbers corresponding to the cluster being modeled,
+                                                                                 and the intervention eﬃcacy parameters uaw ,S and ubf ,H were
+                                                   
+      0 = ub,N × ðR0,w E w + R0,f E f + R0,o E o ÞSSN    
+                                                      − ISN ,                    replaced by u aw ,S and u bf ,H in clusters without the S and H inter-
+                                                                                 ventions, respectively, and at enrollment.
+                                                                                      When solving for the steady state of these equations for a
+ 0 = ub,N × ðR0,w E w + ubf ,H × R0,f E f + R0,o E o ÞSHN − IHN
+                                                              
+                                                                 ,               given cluster in a given time period, we used the distribution of
+                                                                                 interventions and preexisting WASH conditions q recorded in the
+   0 = ðubw ,W × R0,w E w + ubf ,H × R0,f E f + R0,o E o ÞSWSH − IWSH
+                                                                   
+                                                                       ,         data for those participants and assumed that participants not in
+                                                                                 the study had the same distribution of preexisting conditions as
+                                                                                 the control arm participants q0 . We solved this system using the
+   0 = ub,N × ðubw ,W × R0,w E w + R0,f E f + R0,o E o ÞSWSN − IWSN
+                                                                 
+                                                                     ,           nleqslv package in R (v4.4).
+                                                                                      To ﬁt the model to the trial data, we employed a hybrid
+                                                                                 approach that combined Bayesian sampling-importance resam-
+0 = ub,N × ðubw ,W × R0,w E w + ubf ,H × R0,f E f + R0,o E o ÞSWHN − IWHN
+                                                                       
+                                                                           ,     pling with maximum-likelihood estimation framework to obtain
+                                                                                 50,000 parameter combinations that represented a good ﬁt to
+                                                                                 the diarrheal outcomes of each participant using a Bernoulli sta-
+    0 = ub,N × ðR0,w E w + ubf ,H × R0,f E f + R0,o E o ÞSSHN − ISHN
+                                                                  
+                                                                      ,          tistical likelihood.31 Speciﬁcally, we deﬁned pk ðhÞ to be the
+                                                                                 modeled (cluster- and period-speciﬁc) prevalence correspond-
+                                                                                 ing to observation k (corresponding to a participant at a time
+0 = ub,N × ðubw ,W × R0,w E w + ubf ,H × R0,f E f + R0,o E o ÞSWSHN − IWSHN
+                                                                        
+                                                                             ,
+                                                                                 point) as a function of the eighteen parameters h, and we let xk
+                                                                                 be the indicator of diarrhea forthat observation. The Bernoulli
+                              X                        X                                                          Q           xk             1 − xk 
+                      Ew =                Ii + ua,S            Ii ,            likelihood was then LðhÞ = k pk h        ð  Þ             ð
+                                                                                                                                     1 − pk h Þ          . We
+                             S not in i                S in i
+                                                                                 designated R0 and the eight arm- and time-speciﬁc reproduc-
+                                              X                                  tion numbers as the parameters to be estimated and the rest as
+                             Ef = Eo =              Ii :                 (3)    parameters to be sampled. The sampled parameters were col-
+                                                i                                lectively sampled 50,000 times from [0,1] (except for commu-
+                      
+    Here, R0,j = aj bj n c is the pathway-speciﬁc reproduction num-              nity coverage, which was sampled between 1 × 10−5 and 0.2)
+                        j
+ber for transmission through environment Ej . The variables                      using a Sobol sample, creating a joint uniform prior distribu-
+          
+E j = nj Ej =aj are conveniently scaled environmental steady states.             tion. For each of these samples, we found the best ﬁt values of
+For this model, the overall basic reproduction number is                         each of the estimated parameters by minimizing −logðLðhÞÞ
+R0 = R0,w +R0,f +R0,o , denoting the sum of the transmission                     using a nonlinear minimization algorithm. We then calculated
+potential through each pathway in the absence of intervention.                   sampling-importance resampling weights by converting the
+    To solve for the steady-state solutions for our 32 state varia-              best-ﬁt likelihood of each sample to a normalized probability.
+bles (16 exposure groups times two susceptible/infection states),                We then resampled, with replacement, from our initial 50,000
+we solve the nonlinear system of equations (Equation 3) subject                  parameter combinations, using these goodness-of-ﬁt sampling
+to the population constraint given in Equation
+                                             P  1. The prevalence               weights, creating a joint posterior distribution. Additional details
+of disease in cluster l is denoted pl =        Ii,l . The prevalence            may be found in Brouwer et al.,31 and the associated code and pa-
+across all clusters in an intervention arm p was compared to                    rameter combinations are given in the supplemental material and in
+the prevalence pc in the control arm, and the intervention                      the public repository linked in the data availability statement.
+
+
+Environmental Health Perspectives                                         127003-5                                                 132(12) December 2024
+WASH-B Bangladesh Counterfactual Analysis                                                      than the original scenario when the change was positive. To
+We conducted two types of counterfactual analyses. First, we                                   assess whether the intervention factors modiﬁed the eﬀect of
+estimated the counterfactual intervention eﬀectiveness in each                                 community coverage on intervention eﬀectiveness in the coun-
+arm across a range of each of the WASH factors starting from the                               terfactual scenarios, we determined how the eﬀect of the counter-
+scenario based on the median value of each parameter (Table 1).                                factual depended on quantiles of the values of the other WASH
+Using the median values resulted in a ﬁt close to the best-ﬁt and                              factors.
+was more representative of the parameter distributions than the                                    The counterfactuals scenarios are not intended to be “plausi-
+speciﬁc best-ﬁt parameter set. Because we used the actual preex-                               ble” for some speciﬁc, real-world changes. Indeed, changing the
+isting WASH conditions and intervention compliance recorded                                    contextual factors of the preexisting WASH conditions and base-
+for each individual in the trial, there was not a well-deﬁned way                              line disease prevalence would not be possible. Instead, we can
+to continuously scale these two factors. So, we only compared                                  imagine these counterfactuals represent running the same trial in a
+the actual simulation to a “no preexisting conditions” and “full                               diﬀerent location to assess what the results would have been. The
+compliance” counterfactual, respectively, for these factors.                                   intervenable fraction is also not changeable for a given intervention
+    Second, because we did not know that the median values of                                  (and underlying set of pathogens) but could be changed by adding
+the parameters in the scenario investigated in the ﬁrst counterfac-                            additional intervention aspects to reduce transmission along other
+tual analysis were accurate, we also considered the distribution of                            pathways. More broadly, we believe that investigating a broad
+
+
+
+
+                                                                                                                                                                                               Downloaded from pubs.​acs.​org/​evhpaz/​article-pdf/​doi/​10.​1289/​EHP15200/​66002761/​ehp15200.​pdf by guest on 22 September 2026
+changes in intervention eﬀectiveness when each counterfactual                                  range of counterfactual scenarios improves our understanding of
+scenario (Table 2) was applied to the distribution of samples that                             the disease–intervention system so that more eﬀective interven-
+ﬁt the original data well. To account for the uncertainty in the pa-                           tions may be designed in the future.
+rameters underlying the actual intervention outcomes, for each of
+the 50,000 parameter sets m identiﬁed by ﬁtting the model to                                   Results
+WASH-B Bangladesh, we deﬁned the corresponding original
+scenario matching the WASH-B Bangladesh trial outcomes and                                     Calibrating to the WASH-B Bangladesh Trial
+the corresponding intervention eﬀectiveness e0m . Because we                                   The hybrid sampling-importance resampling and estimation frame-
+accounted for uncertainty across these 50,000 parameter sets, it                               work resulted in 50,000 parameter combinations, representing
+was not possible to succinctly capture changes as we continu-                                  3,774 unique parameter combinations with varying frequency.
+ously varied the factors. Thus, we considered six speciﬁc coun-                                Please note that these parameters sets are similar to but not exactly
+terfactual scenarios, detailed in Table 2. Any parameter sets                                  the same as in Brouwer et al.,31 as they include a small code correc-
+that eliminated disease in the control arm in a counterfactual                                 tion and use the updated computational approach that solves for the
+simulation were censored from the results, as they did not pro-                                steady state values directly. The parameter sets and code are given
+vide information on intervention eﬀectiveness.                                                 in the supplemental material. The ﬁt to the data is given in Figure S1
+    The main outcome of a counterfactual simulation was the (abso-                             (Excel Table S1), and the distributions of parameters are given in
+lute) change intervention eﬀectiveness compared to the original sce-                           Figures S2–S5 (Excel Tables S2–S5).
+nario, namely e               
+                m − em , where em is the intervention eﬀectiveness in
+                     0
+
+the given counterfactual scenario for the mth parameter set. We used
+absolute change rather than percentage change because absolute
+                                                                                               WASH-B Bangladesh Counterfactual Analysis from the
+change, unlike percent change, is bounded between −100 and                                     Median Parameters
+100 percentage points. The intervention was more eﬀective (i.e.,                               At the median model parameter values (Table 1), the eﬀective-
+a greater reduction in diarrheal prevalence in the intervention                                ness of the intervention was 8.5% in the W arm, 40.8% in the S
+arm compared to the control arm) in the counterfactual scenario                                arm, 37.2% in the H arm, 32.1% in the WSH arm, 35.0% in N
+
+Table 2. WASH Benefits Bangladesh counterfactual scenarios and implementations.
+Category                                   Definition                      What would have happened if. . .                                       Implementation
+WASH conditions                 Quality of WASH infrastruc-              . . . no households had preexisting             Preexisting conditions were removed from individuals
+                                  ture at baseline                            WASH conditions substantively                 not in the corresponding intervention arms. [Setting
+                                                                              equivalent to the intervention.               q
+                                                                                                                              0 to the vector ð1, 0, . . . , 0Þ].
+Compliance                      The extent to which individu-            . . . all households assigned an inter-         All individuals in each intervention arm were modeled
+                                  als assigned to an interven-                vention received and used it.                 as using the intervention (adjusting q appropri-
+                                  tion received it (fidelity)                                                               ately, e.g., moving the fraction of the population
+                                  and used it (adherence)                                                                   from S to HS in the hygiene arm).
+Disease conditions              Disease prevalence at baseline           . . . the disease pressure was greater.         The basic reproduction number is increased such that
+                                  in the absence of preexist-                                                               the baseline prevalence in the absence of preexist-
+                                  ing WASH conditions                                                                       ing WASH conditions is doubled. (Optimization
+                                                                                                                            was used to determine the appropriate value of R          0
+                                                                                                                            for each parameter set.)
+Intervenable fraction           Whether there are transmis-              . . . more of transmission was along            The strength of the other pathway is reduced by 50%
+                                 sion pathways that are not                   pathways that could be intervened             and replaced proportionally by the water and fomite
+                                 affected by the intervention                 on.                                           pathways. [R   0,w = R0,w + 2 R0,o × R0,w =ðR0,w +R0,f Þ,
+                                                                                                                                                             1
+
+                                                                                                                            R
+                                                                                                                              0,f = R0 ,f + 1
+                                                                                                                                            2 R 0,o × R0, f = ðR0,w +R0,f Þ, R    1
+                                                                                                                                                                              0,o = 2 R0,o ]
+Efficacy                        The extent to which using the            . . . the interventions provided a              The strength of the reduction in transmission from
+                                  intervention reduced trans-                 greater reduction in transmission.            each intervention (and corresponding preexisting
+                                  mission along relevant                                                                    condition) is doubled ðu = minð2u,1ÞÞ
+                                  pathways
+Community coverage              The fraction of the at-risk pop-         . . . a different fraction of the popula-       Study coverage is 20%, . . ., 90%, 100%.
+                                  ulation in a cluster that was               tion was provided the                         ðx = 0:2, . . . , 1:0Þ
+                                  provided the intervention                   intervention.
+Note: H, hygiene; N, nutrition; S, sanitation; W, water; WASH, water, sanitation, and hygiene; **, parameters in the counterfactual simulation.
+
+
+
+Environmental Health Perspectives                                                    127003-6                                                               132(12) December 2024
+             A 1.00                                                            B 1.00                                                                C 1.00
+
+
+                             0.75                                                              0.75                                                                  0.75
+
+
+
+
+             Effectiveness                                                     Effectiveness                                                         Effectiveness
+                             0.50                                                              0.50                                                                  0.50
+
+
+                             0.25                                                              0.25                                                                  0.25
+
+
+                             0.00                                                              0.00                                                                  0.00
+                                         Actual            None                                           0.05        0.10      0.15         0.20                                    Actual                 Full
+                                        Preexisting WASH conditions                                   Baseline disease prevalence (function of R0)                                            Compliance
+
+             D 1.00                                                            E 1.00                                                                F 1.00
+
+
+                             0.75                                                              0.75                                                                  0.75
+
+
+
+
+                                                                                                                                                                                                                                   Downloaded from pubs.​acs.​org/​evhpaz/​article-pdf/​doi/​10.​1289/​EHP15200/​66002761/​ehp15200.​pdf by guest on 22 September 2026
+             Effectiveness                                                     Effectiveness                                                         Effectiveness
+                             0.50                                                              0.50                                                                  0.50
+
+
+                             0.25                                                              0.25                                                                  0.25
+
+
+                             0.00                                                              0.00                                                                  0.00
+                                    0      25        50         75       100                            0         25    50        75         100                            0          25       50         75       100
+                                            Intervenable fraction                                                 Community coverage                                               Efficacy of water chlorination
+
+             G 1.00                                                            H 1.00                                                                I 1.00
+
+
+                             0.75                                                              0.75                                                                  0.75
+
+
+
+
+             Effectiveness                                                     Effectiveness                                                         Effectiveness
+                             0.50                                                              0.50                                                                  0.50
+
+
+                             0.25                                                              0.25                                                                  0.25
+
+
+                             0.00                                                              0.00                                                                  0.00
+                                    0       25        50        75       100                             0        25      50        75      100                             0          25          50       75      100
+                                        Efficacy of latrine water seal                                Efficacy of handwashing with soap and water                               Efficacy of nutrition supplementation
+
+
+                                                                                                              W           H             N
+                                                                                       Arm
+                                                                                                              S           WSH           WSHN
+
+Figure 2. Intervention eﬀectiveness as a function of WASH intervention factors estimated for the WASH Beneﬁts Bangladesh trial. The SISE-RCT model is a
+compartmental susceptible–infectious–susceptible (SIS) model with transmission through environmental (E) compartments and simulated to steady state to ap-
+proximate a randomized controlled trial (RCT). Eﬀectiveness is deﬁned as 1 minus the relative prevalence of diarrhea in the intervention arm compared to the
+control arm. The model was simulated at the median values of the model parameters when ﬁt to the WASH Beneﬁts Bangladesh trial and across ranges of
+counterfactual values of six contextual and intervention WASH factors. The six WASH factors are (A) preexisting WASH conditions (fraction of individuals
+not enrolled in the intervention arm that are using preexisting WASH infrastructure), (B) baseline disease prevalence (a function of the basic reproduction num-
+ber R0 ), (C) compliance (fraction of individuals enrolled in the intervention arm that are using the intervention), (D) intervenable fraction of transmission (how
+much of the transmission could be prevented in a perfect intervention), (E) the community coverage fraction (fraction of the population enrolled in the trial),
+and (F–I) the intervention eﬃcacy (fraction reduction in transmission or shedding when using the intervention) of each intervention. Please note that the x-axes
+for panels A and C are dichotomous; the lines are included to aid with visual comparison only and do not imply a continuous scale. The data underlying
+Figures 2A–2I are provided in Excel Tables S6–S14. Note: WASH, water, sanitation, & hygiene.
+
+
+arm, and 34.6% in the WSHN arm, reﬂecting the results of the                                                              that there would be negligible-to-modest improvements in inter-
+WASH-B Bangladesh trial. (Note, these values are the eﬀective-                                                            vention eﬀectiveness if there was full compliance (Figure 2C;
+ness of the intervention at the median parameter values, not the                                                          Excel Table S8). Increasing the intervenable fraction (by reducing
+median eﬀectiveness across all resampled parameter sets, which                                                            the strength of the “other” pathway and proportionally increasing
+is discussed below). We estimated that removing all preexisting                                                           the strength of the water and fomite and hands pathways while
+sanitation and hygiene infrastructure would have resulted in a                                                            keeping the overall R0 constant) increasingly improved the inter-
+modest reduction in intervention eﬃcacy in all arms except for                                                            vention eﬀectiveness (Figure 2D; Excel Table S9), with the WSH
+W, where the reduction was negligible (Figure 2A; Excel Table                                                             and WSHN interventions nearly achieving disease elimination if
+S6). Increasing baseline disease prevalence (by increasing the R0                                                         transmission were 100% intervenable. Increasing community
+parameter) nonlinearly decreased intervention eﬀectiveness in all                                                         coverage increased intervention eﬀectiveness approximately
+arms, with decreasing reductions in eﬀectiveness as baseline                                                              linearly, with each intervention achieving disease elimination at
+prevalence increased (Figure 2B; Excel Table S7). We estimated                                                            a diﬀerent level of community coverage (Figure 2E; Excel
+
+
+
+Environmental Health Perspectives                                                                                 127003-7                                                                                 132(12) December 2024
+Table 3. Median intervention effectiveness and median percentage point change in intervention effectiveness in each intervention arm for each counterfactual
+scenario compared to the original scenario of the WASH benefits Bangladesh trial.
+                                                          W                       S                      H                     WSH                       N                   WSHN
+                                                   e           De         e          De           e          De           e          De          e          De           e          De
+Original scenario                                 8.1%         —        36.3%        —          33.0%        —          30.2%        —         33.9%        —          34.5%        —
+No WASH baseline conditions                       8.0%        −0:2%     21.7%      −14:6%       24.6%       −8:6%       20.6%       −9:5%      26.5%       −7:3%       25.7%       −8:4%
+Double baseline disease prevalence                6.8%        −1:3%     14.7%      −21:6%       15.7%      −17:5%       18.6%      −11:9%      17.7%      −16:0%       24.1%      −10:3%
+Full compliance                                  11.6%        +3:6%     36.4%       +0:1%       34.2%       +1:1%       34.7%       +4:4%      34.7%       +0:9%       38.6%       +4:1%
+Half of other pathway transmission can           14.2%        +6:0%     48.4%      +11:8%       43.7%      +10:6%       50.8%      +20:1%      37.8%       +3:8%       53.0%      +18:2%
+   be intervened on
+Double efficacy of chlorination                  15.4%       +7:1%        —          —            —          —          36.4%       +6:1%        —          —          40.6%       +5:9%
+Double efficacy of latrine water seal              —          —         55.4%      +18:9%         —          —          46.0%      +15:7%        —          —          48.9%      +14:2%
+Double efficacy of handwashing                     —          —           —          —          54.6%      +21:3%       50.2%      +19:8%        —          —          52.8%      +18:3%
+Double efficacy of nutrition                       —          —           —          —            —          —           —           —         45.3%      +11:3%       44.3%      +10:1%
+Increase community coverage to 20%               22.9%      +14:6%      43.3%       +6:8%       41.4%       +8:3%       63.8%      +34:0%      49.2%      +15:3%       79.6%      +45:5%
+Note: Intervention effectiveness (e) in intervention effectiveness is 1 minus the relative risk of diarrhea in an intervention arm vs. the control arm in each scenario, expressed as a per-
+centage. The column De gives the median change in intervention effectiveness in percentage points (not the change in median intervention effectiveness); a negative number reflects a
+decrease in intervention effectiveness. These values come from a counterfactual analysis (Table 2) of the WASH benefits Bangladesh trial using a compartmental susceptible–infec-
+
+
+
+
+                                                                                                                                                                                               Downloaded from pubs.​acs.​org/​evhpaz/​article-pdf/​doi/​10.​1289/​EHP15200/​66002761/​ehp15200.​pdf by guest on 22 September 2026
+tious–susceptible (SIS) model with transmission through environmental (E) compartments and simulated to steady state to approximate a randomized controlled trial. H, hygiene; N,
+nutrition; S, sanitation; W, water; WASH, water, sanitation, and hygiene.
+
+
+
+Table S10; W: 75%, S: 90%, H: 75%, WSH: 35%, N: 55%,                                                 Full compliance. The impact of increasing intervention ad-
+WSHN: 30%). Increasing intervention eﬃcacy approximately                                         herence was negligible-to-modest (e.g., 4.4 percentage points
+linearly increased intervention eﬀectiveness in the corresponding                                more in the WSH arm) (Figure 3C; Excel Table S17).
+arms (Figure 2F–I; Excel Tables S11–S14). Increasing eﬃcacy of                                       Half of the “other transmission” pathway can be intervened
+the S and H interventions to 100% resulted in approximate disease                                on. We found that intervention eﬀectiveness could have been
+elimination in the corresponding arms, but elimination would not                                 greater if more of the total disease transmission was via the water
+have been achieved by increasing the eﬃcacy of the W and N                                       and fomite pathways rather than through pathways that were not
+interventions.                                                                                   intervened on (e.g., 20.1 percentage points more in the WSH
+                                                                                                 arm) (Figure 3D; Excel Table S18). There was potential for a
+                                                                                                 substantial increase in intervention eﬀectiveness as indicated by
+WASH-B Bangladesh Counterfactual Analysis Accounting                                             the distribution of the individual simulation outcomes, but the me-
+                                                                                                 dian impact was modest, with a <25 percentage point increase in
+for Parameter Uncertainty
+                                                                                                 eﬀectiveness in the multi-intervention arms and a <15 percentage
+The median baseline disease prevalence in the original scenario                                  point increase in the single-intervention arms (Table 3). The uncer-
+was 7.1% (range, 5.9–8.2%), decreasing to 5.7% (range, 5.2–                                      tainty in the potential impact was largely driven by uncertainty in
+6.3%) for years 1 and 2 of the study (Figure S1; Excel Table S1).                                how much of the disease transmission was through other pathways
+The median intervention eﬀectiveness was 8.1% in the W arm,                                      in the original scenario.
+36.3% in the S arm, 33.0% in the H arm, 30.2% in the WSH arm,                                        Double intervention efficacy. We assessed the impact of
+33.9% in N arm, and 34.5% in the WSHN arm (Table 3). The per-                                    increasing eﬃcacy—deﬁned as increasing the reduction of
+centage point change varied across arms in each counterfactual                                   transmission along the relevant pathway(s)—of the four inter-
+scenario: Figure 3 shows the distribution of percentage point                                    ventions. We found that in each of these increased eﬃcacy sce-
+change in intervention eﬀectiveness over the 50,000 parameter                                    narios, substantial increases in intervention eﬃcacy could have
+sets for each arm and counterfactual scenario, and Table 3 gives                                 improved intervention eﬀectiveness in the corresponding arms
+the median change.                                                                               (Figure 3E–H; Excel Tables S19–S22), with median improve-
+    Eliminate preexisting WASH conditions. We found that                                         ments between 5 and 20 percentage points.
+implementing the interventions in a community with no hand-                                          Increase community coverage. The median estimated com-
+washing stations with soap and water or latrines with water seals                                munity coverage in the trial was 5.4%, but this estimate was highly
+(at enrollment) would have likely resulted in less eﬀective inter-                               uncertain, ranging from nearly 0% to 20% (Figure S5; Excel Table
+ventions compared to the actual community’s higher baseline                                      S5). The counterfactual scenario of 20% community coverage was
+WASH conditions (e.g., 9.5 percentage points less in the WSH                                     associated with the greatest median increase in intervention eﬀec-
+arm) (Figure 3A; Excel Table S15). The W arm was the excep-                                      tiveness (among all households now covered by the intervention)
+tion because it had lower eﬀectiveness in the original scenario.                                 of any of the considered counterfactual scenarios (e.g., 34.0 and
+The uncertainty in change in intervention eﬀectiveness in each                                   45.5 percentage points more in the WSH and WSHN arms)
+arm was largely driven by uncertainty in what the baseline dis-                                  (Figure 4A; Excel Table S23). Eﬀect modiﬁcation of the eﬀect of
+ease prevalence would have been in the counterfactual scenario                                   increased coverage by the other factors was present if the eﬀect of
+(median, 8.9%; range, 6.4–23.1%).                                                                increased coverage depended on the quintiles of the WASH
+    Double baseline disease prevalence. A higher transmission                                    factor (Figure 4B–H; Excel Tables S24–S30). Note that when
+potential corresponding to a doubling of the baseline diarrheal                                  looking at quintiles of one factor, the values of the other factors may
+disease prevalence (doubled enrollment median = 14:2% vs. true                                   not be evenly distributed across the quintiles if values of the factors
+enrollment median = 7:1%) would also have resulted in less-                                      are correlated. We found that the increased intervention eﬀective-
+eﬀective interventions compared to the true enrollment diarrheal                                 ness with increased community coverage in the W, S, WSH, and
+disease prevalence (e.g., 11.9 percentage points less in the WSH                                 WSHN intervention arms depended partly on the strength of trans-
+arm) (Figure 3B; Excel Table S16). As above, the W arm is the                                    mission via the water pathway (Figure 4B; Excel Table S24). The
+exception because it had lower eﬀectiveness in the original                                      increases in intervention eﬀectiveness in these arms could only
+scenario.                                                                                        reach their full potential if the strength of the water pathway were
+
+
+Environmental Health Perspectives                                                      127003-8                                                               132(12) December 2024
+                                                                No preexisting WASH conditions                                                                        Double baseline disease prevalence
+             A                                                                                                      B
+                                                            0                                                                                                     0
+
+
+
+                   Change in intervention                                                                                Change in intervention
+                                                          −25                                                                                                   −25
+
+
+
+                                                          −50                                                                                                   −50
+
+
+
+             effectiveness (percentage points)                                                                     effectiveness (percentage points)
+                                                          −75                                                                                                   −75
+
+
+
+                                                   −100                                                                                                  −100
+                                                                    W         S        H         WSH    N   WSHN                                                          W         S         H         WSH     N        WSHN
+                                                                                           Arm                                                                                                    Arm
+
+                                                                Full compliance                                                                                       Half of other pathway transmission can be intervened on
+             C                                            100                                                      D                                            100
+
+
+
+
+                                                                                                                                                                                                                                            Downloaded from pubs.​acs.​org/​evhpaz/​article-pdf/​doi/​10.​1289/​EHP15200/​66002761/​ehp15200.​pdf by guest on 22 September 2026
+                            Change in intervention                                                                                Change in intervention
+                                                           75                                                                                                    75
+
+
+
+                                                           50                                                                                                    50
+
+
+
+
+                      effectiveness (percentage points)                                                                     effectiveness (percentage points)
+                                                           25                                                                                                    25
+
+
+
+                                                            0                                                                                                     0
+
+                                                                    W         S        H         WSH    N   WSHN                                                          W         S         H         WSH     N        WSHN
+                                                                                           Arm                                                                                                    Arm
+
+                                                                Double efficacy of water chlorination                                                                 Double efficacy of a latrine water seal
+             E                                            100                                                        F                                          100
+
+
+
+
+                            Change in intervention                                                                                Change in intervention
+                                                           75                                                                                                    75
+
+
+
+                                                           50                                                                                                    50
+
+
+
+
+                      effectiveness (percentage points)                                                                     effectiveness (percentage points)
+                                                           25                                                                                                    25
+
+
+
+                                                            0                                                                                                     0
+
+                                                                    W         S        H         WSH    N   WSHN                                                          W         S         H         WSH     N        WSHN
+                                                                                           Arm                                                                                                    Arm
+
+                                                                Double efficacy of the handwashing                                                                    Double efficacy of the nutrition supplementation
+             G                                            100                                                      H                                            100
+
+
+
+
+                            Change in intervention                                                                                Change in intervention
+                                                           75                                                                                                    75
+
+
+
+                                                           50                                                                                                    50
+
+
+
+
+                      effectiveness (percentage points)                                                                     effectiveness (percentage points)
+                                                           25                                                                                                    25
+
+
+
+                                                            0                                                                                                     0
+
+                                                                    W         S        H         WSH    N   WSHN                                                          W         S         H         WSH     N        WSHN
+                                                                                           Arm                                                                                                    Arm
+
+Figure 3. Percentage point change in intervention eﬀectiveness compared to the original scenario in each counterfactual scenario estimated for the WASH
+Beneﬁts Bangladesh trial. The SISE-RCT model is a compartmental susceptible–infectious–susceptible (SIS) model with transmission through environmental
+(E) compartments and simulated to steady state to approximate a randomized controlled trial (RCT). Here, we applied it to data from the WASH Beneﬁts
+Bangladesh trial, selecting 50,000 parameter sets consistent with the trial outcomes. We simulated each parameter set under each counterfactual scenario
+(Table 2). The violin plots give the distribution of values across the 50,000 simulations, with median points. The underlying data are provided in Excel Tables
+S15–S22. Note: H, hygiene; N, nutrition; S, sanitation; W, water; WASH, water, sanitation, and hygiene.
+
+
+high. A similar, but more modest eﬀect was seen for the H arm and                                                              increased coverage on intervention eﬀectiveness was the strength of
+the strength of the fomites and hands pathway (Figure 4C; Excel                                                                the “other” transmission pathways (i.e., the intervenable fraction)
+Table S25). The greatest overall eﬀect modiﬁer of the impact of                                                                (Figure 4D, Excel Table S26). When the strength of other
+
+
+Environmental Health Perspectives                                                                             127003-9                                                                                              132(12) December 2024
+             A                                         Increase community coverage to 20%                        B                                         by of the strength of the water pathway
+                                                 100                                                                                                 100
+
+
+
+
+                   Change in intervention                                                                              Change in intervention
+                                                 75                                                                                                  75
+
+
+
+                                                 50                                                                                                  50
+
+
+
+
+             effectiveness (percentage points)                                                                   effectiveness (percentage points)
+                                                 25                                                                                                  25
+
+
+
+                                                  0                                                                                                   0
+
+                                                           W          S         H         WSH         N   WSHN                                                  W         S         H         WSH        N       WSHN
+                                                                                    Arm                                                                                                 Arm
+
+             C                                         by of the strength of the fomite pathway                  D                                         by of the strength of all other pathways
+                                                 100                                                                                                 100
+
+
+
+
+                                                                                                                                                                                                                                      Downloaded from pubs.​acs.​org/​evhpaz/​article-pdf/​doi/​10.​1289/​EHP15200/​66002761/​ehp15200.​pdf by guest on 22 September 2026
+                   Change in intervention                                                                              Change in intervention
+                                                 75                                                                                                  75
+
+
+
+                                                 50                                                                                                  50
+
+
+
+
+             effectiveness (percentage points)                                                                   effectiveness (percentage points)
+                                                 25                                                                                                  25
+
+
+
+                                                  0                                                                                                   0
+
+                                                           W          S         H         WSH         N   WSHN                                                  W         S         H         WSH        N       WSHN
+                                                                                    Arm                                                                                                 Arm
+
+             E                                         by of the efficacy of the water intervention              F                                         by of the efficacy of the sanitation intervention
+                                                 100                                                                                                 100
+
+
+
+
+                   Change in intervention                                                                              Change in intervention
+                                                 75                                                                                                  75
+
+
+
+                                                 50                                                                                                  50
+
+
+
+
+             effectiveness (percentage points)                                                                   effectiveness (percentage points)
+                                                 25                                                                                                  25
+
+
+
+                                                  0                                                                                                   0
+
+                                                           W          S         H         WSH         N   WSHN                                                  W         S         H         WSH        N       WSHN
+                                                                                    Arm                                                                                                 Arm
+
+             G                                         by of the efficacy of the hygiene intervention            H                                         by of the efficacy of the nutrition intervention
+                                                 100                                                                                                 100
+
+
+
+
+                   Change in intervention                                                                              Change in intervention
+                                                 75                                                                                                  75
+
+
+
+                                                 50                                                                                                  50
+
+
+
+
+             effectiveness (percentage points)                                                                   effectiveness (percentage points)
+                                                 25                                                                                                  25
+
+
+
+                                                  0                                                                                                   0
+
+                                                           W          S         H         WSH         N   WSHN                                                  W         S         H         WSH        N       WSHN
+                                                                                    Arm                                                                                                 Arm
+
+Figure 4. Percentage point change in intervention eﬀectiveness compared to the original scenario in the 20% community coverage counterfactual scenario
+(A) overall and (B–H) considering other parameters as potential eﬀect modiﬁers estimated for the WASH Beneﬁts Bangladesh trial. The SISE-RCT model is a
+compartmental susceptible–infectious–susceptible (SIS) model with transmission through environmental (E) compartments and simulated to steady state to ap-
+proximate a randomized controlled trial (RCT). Here, we applied it to data from the WASH Beneﬁts Bangladesh trial, selecting 50,000 parameter sets consist-
+ent with the trial outcomes. We simulated each parameter set under the 20% community coverage counterfactual scenario (Table 2). The violin plots give the
+distribution of values across the 50,000 simulations, with median points. In plots B–H, the ﬁve violin plots give the distributions of the intervention eﬀective-
+ness across quintiles, from lowest to highest, of the listed potential eﬀect modiﬁer. The underlying data are provided in Excel Tables S23–S30. Note: H,
+hygiene; N, nutrition; S, sanitation; W, water.
+
+
+
+
+Environmental Health Perspectives                                                                          127003-10                                                                                          132(12) December 2024
+             A                                                                                                           B
+                                                       Water (W) arm                                                                                               Sanitation (S) arm
+
+
+
+                   Change in intervention                                                                                      Change in intervention
+                                                 100                                                                                                         100
+
+                                                 75                                                                                                          75
+
+                                                 50                                                                                                          50
+
+
+
+
+             effectiveness (percentage points)                                                                           effectiveness (percentage points)
+                                                 25                                                                                                          25
+
+                                                  0                                                                                                           0
+                                                         20     30     40    50    60       70       80    90    100                                                 20     30    40     50    60       70       80    90    100
+                                                                             Coverage fraction                                                                                           Coverage fraction
+
+
+
+                                                       Intervenable fraction quintile            Highest        Lowest                                             Intervenable fraction quintile            Highest        Lowest
+
+
+             C                                                                                                           D
+                                                       Hygiene (H) arm                                                                                             WSH arm
+
+
+
+                   Change in intervention                                                                                      Change in intervention
+                                                 100                                                                                                         100
+
+
+
+
+                                                                                                                                                                                                                                               Downloaded from pubs.​acs.​org/​evhpaz/​article-pdf/​doi/​10.​1289/​EHP15200/​66002761/​ehp15200.​pdf by guest on 22 September 2026
+                                                 75                                                                                                          75
+
+                                                 50                                                                                                          50
+
+
+
+
+             effectiveness (percentage points)                                                                           effectiveness (percentage points)
+                                                 25                                                                                                          25
+
+                                                  0                                                                                                           0
+                                                         20     30     40    50    60       70       80    90    100                                                 20     30    40     50    60       70       80    90    100
+                                                                             Coverage fraction                                                                                           Coverage fraction
+
+
+
+                                                       Intervenable fraction quintile            Highest        Lowest                                             Intervenable fraction quintile            Highest        Lowest
+
+
+             E                                                                                                           F
+                                                       Nutrition (N) arm                                                                                           WSHN arm
+
+
+
+                   Change in intervention                                                                                      Change in intervention
+                                                 100                                                                                                         100
+
+                                                 75                                                                                                          75
+
+                                                 50                                                                                                          50
+
+
+
+
+             effectiveness (percentage points)                                                                           effectiveness (percentage points)
+                                                 25                                                                                                          25
+
+                                                  0                                                                                                           0
+                                                         20     30     40    50    60       70       80    90    100                                                 20     30    40     50    60       70       80    90    100
+                                                                             Coverage fraction                                                                                           Coverage fraction
+
+
+
+                                                       Intervenable fraction quintile            Highest        Lowest                                             Intervenable fraction quintile            Highest        Lowest
+
+
+Figure 5. Percentage point change in intervention eﬀectiveness compared to the original scenario for a range of counterfactual community coverage values in
+each arm estimated for the WASH Beneﬁts Bangladesh trial for the lowest and highest quintiles of intervenable fraction. The SISE-RCT model is a compart-
+mental susceptible–infectious–susceptible (SIS) model with transmission through environmental (E) compartments and simulated to steady state to approximate
+a randomized controlled trial (RCT). Here, we applied it to data from the WASH Beneﬁts Bangladesh trial, selecting 50,000 parameter sets consistent with
+the trial outcomes. We simulated each parameter set for community coverage counterfactual scenarios ranging from 20% to 100% (Table 2). The violin plots
+give the distribution of values across the simulations, with median points and a line connecting the medians, for highest (dark) and lowest (light) quintiles of
+the intervenable fraction, i.e., the fraction of transmission that the interventions could directly act on. The underlying data are provided in Excel Tables S31–
+S36. Note: H, hygiene; N, nutrition; S, sanitation; W, water; WASH, water, sanitation, and hygiene.
+
+
+pathways was high, increasing coverage had less of an impact.                                                                           23 percentage points for samples with the lowest intervenable frac-
+Intervention eﬃcacy also modiﬁed the impact of increased cov-                                                                           tions. In contrast, in the H arm, increasing community coverage to
+erage but only in the intervention arms with those interventions                                                                        50% resulted in a median increase of 31 percentage points for sam-
+(Figure 4E–H; Excel Tables S27–S30).                                                                                                    ples with the highest intervenable fractions compared to only
+    To further understand the joint impact of community coverage                                                                        22 percentage points for samples with the lowest intervenable frac-
+and the intervenable fraction (i.e., the strength of the other trans-                                                                   tions. [Note that the fact that intervenable fraction was relevant for
+mission pathway), we plotted the intervention eﬀectiveness as a                                                                         the N arm at all is because the intervenable fraction is not independ-
+function of increased coverage for the highest and lowest quintiles                                                                     ent of the other parameters in the original parameter sets (provided
+of intervention completeness (Figure 5; Excel Tables S32–S36).                                                                          in the supplemental material).]
+The impact of increased coverage on intervention eﬀectiveness
+depended on the intervenable fraction most strongly for the W,
+WSH, and WSHN arms, moderately for the S arm, and little for the                                                                        Discussion
+H and N arms. For example, in the W arm, increasing community                                                                           Our model-based analysis used counterfactual simulations to gen-
+coverage to 50% resulted in a median increase of 80 percentage                                                                          eralize the results of a WASH intervention trial and develop guid-
+points for samples with the highest intervenable fractions but only                                                                     ance for policymakers and researchers. Our ﬁrst ﬁnding was that
+
+
+Environmental Health Perspectives                                                                                127003-11                                                                                             132(12) December 2024
+increasing community coverage would have led to the most sub-            can produce unbiased predictions of how an intervention is likely to
+stantial reduction in disease among people receiving interventions.      perform in any given context. This fact highlights an important
+Second, we found that intervention completeness (i.e., the fraction      strength of modeling in both trial design and in the generalization of
+of disease transmission along pathways that were intervened on)          trial results from one context to another.
+was an important eﬀect modiﬁer of the impact of community cov-                Because enteric pathogens can exploit multiple transmission
+erage on intervention eﬀectiveness, with the impact of increased         pathways, many studies have tried to determine whether combined
+community coverage enhanced when interventions covered a                 WASH interventions (WSH) are more eﬀective than single inter-
+larger fraction of transmission. Third, our work suggests that inter-    ventions (W, S, or H).33,44 Whether or not there is an additional
+ventions are likely to be more eﬀective when disease burden is           eﬀect of combined interventions depends on whether the interven-
+low. Finally, we found that multifaceted WASH interventions              tions are complementary, that is, whether they each block some of
+(WSH) added value over single component interventions (W, S, or          the transmission that the other interventions would not have
+H). Each of these ﬁndings suggest a path forward for policy and          blocked.45 This complementarity is an assumption in our transmis-
+program recommendations for WASH investments and demon-                  sion model framework (as each intervention aﬀects diﬀerent parts
+strates how transmission models can be used to design the next           of the disease system), and because the model can ﬁt the data, we
+generation of WASH interventions and set location-speciﬁc pro-           ﬁnd that complementarity is consistent with the observed trial
+grammatic targets.                                                       results.31 Other modeling and empirical studies support that
+
+
+
+
+                                                                                                                                                  Downloaded from pubs.​acs.​org/​evhpaz/​article-pdf/​doi/​10.​1289/​EHP15200/​66002761/​ehp15200.​pdf by guest on 22 September 2026
+    The importance of ensuring high community coverage to                WASH interventions can complement each other or even poten-
+address health outcomes has been highlighted for multiple inter-         tially be synergistic.46,47 In this work, we found that the combined
+ventions, including latrines,30,34 bed nets,35 and chemotherapy          interventions could have a greater eﬀect than the individual inter-
+for helminths,36 among others. Further work is needed to improve         ventions but that the eﬀects were generally subadditive, meaning
+our measures of indirect and direct intervention eﬀects30,37 to better   that the eﬀectiveness of the combined WSH intervention was less
+determine sanitation targets. Our ﬁndings support the call for           than the sum of its parts (Table 3). Nevertheless, combined inter-
+systems-level WASH provisioning and improved universal access,           ventions oﬀer a substantially better chance of disease elimination,
+underscoring the fundamental push to achieve the 2030 sustainable        especially at higher coverage levels (Figure 5).
+development targets.38                                                        One challenge that WASH RCTs often face is achieving high
+    Our ﬁnding that the intervenable fraction (completeness) was         compliance through both high ﬁdelity (providing the interventions
+an important eﬀect modiﬁer emphasizes the need to better under-          as planned) and high adherence of participants to the use of the
+stand the sources of exposure not impacted by traditional WASH           intervention. In WASH-B Bangladesh, the compliance to each
+interventions. For example, contamination of food outside the            component of the intervention was high, generally above 80% in
+home or from ﬂies or exposure to feces from animals living near          each arm in both follow-up years.15,32 Accordingly, our full com-
+or inside the home may not be reduced by water quality or latrine        pliance counterfactual was limited in the impact it could detect.
+interventions.39–41 Capturing and reducing transmission through               The strength of our approach is underscored by the rich and
+additional targeted interventions would increase the fraction of         high-quality data collected by the WASH-B Bangladesh trial (and
+transmission intervened on and, thereby, make increased commu-           other RCTs) and in our transmission model framework capturing
+nity coverage even more eﬀective.                                        relative disease prevalence. RCTs provide the gold standard of evi-
+    Low diarrheal prevalence makes it more diﬃcult to observe a          dence about intervention eﬀectiveness in a speciﬁc context, and
+statistically signiﬁcant reduction in diarrhea.15 However, from a        our approach allows us to generalize RCT results to other contexts,
+mechanistic perspective, we found that intervention eﬀectiveness         providing a tool for powerful policy and programmatic guidance.
+would have been lower had the background disease pressure in the         The SISE-RCT model can be customized for local contexts and
+community been higher (i.e., higher baseline disease prevalence)         interventions and then used to support local decision making (e.g.,
+because individual-level interventions can be overwhelmed by             to determine whether to invest in community coverage vs. inter-
+higher disease pressure from the community, including those not          vention eﬃcacy). Future work may also develop recommendations
+covered by the intervention. This ﬁnding is supported by the out-        for achieving elimination while minimizing costs.
+comes of the WASH-B Kenya trial, which had higher disease prev-               One limitation of our study is the high uncertainty in many of
+alence (27% in the control arm) and no signiﬁcant intervention           the model parameters, especially the intervenable fraction, which
+eﬀects on diarrheal prevelance,16 and is consistent with previous        propagates into the counterfactual scenarios. These uncertainties
+literature that has shown that nonpharmaceutical interventions are       stem from potential trade-oﬀs in the model, e.g., a low intervenable
+more eﬀective for less transmissible pathogens or when the popula-       fraction and a low intervention eﬃcacy may have similar eﬀects on
+tion has a higher degree of population immunity.42 This is not to        intervention eﬀectiveness. Fortunately, our framework has the
+say that individual improvements would have no eﬀect but that the        potential to incorporate additional information about parameters
+eﬀects are reduced if disease pressure in the rest of the community      like the intervenable fraction and eﬃcacy through our Bayesian
+is not also addressed.                                                   sampling-importance resampling approach, allowing us to tailor
+    Similarly, many have suggested that when preexisting WASH            projections of intervention eﬀectiveness to speciﬁc parameter
+conditions are relatively high, interventions do not provide a sub-      regions based on additional information (e.g., if we knew that
+stantial improvement in eﬃcacy and thus health outcomes.19,20,23,43      chlorination eﬃcacy was above 75%). One limitation of the data
+However, from the transmission system perspective reﬂected by our        was the inability to distinguish whether nontarget children were
+results, if the preexisting WASH conditions (particularly among          members of the same household as the target child or not, which
+those not covered by the intervention) were poorer, the community        introduced misspeciﬁcation into our classiﬁcation of W and H
+disease pressure would be greater. Thus, it would be more diﬃcult        exposures, likely attenuating the eﬃcacy estimates for those inter-
+to protect study participants from infection, even if the people cov-    ventions. Also, we accounted for changes in disease pressure
+ered by the intervention had a greater improvement in protection.        between, but not within, survey periods; future work may more
+We expect that diarrheal prevalence is not independent of preexist-      directly address seasonal changes in disease pressure and even
+ing WASH conditions or the eﬃcacy of those conditions, and each          pathway strength as a function of precipitation, seasonal ﬂooding,
+of these factors is likely correlated with socioeconomic conditions.     etc. Another data limitation is that we did not have information on
+Our modeling approach accounts for these correlations so that we         pathogen-speciﬁc infection. Diﬀerent pathogens exploit diﬀerent
+
+
+Environmental Health Perspectives                                 127003-12                                            132(12) December 2024
+transmission pathways to diﬀerent degrees and are diﬀerentially             This work was funded by the Bill & Melinda Gates Foundation
+aﬀected by diﬀerent types of interventions (e.g., chlorine is typi-     (grant INV-005081) and the National Science Foundation (grant
+cally less eﬀective against protozoa than bacteria and viruses). The    DMS-1853032). The original WASH-B Bangladesh trial was
+parameters used in our model represent averages over the local          also funded by the Bill & Melinda Gates Foundation (grant
+pathogen distribution. Other contexts with diﬀerent pathogen dis-       OPPGD759). A.N.M.K.’s contributions were directly funded by
+tributions7 would have diﬀerent results. We propose that applying       the Bill & Melinda Gates Foundation and not as part of the
+our models to RCTs with pathogen infection outcomes would               foundation grant to the authors. A.N.M.K. is an employee of the
+allow for a better understanding of pathogen-speciﬁc intervenable       Bill & Melinda Gates Foundation; however, this study does not
+fractions and intervention eﬃcacies, which could then be com-           necessarily represent the views of the Bill & Melinda Gates
+bined to make predictions for new locations with a given pathogen       Foundation.
+proﬁle. As microarray platforms that provide pathogen diagnostic            The WASH Beneﬁts Bangladesh data is publicly available at
+information become cheaper, we predict that it will become more         https://osf.io/tprw2/. The data and code underlying the results of this
+feasible to collect pathogen-speciﬁc data.                              paper are available at https://doi.org/10.5281/zenodo.10950560 and
+     Our results also do not directly address some aspects of the       are also included as supplemental material. Data underlying each of
+United Nations’ Sustainable Development Goals (SDG) Target              the ﬁgures is given in the Excel spreadsheet supplement.
+6.2.38 For example, the sanitation arm did not move households
+from no or basic sanitation to improved sanitation (as deﬁned
+
+
+
+
+                                                                                                                                                                   Downloaded from pubs.​acs.​org/​evhpaz/​article-pdf/​doi/​10.​1289/​EHP15200/​66002761/​ehp15200.​pdf by guest on 22 September 2026
+by the Joint Monitoring Program). So, the “sanitation” interven-        References
+tion outcomes that we estimated may not directly correspond to           1. Vos T, Lim SS, Abbafati C, Abbas KM, Abbasi M, Abbasifard M, et al. 2020.
+the policy-relevant changes required to meet SDG targets.                   Global burden of 369 diseases and injuries in 204 countries and territories,
+                                                                            1990–2019: a systematic analysis for the global burden of disease study 2019.
+Likewise, the “water” intervention focused on water quality                 Lancet 396(10258):1204–1222, https://doi.org/10.1016/S0140-6736(20)30925-9.
+improvements (chlorination) but not water quantity. None of              2. Troeger C, Blacker B, Khalil IA, Rao PC, Cao J, Zimsen SRM, et al. 2018.
+these issues are limitations of our modeling framework; rather,             Estimates of the global, regional, and national morbidity, mortality, and aetiolo-
+they are limitations of our speciﬁc application to the WASH-B               gies of lower respiratory infections in 195 countries, 1990–2016: a systematic
+Bangladesh trial. Applying our methods across other trial data-             analysis for the Global Burden of Disease study 2016. Lancet Infect Dis
+sets could address these limitations by allowing for modeling of            18(11):1191–1210, https://doi.org/10.1016/S1473-3099(18)30310-4.
+                                                                         3. Wolf J, Johnston RB, Ambelu A, Arnold BF, Bain R, Brauer M, et al. 2023.
+other—and perhaps more policy-relevant—WASH exposure                        Burden of disease attributable to unsafe drinking water, sanitation, and
+parameters.                                                                 hygiene in domestic settings: a global analysis for selected adverse health out-
+     Our work contributes to the robust discussion19–25,48 about            comes. Lancet 401(10393):2060–2071, PMID: 37290458, https://doi.org/10.1016/
+the future directions of WASH research and programming, and                 S0140-6736(23)00458-0.
+our modeling approach is well-suited to reevaluating current evi-        4. Humphrey JH. 2009. Child undernutrition, tropical enteropathy, toilets, and
+dence during the “pause for reﬂection” recommended by a con-                handwashing. Lancet 374(9694):1032–1035, PMID: 19766883, https://doi.org/10.
+                                                                            1016/S0140-6736(09)60950-8.
+sensus of WASH researchers.20 This consensus group said that
+                                                                         5. Julian TR. 2016. Environmental transmission of diarrheal pathogens in low and
+“the lesson perhaps lies in not seeking to attribute beneﬁts to indi-       middle income countries. Environ Sci Process Impacts 18(8):944–955, PMID:
+vidual WASH factors but in that the public health dividends are             27384220, https://doi.org/10.1039/c6em00222f.
+paid when comprehensive services are in place.” Our work                 6. Wagner EG, Lanoix JN. 1958. Excreta disposal for rural areas and small com-
+underscores this conclusion, not only by emphasizing the impor-             munities. Monogr Ser World Health Organ 39:1–182, PMID: 13581743.
+tance of coverage and completeness of interventions, but also in         7. Kotloff KL, Nataro JP, Blackwelder WC, Nasrin D, Farag TH, Panchalingam S,
+its rejection of the hypotheses that greater eﬀectiveness might be          et al. 2013. Burden and aetiology of diarrhoeal disease in infants and young
+                                                                            children in developing countries (the Global Enteric Multicenter Study, GEMS):
+found in areas with greater disease prevalence or lower preexist-           a prospective, case-control study. Lancet 382(9888):209–222, PMID: 23680352,
+ing WASH infrastructure. Indeed, our ﬁndings suggest that the               https://doi.org/10.1016/S0140-6736(13)60844-2.
+eﬀect of individual-level WASH improvements will be reduced              8. Liu J, Platts-Mills JA, Juma J, Kabir F, Nkeze J, Okoi C, et al. 2016. Use of quan-
+more the further the community is from achieving the coverage               titative molecular diagnostic methods to identify causes of diarrhoea in chil-
+needed for herd protection. Accordingly, this analysis provides             dren: a reanalysis of the GEMS case-control study. Lancet 388(10051):1291–
+further evidence supporting community-level interventions seek-             1301, PMID: 27673470, https://doi.org/10.1016/S0140-6736(16)31529-X.
+                                                                         9. Watson SI, Rego RTT, Hofer T, Lilford RJ. 2022. Evaluations of water, sanitation
+ing to achieve herd protection through high community coverage.             and hygiene interventions should not use diarrhoea as (primary) outcome.
+More broadly, our work highlights the challenges of focusing on             BMJ Glob Health 7(5):e008521, PMID: 35550338, https://doi.org/10.1136/bmjgh-
+RCTs alone, as their results are diﬃcult to generalize to other             2022-008521.
+contexts. Ultimately, the WASH community will beneﬁt from the           10. Cairncross S, Hunt C, Boisson S, Bostoen K, Curtis V, Fung ICH, et al. 2010.
+integration of practitioners with local experience, trialists with          Water, sanitation and hygiene for the prevention of diarrhoea. Int J Epidemiol
+the experience in designing high-quality studies, and modelers              39(suppl 1):i193–i205, PMID: 20348121, https://doi.org/10.1093/ije/dyq035.
+                                                                        11. Wolf J, Hubbard S, Brauer M, Ambelu A, Arnold BF, Bain R, et al. 2022. Effectiveness
+who can project potential study outcomes.
+                                                                            of interventions to improve drinking water, sanitation, and handwashing with soap
+                                                                            on risk of diarrhoeal disease in children in low-income and middle-income settings:
+Acknowledgments                                                             a systematic review and meta-analysis. Lancet 400(10345):48–59, PMID: 35780792,
+    J.N.S.E., M.C.E., M.C.F., and A.F.B. conceived of the study.            https://doi.org/10.1016/S0140-6736(22)00937-0.
+                                                                        12. Clasen T, Boisson S, Routray P, Torondel B, Bell M, Cumming O, et al. 2014.
+J.N.S.E. and M.C.F. secured funding for the study. A.F.B., M.C.E.,          Effectiveness of a rural sanitation programme on diarrhoea, soil-transmitted hel-
+and J.N.S.E. developed the model. A.F.B. wrote and implemented              minth infection, and child malnutrition in Odisha, India: a cluster-randomised
+the software code, completed formal analysis and visualization,             trial. Lancet Glob Health 2(11):e645–e653, PMID: 25442689, https://doi.org/10.
+and curated the data and code. M.H.Z. and A.N.M.K. validated the            1016/S2214-109X(14)70307-9.
+software code. A.F.B. wrote the original draft with input from          13. Patil SR, Arnold BF, Salvatore AL, Briceno B, Ganguly S, Colford JM, et al.
+J.N.S.E. and M.C.F. B.F.A., S.A., J.B.-C., J.M.C., A.E., S.P.L.,            2014. The effect of India’s total sanitation campaign on defecation behaviors
+                                                                            and child health in rural Madhya Pradesh: a cluster randomized controlled
+A.J.P., and M.R. contributed equally by aiding in interpretation of         trial. PLoS Med 11(8):e1001709, PMID: 25157929, https://doi.org/10.1371/journal.
+the results and providing their expertise in the WASH Beneﬁts               pmed.1001709.
+trials. All authors reviewed and edited the manuscript. All authors     14. Pickering AJ, Djebbari H, Lopez C, Coulibaly M, Alzua ML. 2015. Effect of a
+had full access to all study data.                                          community-led sanitation intervention on child diarrhoea and child growth in
+
+
+Environmental Health Perspectives                                127003-13                                                        132(12) December 2024
+    rural Mali: a cluster-randomised controlled trial. Lancet Glob Health 3(11):                interventions. PLOS Comput Biol 18(12):e1010748, PMID: 36469517, https://doi.org/10.
+    e701–e711, PMID: 26475017, https://doi.org/10.1016/S2214-109X(15)00144-8.                   1371/journal.pcbi.1010748.
+15. Luby SP, Rahman M, Arnold BF, Unicomb L, Ashraf S, Winch PJ, et al. 2018.               32. Ercumen A, Pickering AJ, Kwong LH, Mertens A, Arnold BF, Benjamin-Chung
+    Effects of water quality, sanitation, handwashing, and nutritional interventions            J, et al. 2018. Do sanitation improvements reduce fecal contamination of water,
+    on diarrhoea and child growth in rural Bangladesh: a cluster randomised con-                hands, food, soil, and flies? Evidence from a cluster-randomized controlled trial
+    trolled trial. Lancet Glob Health 6(3):e302–e315, PMID: 29396217, https://doi.org/          in rural Bangladesh. Environ Sci Technol 52(21):12089–12097, PMID: 30256095,
+    10.1016/S2214-109X(17)30490-4.                                                              https://doi.org/10.1021/acs.est.8b02988.
+16. Null C, Stewart CP, Pickering AJ, Dentz HN, Arnold BF, Arnold CD, et al. 2018.          33. Arnold BF, Null C, Luby SP, Unicomb L, Stewart CP, Dewey KG, et al. 2013. Cluster-
+    Effects of water quality, sanitation, handwashing, and nutritional interventions            randomised controlled trials of individual and combined water, sanitation, hygiene
+    on diarrhoea and child growth in rural Kenya: a cluster-randomised controlled               and nutritional interventions in rural Bangladesh and Kenya: the WASH Benefits
+    trial. Lancet Glob Health 6(3):e316–e329, PMID: 29396219, https://doi.org/10.               study design and rationale. BMJ Open 3(8):e003476, https://doi.org/10.1136/
+    1016/S2214-109X(18)30005-6.                                                                 bmjopen-2013-003476.
+17. Rogawski McQuade ET, Platts-Mills JA, Gratz J, Zhang J, Moulton LH, Mutasa              34. Harris M, Alzua ML, Osbert N, Pickering A. 2017. Community-level sanitation
+    K, et al. 2020. Impact of water quality, sanitation, handwashing, and nutritional           coverage more strongly associated with child growth and household drinking
+    interventions on enteric infections in rural Zimbabwe: the Sanitation Hygiene               water quality than access to a private toilet in rural Mali. Environ Sci Technol
+    Infant Nutrition Efficacy (SHINE) trial. J Infect Dis 221(8):1379–1386, PMID:               51(12):7219–7227, PMID: 28514143, https://doi.org/10.1021/acs.est.7b00178.
+    31004129, https://doi.org/10.1093/infdis/jiz179.                                        35. Teklehaimanot A, Sachs JD, Curtis C. 2007. Malaria control needs mass distri-
+18. Knee J, Sumner T, Adriano Z, Anderson C, Bush F, Capone D, et al. 2021.                     bution of insecticidal bednets. Lancet 369(9580):2143–2146, PMID: 17597200,
+    Effects of an urban sanitation intervention on childhood enteric infection and              https://doi.org/10.1016/S0140-6736(07)60951-9.
+
+
+
+
+                                                                                                                                                                                       Downloaded from pubs.​acs.​org/​evhpaz/​article-pdf/​doi/​10.​1289/​EHP15200/​66002761/​ehp15200.​pdf by guest on 22 September 2026
+    diarrhea in Maputo, Mozambique: a controlled before-and-after trial. eLife 10:          36. Anderson R, Truscott J, Hollingsworth TD. 2014. The coverage and frequency of
+    e62278, PMID: 33835026, https://doi.org/10.7554/eLife.62278.                                mass drug administration required to eliminate persistent transmission of soil-
+19. Cumming O, Curtis V. 2018. Implications of WASH benefits trials for water and               transmitted helminths. Philos Trans R Soc Lond B Biol Sci 369(1645):20130435,
+    sanitation. Lancet Glob Health 6(6):e613–e614, PMID: 29706563, https://doi.org/             PMID: 24821921, https://doi.org/10.1098/rstb.2013.0435.
+    10.1016/S2214-109X(18)30192-X.                                                          37. Halloran ME, Auranen K, Baird S, Basta NE, Bellan SE, Brookmeyer R, et al.
+20. Cumming O, Arnold BF, Ban R, Clasen T, Esteves Mills J, Freeman MC, et al.                  2017. Simulations for designing and interpreting intervention trials in infectious
+    2019. The implications of three major new trials for the effect of water, sanita-           diseases. BMC Med 15(1):223, https://doi.org/10.1186/s12916-017-0985-3.
+    tion and hygiene on childhood diarrhea and stunting: a consensus statement.             38. WHO. 2021. Progress on Household Drinking Water, Sanitation and Hygiene
+    BMC Med 17(1):173, https://doi.org/10.1186/s12916-019-1410-x.                               2000–2020: Five Years into the SDGs. Geneva, Switzerland: WHO.
+21. Levy K, Eisenberg JNS. 2019. Moving towards transformational WASH. Lancet Glob          39. Penakalapati G, Swarthout J, Delahoy MJ, McAliley L, Wodnik B, Levy K, et al.
+    Health 7(11):e1492, PMID: 31607460, https://doi.org/10.1016/S2214-109X(19)30396-1.          2017. Exposure to animal feces and human health: a systematic review and
+22. Pickering AJ, Null C, Winch PJ, Mangwadu G, Arnold BF, Prendergast AJ, et                   proposed research priorities. Environ Sci Technol 51(20):11537–11552, PMID:
+    al. 2019. The WASH benefits and SHINE trials: interpretation of WASH inter-                 28926696, https://doi.org/10.1021/acs.est.7b02811.
+    vention effects on linear growth and diarrhoea. Lancet Glob Health 7(8):e1139–          40. Khamesipour F, Lankarani KB, Honarvar B, Kwenti TE. 2018. A systematic
+    e1146, PMID: 31303300, https://doi.org/10.1016/S2214-109X(19)30268-2.                       review of human pathogens carried by the housefly (Musca domestica L.).
+23. Coffey D, Spears D. 2018. Implications of WASH benefits trials for water and                BMC Public Health 18(1):1049, PMID: 30134910, https://doi.org/10.1186/s12889-
+    sanitation. Lancet Glob Health 6(6):e615, PMID: 29706564, https://doi.org/10.               018-5934-3.
+    1016/S2214-109X(18)30225-0.                                                             41. DuPont HL. 2007. The growing threat of foodborne bacterial enteropathogens of
+24. Haque SS, Freeman MC. 2021. The applications of implementation science in                   animal origin. Clin Infect Dis 45(10):1353–1361, PMID: 17968835, https://doi.org/10.
+    water, sanitation, and hygiene (WASH) research and practice. Environ Health                 1086/522662.
+    Perspect 129(6):065002, PMID: 34132602, https://doi.org/10.1289/EHP7762.                42. Baker RE, Saad-Roy CM, Park SW, Farrar J, Metcalf CJE, Grenfell BT. 2022.
+25. Amebelu A, Ban R, Bhagwan J, Brown J, Chilengi R, Chandler C, et al. 2021.                  Long-term benefits of nonpharmaceutical interventions for endemic infections
+    The Lancet commission on water, sanitation and hygiene, and health. Lancet                  are shaped by respiratory pathogen dynamics. Proc Natl Acad Sci USA
+    398(10310):1469–1470, https://doi.org/10.1016/S0140-6736(21)02005-5.                        119(49):e2208895119, PMID: 36445971, https://doi.org/10.1073/pnas.2208895119.
+26. Li X, Mukandavire C, Cucunubá ZM, Echeverria Londono S, Abbas K, Clapham                43. Arnold BF, Null C, Luby SP, Colford JM. 2018. Implications of WASH benefits
+    HE, et al. 2021. Estimating the health impact of vaccination against ten patho-             trials for water and sanitation – authors’ reply. Lancet Glob Health 6(6):e616–
+    gens in 98 low-income and middle-income countries from 2000 to 2030: a mod-                 e617, PMID: 29706562, https://doi.org/10.1016/S2214-109X(18)30229-8.
+    elling study. Lancet 397(10272):398–408, PMID: 33516338, https://doi.org/10.1016/       44. Fewtrell L, Kaufmann RB, Kay D, Enanoria W, Haller L, Colford JM. 2005.
+    S0140-6736(20)32657-X.                                                                      Water, sanitation, and hygiene interventions to reduce diarrhoea in less devel-
+27. WHO (World Health Organization). 2021. Impact of the COVID-19 Pandemic on                   oped countries: a systematic review and meta-analysis. Lancet Infectious
+    Seven Neglected Tropical Diseases: A Model-Based Analysis. https://apps.                    Diseases 5(1):42–52, https://doi.org/10.1016/S1473-3099(04)01253-8.
+    who.int/iris/handle/10665/343993 [accessed 13 December 2024].                           45. Eisenberg JNS, Scott JC, Porco T. 2007. Integrating disease control strategies:
+28. Lofgren ET, Halloran ME, Rivers CM, Drake JM, Porco TC, Lewis B, et al. 2015.               balancing water sanitation and hygiene interventions to reduce diarrheal dis-
+    Mathematical models: a key tool for outbreak response. Proc National Acad                   ease burden. Am J Public Health 97(5):846–852, PMID: 17267712, https://doi.org/
+    Sci 112(2):E234, https://doi.org/10.1073/pnas.1423846112.                                   10.2105/AJPH.2006.086207.
+29. Coffeng LE, Vaz Nery S, Gray DJ, Bakker R, de Vlas SJ, Clements ACA. 2018.              46. Eisenberg JNS, Trostle J, Sorensen RJD, Shields KF. 2012. Toward a systems
+    Predicted short and long-term impact of deworming and water, hygiene, and                   approach to enteric pathogen transmission: from individual independence to
+    sanitation on transmission of soil-transmitted helminths. PLoS Negl Trop Dis                community interdependence. Annu Rev Public Health 33(1):239–257, PMID:
+    12(12):e0006758, https://doi.org/10.1371/journal.pntd.0006758.                              22224881, https://doi.org/10.1146/annurev-publhealth-031811-124530.
+30. Fuller JA, Eisenberg JNS. 2016. Herd protection from drinking water, sanitation,        47. Esrey SA. 1996. Water, waste, and well-being: a multicountry study. Am J
+    and hygiene interventions. Am J Trop Med Hyg 95(5):1201–1210, PMID:                         Epidemiol 143(6):608–623, PMID: 8610678, https://doi.org/10.1093/oxfordjournals.
+    27601516, https://doi.org/10.4269/ajtmh.15-0677.                                            aje.a008791.
+31. Brouwer AF, Eisenberg MC, Bakker KM, Boerger SN, Zahid MH, Freeman MC, et al.           48. D’Mello-Guyett L, Yates T, Bastable A, Dahab M, Deola C, Dorea C, et al. 2018.
+    2022. Leveraging infectious disease models to interpret randomized controlled trials:       Setting priorities for humanitarian water, sanitation and hygiene research: a
+    controlling enteric pathogen transmission through water, sanitation, and hygiene            meeting report. Confl Health 12(1):22, https://doi.org/10.1186/s13031-018-0159-8.
+
+
+
+
+Environmental Health Perspectives                                                   127003-14                                                         132(12) December 2024
+

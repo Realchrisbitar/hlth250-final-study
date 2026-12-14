@@ -1,0 +1,392 @@
+                                                                                                                 This open-access article is distributed under
+    FESTSCHRIFT                                                                                                  Creative Commons licence CC-BY-NC 4.0.
+
+
+
+
+It is time to heed Solomon Benatar’s call to disrupt the
+global research ethics paradigm
+J V Lavery,1,2 MSc, PhD          ; R E G Upshur,3,4 MD (Fam Med), MSc                ; P A Singer,5 MD (Int Med), MPH      ; E M Meslin,3,6 MA, PhD
+
+1
+  Hubert Department of Global Health, Rollins School of Public Health and Center for Ethics, Emory University, Atlanta, GA, USA
+2
+  Division of Social and Behavioural Health Sciences, Dalla Lana School of Public Health, University of Toronto, Toronto, Canada
+3
+  Division of Clinical Public Health, Dalla Lana School of Public Health, University of Toronto, Toronto, Canada
+4
+  Joint Centre for Bioethics, University of Toronto, Toronto, Canada
+5
+  Faculty of Medicine, University of Toronto, Toronto, Canada
+6
+  Centre of Genomics and Policy, McGill University, Montreal, Canada
+
+Corresponding author: J V Lavery (james.v.lavery@emory.edu)
+
+
+    The history of research in low- and middle-income countries is rife with practices that have extracted the time, energy, data, biological
+    samples and, in many cases, the health and lives of those who participated, often justified by beliefs about their racial, cultural and
+    civilisational inferiority. As global health research expanded in the late 20th century, this history raised substantial ethical concerns,
+    including exploitation, double standards and the broader social, economic and political contexts in which international research occurs.
+    Although research has contributed to reductions in mortality, morbidity and poverty, its benefits continue to accrue disproportionately to
+    the wealthiest countries, even as access to the fruits of science has been recognised as a human right.
+       In 1999, Prof. Solomon Benatar challenged the Global Forum for Bioethics in Research to confront research as an ‘extractive enterprise’
+    and to acknowledge the need for ‘a paradigm shift in thinking and action’, grounded in interdependence, duties, social justice and the
+    promotion of human flourishing. The prevailing global paradigm, shaped largely by the US Common Rule regulations, emphasises
+    institutional accountability, standardised procedures and a protectionist focus on individual research participants through regulatory
+    compliance. Despite its influence, it remains unclear whether this model has advanced Prof. Benatar’s vision of a research enterprise that
+    fosters inclusiveness and promotes the broader societal value of research.
+       We outline possible shifts toward a more proactive, creative, inclusive, context-sensitive and innovative model that embraces empirical
+    testing and global learning, with an emphasis on creating social value. These shifts reflect Prof. Benatar’s lifelong commitment to moral
+    imagination, his call to reject extractive practices and his vision of a global research enterprise that enhances human flourishing, especially
+    for the world’s most disadvantaged populations.
+
+    Keywords. Research ethics, global health, Common Rule, bioethics, ethical paradigms, global health governance, human participants,
+    extractive research practices
+
+    S Afr Med J 2026;116(6b):e4040. https://doi.org/10.7196/SAMJ.2026.v116i6b.4040
+
+
+
+
+In 1869, at the height of the Industrial Revolution, poor black                         of modern industrialised science, is rife with practices that have
+farmers in the Transkei region of South Africa (SA) were so                             extracted the time, energy, data, biological samples and, in many
+moved by reports of the poverty and deprivation of workers in                           cases, the health and lives of those subjected to biomedical research.
+cotton factories in England that they sent a GBP46 contribution                         Furthermore, these practices were often rationalised by deeply held
+to the Lancashire Cotton Relief Fund.[1] In Why Nations Fail,                           beliefs about racial, cultural and civilisational inferiority.[3]
+Nobel laureates Daron Acemoglu and James Robinson explain how                              Unlike apartheid, the pursuit of new knowledge facilitated by the
+inclusive private property ownership rights and fair access to the                      research enterprise has been widely understood as a noble endeavour,
+institutions and practices of trade and commerce enabled these poor                     with unlimited potential to improve lives and shape societies. Yet the
+but economically independent farmers to support their subjugated                        prominence of research, the perceived nobility of its purpose and
+brethren in the factories of far-off England.[1] The farmers’ gesture of                the high social status of researchers and research institutions may
+compassion and solidarity predated the Natives Land Act of 1913,[2]                     obscure the considerable power they wield to command resources
+which formed part of the legislative architecture of apartheid in SA.                   and compel participation. Confronting and managing these unequal
+Apartheid transformed the inclusive economic institutions that had                      power relationships has therefore been a major concern of the
+enabled the farmers into – in Acemoglu and Robinson’s terms – an                        global research ethics community.[4] For more than seven decades,
+extractive system that stripped them of their rights and agency and                     a defining challenge in research involving human participants has
+facilitated the exploitation of their labour.                                           been how to appropriately balance their rights, welfare and interests
+   At first blush, the history of property rights among smallholder                     against the considerable social, economic and political power of the
+farmers in SA may seem far removed from the ethics and regulation                       institutions undertaking such research.
+of research involving human participants. However, the history of                          The urgency of addressing this foundational ethical challenge gained
+research in low- and middle-income country (LMIC) settings, from                        intensity and specificity with the explosive growth of global health
+missionary medicine and colonial experiments to the large trials                        research beginning in the last decade of the 20th century, driven in
+
+
+
+
+                                                          98              July 2026, Vol. 116, No. 6 Part 2
+                                                                                                                             FESTSCHRIFT
+
+
+
+
+large part by the HIV pandemic. This phase of research globalisation             “economic” model of human flourishing, could serve to promote
+raised substantial ethical issues, including difficult questions about           peaceful and beneficial use of new knowledge and power. A global
+the nature and scope of exploitation in research,[5] and highlighted             agenda must extend beyond the rhetoric of universal human rights to
+the ethical implications of the complex social, economic and political           include greater attention to duties, social justice and interdependence.
+contexts in which international research was being conducted.[6] It also         Health and ethics provide a framework within which such an agenda
+prompted debate about the most appropriate systems and instruments               could be developed and promoted across national borders and
+of governance to avoid ‘double standards’ between high-income                    cultures. We contend that failure to make paradigm shifts in ethical
+countries and LMICs in research ethics.[7,8]                                     discourse and in human co-operation worldwide will increase the
+   The positive impact of the globalisation of research is incalculable:         likelihood of “revolt from below” and the destruction of so much that
+it has contributed to reductions in mortality, morbidity and poverty,            has been gained in recent decades (p. 108).’
+fuelled technological advances that have improved quality of life, and
+facilitated economic growth and prosperity, even in some of the world’s       The development of research ethics in the period following World
+poorest countries.[9] Yet the benefits of research continue to accrue         War II advanced several key principles, including voluntary informed
+disproportionately to the wealthiest countries, which also hold the           consent, the protection of the lives, dignity and confidentiality of
+greatest power over global institutions of trade and finance.[10] Although    individuals participating in research, and the need to balance risks to
+access to the fruits of research and science has been recognised              research participants against the importance and potential benefits
+as a human right and enshrined in the International Covenant on               of the research to others. These practices were key elements in the
+Civil and Political Rights,[11,12] current conventions in research ethics     Nuremberg Code of 1947[18] and the World Medical Association’s
+policy, practice and governance have only recently begun to engage            Declaration of Helsinki of 1964,[19] both of which heightened
+meaningfully with this aspiration.[13,14]                                     awareness of weak oversight and egregious ethical violations in
+                                                                              research. These documents became foundational models of ethical
+A disruptive call for a paradigm shift                                        guidance and practice: the Nuremberg Code provided an important
+In his keynote address at the inaugural meeting of the Global Forum           template for subsequent developments in human rights,[20] and
+for Bioethics in Research (GFBR), held at the Fogarty International           the Declaration of Helsinki established key ethical requirements
+Center of the US National Institutes of Health in 1999, University of         for research conducted by physicians on their patients. Both have
+Cape Town Prof. Solomon Benatar confronted attendees with a blunt             had enduring influence on research ethics. The Declaration of
+proposition: ‘It is clear to many people in developing countries that         Helsinki has been revised several times since 1964 in response to
+researchers from elsewhere do not come to visit us predominately              developments in medicine and ethics, and has been incorporated,
+for altruistic reasons. There is a widely held perception by many             in whole or in part, into national laws in some countries.[21] Other
+vulnerable people that they are being exploited.’[15] He argued that          international guidelines have also contributed to the development of
+much of the research conducted by foreign researchers in LMICs                enduring norms and ethical principles, including greater appreciation
+is ‘almost a sweatshop equivalent of labor to produce information             of the ethical importance of active community participation in
+that will be of very considerable interest to markets elsewhere.’[15]         research that affects them,[22,23] thereby improving the conduct and
+Against this backdrop of research as an extractive enterprise, he             governance of research globally.[24]
+encouraged attendees not to shy away from the true complexity of
+the forum’s ethical mission: ‘You want to foster the empowerment of           The emergence of an American position
+people through the type of co-operation that may enhance human                Building on the momentum created by the Nuremberg Code and
+flourishing generally, and make the public of developing countries            the Declaration of Helsinki, Henry K. Beecher’s 1966 article in
+feel [like] essential partners in the process of human advancement.’[15]      The New England Journal of Medicine exposed ethical violations
+Prof. Benatar challenged the GFBR to spearhead ‘a paradigm shift              in published research studies in the US,[25] demonstrating to the
+in thinking and action, acknowledging a reciprocal relationship               US public and political leaders that the ethics of research involving
+between individuals and society as a notion of interdependence.’[15]          human participants was very much a domestic issue. Also in 1966,
+   A quarter century after the founding of the GFBR, as we reflect on         Peter Buxtun, an epidemiologist at the Communicable Disease
+and celebrate Prof. Benatar’s singular contributions to research ethics       Center (CDC) – renamed in 1970 as the Centers for Disease Control
+and global health, it is worth considering whether the paradigm he            – lodged the first complaint about the US Public Health Service’s
+alluded to has shifted in ways that move research in LMICs away               Syphilis study among black sharecroppers in Tuskegee, Alabama.
+from the extractive practices of its history and toward the inclusive         Buxtun’s complaint was dismissed internally at the CDC, and the
+global enterprise he envisioned and has argued persuasively for               full extent of the Tuskegee study’s ethical violations did not become
+throughout his illustrious career.                                            public until 1972,[26] after which a damning report revealed the scale
+   In his challenge to the GFBR, Prof. Benatar was deliberate in              of the tragedy.[27]
+his call for a change in ‘paradigm’ in research ethics, despite his              Among the cumulative effects of these reports and revelations was
+awareness of the conceptual weight the term carries, particularly             the passage of the National Research Act of 1974, which established
+in the history of science. A paradigm may be understood simply as             the National Commission for the Protection of Human Subjects
+‘a pattern or model’,[16] but more commonly refers to a model that has        of Biomedical and Behavioral Research.[28] The Commission was
+achieved dominant influence in a particular area of practice or policy.       mandated to ‘identify the basic ethical principles which should underlie
+Prof. Benatar’s concern was that the prevailing model of research             the conduct of biomedical and behavioral research involving human
+ethics was not fit to meet the challenge he presented. In a subsequent        subjects [and to] develop guidelines … to assure that it is conducted in
+article in International Affairs, Benatar et al.[17] outlined key features    accordance with such principles.’[28] Its landmark output, the Belmont
+of their vision for a better paradigm:                                        Report, provided both a conceptual framework of ethical principles
+   ‘A set of values that combines genuine respect for the dignity of all      and considerations and practical guidance on their application to
+   people with a desire to promote the idea of human development              protect human research participants, including informed consent,
+   beyond that conceived within the narrow, individualistic,                  assessment of risks and benefits, and the selection of subjects.[29] The
+
+
+
+
+                                                    99             July 2026, Vol. 116, No. 6 Part 2
+ FESTSCHRIFT
+
+
+
+
+US government drew directly on the Belmont Report’s principle-based         export. It is an undisputed central component of the global research
+framework to develop federal regulations, which remain the primary          ethics paradigm. Although the US model has made a significant
+governance instrument for research ethics in the US. This translation       positive contribution to the evolution of research ethics – especially
+of ‘basic ethical principles’ into corresponding procedures, formalised     through expanding institutional capacity and promoting institutional
+in regulation, represents a unique US contribution to the evolution of      commitment to protecting individual research participants from harm
+global norms in research ethics.[30]                                        – its alignment with Prof. Benatar’s vision of a research enterprise
+   In 1991, these regulations were adopted by the 15 major US federal       that enhances human flourishing remains a matter of debate.[42-46]
+agencies sponsoring research involving human participants. Because          There has been a proliferation of national research ethics guidance
+the regulations were ‘common’ across these agencies, the policy became      documents in LMICs, often without significant increases in domestic
+informally known as ‘the Common Rule’.[31] Among its defining               research investments. These documents frequently emphasise the
+features, the Common Rule made eligibility for federal research             ethical importance of local sociocultural contextual factors alongside
+funding conditional on institutional compliance with its regulations.       the core procedural requirements of the US model.[47] Taken together,
+Failure to comply with these regulations can result in the withholding      these developments suggest growing recognition of the limitations of
+of awarded funds and, in some cases, corrective intervention by             the Common Rule model.
+the federal regulatory authority, the Office for Human Research                Although Prof. Benatar was not referring exclusively to the
+Protections (OHRP), originally known as the Office for Protection           Common Rule in his 1999 call for a paradigm shift, he was acutely
+from Research Risks (OPRR).[32] Table 1 presents our interpretation         aware of its central role and influence on research ethics practices
+of the key features of the Common Rule and the norms it reflects.[33]       globally at the time, the nature of the power relations underpinning
+                                                                            its extensive global application, and the persistence of extractive
+The globalisation of the American position                                  research practices under its auspices. For these reasons, the Common
+The Common Rule’s focus on institutional accountability for                 Rule can be understood as a central element of the ‘paradigm’ he
+compliance with a standardised set of research procedures has played        identified as requiring critical review and reform.
+a significant role in shaping the global research ethics paradigm.             Prof. Benatar’s call to action at the GFBR was intentionally
+Although the Common Rule is a domestic policy of the US, it has             disruptive, advocating a fundamental change to the model, its
+been widely ‘exported’ and has exerted substantial influence on             underlying assumptions and the ethical discourse it generates[17] –
+the development of research ethics globally. Research institutions          a ‘paradigm shift’. Table 2 elaborates a set of possible ‘shifts’ associated
+enter into legal agreements with the US government, known as                with the key features outlined in Table 1, which seem most responsive
+‘Federal Wide Assurances’ (FWA), which require them to comply               to his call for research ethics to more intentionally reject extractive
+with US regulations as a condition of receiving funding from the            practices and to foster inclusiveness and human flourishing.
+US government. This requirement has led to thousands of research
+institutions worldwide committing to the Common Rule, even where            The mother of invention
+national policies already exist.[34]                                        In 1999, Prof. Benatar urged thought leaders from around the world
+   More than 130 countries have developed domestic guidelines               to expand their thinking about the ethics and governance of research
+for research involving human participants, amounting to >1 000              involving human participants in ways that could contribute to new
+individual guidance documents,[35] while >9 000 institutions                forms of value, including greater attention to the broader societal
+worldwide hold an active FWA with the US OHRP, including                    implications of research in ethics review (beyond implications for
+>2 900 US-based institutions and >7 000 foreign institutions.[36] This      individual research participants), deeper engagement with the true
+requirement that foreign institutions comply with the Common Rule           ethical complexities of research (beyond the minimal procedural
+has normalised its standards globally, which has likely neutralised         requirements of the US model), stronger inclusion of local and
+more critical engagement with the policy’s logic and its implications       regional perspectives in the evolution of the research enterprise[48]
+for global research ethics.                                                 and elimination of predatory practices in participant recruitment and
+   The extensive reach of the US federal government’s authority             research data management.
+to regulate research involving human participants through the                  Prof. Benatar framed his expansive global aspirations as
+provisions of the Common Rule is anchored in the ‘commerce clause’          opportunities to be considered, embraced and realised. At the time,
+of the US Constitution (Article 1, Section 8, Clause 3),[37] which          they were provocative and not easily implementable, but they were
+permits the government authority to regulate commerce with foreign          not fundamentally at odds with the foreign policy of the US federal
+countries. There is, however, a strong general presumption against the      government. The current context, however, is markedly different.
+application of US law in other countries – known as ‘extraterritorial       The US government has shifted away from global engagements and
+application’[38,39] – and even some esoteric debate in legal scholarship    commitments,[49] including through its 2025 America First Global
+about the extraterritorial application of the Common Rule regulations       Health Strategy,[50] which emphasises efficiency in foreign aid and
+in particular.[40] One argument in defence of such application is that      reframes commitments to strengthening health systems capacity in
+institutions retain the choice to accept or decline US federal research     partner countries in terms of strategic bilateral agreements. Ostensibly,
+funding; no country is compelled to adopt the Common Rule. It is,           such bilateral partnerships may enable more efficient progress in areas
+in this sense, a conditional and voluntary policy. Nevertheless, the        such as health system and research capacity, which have been slow to
+sheer scope of US funding for global research is considerable, and few      materialise under previous multilateral agreements.[50]
+recipients decline such awards.                                                However, a recent investigation by Stephanie Nolen[51] described
+                                                                            an aggressive effort by the US government, in bilateral negotiations
+Mapping Prof. Benatar’s paradigm shift                                      with the government of Zambia, to acquire health information
+The US model of governance and oversight of research involving              databases and biological samples, alongside expanded access to
+human participants has achieved a form of global omnipresence, owing        the country’s copper and lithium mining rights. These concessions
+both to the bioethical foundation provided by the Belmont principles        are being leveraged through the threat of withholding funding
+and subsequent scholarship,[41] and to the scale and conditions of its      for health system improvements and promised debt relief.[51] Prof.
+
+
+
+
+                                                 100              July 2026, Vol. 116, No. 6 Part 2
+                                                                                                                                            FESTSCHRIFT
+
+
+
+
+  Table 1. Key features of the US Common Rule
+  Feature                          Description/Explanation
+  Reactive                         Nuremberg; Tuskegee; Beecher.
+  Corrective                       The need to ensure voluntary participation; the need to address the roles and responsibilities of institutions in
+                                   previous violations.
+  Institutional                    The Common Rule is primarily a policy of institutional accountability v. research ethics guidance for investigators.
+  Protectionist                    Emphasises the protection of participants from research-related harm.
+  Procedural                       Emphasises institutionalised procedures v. substantive guidance.
+  Regulatory compliance            Emphasises compliance with rules and procedures.
+  Conditional                      Compliance is required only by institutions receiving US federal research funding.
+  Acontextual                      The regulations are applied equally to all research involving human participants, regardless of methods and research
+                                   contexts; universalist.
+  Fixed                            Standardised processes, which do not evolve with experience, evidence and analysis; the 25-year ‘revision’ of the
+                                   Common Rule resulted in very little change (the ‘New’ CR took effect 21 January 2019).[33]
+  Industrialised                   Professionalisation of research ethics review; accreditation of institutions.
+  Individualistic                  An exclusive focus on individual research participants – consideration of ethical obligations beyond individual
+                                   research participants is prohibited by IRBs.
+  US = United States; CR = Common Rule; IRBs = Institutional Review Boards.
+
+
+
+  Table 2. Proposed features of Prof. Benatar’s ‘paradigm shift’
+  Current paradigm
+  feature                          Shift                               Description/Explanation of the shift
+  Reactive                         Proactive                           Anticipate ethical challenges in research and how they may be addressed and managed.
+  Corrective                       Creative                            Build on successes with institutional, legal and civil society strategies to protect the rights
+                                                                       and interests of human subjects by creating new approaches to improve the social value
+                                                                       of research.
+  Institutional                    Global                              Move beyond the insular regulatory culture of institutional accountability to a global
+                                                                       culture of learning and problem solving, e.g. similar to how clinical problems are
+                                                                       addressed globally. This aim could be advanced through better uptake of the rich
+                                                                       conceptual and empirical academic literature in research ethics.
+  Protectionist                    Inclusive                           Reimagine the role and contributions of research in society with greater emphasis on
+                                                                       promoting broader engagement with and participation in research to create social value.
+  Procedural                       Substantive                         Re-examine the purpose and effectiveness of established (and required) procedures and
+                                                                       build better substantive guidance for investigators, research institutions and funders.
+  Regulatory compliance            Effective                           Expand the focus of research ethics strategies beyond the currently narrow regulatory
+                                                                       focus on informed consent, confidentiality and privacy to a culture of quality and value,
+                                                                       i.e. to what degree are research ethics strategies effective at addressing ethical challenges
+                                                                       that arise in research and improve the value of research for society, particularly those that
+                                                                       fall beyond the narrow focus of the Common Rule?
+  Acontextual                      Context-sensitive                   Tailor research ethics to challenges associated with unique features of specific local
+                                                                       research contexts, rather than ignoring these features. For example, should there be an
+                                                                       implementation science for research ethics?[48]
+  Fixed                            Innovative                          Incorporate deliberate innovation in research ethics governance to address unique
+                                                                       circumstances and to evaluate the effectiveness and adequacy of established practices.
+  Industrialised                   Empirical                           Evolve from a culture of administering standardised regulatory procedures to a global
+                                                                       culture of empirical testing of research ethics strategies with strong links to organisational
+                                                                       learning in research institutions and in organisations participating in the research
+                                                                       enterprise.
+  Individualistic                  Emphasis on social value            Move beyond the restrictive focus on the protection of individual research participants to
+                                                                       develop better strategies for anticipating and addressing broader community and societal
+                                                                       implications of research.
+
+
+
+Benatar’s concerns about the coercive and extractive potential of                           may exacerbate existing weaknesses in the still-dominant global
+the global research paradigm[15] thus appear increasingly salient.                          research ethics paradigm.
+His aspirations now read less as provocation and more as necessity.                            Prof. Benatar’s early career was as a physician and scholar
+  The shifts presented in Table 2 provide only a modest reflection                          working under SA’s apartheid regime – the very conditions that had
+of how Prof. Benatar has shaped our own moral imagination                                   radically altered the political and economic institutions that once
+regarding possible futures for research ethics and global health.                           enabled the generosity and solidarity of smallholder farmers in
+They offer a coherent framework for shaping and advancing                                   the Transkei. The consequences of this destructive paradigm shift
+ongoing critiques of the global health paradigm associated with the                         in his home country had a profound influence on his worldview
+Common Rule, as well as of the extractive tendencies reflected in                           and fuelled his lifelong dedication to justice in research and global
+the America First Global Health Strategy described above, which                             health. Among his most enduring contributions is his emphasis
+
+
+
+
+                                                              101                July 2026, Vol. 116, No. 6 Part 2
+  FESTSCHRIFT
+
+
+
+
+ on moral imagination[52] – the insistence that the willingness and                                            18. United States Government. The Nuremberg Code. In: Trials of War Criminals Before the Nuremberg
+                                                                                                                   Military Tribunals Under Control Council Law No. 10. Vol. 2. Washington, DC: US Government
+ ability to envision better and more fair circumstances for the world’s                                            Printing Office, 1949:181-182.
+ most disadvantaged populations is itself a moral imperative. His                                              19. World Medical Association. Declaration of Helsinki: Ethical principles for medical research involving
+                                                                                                                   human subjects. Helsinki: WMA, 1964.
+ extensive body of scholarship provides direct access to his own                                               20. Moreno JD. Absolutely Essential: Bioethics and the Rules-Based International Order. Cambridge, MA:
+ moral imagination: a clear and compelling vision of what may be                                                   The MIT Press, 2025.
+                                                                                                               21. Sprumont D, Girardin S, Lemmens T. The Helsinki Declaration and the law: An international and
+ possible through thoughtful, collective global action.                                                            comparative analysis. In: Frewer A, Schmidt U, eds. History and Theory of Human Experimentation:
+                                                                                                                   The Declaration of Helsinki and Modern Medical Ethics. Stuttgart: Franz Steiner Verlag, 2007:223-252.
+    We have benefited greatly from both his wisdom through                                                     22. Joint United Nations Programme on HIV/AIDS. Good participatory practice: Guidelines for
+ collaborations in research, writing and teaching, as well as from the                                             biomedical HIV prevention trials. Geneva: UNAIDS, June 2011.
+                                                                                                               23. Critical Path to TB Drug Regimens. Good participatory practice: Guidelines for TB drug trials.
+ richness and generosity of his friendship. Alongside his emphasis                                                 Washington, DC: CPTR, 2012.
+ on moral imagination, Prof. Benatar has advocated for,[53] and                                                24. Meslin EM. Musing on research ethics: Progress, inclusion, and good governance. In: Brownsword R,
+                                                                                                                   Beyleveld D, Düwell M, eds. Research Handbook on Law, Governance and Bioethics. Cheltenham:
+ consistently demonstrated, moral courage in advancing the interests                                               Edward Elgar, 2025.
+ of the least advantaged in the face of powerful constraints on equity                                         25. Beecher HK. Ethics and clinical research. N Engl J Med 1966;274(24):1354-1360. https://doi.
+                                                                                                                   org/10.1056/NEJM196606162742405
+ and fair opportunity. A quarter century after his call for a paradigm                                         26. Reverby SM. Examining Tuskegee: The infamous syphilis study and its legacy. Chapel Hill: University
+                                                                                                                   of North Carolina Press, 2009.
+ shift in research ethics, perhaps the circumstances are right and the                                         27. United States Department of Health, Education, and Welfare. Final report of the Tuskegee Syphilis
+ collective fruits of his labour as a teacher and global leader are now                                            Study Ad Hoc Advisory Panel. Washington, DC: US Department of Health, Education, and Welfare,
+                                                                                                                   1973. https://biotech.law.lsu.edu/cphl/history/reports/tuskegee/complete%20report.pdf (accessed 15
+ ripe enough to allow us to complete that shift.                                                                   April 2026).
+                                                                                                               28. United States Congress. Public Law 93-348. National Research Service Award Act of 1974. 12 July 1974.
+                                                                                                               29. National Commission for the Protection of Human Subjects of Biomedical and Behavioral Research.
+                                                                                                                   The Belmont report: Ethical principles and guidelines for the protection of human subjects of research.
+ Data availability statement. None.                                                                                Washington, DC: NCPHSBBR, 1979.
+                                                                                                               30. Childress JF, Meslin EM, Shapiro HT, eds. Belmont revisited: Ethical Principles for Research with
+ Declaration. None.                                                                                                Human Subjects. Washington, DC: Georgetown University Press, 2005.
+ Acknowledgements. None.                                                                                       31. United States Department of Health and Human Services. Federal policy for the protection of human
+                                                                                                                   subjects (‘Common Rule’). Federal Register No. 56(117):28003. 18 June 1991.
+ Author contributions. JVL prepared the first draft. All authors                                               32. Office for Human Research Protections. https://www.hhs.gov/ohrp/index.html (accessed 15 April 2026).
+                                                                                                               33. Hodge JG Jr, Gostin LO. Revamping the US federal common rule: Modernizing human participant
+ contributed equally through detailed feedback and edits on the first and                                          research regulations. JAMA 2017;317(15):1521-1522. https://doi.org/10.1001/jama.2017.1633
+ subsequent drafts.                                                                                            34. Lavery JV, McDonald M, Meslin EM. Research ethics across the 49th parallel: The potential value of
+                                                                                                                   pilot testing ‘equivalent protections’ in Canadian research institutions. Health Law Rev 2005;13:85-96.
+ Funding. None.                                                                                                35. Office for Human Research Protections. International compilation of human research standards:
+                                                                                                                   2024 edition. Washington, DC: OHRP, June 2024. https://www.hhs.gov/sites/default/files/ohrp-
+ Conflicts of interest.None.                                                                                       international-compilation-human-research-standards-2024.pdf (accessed 15 April 2026).
+                                                                                                               36. Office for Human Research Protections. Database for registered IORGs & IRBs, approved FWAs, and
+                                                                                                                   documents received in last 60 days. Washington, DC: OHRP, 2025. https://ohrp.cit.nih.gov/search/
+                                                                                                                   SrchMtch.aspx (accessed 15 April 2026).
+  1. Acemoglu D, Robinson JA. Why nations fail: The Origins of Power, Prosperity, and Poverty. New York:       37. United States. Constitution of the United States of America. Article I, Section 8, Clause 3.
+     Crown Business, 2012.                                                                                     38. Gevurtz FA. Determining extraterritoriality. William Mary Law Rev 2013;56(2):341-407. https://doi.
+  2. Union of South Africa. Natives Land Act, Act No. 27 of 1913. Pretoria: Government Printer, 1913.              org/10.2139/ssrn.2364066
+  3. Packard RM. A history of global health: Interventions into the lives of other peoples. Baltimore: Johns   39. Born N. The presumption against extraterritoriality: Reconciling canons of statutory interpretation
+     Hopkins University Press, 2016.                                                                               with textualism. Univ Penn J Int Law 2020;41:541-609.
+  4. Benatar SR, Upshur REG, Gill S. Understanding the relationship between ethics, neoliberalism              40. Bard JS. Closing the gaps in human subject research law: Regulating clinical research conducted
+     and power as a step towards improving the health of people and our planet. Anthropocene Rev                   outside of the United States. Ann Health Law 2012;21(1):201-209.
+     2018;5(2):155-176. https://doi.org/10.1177/2053019618760934                                               41. Beauchamp TL, Childress JF. Principles of biomedical ethics. New York: Oxford University Press, 1979.
+  5. Hawkins JS, Emanuel EJ, eds. Exploitation and Developing Countries: The Ethics of Clinical Research.      42. Lavery JV. Putting international research ethics guidelines to work for the benefit of developing
+     Princeton: Princeton University Press, 2008.                                                                  countries. Yale J Health Policy Law Ethics 2004;4(2):319-336.
+  6. Lavery JV, Grady C, Wahl ER, Emanuel EJ, eds. Ethical issues in international biomedical research:        43. Hyder AA, Dawson L, Bachani AM, Lavery JV. Moving from research ethics review to research
+     A casebook. New York: Oxford University Press, 2007.                                                          ethics systems in low- and middle-income countries. Lancet 2009;373(9666):862-865. https://doi.
+  7. Angell M. Investigators’ responsibilities for human subjects in developing countries. N Engl J Med            org/10.1016/s0140-6736(09)60488-8
+     2000;342(13):967-969. https://doi.org/10.1056/nejm200003303421309                                         44. Petryna A. When experiments travel: Clinical trials and the global search for human subjects.
+  8. Macklin R. Double Standards in Medical Research in Developing Countries. Cambridge: Cambridge                 Princeton: Princeton University Press, 2009.
+     University Press, 2004.                                                                                   45. Benatar SR, Singer PA. Responsibilities in international research: A new look revisited. J Med Ethics
+  9. Aslam A, Eugster J, Ho G, Jaumotte F, Piazza R. Globalization helps spread knowledge and technology           2010;36(4):194-197. https://doi.org/10.1136/jme.2009.032672
+     across borders. International Monetary Fund, 9 April 2018. https://www.imf.org/en/Blogs/                  46. Hyder AA, Wali SA, Khan AN, Teoh NB, Kass NE, Dawson L. Ethical review of health research:
+     Articles/2018/04/09/globalization-helps-spread-knowledge-and-technology-across-borders (accessed              A perspective from developing country researchers. J Med Ethics 2004;30(1):68-72. https://doi.
+     15 April 2026).                                                                                               org/10.1136/jme.2002.001933
+ 10. Wade RH. What strategies are viable for developing countries today? The World Trade Organization          47. IJsselmuiden C, Kass N, Sewankambo N, Lavery JV. Evolving values in ethics and global health
+     and the shrinking of development space. Rev Int Polit Econ 2003;10(4):621-644. https://doi.org/10.1           research. Glob Public Health 2010;5(2):154-163. https://doi.org/10.1080/17441690903436599
+     080/09692290310001601902                                                                                  48. Lavery JV. ‘Wicked problems’, community engagement and the need for an implementation science
+ 11. United Nations. International Covenant on Civil and Political Rights. New York: UN, 16 December               for research ethics. J Med Ethics 2016;44(3):163-164. https://doi.org/10.1136/medethics-2016-103573
+     1966. https://www.ohchr.org/en/instruments-mechanisms/instruments/international-covenant-civil-           49. Gostin LO. The Trump presidency: Cascading global shocks on global health. PLoS Glob Public Health
+     and-political-rights                                                                                          2025;5(11):e0005385. https://doi.org/10.1371/journal.pgph.0005385
+ 12. Knoppers BM, Beauvais MJS. Implementing the human right to science in the context of health:              50. United States Department of State. America First Global Health Strategy. Washington, DC: US
+     Introduction to the special issue. J Law Biosci 2024;11(2):lsae018. https://doi.org/10.1093/jlb/lsae018       Department of State, September 2025.
+ 13. Boggio A, Knoppers BM, Almqvist J, Romano CPR. The human right to science and the regulation of           51. Nolen S. US considers withholding HIV aid unless Zambia expands minerals access. The New York
+     human germline engineering. CRISPR J 2019;2(3):134-142. https://doi.org/10.1089/crispr.2018.0053              Times,16 March 2026. https://www.nytimes.com/2026/03/16/health/zambia-hiv-aid-minerals-trump.
+ 14. How the ‘right to science’ can help us overcome the many crises we face today. Nature                         html (accessed 15 April 2026).
+     2023;623(7989):887-888. https://doi.org/10.1038/d41586-023-03712-0                                        52. Benatar SR. Moral imagination: The missing component in global health. PLoS Med 2005;2(12):e400.
+ 15. Roehr B. Doing the right thing – globally: The Global Forum on Bioethics in Research – November               https://doi.org/10.1371/journal.pmed.0020400
+     7 - 10, 1999. Int Assoc Physicians AIDS Care J 2000: Report 3. https://www.gfbr.global/wpcontent/         53. Benatar SR. Global health and justice: Re-examining our values. Bioethics 2013;27(6):297-304. https://
+     uploads/2015/08/First_report3.pdf (accessed 15 April 2026).                                                   doi.org/10.1111/bioe.12033
+ 16. Oxford English Dictionary. Paradigm. Oxford: Oxford University Press, 2024. https://www.oed.com/
+     view/Entry/137329 (accessed 15 April 2026).
+ 17. Benatar SR, Daar AS, Singer PA. Global health ethics: The rationale for mutual caring. Int Aff
+     2003;79(1):107-138.                                                                                       Received 7 August 2025; accepted 2 April 2026.
+
+
+
+
+<<BACK TO CONTENTS
+                                                                           102                     July 2026, Vol. 116, No. 6 Part 2
+

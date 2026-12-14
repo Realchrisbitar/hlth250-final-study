@@ -1,0 +1,422 @@
+Week 9 Follow Video Along Notes
+
+
+
+Video 1: Global health delivery models (RHC)
+
+Terms to look out for:
+
+   1.​ Global health delivery:
+
+
+   2.​ Vertical approach:
+
+
+   3.​ Horizontal approach
+
+
+   4.​ Technocratic approach
+
+
+   5.​ Health equity
+
+
+   6.​ Fragmentation of health systems
+
+
+   7.​ Shared delivery infrastructure
+
+
+   8.​ Local context
+
+
+   9.​ Social determinants of health
+
+
+   10.​Preventive intervention
+
+
+   11.​Treatment-focused intervention
+
+
+   12.​Mass drug administration (MDA)
+
+
+   13.​Implementation research
+
+
+   14.​Complex intervention
+
+
+   15.​Alma-Ata Declaration
+
+
+   16.​Universal Health Coverage (UHC)
+Week 9 Follow Video Along Notes
+
+
+    17.​Sustainable Development Goals (SDGs)
+
+
+    18.​Entertainment-education (edutainment)
+
+
+    19.​Antiretroviral medications
+
+
+    20.​Global surgery
+
+
+    21.​Diagnostics
+
+
+    22.​Chronic disease control
+
+
+    23.​Legislation and taxation
+
+
+Global Health Delivery Models
+
+1. Global health delivery involves taking resources, largely from the __________ __________, and
+delivering them in the __________ __________.
+
+2. Global health aims to promote health equity, expand social justice, and support access to health
+as a __________ __________.
+
+3. The Bill and Melinda Gates Foundation’s 2002 strategy focused on increasing global health
+__________.
+
+4. The Gates Foundation strategy emphasized accelerating the development, deployment, and
+sustainability of tools and __________.
+
+5. A __________ approach focuses on specific diseases or health problems.
+
+6. A __________ approach emphasizes integrated health systems and broader primary care.
+
+7. One criticism of vertical programming is that it can lead to fragmentation of __________ __________.
+
+8. Jim Kim, Paul Farmer, and Michael Porter argued that global health delivery is not just about
+access to health services; it must also be __________ and adapted to local contexts.
+
+9. Global strategies must be adapted to local __________, including social, economic, political, and
+environmental factors.
+
+10. Shared delivery infrastructures can help reduce wasted resources and __________ of services.
+Week 9 Follow Video Along Notes
+
+
+Global Health Paradigms and Frameworks
+
+11. The Alma-Ata Declaration was established in __________ and articulated the goal of “Health for
+All by the year __________.”
+
+12. The WHO definition of health describes health as complete physical, mental, and __________
+well-being.
+
+13. Universal Health Coverage and the Sustainable Development Goals promote the goal of
+expanding access to health services by the year __________.
+
+14. The global health field has shifted between vertical programming and more __________,
+integrated approaches.
+
+15. Integrating health delivery systems can help address the underlying social and economic
+determinants of __________.
+
+Types of Global Health Interventions
+
+16. Global health interventions are commonly grouped into two broad categories: __________
+interventions and __________-focused interventions.
+
+17. Vaccines, nutrition programs, and maternal and neonatal interventions are examples of
+__________ interventions.
+
+18. Education and behavior change can address community __________ and practices that affect
+health.
+
+19. The entertainment-education approach discussed in the video used a radio __________ to engage
+communities.
+
+20. Environmental alterations can help prevent mosquitoes from breeding and reduce the spread
+of __________.
+
+21. Mass drug administration is sometimes used to prevent diseases such as __________.
+
+22. Road traffic calming measures are an example of __________ prevention.
+
+23. Antiretroviral medications are used to help treat people living with __________.
+
+24. Global surgery may be neglected when health systems prioritize emergency, lifesaving
+surgeries over other surgeries that improve __________ of life.
+
+25. Diagnostics can help guide __________.
+Week 9 Follow Video Along Notes
+
+
+26. Chronic disease interventions increasingly address conditions such as cardiovascular disease
+and __________.
+
+27. Changes to legislation and taxation can affect access to health services and the funding
+available for public __________.
+
+28. Implementation research examines how to improve the outcomes and __________ of
+interventions.
+
+29. A complex intervention combines different levels or types of interventions into one __________
+approach.
+
+Video 2: Global health intervention design (RHC)
+
+Terms to look out for:
+
+   1.​ PRECEDE–PROCEED Model
+
+
+   2.​ Community participation
+
+
+   3.​ Participatory community stakeholder engagement
+
+
+   4.​ Intervention design
+
+
+   5.​ Efficacy
+
+
+   6.​ Community buy-in
+
+
+   7.​ Health context
+
+
+   8.​ Social determinants of health
+
+
+   9.​ Environmental determinants of health
+
+
+   10.​Social assessment
+
+
+   11.​Epidemiological assessment
+
+
+   12.​Logic model
+Week 9 Follow Video Along Notes
+
+
+   13.​Behavioral and environmental assessment
+
+
+   14.​Educational and ecological assessment
+
+
+   15.​Administrative and policy assessment
+
+
+   16.​Implementation
+
+
+   17.​Process evaluation
+
+
+   18.​Impact evaluation
+
+
+   19.​Outcome evaluation
+
+
+   20.​Monitoring
+
+
+   21.​Needs assessment
+
+
+   22.​Social diagnosis
+
+
+   23.​Epidemiological diagnosis
+
+
+   24.​Community stakeholder engagement
+
+
+   25.​Adaptation to local context
+
+
+
+Introduction to Intervention Design
+
+1. The video introduces a major model for global health __________ __________.
+
+2. The model is called the _________________ – Model.
+
+3. The model is widely used in global health and U.S. domestic __________ __________ work.
+
+4. The model emphasizes community participation and participatory community __________
+engagement.
+
+5. One assumption of the model is that community participation increases intervention __________.
+Week 9 Follow Video Along Notes
+
+
+6. Community participation can lead to greater community __________ and adoption of an
+intervention.
+
+7. Health is highly __________, meaning it is shaped by the context in which people live.
+
+8. Health is influenced by social, environmental, political, and __________ factors.
+
+
+Part 2: The PRECEDE–PROCEED Model
+
+The model is divided into two main parts:
+
+    ●​ PRECEDE: The first ____________________________ phases, which take place before the
+       intervention begins.
+    ●​ PROCEED: The phases that involve intervention ____________________________ and evaluation.
+
+PRECEDE: Planning Before Implementation
+
+Phase 1: Social Assessment
+
+9. Phase 1 focuses on the _____________________________ of life of people in the community.
+
+10. This phase involves conducting a _____________________________ assessment to understand
+community needs.
+
+Key idea: Understand what matters to the community before designing an intervention.
+
+Phase 2: Epidemiological Assessment
+
+11. Phase 2 examines health __________, metrics, and the burden of health problems.
+
+12. The first two phases help establish the intervention’s __________.
+
+13. A __________ model is developed to show how the different parts of an intervention fit together
+to address its objectives.
+
+Key idea: Identify the health issues and determine what the intervention is intended to
+accomplish.
+
+Phase 3: Behavioral and Environmental Assessment
+
+14. Phase 3 examines behaviors, __________, and environmental factors that influence health.
+
+15. This phase considers which factors may be __________ to the intervention and which may act as
+__________.
+Week 9 Follow Video Along Notes
+
+
+16. The environment is understood broadly, including the context in which the intervention will be
+__________.
+
+Key idea: Consider how people’s behaviors and surroundings may affect the intervention.
+
+Phase 4: Educational and Ecological Assessment
+
+17. Phase 4 examines broader, society-wide factors that may help or hinder the __________.
+
+18. This phase considers reinforcing factors and __________ factors.
+
+Key idea: Identify the social and educational factors that could support or create barriers to
+implementation.
+
+Phase 5: Administrative and Policy Assessment
+
+19. Phase 5 examines existing health services, health education, and health __________ programs.
+
+20. Existing programs may be __________ with a new intervention.
+
+21. This phase also considers relevant health policies and __________.
+
+22. Intervention designers should recognize that they are not starting from __________.
+
+Key idea: Understand existing services, policies, and resources before introducing a new
+intervention.
+
+
+Part 3: PROCEED — Implementation and Evaluation
+
+Phase 6: Implementation
+
+23. Phase 6 involves the __________ of the intervention.
+
+24. The intervention is refined based on information gathered during the earlier __________ phases.
+
+Key idea: Put the planned intervention into action.
+
+Phase 7: Process Evaluation
+
+25. Process evaluation asks whether the intervention was delivered as __________.
+
+26. If the intervention was not delivered as planned, evaluators examine __________.
+
+27. Delays, disruptions, or changes in participation can be documented during __________
+evaluation.
+Week 9 Follow Video Along Notes
+
+
+Key idea: Examine how the intervention was carried out.
+
+Phase 8: Impact Evaluation
+
+28. Impact evaluation examines what people are actually __________ or how environments are
+changing because of the intervention.
+
+29. This may include measurable changes in behaviors or __________.
+
+Key idea: Determine what changes occurred as a result of the intervention.
+
+Outcome Evaluation
+
+30. Outcome evaluation examines what health benefits resulted from the __________.
+
+31. Outcomes may include improvements in health or quality of __________.
+
+Key idea: Examine the health benefits or outcomes associated with the intervention.
+
+
+Part 4: Why Use the PRECEDE–PROCEED Model?
+
+32. The model provides a procedural __________ for designing interventions.
+
+33. Developing a logic model helps ensure that the different parts of an intervention fit __________.
+
+34. Community engagement is important because it helps interventions reflect the needs and
+perspectives of local __________.
+
+35. Intervention designers should work with community leaders and people on the __________
+rather than relying only on their own assumptions.
+
+36. When data are incomplete, researchers may need to use existing data and determine what
+additional data must be __________.
+
+37. Ongoing evaluation is also called __________.
+
+38. Monitoring allows intervention designers to identify problems and make __________ during
+implementation.
+
+39. The model helps researchers adapt intervention content and methods to particular
+circumstances and community __________.
+
+
+Part 5: Challenges and Tensions in Global Health
+Week 9 Follow Video Along Notes
+
+
+40. One challenge in global health is balancing the delivery of imperfect care with concerns about
+providing __________ care.
+
+41. The video discusses whether community health workers can be trained to evaluate and
+support __________ health needs.
+
+42. Depression is described as having a large global burden of disease, while resources for
+addressing it are __________.
+
+43. Flexibility in intervention design helps programs adapt to local __________.
+
+44. Meaningful community engagement should involve more than simply paying __________ to
+community participation.
+

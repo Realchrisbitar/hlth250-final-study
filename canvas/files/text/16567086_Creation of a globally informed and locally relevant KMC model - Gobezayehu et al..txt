@@ -1,0 +1,711 @@
+                        |                        |
+
+
+SUPPLEMENT ARTICLE
+
+
+
+
+Creation of a globally informed and locally relevant KMC
+implementation model for population-impact in Amhara,
+Ethiopia
+
+Abebe Gebremariam Gobezayehu1 | Mulusew Lijalem2 | Lamesgin Alamineh Endalamaw2 |
+Hajiria Mohammad1 | Tariku Beyene3 | Tadesse Biru Mekonnen2 | Girma Guadie Abay2 |
+Lynn M. Sibley4 | John N. Cranmer4
+
+1
+
+                                            Abstract
+2
+                                            Aim:                                                                       -
+
+3
+
+
+
+4
+
+
+                                            Methods:
+Correspondence
+                                                                                                                       -
+
+Email: john.cranmer@emory.edu
+
+Funding information
+
+
+                                            Results:
+                                                                                                                       -
+
+
+                                            Conclusions:                                                               -
+
+                                        *
+
+
+
+
+                                            KEYWORDS
+
+
+
+
+Abbreviations:
+
+
+
+
+                                             *
+
+
+
+
+                                                           Acta Paediatrica
+
+
+
+42   | wileyonlinelibrary.com/journal/apa                                     Acta Paediatrica. 2023;112(Suppl. 473):42–55.
+GOBEZAYEHU ET AL .                                                                                                                  |
+
+    |
+                                                                Key Notes
+     |
+global context
+                                                                                                                                -
+
+                                                        -
+
+
+
+
+                                                        -
+
+                     3                                                                                                          -
+
+
+32%.                                                    -
+
+             5
+
+                                                        -
+                                                        -
+                                     5
+                                                                                                                                         -
+
+
+
+
+                                                                    |
+     |
+birthweight survival                                                                                                                     -
+
+
+                                                        -
+                         7
+
+                                              10
+
+
+
+                                                                        14
+
+
+
+                                                                                                                                    15
+
+                                                        -                                                                                -
+                                                                                  10
+
+                                                   11
+
+
+
+
+                                                                |
+                                                        -
+                                         12
+                                                                    |
+
+
+
+
+                                                                                                 develop, implement, test and optimise
+                                                            an Amhara region-specific KMC delivery model               high KMC cov-
+                                                            erage            ) and high quality KMC                                      -
+
+                                                        3
+                                                                                                                                         -
+
+
+                                                        -
+
+                             4
+
+                                 4
+|                                                                      GOBEZAYEHU ET AL.
+
+
+
+                                  -
+                                                                                       -
+
+
+
+                                  -   Programme Learning
+
+
+
+                                                                                       -
+                                                 Outcome Measurement
+
+
+                                  -
+
+
+
+
+                                  -
+
+
+
+
+                                  -
+
+
+
+
+                             17
+
+
+
+
+                                                                                       -
+
+
+                                  -
+
+
+                                  -
+
+
+
+
+                                  -
+                                  -
+
+
+
+                                  -                                                    -
+    Implementation Support
+GOBEZAYEHU ET AL .                                                                                                   |
+
+                                                                                                                         -
+                                                                                                           Table 1). Model
+                                                                            1
+
+
+
+
+                                                                                                                 Model 2
+
+
+                                                                                                                         -
+
+
+
+
+                                                                                      |
+                           before                        pre-facility
+care during                                   facility) and care after                                                   -
+               post-facility). Pre-facility                                                                              -
+                                                                        -
+
+
+
+
+Facility                                                                -
+ble                                                                                                                      -
+
+
+                                                     Post-facility in-
+
+
+
+
+           |
+                                                                                  |
+Model 0
+                                                                                      |
+
+
+
+
+                                                                                                                         -
+(Models 1–2                                                             -                                           wore-
+                                                                            das                                  Table 2).
+                                                                        -
+                                                                        -
+
+
+
+                                                                            Families
+
+
+
+                                                                                          didn't believe
+
+
+Model 0                                                                                                                  -
+   |                                                                              GOBEZAYEHU ET AL.
+
+
+
+                                                                                                  -
+
+
+Community                                                                                         -
+                                                          -
+
+
+  mitch
+
+
+                                         mitch
+
+
+                                                          -
+
+
+
+
+                                                          -
+
+
+
+
+                                                              |
+
+
+                                                          -
+
+
+
+                                                          -                                       -
+                                                          -
+
+
+
+
+TA B L E 1
+
+             KMC implementation Model II, Amhara Region
+
+             Pre-facility            Facility                     Post-facility
+
+
+
+                                                                    home
+
+
+
+
+ Where
+GOBEZAYEHU ET AL .                                                           |
+TA B L E 1
+
+                KMC implementation Model II, Amhara Region
+
+                Pre-facility            Facility             Post-facility
+
+
+
+
+                     area
+
+
+
+
+                                          ceremony)
+      |                                                                GOBEZAYEHU ET AL.
+
+
+TA B L E 2
+
+    Domain             Specific tasks
+
+
+
+
+                       Pre KMC-facility       KMC-facility   Post KMC-facility
+
+
+
+
+                                                LBW
+    Service delivery
+
+
+
+
+                         and HC
+
+
+
+
+                                                review
+
+                                                         a
+
+
+                                                         b
+
+
+
+
+a
+
+
+
+b
+
+
+
+
+                                          -                                            -
+GOBEZAYEHU ET AL .                 |
+
+      |
+
+
+
+
+                     -
+
+
+                     -
+
+
+
+
+                                       -
+
+
+
+
+                         Bureau.
+accuracy.
+
+
+
+
+                               |
+
+
+
+
+                                       -
+
+
+
+      |                                -
+                                       -
+                     -
+                                       -
+
+
+                                       -
+|                                                                                                                     GOBEZAYEHU ET AL.
+
+
+
+
+                                                     birth location (n
+                                                     (n                                         n                          n
+                                                                         n                                       n
+                                                                   multiple birth status (n                                    n
+
+
+                                                 -
+                                                 -
+                                                               |
+
+
+                                                                                                                                      -
+                                                                                            n
+                        1                        -
+
+
+
+                                                     by day 7 (median
+
+
+                                                          During the 24-h period before discharge
+                                                                                        n                   Table 4                   -
+                                                                                                        n
+                                                                                                n
+
+
+                                                          At day seven post-discharge
+                                                                                        n                   Table 4
+                                                                                            n
+                                                                                    n
+                                                 -                                                  10–12).
+
+
+
+                                                           |
+
+                                                               |
+    |
+
+        |                                                                                                                             -
+
+
+
+                                                 -
+
+
+
+
+                                                                                                                                      -
+                                                               10
+
+                                                                                                                                      -
+                                     Table 3).
+                                                 -
+
+
+
+                    n                                                                                                                 -
+                                n
+                n
+            n               n       10).
+GOBEZAYEHU ET AL .                                                                                             |
+FIGURE 1
+
+
+
+
+                                                                       -                                           -
+                                                                       -   able
+
+
+
+                     actual coverage of the intervention among newborns           |
+at each time point
+
+
+                                                                                                           2       -
+                                                                                                                   -
+
+
+
+                                                                                                                   -
+
+
+                                                                       -
+
+
+
+
+       |
+                                                                                                                   -
+
+
+
+
+                                                                       -
+
+
+
+                                                                       -        |
+                                         20
+                                                                           implementation and evaluation
+                                    17
+
+                                                                       -                                           -
+                                                       20
+                                                                                                                   -
+                                    21                            22
+                                                                       -
+                                              23
+                                                                       -
+                                         25
+
+                                                        20
+care                                                         can provide
+      |                                                                            GOBEZAYEHU ET AL.
+
+
+TA B L E 3
+                                                                                                   -
+    Characteristic a      %, Median   n, (IQR)                                                     -
+    Infant
+                                      n
+
+
+
+
+                                      n   477
+                                      n   124
+                          0.3%        n   2
+                          5                              |
+                                      (5–7)
+    Family demographics                                                                            -
+                                      n
+
+
+                                      n   324                                                      -
+
+
+                                                                                                   -
+                          4           (3–5)
+                          35
+                          27          (23–32)
+
+
+                          54.2%       n   207
+                                      n   133                                                      -
+
+                          11.0%       n   42
+
+
+
+
+                                      n   221
+                                      n   107
+                                      n   41
+
+
+a
+                                                          |
+                                                     approach to KMC development
+
+
+
+
+                                                 -                                                 -
+                                                                                                   -
+                                                 -
+
+
+
+
+                                                                                                   -
+                                                 -
+                                                                                                   -
+                                                 -
+GOBEZAYEHU ET AL .                                                 |
+TA B L E 4
+
+                                 %, Median (n, IQR)
+
+    Indicator                    Discharge (n               n
+                a
+                                           n          53.2% (n
+
+
+                                           n          54.4% (n   323)
+                                           n                n    332)
+                     b
+                                           n          55.1% (n   327)
+a
+
+
+
+b
+
+
+
+
+FIGURE 2
+
+
+
+
+                         2                                              -
+
+
+
+
+                             -
+
+
+                                       |
+
+                             -                                          -
+
+
+
+                             -
+    |                                  GOBEZAYEHU ET AL.
+
+
+
+                                   -
+                                                       -
+
+                                                       -
+
+
+
+
+                                                       -
+ACK N OWL E D G E M E NT S
+
+
+
+
+                                                       -
+                                   -
+
+
+
+                                   -
+
+
+
+
+                                   -
+
+
+                                                       -
+
+
+
+
+CO N FL I C T O F I N T E RE S T
+
+
+
+O RCI D
+John N. Cranmer
+
+
+REFER ENCES
+
+
+
+
+                                   -
+
+
+
+                                   -
+                                                       -
+
+
+
+
+                                                       -
+GOBEZAYEHU ET AL .                               |
+
+                     How to cite this article:
+
+
+
+
+                     42–55.
+

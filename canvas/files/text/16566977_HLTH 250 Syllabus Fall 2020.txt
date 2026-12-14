@@ -1,0 +1,432 @@
+                         HLTH 250/ANT 205/SOC 289: Fall 2020
+                 Emory University │ Center for the Study of Human Health
+             Zooming Live on Thursdays @ 9:40-10:55 Eastern; Password GH4all
+
+               Instructor:          Rachel Hall-Clifford, PhD, MPH, MSc (she/her)
+               Office Hours:        Thursdays 11-12:30 on Zoom (open waiting room, password
+                                    howdy) or by Zoom appointment
+                                    +1-470-485-1871, hall-clifford@emory.edu
+               Teaching Assistants: Carmen Cook carmen.cook@emory.edu
+                                    Kierra Grayson kierra.grayson@emory.edu
+                                    Ruwenne Moodley ruwenne.moodley@emory.edu
+
+Course Description
+This course introduces students to the broad scope of global health, including the origins of the field, the
+disciplines and institutions involved, the global distribution of key health conditions, and intervention
+strategies. Particular emphasis is given to the social determinants of health and health disparities across
+human populations. Drawing upon engagement with experts in the field, students have the opportunity
+to apply course concepts to geographical and topical areas of interest through discussions, case studies,
+and projects.
+
+Student Learning Objectives                              Course Competencies
+Upon completing this course, students will be            Upon completing this course, students will have
+able to:                                                 the following skills:
+
+   1. Describe key actors, agencies, and                     1. Locate reliable disease and health
+        structures engaged in global health                       systems indicators
+   2.   Apply basic principles of epidemiology to            2.   Understand and generate visualizations
+        global health indicators and disease                      of basic epidemiologic data
+        burden                                               3.   Read and critically assess global health
+   3.   Recognize the social determinants of                      literature
+        health within community, national, and               4.   Apply the social determinants of health
+        transnational contexts                                    model to case studies of global health
+   4.   Identify basic approaches to global                       intervention strategies and ethics
+        health     intervention     design   and                  challenges
+        evaluation                                           5.   Propose a potential solution to a global
+   5.   Articulate contemporary challenges in                     health challenge based on existing
+        global health equity, including ethics,                   global health data and best practices
+        gender equity, and the differential
+        impacts of climate change
+
+                                                                                                    Page | 1
+                                                                                 Grading Scale
+                                                                                 A = 100-93%
+                                                                                 A- = 92.99-90%
+                                                                                 B+ = 89.99-87%
+                                                                                 B = 86.99-83%
+                                                                                 B- = 82.99-80%
+                                                                                 C+ = 79.99-77%
+                                                                                 C = 76.99-73%
+                                                                                 C- = 72.99-70%
+                                                                                 D+ = 69.99-67%
+                                                                                 D = 66.99-60%
+                                                                                 F = <60
+
+
+
+
+Course Requirements
+• Attendance & Participation: Active participation includes contributions to class discussion during class
+   meetings and on discussion boards. Professional behavior online and respect for classmates is expected –
+   while exploration of different perspectives is encouraged, flaming or cancelling is not acceptable. During
+   class meetings, active participation entails joining our Zoom room with Emory credentials ahead of
+   the start time and having your video camera on to facilitate group interaction. Please message your
+   TA or Dr. Hall-Clifford with any connectivity issues or concerns about participation in our live class sessions,
+   which will be recorded. Please read the Rules of Zoom Engagement for further advice.
+• Content Quizzes: Content quizzes are embedded in each course module and assess concepts from readings,
+   lectures, and videos. Designed to help you prepare for class discussion, content quizzes for the module must
+   be completed prior to the weekly class meeting. Your lowest two quiz grades will be dropped.
+• Discussion Posts: Course modules often include a discussion forum for engagement with peers and the
+   teaching team on relevant topics. A specific prompt and deadline is noted within the modules along with
+   netiquette guidelines for respectfully engaging in online discussion.
+• Team Challenges: Students will work in assigned teams across the semester to build a case study of a global
+   health issue and a proposed solution. Detailed assignment instructions will be given in advance of all
+   deadlines. The team challenges will culminate in a video presentation shared in the Global Health Team Expo
+   during the final class meeting.
+• Midterm and Final Exams: Take-home format (open book, open note) exams will be given at the midterm
+   and during final exams. An overview of the exam format and a question-and-answer review session will be
+   provided.
+
+Course Communications
+All course information will be posted and announced through our Canvas site. Please make sure your
+notifications are set to receive announcements and updates. Feel free to contact Dr. Hall-Clifford or teaching
+assistants anytime; our goal is to respond to all messages within 24 hours during the work week. This course
+supports the principles of diversity and inclusion integral to building a safe community. All community members
+are responsible for maintaining respectful communication.
+                                                                                                           Page | 2
+Course Policies and College Resources
+Learning during the Pandemic                              Class Session Recording
+This semester is unusual in that there is a               Our class sessions on Zoom class sessions will all be
+pandemic. This class is being remotely taught. My         audio visually recorded for students in the class to
+goal is for all students to receive a high-quality        refer back to the information, and for enrolled
+experience to the extent possible. To that end,           students who are unable to attend live.
+during the summer I participated in Emory                 Lectures and other classroom presentations
+University’s workshops on online teaching methods,        presented through video conferencing and other
+and I am excited about some of the opportunities          materials posted on Canvas are for the sole purpose
+that our online format allows and aware of some of        of educating the students enrolled in the course. The
+the challenges that it will present.                      release of such information (including but not
+                                                          limited to directly sharing, screen capturing, or
+If your situation changes regarding health, housing,      recording content) is strictly prohibited, unless the
+or in any other regard with respect to your ability to    instructor states otherwise. Doing so without the
+participate in the class, please contact the              permission of the instructor will be considered an
+appropriate Emory student support organization            Honor Code violation and may also be a violation of
+first and then me as soon as feasible. It is easier for   other state and federal laws, such as the Copyright
+me to address your needs if I know about them as          Act.
+soon as they arise. This does not mean I can
+successfully respond to every request for                 Students who participate with their camera engaged
+consideration, but I emphasize that my goal is to         or utilize a profile image are agreeing to have their
+treat you all equitably and do what I can to help you     video or image recorded. If you are unwilling to
+succeed in this course.                                   consent to have your profile or video image
+                                                          recorded, be sure to keep your camera off and do
+Participation in our Online Format                        not use a profile image. If this is the case, you should
+Active participation includes contributions to class      check in with Dr. Hall-Clifford or your TA to discuss
+discussion during class meetings and on discussion        alternate modes of live participation during class
+boards. Professional behavior online and respect for      sessions to fulfill the participation requirement.
+classmates is expected – while exploration of
+different perspectives is encouraged, flaming or          Likewise, students who un-mute during class and
+cancelling is not acceptable. During class                participate orally are agreeing to have their voices
+meetings, active participation entails joining our        recorded. If you are not willing to consent to have
+Zoom room with Emory credentials ahead of the             your voice recorded during class, you will need to
+start time and having your video camera on to             keep your mute button activated and communicate
+facilitate group interaction. Please message your         exclusively using the "chat" feature, which allows
+TA or Dr. Hall-Clifford with any connectivity issues or   students to type questions and comments live.
+concerns about participation in our live class
+sessions, which will be recorded (see below). Please      Grading
+read the Rules of Zoom Engagement for further             Late assignments will result in a drop of ½ letter-
+advice.                                                   grade per day. This penalty will be applied at the
+                                                          instructor’s discretion. Discussion posts may not be
+                                                          submitted for credit after the deadline.
+
+                                                                                                          Page | 3
+Absences                                                 Honor Code may be subject to probation, failure of
+The Center for the Study of Human Health Absence         the course, suspension, permanent exclusion, or a
+Policy indicates that missing 25% or more of class       combination of these and other sanctions, which
+meetings will result in automatic failure of a           may be part of their reportable record. The Honor
+course. Students absent from four (4) or more HLTH       Code may be reviewed online.
+250 meetings will receive a grade of “F” for the
+course. Absences include trips, appointments,             Office for Undergraduate Education
+interviews, conferences, illness, injury, as well as     • The Office for Undergraduate Education (OUE)
+simply not showing up. Religious observances,            central office is located in White Hall 300
+school business, and major illness will be considered;   • Please visit or call 404.727.6069 with questions
+however, the student must discuss these individually     about academic affairs, concerns or policies.
+with the instructor prior to the planned absence.        • All Emory College of Arts and Sciences policies
+                                                         may be found in the College
+This semester due to the pandemic, some students         Catalog: http://catalog.college.emory.edu/
+might be sick or will need to go into isolation or
+quarantine. If you are sick, understand that I will be   Important Fall 2020 Dates
+flexible about attendance. Please make sure to email     • August 19 First day of classes
+me so that we can discuss your individual                • August 26 Add/Drop/Swap ends 11:59pm
+circumstances. Please also contact me via email if       • September 20 Labor Day (classes meet)
+you are in quarantine.                                   • September 11 Final day to submit degree
+                                                         applications
+Absences from Examinations                               • October 9 Last day to change S/U or Grading
+A student who fails to take any required midterm or      option
+final examination at the scheduled time may not          • October 9 Last day for partial withdrawal without
+make up the examination without written permission       penalty (all students)
+from a dean in the Office for Undergraduate              • November 6 Last day for one-time partial
+Education. Permission will be granted only for illness   withdrawal without penalty (1st year, Transfer,
+or other compelling reasons, such as participation in    Oxford ONLY)
+scheduled events off‐campus as an official               • November 24 Last day of classes
+representative of the University. A student who takes    • Nov 30 - Dec 2 Reading Days
+any part of a final examination ordinarily will not be   • Dec 3 – Dec 16 Final Exam Period
+allowed to defer or retake that final. Deferred
+examinations must be taken during the student’s          Academic Advising
+next semester of residence by the last date for          Students who have an academic concern or question
+deferred examinations in the academic calendar or        about Emory College of Arts and Sciences policies or
+within twelve months if the student does not re‐         who seek supplemental advising to that of their
+enroll in the college. Failure to take a deferred        faculty pre‐major or major advisors can seek
+examination by the appropriate deadline will result      advising from an Office for Undergraduate
+automatically in the grade IF or IU.                     Education (OUE) staff. Academic advisors are
+                                                         assigned alphabetically. If an academic advisor is
+Honor Code                                               unavailable and the situation is time‐sensitive,
+The Honor Code applies to all work submitted for         students may email oue.advising@emory.edu to
+courses in Emory College. Students who violate the
+                                                                                                       Page | 4
+determine how we can connect you. To schedule,             occur     as    early   in    the   semester       as
+see OUE Academic Advisor.                                  possible. Students       must      renew        their
+                                                           accommodation letter every semester they attend
+Academic Support                                           classes. Contact the Office of Accessibility Services
+There is a range of resources available to Emory           for more information at (404) 727‐9877 or
+undergraduates designed to enrich each student’s           accessibility@emory.edu. Additional information is
+educational experience and support their academic          available at the OAS website.
+progress. A list of programs and appointment
+instructions is available here.                            Writing Center and English Language Learners
+                                                           (ELL) Program: Tutors in the Emory Writing Center
+Office of Accessibility Services                           are available to support students as they work on
+Office of Accessibility Services works with students       papers, discussion posts, websites, and other
+who have disabilities to provide reasonable                projects. Writing Center tutors work on idea
+accommodations. In order to receive consideration          development, structure, use of sources, grammar,
+for reasonable accommodations, you must contact            and word choice. They do not proofread for
+OAS. It is the responsibility of the student to register   students. Instead, they discuss strategies and
+with OAS. Please note that accommodations are not          resources students can use as they write, revise, and
+retroactive and that disability accommodations are         edit their own work. Tutors also support the literacy
+not provided until an accommodation letter has             needs of English Language Learners; several tutors
+been processed. Students registered with OAS               are ELL Specialists, who have received additional
+who have a letter outlining their academic                 training. Learn more about the Writing Center
+accommodations, are strongly encouraged to                 and make an appointment.
+coordinate a meeting time with your professor
+that will be best for both to discuss a protocol to
+implement the accommodations as needed
+throughout the semester. This meeting should
+
+
+
+
+                                                                                                        Page | 5
+Course Text
+                  Brown, Peter J., and Svea Closser, eds. Foundations of
+                  global health: An interdisciplinary reader. Oxford
+                  University Press, 2019.
+
+                  Additional open-access readings, viewings, and
+                  online resources are linked in the course modules.
+
+
+
+Course Schedule
+WHAT                                                                 WHEN (DUE – all times Eastern)
+Pre-course interest inventory                                        Tuesday, August 18 @ 5 p.m.
+Module 1: Scope of global health – key disciplines, areas of work, and jobs
+               1. Foundations of Global Health, pgs. 2-12            Wednesday, August 19
+               2. Reimagining Global Health, Preface – P. Farmer
+
+
+              1. Welcome! Who am I? What is this class? (RHC)              Wednesday, August 19
+              2. What is global health? (RHC)
+
+              1. In class: Greetings and team meetings                     1. Thursday, August 20
+              2. Discussion post: Global health job search                 2. Friday, August 21 @ 5 p.m.
+
+
+Module 2: History of global health – colonial legacies and neocolonial challenges
+             1. Foundations of Global Health, pgs. 335-354           By Tuesday, August 25
+             2. ‘White Supremacy in Global Health’
+
+
+              •    The limits of global health (R. Packard, 56 mins.)      By Wednesday, August 26
+              •    Paradigm shifts in global health (RHC)
+
+            1. Quiz: Global health – how did we get here?       1. Weds., August 26 @ 5 p.m.
+            2. Discussion post: Questioning our past            2. Weds., August 26 @ 5 p.m.
+            3. In class: Q&A with Dr. Peter Brown (Emory)       3. Thursday, August 27
+            4. Team Challenge #1: In the News                   4. Friday, August 28 @ 5 p.m.
+Module 3: Contemporary global health structures and power dynamics
+            • Foundations of Global Health, pgs. 13-15, 30-35,  By Tuesday, Sept. 1
+               379-384
+
+
+              •    Global health structures (RHC)                          By Wednesday, Sept. 2
+              •    A political economy of global health (RHC)
+              •    Dr. Jeanine Condo, Current Status of HIV in Rwanda
+              •    Dr. Bill Foege, What would you like to tell the Gates
+                   Foundation? (29 mins.)
+
+
+                                                                                                     Page | 6
+            1. Quiz: Global health agents and agencies             1. Weds., Sept. 2 @ 5 p.m.
+            2. Discussion post: Questioning our future             2. Weds., Sept. 2 @ 5 p.m.
+            3. In class: Q&A with Dr. Jeanine Condo (U of          3. Thursday, Sept. 3
+               Rwanda), Dr. Bill Foege (CDC)
+Module 4: Global health epidemiology – global health indicators and basic metrics
+            • Foundations of Global Health, pgs. 56-58, 86-92,     By Tuesday, Sept. 8
+               112-117
+            • CDC e-learning Epidemiology Complete Topics 1-5
+            • Air Travel Surges by 123%! (Beware of Misleading
+               Data Like That)
+            • Global burden of disease (RHC)                       By Wednesday, Sept. 9
+            • Global health indicators (RHC)
+
+             1. Quiz: Epidemiology basics                            1. Weds., Sept. 9 @ 5 p.m.
+             2. In class: Fact vs. fact                              2. Thursday, Sept. 10
+             3. Team Challenge #2: Infographic                       3. Friday, Sept. 11 @ 5 p.m.
+
+Module 5: Health as a human right and social determinants of health
+            • Foundations of Global Health, pgs. 462-469, 229-     By Tuesday, Sept. 15
+                251 (okay to skim 237-244)
+            • WHO/PAHO Course on Human Rights and Health
+                Complete Module 1, Lesson 2
+
+             •  Social determinants of health: A public health       By Wednesday, Sept. 16
+                framework (9 mins)
+             • Social determinants of health in global health
+                context (RHC)
+             • Harnessing rights-based approaches: The Universal
+                Health Coverage movement (RHC)
+             1. Quiz: Social determinants of health                  1. Weds., Sept. 16 @ 5 p.m.
+             2. In class: Applying the WHO Health Equity Monitor     2. Thursday, Sept. 17
+             3. Team Challenge #3: Identifying Social Determinants   3. Friday, Sept. 18 @ 5 p.m.
+
+Module 6: Global health finance meets health equity
+            • Foundations of Global Health, pgs. 379-384, 409-       By Tuesday, Sept. 22
+               423
+            • World Bank, Lack of Health Care is a Waste of
+               Human Capital
+            • Who pays for global health? (RHC)                      By Weds., Sept. 23
+            • The Life Equation (88 mins.)
+            • Optional: Triage & Moral Distress: Haiti Earthquake
+            1. Quiz: Global health funding                           1.   Weds., Sept. 23 @ 5:00 p.m.
+            2. Discussion post: Questioning resource allocation      2.   Weds., Sept. 23 @ 5:00 p.m.
+            3. In class: Q&A with Dr. Peter Rohloff (Harvard)        3.   Thursday, Sept. 24
+            4. Team Challenge #4: Who Pays?                          4.   Friday, Sept. 25 @ 5:00
+
+
+                                                                                                 Page | 7
+Module 7: Global health ethics – emerging approaches
+            • Foundations of Global Health, pgs. 324-332             By Tuesday, Sept. 29
+            • Ethically Managing Risks in Global Health Fieldwork:
+               Human Rights Ideals Confront Real World
+               Challenges
+            • Read Taskforce for Global Health FACE approach
+            • Global health ethics (RHC)                             By Weds., Sept. 30
+            • Equity challenges in global health fieldwork (RHC)
+            • Apology and Harm (8 mins)
+            • Walking the fine line between ethical practices and
+               PH goals (3 mins)
+            1. Quiz: Global health ethics                            1. Weds., Sept. 30 @ 5 p.m.
+            2. Discussion post: Compassion in global health          2. Weds., Sept. 30 @ 5 p.m.
+            3. In class: Q&A with Dr. David Addiss (TFGH);           3. Thursday, Oct. 1
+               Midterm review
+            4. Midterm Exam                                          4. Sunday, Oct. 4 @ 5 p.m.
+Module 8: Global health delivery – intervention design
+            • Foundations of Global Health, pgs. 271-283, 424-       By Tuesday, Oct. 6
+               434, 446-452
+            • Redefining global health-care delivery – Kim,
+               Farmer, Porter
+            • Global health delivery models (RHC)                    By Weds., Oct. 7
+            • Global health intervention design (RHC)
+            • Strengthening Health Systems Around the World (5
+               mins)
+            • Remembering 30 Years of HIV/AIDS (35 mins.)
+            1. Quiz: Global health intervention delivery             1.   Weds., Oct. 7 @ 5 p.m.
+            2. Discussion Post: Questions for Dr. Curran             2.   Weds., Oct. 7 @ 5 p.m.
+            3. In class: Q&A with Dr. Jim Curran (Emory)             3.   Thursday, Oct. 8
+            4. Team Challenge #5: Intervention Landscape             4.   Friday, Oct. 9 @ 5 p.m.
+               Analysis
+Module 9: Water, sanitation, and hygiene (WASH) strategies
+            • Foundations of Global Health, pgs. 121-134, 143-       By Tuesday, Oct. 13
+               150
+            • Global guidelines meet local realities – R. Hall-
+               Clifford, R. Amerson
+            • Ecological determinants of health (RHC)                By Weds., Oct. 14
+            • Oral Rehydration Therapy and water politics (RHC)
+            • When Profit Powers a Clean Water Project for the
+               Poor (22 mins.)
+            1. Quiz: Ecological determinants of health               1. Weds., Oct. 14 @ 5:00 p.m.
+            2. Discussion post: Public-private partnerships          2. Weds., Oct. 14 @ 5:00 p.m.
+            3. In class: Q&A with Philip Wilson (CEO, EcoFilter)     3. Thursday, Oct. 15
+
+
+
+
+                                                                                                    Page | 8
+Module 10: Reproductive health and women’s rights
+            • Foundations of Global Health, pgs. 254-259, 300-       By Tuesday, Oct. 20
+               307
+            • Witnessing Obstetric Violence during Fieldwork – A.
+               Castro
+            • Black Mamas Matter: Maternal deaths a ‘human
+               rights crisis’ – D. Currie
+            • #MeToo Global Health
+            • Reproductive health and health equity (RHC)            By Weds., Oct. 21
+            • Maternal care: A Guatemalan case study (RHC)
+            • The way they treat us…better not going (4 mins.)
+            1. Quiz: Gender equity in global health                  1.   Weds. Oct. 21 @ 5:00 p.m.
+            2. Discussion post: Why obstetric violence?              2.   Weds. Oct. 21 @ 5:00 p.m.
+            3. In class: Q&A with Dr. Arachu Castro (Tulane)         3.   Thursday, Oct. 22
+            4. Team Challenge #6: Intervention Ideation              4.   Friday, Oct. 23 @ 5:00 p.m.
+Module 11: Nutrition, global food systems, and climate change
+            • Foundations of Global Health, pgs. 175-185, 202-       By Tuesday, Oct. 27
+               207, 221-223
+            • The importance of women’s status for child nutrition
+               in developing countries – L. Smith et al.
+
+            • The double burden of under & overnutrition (RHC)       By Weds., Oct. 28
+            • Food systems and climate change (RHC)
+            • What, when and how young are children fed?
+            1. Quiz: Interplay of under & overnutrition              1.   Weds., Oct. 28 @ 5:00 p.m.
+            2. Discussion post: Child feeding practices              2.   Weds., Oct. 28 @ 5:00 p.m.
+            3. In class: Q&A with Dr. Usha Ramakrishnan (Emory)      3.   Thursday, Oct. 29
+            4. Team Challenge #7: Intervention Innovation            4.   Friday, Oct. 30 @ 5:00 p.m.
+Module 12: Global health program evaluation
+            • Foundations of Global Health, pgs. 368-376, 453-       By Tuesday, Nov. 3
+               458
+            • Adherence to Ebola-specifc malaria case
+               management guidelines – I. Hennessee et al.
+            • CDC Framework for Program Evaluation (Review
+               framework, steps, and standards overviews)
+            • What non-profits can learn from Coca-Cola              By Weds., Nov. 4
+               (Melinda Gates)
+            • What works? How do we know? (RHC)
+            • Impact, outcome, and process evaluation (RHC)
+            1. Quiz: Program evaluation in global health             1. Weds., Nov. 4 @ 5:00 p.m.
+            2. Discussion post: What works, and how do we            2. Weds., Nov. 4 @ 5:00 p.m.
+               know?
+            3. In class: Q&A with Dr. Deb McFarland (Emory)          3. Thursday, Nov. 5
+            4. Team Challenge #8: Evaluation Design                  4. Friday, Nov. 6 @ 5:00 p.m.
+
+
+                                                                                                  Page | 9
+ Module 13: Durable health systems strengthening – capacity building and stakeholder engagement
+             • Foundations of Global Health, pgs. 480-490          By Tuesday, Nov. 10
+             • Building an evidence base for stakeholder
+                engagement – J. Lavery
+             • How (not) to write about global health – D. Jumbam
+             • What’s next for global health? (RHC)                By Weds., Nov. 11
+             • Stakeholder engagement and the implementation
+                of global health programs (60 mins.)
+             1. Discussion post: The future of equity in global    1. Weds., Nov. 11 @ 5:00 p.m.
+                health
+             2. In class: Q&A with Dr. Jim Lavery (Emory);         2. Thursday, Nov. 12
+                Global Health Expo Prep
+
+ Module 14: Global Health Expo
+             • Submit your final Team Challenge Video                 •   Tuesday, Nov. 17 @ 5 p.m.
+                Presentation                                              (upload to Canvas)
+
+
+              •   View Global Health Expo videos of other teams and   •   By Thursday, Nov. 19 @
+                  post questions                                          8:00 a.m.
+
+              •   In class: Global Health Team Expo                   •   Thursday, Nov. 19 @ 9:40 a.m.
+              •   Final exam overview
+
+
+
+
+*FINAL EXAM: Friday, December 11 from 8:00 - 10:30 a.m.
+
+
+
+
+                                                                                                 Page | 10
+

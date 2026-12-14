@@ -1,0 +1,1310 @@
+                                                                        EClinicalMedicine 10 (2019) 10–31
+
+
+
+                                              Contents lists available at ScienceDirect
+
+
+                                                   EClinicalMedicine
+                            journal homepage: https://www.journals.elsevier.com/
+                                              eclinicalmedicine
+
+
+Research Paper
+
+Cost-effectiveness of HIV Prevention Interventions in Sub-Saharan Africa: A
+Systematic Review
+Supriya Sarkar a,⁎, Phaedra Corso b, Shideh Ebrahim-Zadeh a, Patricia Kim c, Sana Charania d, Kristin Wall a
+a
+  Department of Epidemiology, Emory University, Atlanta, GA, USA
+b
+  Department of Health Policy and Management, Kennesaw State University, Kennesaw, GA, USA
+c c
+  Department of Economics, Emory University, Atlanta, GA, USA
+d
+  Rollins School of Public Health, Emory University, Atlanta, GA, USA
+
+
+
+a r t i c l e         i n f o                           a b s t r a c t
+
+Article history:                                        Background: Sub-Saharan Africa carries the highest HIV burden globally. It is important to understand how inter-
+Received 13 August 2018                                 ventions cost-effectively ﬁt within guidelines and implementation plans, especially in low- and middle-income
+Received in revised form 4 April 2019                   settings. We reviewed the evidence from economic evaluations of HIV prevention interventions in sub-
+Accepted 10 April 2019                                  Saharan Africa to help inform the allocation of limited resources.
+Available online 20 May 2019
+                                                        Methods: We searched PubMed, Web of Science, Econ-Lit, Embase, and African Index Medicus. We included stud-
+                                                        ies published between January 2009 and December 2018 reporting cost-effectiveness estimates of HIV preven-
+                                                        tion interventions. We extracted health outcomes and cost-effectiveness ratios (CERs) and evaluated study
+                                                        quality using the CHEERS checklist.
+                                                        Findings: 60 studies met the full inclusion criteria. Prevention of mother-to-child transmission interventions had
+                                                        the lowest median CERs ($1144/HIV infection averted and $191/DALY averted), while pre-exposure prophylaxis
+                                                        interventions had the highest ($13,267/HIA and $799/DALY averted). Structural interventions (partner notiﬁca-
+                                                        tion, cash transfer programs) have similar CERs ($3576/HIA and $392/DALY averted) to male circumcision
+                                                        ($2965/HIA) and were more favourable to treatment-as-prevention interventions ($7903/HIA and $890/DALY
+                                                        averted). Most interventions showed increased cost-effectiveness when prioritizing speciﬁc target groups
+                                                        based on age and risk.
+                                                        Interpretation: The presented cost-effectiveness information can aid policy makers and other stakeholders as they
+                                                        develop guidelines and programming for HIV prevention plans in resource-constrained settings.
+                                                                            © 2019 Published by Elsevier Ltd. This is an open access article under the CC BY-NC-ND license
+                                                                                                                       (http://creativecommons.org/licenses/by-nc-nd/4.0/).
+
+
+
+
+1. Introduction                                                                              optimizing limited ﬁnancial resources is crucial to scale up high-
+                                                                                             quality, cost-effective interventions to maximize HIV prevention [7].
+    Sub-Saharan Africa (SSA) has experienced a large reduction in new                             In addition to evidence-based prevention tools such as voluntary
+HIV infections over the last decade, with the number of incident infec-                      medical male circumcision (VMMC) and prevention of mother-to-
+tions dropping over 30% since 2010 [1]. This decrease in burden reﬂects                      child transmission (PMTCT) strategies, new prevention methods such
+the accomplishment of a global effort focused on a region in which ap-                       as HIV pre-exposure prophylaxis (PrEP) have been heralded for their re-
+proximately 70% of all people living with HIV reside [2,3]. Despite this                     markable clinical results in the reduction of HIV transmission. However,
+success, the decline in incidence is slowing, and gaps in the scale-up of                    it is important for policy- and decision-makers to identify where and
+HIV prevention services persist throughout SSA [3].                                          how such costly interventions ﬁt within regional and national HIV im-
+    US$4.5 billion was allocated for HIV prevention investments in 2016                      plementation plans and budgets, particularly in resource-limited coun-
+by the international community; however, a recent UNAIDS report                              tries [8].
+stated that an additional annual investment of US$7 billion is urgently                           Ascertaining the cost-effectiveness of prevention interventions is
+needed to meet the 2030 Sustainable Development Goals targets                                necessary for optimal resource allocation and for identifying inefﬁcien-
+[4–6]. To improve the efﬁciency of programming for HIV prevention,                           cies within prevention programs [7].
+                                                                                                  A systematic review of HIV prevention intervention cost-
+  ⁎ Corresponding author at: Department of Epidemiology, Emory University, Atlanta
+                                                                                             effectiveness was published in 2009 by Galarraga et al., which con-
+30322, USA.                                                                                  cluded that the number and quality of cost-effectiveness studies were
+    E-mail address: supriya.sarkar@emory.edu (S. Sarkar).                                    insufﬁcient and too limited at that time to aid decision making and
+
+
+https://doi.org/10.1016/j.eclinm.2019.04.006
+2589-5370/© 2019 Published by Elsevier Ltd. This is an open access article under the CC BY-NC-ND license (http://creativecommons.org/licenses/by-nc-nd/4.0/).
+                                                       S. Sarkar et al. / EClinicalMedicine 10 (2019) 10–31                                                11
+
+
+                                                                                    review is to systematically review published analyses of the cost-
+  Research in context                                                               effectiveness of HIV prevention interventions in SSA settings. We aim
+                                                                                    to 1) review evidence from studies published in the last decade that
+  Evidence Before This Study                                                        have evaluated cost and outcome metrics for HIV prevention interven-
+                                                                                    tions, 2) compare the costs and effects of speciﬁc prevention interven-
+      There is an increasing interest in cost-effectiveness of HIV pro-             tions, and 3) understand the assumptions driving cost-effectiveness in
+  gramming among stakeholders. The last systematic review on the                    order to inform allocation of limited HIV prevention resources.
+  cost-effectiveness of all HIV prevention interventions was pub-
+  lished nearly ten years ago. At that time, cost-effectiveness studies             2. Methods
+  were limited and often unavailable for speciﬁc interventions. A
+  2013 systematic review presented evidence from studies speciﬁ-                    2.1. Search Strategy and Selection Criteria
+  cally on pre-exposure prophylaxis and concluded that the
+  intervention's impact relied highly on contextual assumptions.                        We conducted this systematic review in accordance with the Pre-
+  In the past decade, an increasing number of cost-effectiveness                    ferred Reporting Items for Systematic Reviews and Meta-Analyses
+  studies in HIV prevention literature have become available, but                   (PRISMA) guidelines [10]. We searched PubMed/MEDLINE, Web of Sci-
+  there has not yet been a single review that synthesizes the evi-                  ence, Econ-Lit, Embase, and African Index Medicus. Additionally, we
+  dence from all of these studies. We conducted a systematic review                 reviewed reference lists of retrieved articles as well as governmental
+  for cost-effectiveness studies on HIV prevention interventions.                   and organizational reports to complement our search. We limited stud-
+  We searched PubMed/MEDLINE, Web of Science, Econ-Lit,                             ies published between January 1, 2009 and December 31, 2018. The fol-
+  Embase, and African Index Medicus, for studies published be-                      lowing keywords were used: “HIV”; “prevention” or “control”; “cost” or
+  tween January 1, 2009 and December 31, 2018. Search terms in-                     “cost-analysis” or “cost-effectiveness”; “sub-Saharan Africa”. The full
+  cluded “HIV”, “prevention” or “control”; “sub-Saharan Africa”;                    search strategy, including keywords for each database, can be found in
+  “cost” or “cost-effectiveness”.                                                   the supplemental material.
+                                                                                        Inclusion criteria included full articles that were peer-reviewed and
+  Added Value of This Study                                                         published in English, and reported cost and outcome measures or
+                                                                                    analysed cost-effectiveness of an HIV prevention intervention. Interven-
+      This is the ﬁrst review that provides a comprehensive and up-                 tions included, but were not limited to: VMMC, PMTCT, TasP, PrEP, be-
+  date look at the cost-effectiveness of all HIV prevention interven-               havioral interventions, vaccinations, and microbicides. As a multi-
+  tions targeted towards HIV- individuals. Additionally, this review                pronged strategy, two types of PMTCT interventions were considered:
+  focuses solely on sub-Saharan Africa, the region that carries the                 Prong II, interventions to prevent unintended pregnancies of HIV-
+  vast majority of the global disease burden. We show that volun-                   positive women, and Prong III, interventions providing services to re-
+  tary medical male circumcision (VMMC) and prevention of                           duce HIV transmission from HIV-positive women to their infants. Geog-
+  mother-to-child transmission (PMTCT) interventions are cost-                      raphy was limited to country settings within SSA, as deﬁned by the
+  effective in almost all contexts. We provide evidence of cost-                    United Nations [11]. A full list of eligible country settings can be found
+  effectiveness of other newer biomedical interventions, including                  in the supplemental material. Studies that focused on HIV treatment
+  pre-exposure prophylaxis (PrEP) and treatment as prevention                       with no prevention aspect, systematic reviews, meta-analyses, confer-
+  (TasP). We hope that the evidence from this review will aid vari-                 ence abstracts, and guideline reports were excluded. Studies assessing
+  ous stakeholders, including Ministries of Health, program imple-                  cost-effectiveness of an intervention's combined impact for both HIV-
+  menters, and international donors, in their decision-making                       positive and HIV-negative persons and studies that did not describe
+  regarding resource allocation policy for HIV prevention.                          costing analyses and effectiveness measures were excluded. Two re-
+                                                                                    viewers aggregated a list of articles produced by the database search
+  Implications of All the Available Evidence                                        and conducted independent screenings based on title and abstract. All
+                                                                                    discrepancies were resolved by a third reviewer.
+      The number of studies included in this review reﬂects the in-
+  creasing importance of considering cost-effectiveness when de-                    2.2. Quality Assessment and Data Extraction
+  signing or implementing HIV prevention programs in sub-
+  Saharan Africa. Numerous studies focused on new biomedical in-                        Two reviewers independently extracted data from each of the se-
+  terventions, and many of these studies used mathematical model-                   lected studies using a prepared data form, and an independent
+  ing to provide evidence of these interventions' cost-effectiveness                crosscheck by a third reviewer was conducted to identify and resolve
+  since they have not yet been scaled up in sub-Saharan Africa.                     any disagreements or uncertainties. We developed the data form
+  However, this review shows that most interventions can be                         using guidance from Emory colleagues and prior systematic reviews
+  cost-effective in speciﬁc contexts. As such, we encourage others                  on similar topics. We assessed the quality of studies using the Consoli-
+  to use the results of this review with caution. Future economic                   dated Health Economic Evaluation Reporting Standards (CHEERS) state-
+  and costing studies on HIV prevention should include more realis-                 ment, which contains a 24-point checklist to assess economic
+  tic scenarios so that these data are more accessible and relevant to              evaluation studies [12].
+  policymakers and other stakeholders.                                                  We extracted data on intervention type, study design or model type,
+                                                                                    geographic setting, HIV transmission method, population, intervention
+                                                                                    description, perspective, and time horizon. Additional extracted infor-
+policy recommendations [9–10]. However, since 2009, many studies                    mation included scenario descriptions, intervention effectiveness,
+have been published on the cost-effectiveness of various prevention in-             cost-effectiveness metric results, and discounting rates for effects and
+terventions, including newer PrEP technologies and treatment-as-                    costs. We categorized studies by prevention intervention type to com-
+prevention [8].                                                                     pare intervention-speciﬁc results. The primary measures of interest
+    No systematic review to date has evaluated these newer prevention               were cost per HIV infection averted (HIA), cost per disability-adjusted
+interventions with a focus on SSA. Such a review would provide impor-               life year (DALY) averted, cost per quality-adjusted life year (QALY)
+tant information on HIV prevention costs, outcomes, and effectiveness               gained, and cost per life year gained (LYG). We converted study cost-
+to support policies and decision-making [8,9]. The purpose of this                  effectiveness results to 2018 US$ using the Consumer Price Index
+12                                                        S. Sarkar et al. / EClinicalMedicine 10 (2019) 10–31
+
+
+(CPI) Inﬂation Calculator and compared them to the International Mon-                  describes these measures. Most studies provided discounted results,
+etary Fund 2018 estimates of gross domestic product (GDP) per capita                   with discounting ranging from 0%–5% for the base case scenario, as is
+for each study setting [13,14].                                                        standard in cost-effectiveness literature [37]. Outcome measures were
+    For each intervention type, we calculated median CERs. Separate                    presented as number of HIV infections averted (HIA) for a speciﬁc sce-
+medians were calculated for studies reporting cost per HIA estimates                   nario, with fewer studies reporting quality-adjusted life years (QALYs)
+and studies reporting cost per DALY averted, QALY gained, or LYG. For                  gained or disability-adjusted life years (DALYs) averted. A number of
+studies that explored more than one geographic setting, we considered                  studies did not provide numerical values for cost-effectiveness mea-
+results from the different settings as individual estimates if they were               sures but rather stated whether an intervention was a dominant
+reported as such within a single study; these results were considered                  (cost-savings with better outcomes) or dominated (costlier with poorer
+separately when we calculated median CERs.                                             outcomes) strategy [55,58,67]. The most cost-effective interventions in-
+                                                                                       cluded -$8356 per HIA for a microbicide intervention in South Africa, −
+3. Results                                                                             $312 per HIA for a PMTCT intervention in Malawi, and $470 per HIA for a
+                                                                                       VMMC intervention in Uganda [18,49,62].
+    We identiﬁed and screened 1115 articles, of which 146 met criteria                     The median CERs for each intervention type were as follows: $2967
+to be assessed for eligibility. The 969 articles that were initially excluded          per HIA and $-388/DALY averted for VMMC, $13,267 per HIA and $799
+were deemed ineligible based on the article title and abstract and did                 per QALY gained for PrEP, $7903 per HIA and $890 per DALY averted
+not meet either the geographic setting or intervention criteria. Out of                for TasP, $1421 per HIA and $191 per DALY averted or QALY gained
+the 146 articles, 60 met the full inclusion criteria (Fig. 1). These 60                for PMTCT, $1143 per HIA and $392/DALY averted for other biomedical
+peer-reviewed studies provided cost-effectiveness results for the fol-                 interventions (microbicides, vaccination, praziquantel treatment, com-
+lowing HIV prevention interventions: 14 studies on VMMC, 13 studies                    bination prevention, condom distribution), and $3575/HIA and $345/
+on PrEP, ﬁve studies on TasP, 15 studies on PMTCT, nine studies on                     DALY averted for structural interventions (partner notiﬁcation, cash
+other biomedical interventions, one study on behaviour change, and                     transfer programs). For several of the intervention types, scenarios
+three studies on structural interventions [15–74]. Among PMTCT stud-                   that prioritized speciﬁc sub-populations based on age and/or risk factors
+ies, 14 considered Prong III strategies, while one focused on Prong II.                were more cost-effective than scenarios that targeted the general pop-
+    Table 1 describes characteristics of each study, including study de-               ulation (Figs. 2–7).
+sign or model type, geographic setting, method of transmission, target                     Table 3 and Fig. 8 provide the results of the quality assessment of
+population, time horizon, HIV prevalence of the target population, per-                each study using the CHEERS checklist.
+spective, and description of the intervention assessed. Studies focused
+on heterosexual transmission among the general population except                       4. Discussion
+for studies exploring prevention of mother-to-child-transmission.
+Costs were predominately assessed through a healthcare payer perspec-                      This review summarizes the evidence to date on recent studies of the
+tive. Two studies included results from countries outside of SSA; non-                 cost-effectiveness of HIV prevention interventions and serves as an SSA-
+SSA results were excluded from this review [56,62].                                    speciﬁc update to the 2009 review by Galarraga et al. [9] Results from
+    We extracted and converted each study's reported cost-                             this review illustrate that established interventions, such as VMMC
+effectiveness measure and converted them to 2018 US$. Table 2                          and PMTCT, remain cost-effective, as previously found in the 2009
+
+
+                 Records found through database searching (n = 1,258)
+                             Pubmed/MEDLINE, n = 863
+                                                                                         Addional resources found through grey literature search and
+                               Web of Science, n = 243
+                                                                                                                reference lists
+                                    Econ-Lit, n = 91
+                                                                                                                   (n = 45)
+                                    Embase, n = 61
+                             African Index Medicus, n = 0
+
+
+
+
+                                                      Records aer duplicates removed
+                                                                (n = 1,115)
+
+
+
+                                                                Records screened                                     Records excluded by tle/abstract:
+                                                                   (n = 1,115)                                                   (n = 969)
+
+
+
+                                                               Full-text arcles
+                                                            assessed for eligibility                               Full text arcles excluded (n = 86)
+                                                                   (n = 146)                                 Relevant cost assessment not included, n = 67
+                                                                                                             Does not meet eligibility requirements, n = 15
+                                                                                                                              Reviews, n = 4
+
+                                                                Studies included
+                                                                    (n = 60)
+
+                                                            Fig. 1. Flowchart diagram for study selection.
+Table 1
+Study design and setting overview.
+
+  Reference                          Study design                       Setting                 Population                         Time          HIV prevalencea        Perspectiveb        Intervention description
+                                                                                                                                   horizon
+
+  VMMC
+  Binagwaho et al. (2010) [15]       Deterministic compartmental        Rwanda                  0-49 yoc, male population          Lifetime      2.7%                   Health care payer   Scale-up of VMMC to infants,
+                                     simulation                                                                                                                                             adolescents, and adults
+  Njeuhmeli et al. (2011) [16]       Deterministic compartmental        Sub-Saharan Africa      15-49 yo, general population       Lifetime      4.8%                   Health care payer   Scale-up of VMMC
+                                     simulation
+  Uthman et al. (2011) [17]          Probabilistic decision analysis    Sub-Saharan Africa      15+ yo, male population            Lifetime      5.5%                   Health care payer   Uptake of VMMC
+  Duffy et al. (2013) [18]           Cross-sectional descriptive        Uganda                  18 yo and older, male population   Lifetime      5.9%                   Health care payer   PrePex device for VMMC
+                                     cost-analysis
+  Menon et al. (2014) [19]           Impact analysis                    Tanzania                10-49 yo, male population          Lifetime      4.5%                   Health care payer   Scale-up of VMMC
+  Awad et al. (2015) [20]            Deterministic compartmental        Zimbabwe                10-49 yo, male population          15 years      13.3%                  Health care payer   Prioritisation of VMMC
+                                     simulation                                                                                                                                             subpopulations by age, geographic
+                                                                                                                                                                                            location, sexual risk proﬁle
+  Awad et al. (2015) [21]            Deterministic compartmental        Zambia                  10-49 yo, male population          15 yearsc     11.5%                  Health care payer   Prioritisation of VMMC
+                                     simulation                                                                                                                                             subpopulations by age, geographic
+                                                                                                                                                                                            location, sexual risk proﬁle
+  Haacker et al. (2016) [22]         Deterministic compartmental        South Africa            15-59, male population             Lifetime      18.8%                  Health care payer   Age prioritised VMMC scale up
+                                     simulation
+  Kripke et al. (2016) [23]          Deterministic compartmental        Malawi                  10+ yo; male population            15 years      9.6%                   Health care payer   Age prioritised VMMC scale up
+
+
+
+
+                                                                                                                                                                                                                                    S. Sarkar et al. / EClinicalMedicine 10 (2019) 10–31
+                                     simulation
+  Kripke et al. (2016) [24]          Deterministic compartmental        Zimbabwe                20-29 yo; male population          15 years      13.3%                  Health care payer   Age prioritised VMMC scale up
+                                     simulation
+  Kripke et al. (2016) [25]          Deterministic compartmental        Sub-Saharan Africa      10-49 yo; male population          15 years      4.8%                   Health care payer   Age prioritised VMMC scale up
+                                     simulation
+  Kripke et al. (2016) [26]          Deterministic compartmental        Eswatini                10-49 yo; male population          15 years      27.4%                  Health care payer   Age prioritised VMMC scale up
+                                     simulation
+  Kripke et al. (2016) [27]          Deterministic compartmental        Malawi, South Africa,   10-49 yo; male population          15 years      9.6% (Malawi)          Health care payer   Age prioritised VMMC scale up
+                                     simulation                         Eswatini, Tanzania,                                                      18.8% (South Africa)
+                                                                        Uganda                                                                   27.4% (Eswatini)
+                                                                                                                                                 4.5% (Tanzania)
+                                                                                                                                                 5.9% (Uganda)
+  Njeuhmeli et al. (2016) [28]       Deterministic compartmental        Zimbabwe                Male infants                       36 years      13.3%                  Health care payer   Early infant male circumcision
+                                     simulation
+
+  PrEP
+  Pretorius et al. (2010) [29]       Deterministic compartmental        South Africa            15-49 yo, general population       10 years      18.8%                  Health care payer   PrEP is scaled up to recruit all
+                                     simulation                                                                                                                                             uninfected individuals
+  Hallett et al. (2011) [30]         Microsimulation                    South Africa            HIV serodiscordant couples         Lifetime      18.8%                  Health care payer   PrEP for uninfected partner in
+                                                                                                                                                                                            serodiscordant relationships
+  Cremin et al. (2013) [31]          Deterministic compartmental        KwaZulu-Natal, South    15-54 yo, general population       10 years      27.0% (KZNc)ref        Program             Combination prevention strategies
+                                     simulation                         Africa                                                                                                              of VMMC, early ART, and PrEP
+  Nichols et al. (2013) [32]         Deterministic compartmental        Macha, Zambia           12+ yo, general population         10 years      7.7% (Macha)           Health care payer   Prioritisation of PrEP
+                                     simulation
+  Verguet et al. (2013) [33]         Deterministic compartmental        Sub-Saharan Africa      15-49 yo, general population       5 years       4.8%                   Health care payer   PrEP intervention to pre-existing
+                                     simulation                                                                                                                                             levels of MC, ART, and condom use
+  Alistar et al. (2014) [34]         Dynamic compartmental simulation   South Africa            15-49 yo, general population       20 years      18.8%                  Health care payer   PrEP is scaled up to recruit all
+                                                                                                                                                                                            uninfected individuals
+  Nichols et al. (2014) [35]         Deterministic compartmental        Macha, Zambia           12+ yo, general population         40 years      7.7% (Macha)           Health care payer   Uptake of PrEP and TasP in
+                                     simulation                                                                                                                                             combination
+  Cremin et al. (2015) [36]          Deterministic compartmental        Nyanza province,        General population                 5 years       13.9% (Nyanza)         Health care payer   Dynamic interaction between key
+                                     simulation                         Kenya                                                                                                               determinants of PrEP impact and
+                                                                                                                                                                                            cost-effectiveness
+  Cremin et al. (2015) [37]          Deterministic compartmental        Gaza province,          Adult male mine workers            5 years       30.0% (female)         Health care payer   Time-limited PrEP uptake among
+                                     simulation                         Mozambique                                                               17.0% (male)                               sexual partners of miners
+  Ying et al. (2015) [38]            Micro-costing analysis             Uganda                  HIV serodiscordant couples         10 years      7.1%                   Program             Targeted PrEP for serodiscordant
+                                                                                                                                                                                            couples
+  Glaubius et al. (2016) [39]        Deterministic compartmental        South Africa            15-54 yo, general population       1) 10yrs      18.8%                  Societal            Long-acting injective antiretrovirals
+                                     simulation                                                                                    2) lifetime                                              used for PrEP
+  Walensky et al. (2016) [40]        Deterministic compartmental        South Africa            18-25 yo, high risk women          5 years       Incidence: 5.0%        Program             Long-acting PrEP
+
+                                                                                                                                                                                                      (continued on next page)      13
+Table 1 (continued)                                                                                                                                                                                                                 14
+
+ Reference                         Study design                       Setting                Population                        Time          HIV prevalencea        Perspectiveb           Intervention description
+                                                                                                                               horizon
+
+                                   simulation                                                                                                (high risk women)
+ Cremin et al. (2017) [41]         Deterministic compartmental        Nairobi, Kenya         Key populations                   10 years      4.8%                   Health care payer      PrEP provided to FSW
+                                   simulation
+
+ TasP
+                                                                                                                                                                                           Increased coverage of TasP, ART
+ Barnighausen et al. (2012) [42]   Discrete time mathematical model   South Africa           15+ yo, general population        10 years      18.8%                  Health care payer      under the current WHO eligibility
+                                                                                                                                                                                           guidelines, and MMC
+                                   Deterministic compartmental                                                                 1) 5 years                                                  Enhanced combination prevention
+ Granich et al. (2012) [43]                                           South Africa           15+ yo, general population                      18.8%                  Program
+                                   simulation                                                                                  2) 40 years                                                 strategy
+                                   Individual-based simulation        KwaZulu-Natal, South                                                                 ref
+ Smith et al. (2015) [44]                                                                    18+ yo, general population        10 years      27.0% (KZN)            Health care payer      Home HIV counselling and testing
+                                   modelling study                    Africa
+                                   Individual-based simulation                                                                                                                             Age-targeting outreach with HIV
+ Bershteyn et al. (2016) [45]                                         South Africa           General population                20 years      18.8%                  Health care payer
+                                   modelling study                                                                                                                                         treatment and prevention
+                                                                      KwaZulu-Natal, South                                                                 ref
+ Ying et al. (2016) [46]           Dynamic compartmental model                               General population                10 years      27.0% (KZN)            Program                Home HIV testing and counselling
+                                                                      Africa
+
+ PMTCT
+                                                                                                                                                                                           Antiretroviral prophylaxis programs
+ Halperin et al. (2009) [47]       Modelling analysis                 Sub-Saharan Africa     Pregnant, HIV-infected women      1 year        4.8%                   Service delivery
+                                                                                                                                                                                           and family planning programs
+
+
+
+
+                                                                                                                                                                                                                                    S. Sarkar et al. / EClinicalMedicine 10 (2019) 10–31
+                                                                                                                                             0.8% (Burkina Faso)
+                                                                      Burkina Faso,                                                          3.7% (Cameroon)                               PMTCT package including: family
+                                                                      Cameroon,                                                              2.8% (Cote d’Ivoire)                          planning, HIV testing and
+                                                                                             HIV-infected women, HIV-exposed
+ Nakakeeto et al. (2009) [48]      Forecasting model                  Cote d’Ivoire,                                           8 years       9.6% (Malawi)          Health care payer      counselling, and provision of
+                                                                                             infants
+                                                                      Malawi, Rwanda,                                                        2.7% (Rwanda)                                 antiretroviral and cotrimoxazole
+                                                                      Tanzania, and Zambia                                                   4.5% (Tanzania)                               prophylaxis
+                                                                                                                                             11.5% (Zambia)
+ Orlando et al. (2010) [49]        Cost-effectiveness analysis        Malawi                 Pregnant, HIV-infected women      42 months     16.9% (ANC)            Societal and Private   HAART-based intervention
+ Robberstad et al. (2010) [50]     Decision analysis                  Tanzania               Pregnant, HIV-infected women      18 months     6.6% (ANC)             Health care payer      HAART-based intervention
+                                                                                                                                                                                           2009 WHO PMTCT guidelines
+ Shah et al. (2011) [51]           Decision-based analytical model    Nigeria                Pregnant, HIV-infected women      1 year        2.8%                   Health care payer
+                                                                                                                                                                                           (long-course ART)
+ Kuznik et al. (2012) [52]         Cost-effectiveness analysis        Uganda                 Pregnant, HIV-infected women      19.3 years    7.1%                   Health care payer      Combination ART
+                                                                                                                                                                                           Dual ARV and short course HAART
+                                                                                             HIV-infected pregnant women and
+ Binagwaho et al. (2013) [53]      Cost-effectiveness analysis        Rwanda                                                   Lifetime      2.7%                   Health care payer      prophylaxis with breastfeeding or
+                                                                                             their infants
+                                                                                                                                                                                           replacement feeding
+ Fasawe et al. (2013) [54]         Decision analysis                  Malawi                 Pregnant, HIV-infected women      10 years      16.9% (ANC)            Health care payer      Implementation of Option B+
+ Maredza et al. (2013) [55]        Cost-effectiveness analysis        South Africa           Pregnant, HIV-infected women      24 months     28.0% (ANC)            Health care payer      HAART-based intervention
+                                                                                                                                             5.9% (Kenya)
+                                   Deterministic compartmental        Kenya, South Africa,
+ Gopalappa et al. (2014) [56]                                                                15-49 yo, female population       Lifetime      18.8% (South Africa)   Program                Implementation of Option B+
+                                   simulation                         Zambia
+                                                                                                                                             11.5% (Zambia)
+                                                                                                                                                                                           Comparison between Option A,
+ Ishikawa et al. (2014) [57]       Decision analysis                  Zambia                 Pregnant, HIV-infected women      18 months     11.5%                  Health care payer
+                                                                                                                                                                                           Option B, and Option B+
+                                                                                                                                                                                           1) tested and treated promptly at
+                                                                                                                                                                                           any time during pregnancy
+                                                                                                                                                                                           (promptly treated cohort), 2) no
+ Yu et al. (2014) [58]             Decision analysis                  South Africa           Pregnant, HIV-infected women      18 months     28.0% (ANC)            Health care payer      testing or treatment until after
+                                                                                                                                                                                           delivery and appropriate standard
+                                                                                                                                                                                           treatments were offered (remedy
+                                                                                                                                                                                           treated cohort)
+ Zulliger et al. (2014) [59]       Cost-effectiveness analysis        South Africa           Pregnant, HIV-infected women      1 year        28.0% (ANC)            Health care payer      Expedited initiation onto lifelong
+                                                                                                                                                                                           ART in pregnant women who met
+                                                                                                                                                                                           South African ART eligibility criteria
+ Price et al. (2016) [60]          Decision analysis                  Zambia                 Pregnant women                    Lifetime      11.5%                  Health care payer      Daily oral PrEP during pregnancy
+                                                                                                                                                                                           and breastfeeding
+ Tweya et al. (2016) [61]          Individual-based simulation        Malawi                 Primigravida women                50 years      16.9% (ANC)            Health care payer      Option B vs. Option B+
+                                   modelling study
+
+ Other biomedical
+                                                                                                                                                                                           Impact of microbicides distributed
+ Verguet et al. (2010) [62]        Cost-effectiveness analysis        South Africa           15-49 yo, female population       1 year        26.3% (Female)         Health care payer
+                                                                                                                                                                                           alongside condoms
+ Williams et al. (2011) [63]       Dynamic compartmental model        South Africa           General population                20 years      18.8%                  Health care payer      Tenofovir gel uptake by sexually
+                                                                                                                                                                                                                  active women
+  Long et al. (2013) [64]               Dynamic compartmental simulation       South Africa              15-49 yo, general population            10 years        18.8%                     Health care payer      HIV screening and counselling, ART,
+                                                                                                                                                                                                                  VMMC, microbicides
+  Mbah et al. (2013) [65]               Dynamic compartmental simulation       Zimbabwe                  15-49 yo, female population             10 years        13.3%                     Health care payer      Praziquantel as a preventive
+                                                                                                                                                                                                                  anthelminthic chemotherapy
+  Terris-Prestholt et al. (2014) [66]   Deterministic compartmental            Gauteng Province,         15-49 yo, general population +          15 years        17.6% (Gauteng)           Health care payer      Uptake of tenofovir gel by women
+                                        simulation                             South Africa              FSW and their partners
+  Mvundura et al. (2015) [67]           Impact analysis                        Sub-Saharan Africa        15-49 yo, general population            1 year          4.8%                      Health care payer      Distribution of 100,000 female
+                                                                                                                                                                                                                  condoms
+  Moodley et al. (2016) [68]            Semi-Markov simulation                 South Africa              Adolescents enrolled in school          Lifetime        10.2% (females 15-24)     Health care payer      Hypothetical HIV vaccination
+                                                                                                                                                                 3.9% (males 15-24)                               provided to adolescent students
+
+
+
+
+                                                                                                                                                                                                                                                            S. Sarkar et al. / EClinicalMedicine 10 (2019) 10–31
+  Moodley et al. (2016) [69]            Semi-Markov simulation                 South Africa              Adolescents girls enrolled in school    Lifetime        10.2% (females 15-24)     Health care payer      National implementation of
+                                                                                                                                                                 3.9% (males 15-24)                               hypothetical HIV vaccination to
+                                                                                                                                                                                                                  adolescents
+  Wall et al. (2018) [70]               Cost-beneﬁt analysis and               Zambia                    HIV serodiscordant couples              5 years         11.5%                     Donor                  Couples’ testing and counselling
+                                        cost-effectiveness analysis                                                                                                                                               with TasP for seropositive partner
+
+  Behavior change
+  Enns et al. (2011) [71]               Stochastic network simulation          Eswatini, Tanzania,       15-49 yo, general population            10 years        27.4% (Eswatini)          Program                Concurrency reduction campaigns
+                                                                               Uganda, Zambia                                                                    4.7% (Tanzania)                                  focused on behaviour change
+                                                                                                                                                                 7.1% (Uganda)                                    scenario: 1) increased monogamy,
+                                                                                                                                                                 11.5% (Zambia)                                   2) high-risk partnership reduction,
+                                                                                                                                                                                                                  3) untargeted partnership reduction
+
+  Structural
+  Fieno et al. (2014) [72]              Cost simulation                        South Africa              Women aged 15-20 yo, bottom             6 years         18.8%                     Health care payer      Cash transfers
+                                                                                                         quarter of income distribution
+  Remme et al. (2014) [73]              Cost-beneﬁt analysis and               Malawi                    Adolescent girls attending school       18 months       9.6%                      Health care payer      Cash transfers
+                                        cost-effectiveness analysis
+  Rutstein et al. (2014) [74]           Decision-tree model                    Malawi                    15-49 yo, partners of STI clinic        1 year          9.6%                      Health care payer      Partner notiﬁcation
+                                                                                                         indexes
+ a
+    World Bank 2017 HIV prevalence estimates
+ b
+    Health care payer perspective refers to costs incurred or saved by the governmental healthcare system; Donor perspective refers to costs incurred of saved by international donors; Program and service delivery perspective refers to costs incurred
+by a stakeholders implementing HIV program; Societal perspective refers to all of society regardless of the payer; Private perspective takes into account the costs incurred by service providers
+  c
+    Abbreviations: ANC = antenatal care clinic; ARV = antiretrovirals; ART = antiretroviral therapy; FSW = female sex worker; HAART = highly active antiretroviral therapy; KZN = KwaZulu-Natal, South Africa; MC = male circumcision; MMC =
+medical male circumcision; PMTCT = prevention of mother-to-child transmission; PrEP = pre-exposure prophylaxis; TasP = treatment as prevention; VMMC = voluntary medical male circumcision; WHO = World Health Organization; yo = years old.
+
+
+
+
+                                                                                                                                                                                                                                                            15
+16                                                                S. Sarkar et al. / EClinicalMedicine 10 (2019) 10–31
+
+
+Table 2
+Intervention cost and output results.
+
+  Reference           Scenario                              Outcome measure              Cost-effectiveness          Cost-effectiveness    Discount    Country GDP per capita
+                                                                                         measure reported in         measure (US$ 2018)    rate        (current US$), 2018a [76]
+                                                                                         publication (US$)
+
+  VMMC
+  Binagwaho et al.    Infants                               1288 HIAl                    Cost-saving                 --                    3%          Rwanda: $800⋅21
+    (2010) [15]       Adolescents                           1283 HIA                     CERl = $3,932/HIA           $4,698/HIA
+                      Adults                                859 HIA                      CER = $4,949/HIA            $5,914/HIA
+  Njeuhmeli et al.    80% VMMC coverage in 13               9 VMMCs/1 HIA                $809/HIA                    $927/HIA              NR          SSA: $1,620⋅00
+    (2011) [16]       countries
+  Uthman et al.       All adult males                       15⋅5 DALYl averted/HIA       $-325/DALY averted          $-388/DALY averted    3%          SSA: $1,620⋅00
+    (2011) [17]                                                                          (cost savings)
+  Duffy et al.        Surgical circumcision method          NRm                          $430/HIA                    $470/HIA              NR          Uganda: $717⋅50
+    (2013) [18]       PrePex circumcision method            NR                           $580/HIA                    $634/HIA
+  Menon et al.        Scale-up and maintenance of 80%       NR                           $3,200/HIA                  $3,668/HIA            3%          Tanzania: $1,090⋅00
+    (2014) [19]       VMMC coverage
+  Awad et al.         Current VMMC scale-up program         326,000 HIA                  $1,010/HIA                  $1,072/HIA            3%          Zimbabwe: $1,270⋅00
+    (2015) [20]                                             11 VMMCs/1 HIA
+                                                            (2010-2025)
+                      VMMC program with                     10-53 VMMCs/1 HIA            $811-$5,518/HIA             $861-$5,861/HIA
+                      subpopulation prioritization
+  Awad et al.         Current VMMC scale-up program         306,000 HIA                  $1,089/HIA                  $1,156/HIA            3%          Zambia: $1,145⋅00
+   (2015) [21]                                              23 VMMCs/1 HIA
+                                                            (2010-2017)
+                                                            12 VMMCs/1 HIA
+                                                            (2017-2025)
+                      VMMC program with                     11-36 VMMCs/1 HIA            $888-$3300/HIA              $943-$3505/HIA
+                      subpopulation prioritization
+  Haacker et al.      VMMC at 0 yo                          4⋅2 VMMCs/HIA                $859/HIA                    $919/HIA              5%          South Africa: $6,560 ⋅00
+   (2016) [22]        VMMC at 20 yo                         4⋅4 VMMCs/HIA                $659/HIA                    $705/HIA
+                      VMMC at 55 yo                         214⋅2 VMMCs/HIA              $24,157/HIA                 $25,846/HIA
+  Kripke et al.       60% coverage among 10-29 yo           79 HIA                       $5,100/HIA                  $5,307/HIA            3%          Malawi: $349⋅13
+    (2016) [23]       60% coverage among 10–34 yo           92 HIA                       $4,600/HIA                  $4,786/HIA
+                      60% coverage among 10–49 yo           106 HIA                      $4,600/HIA                  $4,786/HIA
+                      60% coverage among 15–49 yo           104 HIA                      $3,600/HIA                  $3,746/HIA
+                      80% coverage among 15–49 yo           148 HIA                      $3,500/HIA                  $3,642/HIA
+  Kripke et al.       80% Scenario: Scale up to 80%         87,000 HIA                   $4,800/HIA                  $4,994/HIA            3%          Zimbabwe: $1,270⋅00
+    (2016) [24]       among 10-29 yo
+                      Base Scenario: Scale up to 80%        63,000 HIA                   $6,000/HIA                  $6,243/HIA
+                      among 10-19 yo
+                      Scenario A: 80% Scenario with 2x      78,000 HIA                   $6,600/HIA                  $6,867/HIA
+                      unit cost for 20-29 yo
+                      Scenario B: 80% Scenario with 2x      83,000 HIA                   $7,200/HIA                  $7,492/HIA
+                      unit costs for 20-24 yo and 3x unit
+                      costs for 25-29 yo
+  Kripke et al.       Actual VMMC performance               240,000 HIA (229,000,        $4,400/HIA (median          $4,578/HIA            3% (costs   SSA: $1,620⋅00
+    (2016) [25]       through 2014                          572,000)                     over 14 countries)                                only)
+                      80% coverage among 15-49 yo           1,082,000 HIA (744,000,      NR                          --
+                                                            1,839,000)
+  Kripke et al.       50% EIMC coverage/80% coverage        20,000 HIA (14,000,          $1,500/HIA ($1,100,         $1,560/HIA ($1,144,   3%          Eswatini: $4,090⋅00
+    (2016) [26]       among 10-24 yo                        24,000)                      $1,900)                     $1,977)
+                      50% EIMC coverage/80% coverage        27,000 HIA (19,000,          $1,300/HIA ($900,           $1,352/HIA ($936,
+                      among 10-29 yo                        34,000)                      $1,600)                     $1,664)
+                      50% EIMC coverage/80% coverage        29,000 HIA (21,000,          $1,200/HIA ($900,           $1,248/HIA ($936,
+                      among 10-34 yo                        38,000)                      $1,600)                     $1,664)
+  Kripke et al.       80% coverage among 10-49 yo           Malawi: 149,000 HIA          $4,600/HIA                  $4,600/HIA                        Malawi: $349⋅13
+    (2016) [27]                                             South Africa: 375,000 HIA    $2,700/HIA                  $2,700/HIA                        South Africa: $6,560 ⋅00
+                                                            Eswatini: 31,500 HIA         $1,200/HIA                  $1,200/HIA                        Eswatini: $4,090⋅00
+                                                            Tanzania: 53,400 HIA         $5,800/HIA                  $5,800/HIA                        Tanzania: $1,090⋅00
+                                                            Uganda: 486,000 HIA          $1,500/HIA                  $1,500/HIA                        Uganda: $717⋅50
+                      80% coverage among 15-49 yo           Malawi: 148,000 HIA          $3,500/HIA                  $3,500/HIA
+                                                            South Africa: 372,000 HIA    $2,200/HIA                  $2,200/HIA
+                                                            Eswatini: 32,200 HIA         $900/HIA                    $900/HIA
+                                                            Tanzania: 50,500 HIA         $4,100/HIA                  $4,266/HIA
+                                                            Uganda: 475,000 HIA          $1,100/HIA                  $1,144/HIA
+                      80% coverage among 15-24 yo           Malawi: 82,000 HIA           $4,300/HIA                  $4,474/HIA
+                                                            South Africa: 182,000 HIA    $2,500/HIA                  $2,601/HIA
+                                                            Eswatini: 18,900 HIA         $1,000/HIA                  $1,040/HIA
+                                                            Tanzania: 28,300 HIA         $4,900/HIA                  $5,098/HIA
+                                                            Uganda: 241,000 HIA          $1,400/HIA                  $1,456/HIA
+                      80% coverage among 15-29 yo           Malawi: 109,000 HIA          $3,700/HIA                  $3,850/HIA
+                                                            South Africa: 246,000 HIA    $2,200/HIA                  $2,289/HIA
+                                                            Eswatini: 25,700 HIA         $900/HIA                    $936/HIA
+                                                            Tanzania: 36,200 HIA         $4,300/HIA                  $4,474/HIA
+                                                            Uganda: 324,000 HIA          $1,200/HIA                  $1,248/HIA
+                      80% coverage among 15-34 yo           Malawi: 128,000 HIA          $3,500/HIA                  $3,642/HIA
+                                                            South Africa: 303,000 HIA    $2,100/HIA                  $2,185/HIA
+                                                                  S. Sarkar et al. / EClinicalMedicine 10 (2019) 10–31                                                               17
+
+
+Table 2 (continued)
+
+ Reference            Scenario                              Outcome measure              Cost-effectiveness          Cost-effectiveness       Discount   Country GDP per capita
+                                                                                         measure reported in         measure (US$ 2018)       rate       (current US$), 2018a [76]
+                                                                                         publication (US$)
+
+                                                            Eswatini: 29,700 HIA         $900/HIA                    $936/HIA
+                                                            Tanzania: 43,200 HIA         $4,000/HIA                  $4,162/HIA
+                                                            Uganda: 388,000 HIA          $1,100/HIA                  $1,144/HIA
+                      80% coverage among 10-24 yo           Malawi: 83,000 HIA           $6,100/HIA                  $6,347/HIA
+                                                            South Africa: 190,000 HIA    $3,600/HIA                  $3,746/HIA
+                                                            Eswatini: 19,600 HIA         $1,400/HIA                  $1,456/HIA
+                                                            Tanzania: 31,300 HIA         $7,800/HIA                  $8,116/HIA
+                                                            Uganda: 256,000 HIA          $2,100/HIA                  $2,185/HIA
+                      80% coverage among 10-29 yo           Malawi: 110,000 HIA          $5,100/HIA                  $5,307/HIA
+                                                            South Africa: 250,000 HIA    $3,000/HIA                  $3,121/HIA
+                                                            Eswatini: 26,300 HIA         $1,200/HIA                  $1,248/HIA
+                                                            Tanzania: 38,700 HIA         $6,800/HIA                  $7,076/HIA
+                                                            Uganda: 337,000 HIA          $1,700/HIA                  $1,769/HIA
+ Njeuhmeli et al.     Scale up of VMMC among                266,000 HIA                  $4,127/HIA                  $4,415/HIA               3%         Zimbabwe: $1,270⋅00
+   (2016) [28]        adolescents
+                      Introduction of EIMC into existing    268,000 HIA                  $5,256/HIA                  $5,623/HIA
+                      VMMC program
+
+ PrEP
+ Pretorius et al.     Targeted PrEP for 25-35 yo            NR                           $12,500 - $20,000/HIA       $14,328 - $22,924/HIA    NR         South Africa: $6,560 ⋅00
+   (2010) [29]        women
+ Hallett et al.       PrEP always used after HIV            15% - 52% HIA                $0 - $26,000/HIA            $0 - $28,944/HIA         3%         South Africa: $6,560 ⋅00
+   (2011) [30]        diagnosis in serodiscordant
+                      couple
+                      PrEP used up through ART              11% - 36% HIA                $-2,200 - $21,000/HIA       $-2,449 - $26,025/HIA
+                      initiation for HIV infected partner
+                      PrEP used only during periods of      1% - 2% HIA                  $-6,000 - $8,000/HIA        $-6,679 - $8,906/HIA
+                      trying to conceive a pregnancy
+                      and during pregnancy
+ Cremin et al.        PrEP provided to 7.3% of              3⋅2% HIA                     $10,540/HIA                 $11,362/HIA              3%         South Africa: $6,560 ⋅00
+   (2013) [31]        uninfected 15-24 yo
+                      PrEP provided to 4.4% of              3⋅6% HIA                     $9,390/HIA                  $10,122/HIA
+                      uninfected 15-54 yo
+ Nichols et al.       Non-prioritized PrEP                  2,333 HIA;                   $1,843/QALY gained          $2,051/QALY gained       3%         Zambia: $1,145⋅00
+   (2013) [32]                                              23,571 QALYsl gained
+                      Prioritized PrEP                      3,200 HIA;                   $323/QALY gained            $359/QALY gained
+                                                            36,216 QALYs gained
+ Verguet et al.       PrEP intervention                     200 - 94,100 HIA             $550 - $44,600/DALY         $612 - $49,651/DALY      NR         SSA: $1,620⋅00
+   (2013) [33]                                              3,300 - 1,266,000 DALYs      averted                     averted
+                                                            averted
+ Alistar et al.       10% Guidelines ART, 50% Focused       1,837,744 HIA                CER = cost saving           CER = cost saving        3%         South Africa: $6,560 ⋅00
+   (2014) [34]        PrEP
+                      10% Guidelines ART, 100% Focused      3,084,508 HIA                CER = cost saving           CER = cost saving
+                      PrEP
+                      50% Guidelines ART, 100% General      3,642,543 HIA                $163/QALY gained            $174/QALY gained
+                      PrEP
+                      100% Guidelines ART, 100%             3,840,111 HIA                $229/QALY gained            $245/QALY gained
+                      Focused PrEP
+                      50% Universal ART, 100% Focused       4,468,827 HIA                $276/QALY gained            $295/QALY gained
+                      PrEP
+                      100% Universal ART, 100% Focused      4,663,411 HIA                $302/QALY gained            $323/QALY gained
+                      PrEP
+                      10% Guidelines ART, 50% General       2,998,344 HIA                $1,172/QALY gained          $1,253/QALY gained
+                      PrEP
+                      10% Guidelines ART, 100% General      3,381,214 HIA                $1,158/QALY gained          $1,239/QALY gained
+                      PrEP
+ Nichols et al.       Treatment available at CD4 b500       3388 HIA;                    CER = $62/QALY              CER = $69/QALY gained 3%            Zambia: $1,145⋅00
+   (2014) [35]        cells/μL                              40,643 QALYs gained          gained ($46–$75)            ($51–$83)
+                                                                                         ICER = $62/QALY             ICER = $69/QALY
+                                                                                         gained ($46–$75)            gained ($51–$83)
+                      Prioritized PrEP (most sexually       1502 HIA;                    CER = $4,103/QALY           CER = $4,567/QALY
+                      active)                               13,611 QALYs gained          gained                      gained ($3,217 –
+                                                                                         ($2,890–$5,803)             $6,460)
+                                                                                         ICERl = dominated           ICER = dominated
+                      Prioritized PrEP (mostly sexually     4494 HIA;                    CER = $1,153/QALY           CER = $1,283/QALY
+                      active and treatment available at     50,936 QALYs gained          gained ($686–$1,756)        gained ($763–$1,954)
+                      CD4 b500 cells/μL)                                                 ICER = dominated            ICER = dominated
+                      Non-prioritized PrEP (randomly        4053 HIA;                    CER = $3,730/QALY           CER = $4,152/QALY
+                      distributed)                          40,318 QALYs gained          gained                      gained ($2,731–$6,335)
+                                                                                         ($2,454–$5,691)             ICER = dominated
+                                                                                         ICER = dominated
+                      Non-prioritized PrEP (randomly        5894 HIA;                    CER = $2,253/QALY           CER = $2,508/QALY
+                      distributed and treatment             67,835 QALYs gained          gained                      gained ($1,861–$3,549)
+                      available at CD4 b500 cells/μL)                                    ($1,672–$3,188)             ICER = dominated
+
+                                                                                                                                                          (continued on next page)
+18                                                                 S. Sarkar et al. / EClinicalMedicine 10 (2019) 10–31
+
+
+Table 2 (continued)
+
+ Reference            Scenario                               Outcome measure              Cost-effectiveness          Cost-effectiveness      Discount   Country GDP per capita
+                                                                                          measure reported in         measure (US$ 2018)      rate       (current US$), 2018a [76]
+                                                                                          publication (US$)
+
+                                                                                          ICER = dominated
+ Cremin et al.      Standard PrEP intervention ($20          24,603 (~11%) HIA            $2,060 - $36,360/HIA        $2,293 - $40,478/HIA    3%         South Africa: $6,560 ⋅00
+   (2015) [36]      million budget)                          (3,750 - 49,450)
+ Cremin et al.      All uninfected women eligible to         NR                           $15,647/HIA                 $17,419/HIA             3%         Mozambique: $481⋅25
+   (2015) [37]      receive PrEP
+                    Providing PrEP only to partners of       NR                           $71,374/HIA                 $79,458/HIA
+                    miners
+                    Providing PrEP only to partners of       NR                           $9,538/HIA                  $10,618/HIA
+                    miners and only during the last six
+                    weeks of the year
+ Ying et al. (2015) 40% overall ART coverageb; 10%           94,000 HIA                   Ref.                        --                      3%         Uganda: $717⋅50
+   [38]             coverage for persons with CD4
+                    350-500 cells/μL
+                    Increase ART Coverage (50%               104,000 HIA                  Dominated                   --
+                    coverage for persons with CD4
+                    350-500 cells/μL)
+                    Targeted PrEP and ART to 90%             120,000 HIA                  $1,340/HIA                  $1,466/HIA
+                    serodiscordant couples
+ Glaubius et al.    Optimistic scenario,                     1⋅6% - 9⋅1% HIA              $20,905 - $22,022/HIA       $22,874 - $24,096/HIA   3%         South Africa: $6,560 ⋅00
+   (2016) [39]      Non-prioritized PrEP                                                  $176,755 -                  $192,313 -
+                                                                                          $181,734/LYG                $198,856/LYG
+                      Optimistic scenario,                   2⋅9% - 17⋅2% HIA             $10,880 - $11,094/HIA       $11,905 - $12,139/HIA
+                      Age-prioritized PrEP                                                $84,418 - $85,105/LYG       $92,371 - $93,123/LYG
+                      Optimistic scenario,                   8⋅1% HIA                     $11,094/HIA                 $12,139/HIA
+                      Risk-prioritized PrEP                                               $85,105/LYG                 $93,123/LYG
+                      Conservative scenario,                 1⋅0 - 5⋅5% HIA               $35,090 - $37,137/HIA       $38,396 - $40,635/HIA
+                      Non-prioritized PrEP                                                $276,605 -                  $302,665 -
+                                                                                          $284,781/LYG                $311,611/LYG
+                      Conservative scenario,                 1⋅8 - 10⋅3% HIA              $18,429 - $19,213/HIA       $20,165 - $21,023/HIA
+                      Age-prioritized PrEP                                                $133,428 -                  $145,999 -
+                                                                                          $135,695/LYG                $148,479/LYG
+                      Conservative scenario,                 4⋅4% HIA                     $1,242/HIA                  $1,359/HIA
+                      Risk-prioritized PrEP                                               $11,568/LYG                 $12,657/LYG
+ Walensky et al.      Standard PrEP                          127 HIA                      $10,100/HIA                 $10,806/HIA             3%         South Africa: $6,560 ⋅00
+  (2016) [40]                                                                             Cost saving (vs. no
+                                                                                          PrEP)
+                      Long-acting PrEP                       156 HIA                      $12,400/HIA                 $13,267/HIA
+                                                                                          Cost saving (vs. no
+                                                                                          PrEP)
+ Cremin et al.        50% PrEP coverage to all FSW           NR                           $65,160/HIA (95% CI:        $66,404/HIA (95% CI:    0%         Kenya: $1,870⋅00
+   (2017) [41]                                                                            $43,520 - $95,250)          $44,351 - $97,069)
+                      50% PrEP coverage to high-risk         NR                           $10,920/HIA (95% CI:        $11,128/HIA (95% CI:
+                      FSW                                                                 $4,700 - $51,560)           $4,789 - $52,544)
+
+ TasP
+ Barnighausen         Coverage: 70% ART, 20% TasP, 45%       650,000 HIA (compared to     $7,157/HIA                  $7,813/HIA              3%         South Africa: $6,560 ⋅00
+   et al. (2012)      MMCl                                   50% ART and 45% MMC)
+   [42]               Coverage: 80% ART, 40% TasP, 45%       1,000,000 HIA                $7,482/HIA                  $8,186/HIA
+                      MMC
+                      Coverage: 80% ART, 60% TasP, 45%       1,100,000 HIA                $7,937/HIA                  $8,684/HIA
+                      MMC
+                      Coverage: 80% ART, 80% TasP, 45%       1,260,000 HIA                $8,370/HIA                  $9,158/HIA
+                      MMC
+ Granich et al.       ART initiation at CD4 count ≤350       200,000-1,400,000 HIA        NR                          --                      3%         South Africa: $6,560 ⋅00
+   (2012) [43]        cells/μL vs. ≤200 cells/μL
+                      ART initiation at CD4 count b500       200,000-1,500,000 HIA        $182/DALY averted           $199/DALY averted
+                      cells/mm3 vs. ≤350 cells/μL
+                      ART initiation at all CD4 levels vs.   300,000-1,400,000 HIA        $1,381/DALY averted         $1,510/DALY averted
+                      CD4 count ≤500 cells/μL
+ Smith et al.                                                                                       High ART cost|Low ART cost            3%             South Africa: $6,560 ⋅00
+  (2015) [44]         ART initiation at ≤200 cells/μL (vs.   2,000 DALYs averted          $22,300/HIA |           $24,400/HIA |
+                      status quo)                                                         $12,900/HIA             $14,115/HIA
+                                                                                          $1,230/DALY averted |   $1,345/DALY averted |
+                                                                                          $414/DALY averted       $453/DALY averted
+                      ART initiation at ≤350 cells/μL        3,100 DALYs averted          $10,400/HIA |           $11,379/HIA |
+                                                                                          $4,210/HIA              $4,606/HIA
+                                                                                          $1,020/DALY averted |   $1,116/DALY averted |
+                                                                                          $788/DALY averted       $851/DALY averted
+                      ART initiation at b500 cells/μL        3,300 DALYs averted          $8,910/HIA |            $9,749/HIA | $3,041/HIA
+                                                                                          $2,780/HIA              $1,192/DALY averted |
+                                                                                          $1,090/DALY averted |   $374/DALY averted
+                                                                                          $342/DALY averted
+                      Universal ART                          3,300 DALYs averted          $8,190/HIA |            $8,961/HIA | $2,144/HIA
+                                                                                          $1,960/HIA              $1,422/DALY averted |
+                                                                                          $1,300/DALY averted |   $339/DALY averted
+                                                                  S. Sarkar et al. / EClinicalMedicine 10 (2019) 10–31                                                              19
+
+
+Table 2 (continued)
+
+ Reference            Scenario                             Outcome measure               Cost-effectiveness          Cost-effectiveness      Discount   Country GDP per capita
+                                                                                         measure reported in         measure (US$ 2018)      rate       (current US$), 2018a [76]
+                                                                                         publication (US$)
+
+                                                                                         $310/DALY averted
+ Bershteyn et al.   Targeting 10-30 yo                     NR                            $6,238/HIA                  $6,491/HIA              3%         South Africa: $6,560 ⋅00
+   (2016) [45]      Targeting 20-30 yo                     NR                            $5,031/HIA                  $5,235/HIA
+                    Targeting 22-27 yo                     NR                            $4,279/HIA                  $4,452/HIA
+                    Targeting 25-27 yo                     NR                            $3,967/HIA                  $4,128/HIA
+                    Targeting to full population           NR                            $10,812/HIA                 $11,250/HIA
+ Ying et al. (2016) Base case (36% of HIV-infected         Ref.                          Ref.                        --                      3%         South Africa: $6,560 ⋅00
+   [46]             people achieving viral
+                    suppression)
+                    Home HTC (48% of HIV-infected          152,000 HIA                   $3,290/HIA                  $3,546/HIA
+                    people achieving viral
+                    suppression)
+                    Home HTC + High Viral Load (60%        183,000 HIA                   $3,320/HIA                  $3,579/HIA
+                    ART uptake if CD4N350 cells/μL
+                    and VLN10,000 copies/mL)
+                    Home HTC + CD4 (60% ART                195,000 HIA                   $2,960/HIA                  $3,190/HIA
+                    uptake if CD4 350–500 cells/μL)
+
+ PMTCT
+ Halperin et al.      Perinatal HIV transmission           241,596 HIA                   $543/HIA                    $631/HIA by perinatal   NR         SSA: $1,620⋅00
+  (2009) [47]         prevention program                                                                             infection
+                      Services to prevent unintended       72,000 HIA                    $359/HIA                    $417/HIA by
+                      pregnancies                                                                                    unintended pregnancy
+ Nakakeeto et al.     Meeting UNGASSl targets for          NR                            Burkina Faso:               $2,741/HIA              3%         Burkina Faso: $734.03
+  (2009) [48]         PMTCT by 2010                                                      $2,292/HIA                                                     Cameroon: $1,540⋅00
+                                                                                         Cameroon: $1,366/HIA        $1,633/HIA                         Cote d’Ivoire: $1,790⋅00
+                                                                                         Cote d’Ivoire:              $1,663/HIA                         Malawi: $349⋅13
+                                                                                         $1,391/HIA                                                     Rwanda: $800⋅21
+                                                                                         Malawi: $965/HIA            $1,154/HIA                         Tanzania: $1,090⋅00
+                                                                                         Rwanda: $1,085/HIA          $1,297/HIA                         Zambia: $1,145⋅00
+                                                                                         Tanzania: $1,068/HIA        $1,277/HIA
+                                                                                         Zambia: $829/HIA            $991/HIA
+ Orlando et al.       PMTCT program with VCT, HAART,       370 HIA                       $998/HIA                    $1,193/HIA              3%         Malawi: $349⋅13
+   (2010) [49]        treatment of malnutrition, TB,       10,449 DALYs averted          $35⋅36/DALY averted         $42⋅30/DALY averted
+                      malaria, STDs (private
+                      perspective)
+                      PMTCT program with VCT, HAART,       370 HIA                       $-261/HIA                   $-312/HIA
+                      treatment of malnutrition, TB,       10,449 DALYs averted          $-16⋅55/DALY averted        $-19⋅80/DALY averted
+                      malaria, STDs (public perspective)
+ Robberstad et al.    Single-dose NVPl                     0⋅00051 HIA (per              $26,826/HIA                 $20,749/HIA             NR         Tanzania: $1,090⋅00
+   (2010) [50]                                             pregnancy)                    $1,071/DALY averted         $1,227/DALY averted
+                                                           0⋅0129 DALYs averted
+                      PMTCT Plusc                          0⋅00267 HIA (per              $7,204/HIA                  $8,257/HIA
+                                                           pregnancy)                    $287/DALY averted           $328/DALY averted
+                                                           0⋅067 DALYs averted
+ Shah et al.          Current PMTCT Coverage (10% of       1400 HIA                      $3,620/HIA                  $4,149/HIA              3%         Nigeria: $2,050⋅00
+   (2011) [51]        all HIV-infected women)
+                      Current ANC Coverage (58% of         7680 HIA                      $3,203/HIA                  $3,671/HIA
+                      HIV-infected women)
+                      Full PMTCT Coverage (100% of         14400 HIA                     $3,167/HIA                  $3,630/HIA
+                      HIV-infected women)
+ Kuznik et al.        18 months ART vs. sdNVPl        5⋅21 DALYs averted                 $46/DALY averted            $51/DALY averted        3%         Uganda: $717⋅50
+   (2012) [52]        18 months ART vs. DTl           3⋅22 DALYs averted                 $99/DALY averted            $110/DALY averted
+                      18 months ART vs. no treatment  8⋅58 DALYs averted                 $34/DALY averted            $37/DALY averted
+                      Lifetime ART vs. sdNVP          19⋅2 DALYs averted                 $205/DALY averted           $228/DALY averted
+                      Lifetime ART vs. DT             11⋅87 DALYs averted                $354/DALY averted           $394/DALY averted
+                      Lifetime ART vs. no treatment   31⋅6 DALYs averted                 $172/DALY averted           $191/DALY averted
+ Binagwaho et al.     Dual ARV + breastfeeding        NR                                 Dominated                   --                      3%         Rwanda: $800⋅21
+   (2013) [53]        Dual ARV + replacement feeding  NR                                 Dominated                   --
+                      Sc-HAART + 6 mo. breastfeeding  NR                                 Dominated                   --
+                      Sc-HAART + 12 mo. breastfeeding 9,837 HIV uninfected               --                          --
+                                                      children still alive
+                      Sc-HAART + 18 mo. breastfeeding 9,292 HIV uninfected               ICER = $11,882/HIA          $12,882/HIA
+                                                      children still alive               (compared to 12 mo.)
+                      Sc-HAART + replacement feeding NR                                  Dominated                   --
+ Fasawe et al.        Current Practice                4,503 HIA                          $816/HIA                    $935/HIA                3%         Malawi: $349⋅13
+   (2013) [54]                                                                           $37/QALY gained             $42/QALY gained
+                      Option A                             15,606 HIA                    $844/HIA                    $967/HIA
+                                                                                         $37/QALY gained             $42/QALY gained
+                      Option B                             15,997 HIA                    $1,331/HIA                  $1,525/HIA
+                                                                                         $60/QALY gained             $68/QALY gained
+                      Option B+                            15,997 HIA                    $1,265/HIA                  $1,450/HIA
+                                                                                         $57/QALY gained             $65/QALY gained
+ Maredza et al.       Increase coverage of extended        220 DALYs averted             Dominant                    Dominant                3%         South Africa: $6,560 ⋅00
+
+                                                                                                                                                         (continued on next page)
+20                                                              S. Sarkar et al. / EClinicalMedicine 10 (2019) 10–31
+
+
+Table 2 (continued)
+
+ Reference            Scenario                            Outcome measure              Cost-effectiveness          Cost-effectiveness    Discount   Country GDP per capita
+                                                                                       measure reported in         measure (US$ 2018)    rate       (current US$), 2018a [76]
+                                                                                       publication (US$)
+
+     (2013) [55]      NVP to infants (rural)
+                      Promote formula feeding (rural)     420 DALYs averted            $1,300/DALY averted         $1,490/DALY averted
+                                                          Promote breastfeeding        160 DALYs averted           Dominant
+                                                          (rural)
+                                                          --
+                                                          Increase coverage of         90 DALYs averted            Dominant
+                                                          extended NVP to infants
+                                                          (urban)
+                                                          --
+ Promote formula                                          160 DALYs averted            Dominant                    --
+   feeding
+   (urban)
+ Promote              -240 DALYs avertedd                 $3,200/DALY averted          $3,667/DALY averted
+   breastfeeding
+   (urban)
+ Gopalappa et al.     Option B+ vs. Option A              NRe                          Kenya: $6,015/ HIA          Kenya: $6,763/HIA     3%         Kenya: $1,870⋅00
+   (2014) [56]                                                                         South Africa:               South Africa:                    South Africa: $6,560 ⋅00
+                                                                                       $22,987/HIA                 $25,590/HIA                      Zambia: $1,145⋅00
+                                                                                       Zambia: $6,778/HIA          Zambia: $7,545/HIA
+ Ishikawa et al.      Option B                            7,176 HIA                    $1,023/HIA                  $1,094/HIA            3%         Zambia: $1,145⋅00
+   (2014) [57]        Option B+                           7,318 HIA                    $1,254/HIA                  $1,341/HIA
+ Yu et al. (2014)     Remedy cohortf                      110 infant HIA               Extended dominatedg         --                    3%         South Africa: $6,560 ⋅00
+   [58]               Remedy cohort, breastfeed           421 infant HIA               Extended dominated          --
+                      Remedy cohort, replacement feed     11 infant HIA                Extended dominated          --
+                      Promptly treated cohorth            698 infant HIA               Undominatedi                --
+                      Promptly treated cohort,            360 infant HIA               Extended dominated          --
+                      breastfeed
+                      Promptly treated cohort,            883 infant HIA               Undominated                 --
+                      replacement feed
+ Zulliger et al.      Rapid initiation of ART in          16.88 QALYs saved            $1,160/QALY gained          $1,291/QALY gained    3%         South Africa: $6,560 ⋅00
+   (2014) [59]        Pregnancy pilot program
+ Price et al.         Oral PrEP at ﬁrst ANC visit with    381 HIA                      $965/DALY averted           $1,025/DALY averted   3%         Zambia: $1,145⋅00
+   (2016) [60]        HIV- test and end with
+                      breastfeeding cessation
+ Tweya et al.         Option B+ vs. Option B              133 DALYs averted            $841/DALY averted           $875/DALY averted     3%         Malawi: $349⋅13
+  (2016) [61]
+
+ Other biomedical
+ Verguet et al.       Access to condoms and               1,908 HIA                    $-6,712/HIA                 $-8,356/HIA           NR         South Africa: $6,560 ⋅00
+   (2010) [62]        microbicide effective at 55%
+ Williams et al.      Tenofovir 25% Coverage              250,000 HIA (20,000 –        $2,392/HIA                  $2,662/HIA            3%         South Africa: $6,560 ⋅00
+   (2011) [63]                                            380,000)                     ($562-$4,222)               ($625-$4,700)
+                      Tenofovir 90% Coverage              1,100,000 HIA (60,000 –      $1,701/HIA                  $1,893/HIA
+                                                          2,040,000)                   ($420-$2,982)               ($467-$3,319)
+ Long et al.          Scale-up of VMMC to 75% of all      12⋅1% HIA                    Cost-saving                 --                    NR         South Africa: $6,560 ⋅00
+   (2013) [64]        men
+                      Tenofovir gel used by 50% of        14⋅1% HIA                    $526/QALY gained            $602/QALY gained
+                      women
+                      Use of PrEP by 50% of all           28⋅4% HIA                    $9,009/QALY gained          $10,326/QALY gained
+                      uninfected persons
+                      VMMC, microbicide, and PrEP         43⋅5% HIA                    $5,739/QALY gained          $6,578/QALY gained
+ Mbah et al.          Praziquantel treatment received     21,120 HIA                   $259/HIA                    $314/HIA              3%         Zimbabwe: $1,270⋅00
+  (2013) [65]         during childhood
+                      Praziquantel treatment received     41,500 HIA                   $132/HIA                    $174/HIA
+                      during childhood and FGSl
+                      prevalence is reduced relative to
+                      those who did not receive
+                      treatment
+ Terris-Prestholt     72% microbicide gel use             55,366 HIA                   $297/DALY averted           $392/DALY averted     3%         South Africa: $6,560 ⋅00
+   et al. (2014)      consistency and 54% HIV efﬁcacy
+   [66]
+ Mvundura et al.      Distribution of 100,000 female      273 HIA                      Lower Bound: Cost           --                    NR         SSA: $1,620⋅00
+   (2015) [67]        condoms                                                          Savingsj                    Higher Bound:
+                                                                                       Higher Bound:               $168/DALY averted
+                                                                                       $154/DALY avertedk
+ Moodley et al.       HIV vaccine intervention for        4⋅36 QALYs gained in         $43/QALY gained             $47/QALY gained       3%         South Africa: $6,560 ⋅00
+  (2016) [68]         school-based adolescents            lifetime
+ Moodley et al.       60% coverage at $12 per vaccine     NR                           $4⋅98/LYG (95%: $2⋅         $5⋅45/LYG (95%:       3%         South Africa: $6,560 ⋅00
+  (2016) [69]         dose                                                             77–$11⋅61)                  $3⋅03–$12⋅70)
+ Wall et al. (2018)   Nationwide CVCT                     166,153 HIA                  $394/HIA                    $394/HIA              0%         Zambia: $1,145⋅00
+  [70]                TasP for serodiscordant couples     9,656 HIA                    $7,930/HIA                  $7,930/HIA
+                      identiﬁed by CVCT
+                      Population TasP for all HIV+        17,872 HIA                   $12,891/HIA                 $12,891/HIA
+                      cohabitating men and women
+                      identiﬁed by individual HTC
+                                                                   S. Sarkar et al. / EClinicalMedicine 10 (2019) 10–31                                                                 21
+
+
+Table 2 (continued)
+
+  Reference           Scenario                              Outcome measure               Cost-effectiveness          Cost-effectiveness        Discount    Country GDP per capita
+                                                                                          measure reported in         measure (US$ 2018)        rate        (current US$), 2018a [76]
+                                                                                          publication (US$)
+
+  Behaviour change
+  Enns et al.      Increased monogamy                       77 (8⋅7%) HIA                 NR                          --                        3%          Eswatini: $4,090⋅00
+    (2011) [71]    High-risk partnership reduction          115 (11⋅7%) HIA               NR                          --                                    Tanzania: $1,090⋅00
+                   Untargeted partnership reduction         76 (8⋅9%) HIA                 NR                          --                                    Uganda: $717⋅50
+                                                                                                                                                            Zambia: $1,145⋅00
+
+  Structural
+  Fieno et al.        Cash transfer at $5 monthly           3,400 HIA                     $1,650/HIA                  $1,919/HIA                NR          South Africa: $6,560 ⋅00
+    (2014) [72]       beneﬁt
+                      Cash transfer at $10 monthly          4,250 HIA                     $2,640/HIA                  $3,071/HIA
+                      beneﬁt
+                      Cash transfer at $20 monthly          5,100 HIA                     $4,400/HIA                  $5,118/HIA
+                      beneﬁt
+  Remme et al.        Long-term beneﬁts of 18-month         93,600 HIV DALYs averted      $297/HIV DALY averted $345/HIV DALY averted           NR          Malawi: $349⋅13
+    (2014) [73]       cash transfer trial
+  Rutstein et al.     Passive Referral                      Ref.                          Ref.                        --                        NR          Malawi: $349⋅13
+    (2014) [74]       Provider Notiﬁcation                  27⋅5 HIA                      ICER = $3,560/HIA           $4,080/HIA
+                      Contract Notiﬁcation                  0⋅4 HIA                       ICER = $51,421/HIA          $58,941/HIA
+ a
+     Country GDP estimates retrieved from International Monetary Fund, World Economic Outlook.
+ b
+      ART coverage means HIV treatment for people with CD4 b350 cells/μL and TasP coverage means HIV treatment for people with CD4 ≥ 350 cells/μL.
+ c
+     PMTCT Plus refers to a HAART intervention for all HIV infected women during pregnancy and lactation, regardless of CD4 count, according to 2009 WHO guidelines.
+   d
+      Negative value indicates an intervention was less effective than base case.
+   e
+     Not reported for infant only infections averted.
+   f
+     Women in remedy cohort received HIV testing and standard treatment only after delivery.
+   g
+      Extended dominated excludes any intervention that has a higher ICER than more effective interventions.
+   h
+      Women in the promptly treated cohort received HIV testing and treatment at some point during pregnancy.
+   i
+     Undominated refers to strategies that are more cost-effective.
+   j
+     The intervention was cost-saving in the following countries: Botswana, South Africa, Eswatini, Zambia, Zimbabwe.
+   k
+      Cost($)/DALY averted for other included countries: Cameroon (43), Kenya (110), Lesotho (9), Malawi (114), Mozambique (154), Namibia (9), Tanzania (73), Uganda (25).
+   l
+     Abbreviations: DT = dual therapy (zidovudine and lamivudine); ANC = antenatal care clinic; ARV = antiretrovirals; ART = antiretroviral therapy; CI = conﬁdence intervals; DALY =
+disability-adjusted life year; EIMC = early infant male circumcision; FGS = female genital schistosomiasis; FSW = female sex worker; HAART = highly-active antiretroviral therapy; HIA
+= HIV infections averted; LYG = life years gained; NVP = nevirapine; PMTCT = prevention of mother-to-child transmission; PrEP = pre-exposure prophylaxis; QALY = quality-adjusted
+life year; Sc-HAART = short-course highly-active antiretroviral therapy; sdNVP = single dose nevirapine; SSA = sub-Saharan Africa; STD = sexually transmitted disease; TB = tubercu-
+losis; UNGASS = UN General Assembly Special Session on AIDS; VCT = voluntary counselling and testing; VMMC = voluntary medical male circumcision; yo = years old.
+   m
+       Abbreviations: NR = not reported; in certain instances, studies may have 1) reported cost-effectiveness measure without stating an effectiveness measure or 2) presented visualized
+cost-effectiveness results without stating the numeric value of the cost-effectiveness measure. These instances would lead to an ‘NR’.
+
+
+
+
+review. For newer prevention strategies, such as PrEP and TasP, many of                             The VMMC studies included in this review agreed that the interven-
+the studies relied on various assumptions and scenarios that may not re-                        tion was cost-effective. Seven different studies developed models that
+ﬂect reality.                                                                                   estimated cost effectiveness of VMMC at 80% coverage, which is a com-
+    The review found that PMTCT and VMMC interventions were the                                 mon target for many HIV prevention programs; however, achieving this
+most cost-effective. Studies on PMTCT interventions, including HAART,                           level of coverage is often not feasible in many settings [16,19,23–27].
+infant feeding methods, expedited ART, and Option B + suggest that                              Additional studies exploring cost effectiveness at various levels of
+these strategies are very cost-effective [47,49,50,54,56,57,59]. These                          VMMC coverage may help inform decision makers in areas where 80%
+studies provide evidence supporting WHO guidelines of transitioning                             coverage would be difﬁcult to attain. Multiple studies explored scenar-
+from Option A and of recommending PMTCT Option B and Option B+.                                 ios targeting VMMC at different age groups, with a consensus that prior-
+When WHO began the policy transition from Option B to Option B +                                itizing younger males is more favourable and cost-saving compared to
+in 2013, the agency conducted a preliminary cost analysis to estimate                           targeting the general male adult population [15,22,24].
+the incremental cost of switching to the new policy [75]. The authors ar-                           Similarly, a common conclusion was that PrEP strategies targeting
+gued that researchers should develop additional cost-effectiveness                              speciﬁc risk groups were more cost-effective than general PrEP strate-
+models to appropriately evaluate the cost of the policy with program-                           gies [29,32,34,35,39]. Four studies found that PrEP was most cost-
+matic data. A number of studies have since provided evidence                                    effective when using a prioritization strategy aimed at young individ-
+supporting the policy decisions around Option B + [56,57]. However,                             uals who are most at-risk, including having more than four partners
+stakeholders should be mindful that implementation of strategies like                           and reporting low condom use [32,34,39,41]. The majority of included
+Option B + raises concerns since many of these studies do not take                              PrEP studies were set in South Africa, a country that could perhaps bet-
+into account initial costs and upfront investment required to scale up                          ter absorb the higher costs of PrEP implementation compared with
+PMTCT programs to a level that can be considered cost-effective over                            others in the region. However, three studies in Zambia and
+an extended time period [61,75]. Additionally, while the majority of                            Mozambique agreed that prioritizing high-risk individuals would create
+PMTCT studies included in this review focused on Prong III, only one                            the most effective scenario for PrEP implementation, adding to the evi-
+study addressed PMTCT Prong II by studying the expansion of family                              dence that a targeted PrEP strategy could be feasible across country set-
+planning services as a cost-effective method to avert HIV infections                            tings [32,35,36].
+through the prevention of unintended pregnancies [47]. This focus                                   The assumption of 100% PrEP coverage considered in many studies
+may reﬂect recent programmatic shifts towards PMTCT Prong III and                               may be difﬁcult to implement [11,14]. This scenario implies that every
+treatment of HIV infected women, even though family planning is effec-                          eligible individual would receive PrEP, which may not be realistic in set-
+tive in reducing MTCT.                                                                          tings where universal treatment has not even been realized. Many
+22                                                             S. Sarkar et al. / EClinicalMedicine 10 (2019) 10–31
+
+
+
+
+Fig. 2. Cost-effectiveness measures of VMMC interventions. Data points reﬂect the measures from VMMC studies reporting cost per HIV infection averted (above) and cost per DALY
+averted (below). Points represent study-speciﬁc cost-effectiveness estimates; error bars represent estimate ranges, if provided in study results.
+
+
+studies point out that achieving such a high level of PrEP coverage                         that PrEP can be cost-effective when targeted towards high-risk groups
+would be less cost-effective than simply increasing ART coverage. Ac-                       and when assuming high adherence, it remains a challenging interven-
+cordingly, WHO issued recommendations in 2015 to provide PrEP as a                          tion due to high costs, ethical issues, and inequitable distribution [8].
+prevention option to individuals at substantial risk of acquiring HIV in                        The ﬁve studies included in this review were not in agreement with
+settings with high HIV incidence [76]. Although studies have shown                          regard to the cost-effectiveness or the feasibility of TasP strategy; one
+                                                                   S. Sarkar et al. / EClinicalMedicine 10 (2019) 10–31                                                                23
+
+
+
+
+Fig. 3. Cost-effectiveness measures of PrEP interventions. Data points reﬂect the measures from PrEP studies reporting cost per HIV infection averted (above) and cost per DALY averted or
+QALY gained (below). Points represent study-speciﬁc cost-effectiveness estimates; error bars represent estimate ranges, if provided in study results.
+
+
+
+study concluded that TasP was less cost-effective than a combination of                         or not TasP would be more cost-effective in certain settings over others.
+VMMC and ART, which is already the standard practice in many sub-                               Despite this uncertainty, many countries have already developed and
+Saharan African settings [42]. From this review, it is unclear whether                          implemented guidelines for TasP and universal test-and-treat (UTT)
+24                                                                S. Sarkar et al. / EClinicalMedicine 10 (2019) 10–31
+
+
+
+
+Fig. 4. Cost-effectiveness measures of TasP interventions. Data points reﬂect the measures from TasP studies reporting cost per HIV infection averted (above) and cost per DALY averted
+(below). Points represent study-speciﬁc cost-effectiveness estimates; error bars represent estimate ranges, if provided in study results.
+
+
+
+
+[77]. Healthcare investment to provide UTT services successfully is sub-                       microbicide gels. The ﬁndings from these studies suggest that these in-
+stantial, especially in extensive resource-constrained settings [78].                          terventions would be cost-effective once accessible [62–64,66,68,69].
+   This review also included studies that explored cost-effectiveness of                       Only one study included in this review considered the reduction of
+methods that are still in development and not currently available on the                       HIV incidence by estimating the intervention effect of schistosomiasis
+market, including long-acting PrEP injections, HIV vaccines, and                               treatment. Mbah et al. showed that mass praziquantel administration
+S. Sarkar et al. / EClinicalMedicine 10 (2019) 10–31   25
+26                                                                S. Sarkar et al. / EClinicalMedicine 10 (2019) 10–31
+
+
+
+
+Fig. 6. Cost-effectiveness measures of biomedical interventions. Data points reﬂect the measures from miscellaneous biomedical studies reporting cost per HIV infection averted (above)
+and cost per DALY averted or QALY gained (below). Points represent study-speciﬁc cost-effectiveness estimates; error bars represent estimate ranges, if provided in study results.
+
+
+
+
+would be a cost-effective approach to reduce HIV transmission. In addi-                        strategies may be considered cost-effective under certain assumptions,
+tion to its affordability, praziquantel treatment is very safe, well toler-                    this may not always translate into feasible implementation. The GDP-
+ated, and easily administered, but it has not been explicitly considered                       based threshold is unrelated to national and donor HIV budgets, both
+as a HIV prevention intervention, as the link between HIV acquisition                          of which are needed to understand an intervention's affordability.
+and schistosomiasis remains unclear [65].                                                      Thus, more information is need on whether many SSA countries
+    The vast majority of the included studies determined cost-                                 would be able to implement a large-scale PrEP program, although its
+effectiveness based on the WHO-CHOICE guidance that considers inter-                           use as a main prevention strategy has been heavily emphasized in policy
+ventions to cost-effective if the cost per DALY averted is between one                         discussion [8]. Many countries are already struggling to provide univer-
+and three times the study country's GDP per capita [79]. This threshold                        sal ART, and adding a high-cost strategy may apply further pressure on
+is becoming increasingly contested, as many experts believe that it does                       resource limited prevention programs.
+not consider governments' ability to generate the appropriate resources                            In the 2009 review, Galarraga et al. concluded that not enough infor-
+or willingness to pay [80,81]. Some studies have translated HIA to                             mation regarding cost-effectiveness of many prevention strategies
+DALYs; we did not ﬁnd a standard conversion that would be applicable                           existed for decision-making or policy change [9]. Their review included
+to the various country settings [17]. Moreover, the usefulness of this                         many cost-effectiveness studies on interventions for behaviour change,
+type of threshold is especially important when discussing high cost in-                        intravenous drug use (IDU) harm reduction, and information, educa-
+terventions, such as PrEP and TasP. Although these prevention                                  tion, and communication. The present review found only two studies
+
+
+
+
+Fig. 5. Cost-effectiveness measures of PMTCT interventions. Data points reﬂect the measures from PMTCT studies reporting cost per HIV infection averted (above) and cost per DALY
+averted or QALY gained (below). Points represent study-speciﬁc cost-effectiveness estimates.
+                                                                   S. Sarkar et al. / EClinicalMedicine 10 (2019) 10–31                                                                27
+
+
+
+
+Fig. 7. Cost-effectiveness measures of structural interventions. Data points reﬂect the measures from structural intervention studies reporting cost per HIV infection averted (above) and
+cost per DALY averted (below). Points represent study-speciﬁc cost-effectiveness estimates; error bars represent estimate ranges, if provided in study results.
+
+
+
+on behaviour change and structural interventions, with most recently                            effect of behaviour change on HIV incidence from other interventions,
+published studies focusing on biomedical interventions. This shift repre-                       thus not allowing us to understand the effectiveness of these interven-
+sents a reﬂection of changing priorities of the international donor com-                        tions in isolation [67,71]. Second, comparability across studies was difﬁ-
+munity and emerging technology available from pharmaceutical                                    cult since parameters, settings, and assumptions vary. Unless studies
+companies. The authors mentioned the lack of cost-effectiveness studies                         present cost-effectiveness estimates using the same assumptions, base
+on vulnerable groups, such as men who have sex with men (MSM) and                               year, time horizon, and discount rate, we should take caution when
+female sex workers (FSW). Similarly, the current review found only one                          comparing study estimates.
+study focusing on FSWs, although there are published studies on these                               Third, many of the cost-effectiveness studies offer evidence for a spe-
+populations in settings outside of Africa [66,82]. The continuing dearth                        ciﬁc intervention in a number of scenarios, but few address the potential
+of studies on these vulnerable populations in sub-Saharan Africa ought                          effects of an intervention in scenarios outside the scope of the study.
+to be addressed by future research, as costing studies can inform                               This makes it difﬁcult to generalize a study's results to other country set-
+policymaking.                                                                                   tings, creating an obstacle for policy makers in determining how and
+    Several limitations were recognized while conducting this review.                           when a single intervention is the most cost-effective for a speciﬁc coun-
+First, behavioral and structural interventions, like partner concurrency                        try. The limited geographic coverage among the studies additionally
+reduction and condom use, have historically been included in HIV pre-                           does not allow for broad generalizability. South Africa was the setting
+vention programs [71]. Although the studies in this paper suggest that                          in 24 of the 60 studies (40%) and just three countries (South Africa,
+these strategies are cost-effective, most analyses do not separate the                          Zambia, and, Malawi) comprise over 60% of the studies.
+28                                                                    S. Sarkar et al. / EClinicalMedicine 10 (2019) 10–31
+
+
+Table 3
+CHEERS quality assessment, by intervention type.
+
+                                         1    2   3   4   5   6   7     8    9   10     11a    11b     12    13a    13b      14   15   16   17   18   19   20a   20b   21    22   23   24
+
+  Binagwaho et al. (2010) [15]           Y⁎   Y   Y   Y   Y   Y   Y     Y    Y   N⁎     Y      N/A⁎    N/A   N/A    Y        N    P⁎   Y    N    Y    Y    N/A   Y     N/A   Y    N    Y
+  Njeuhmeli et al. (2011) [16]           N    Y   Y   Y   Y   Y   N     Y    Y   Y      N/A    Y       N/A   N/A    Y        N    Y    Y    N    Y    Y    N/A   Y     N/A   Y    Y    Y
+  Uthman et al. (2011) [17]              Y    Y   Y   Y   Y   Y   Y     Y    P   Y      N/A    N       N/A   N/A    Y        Y    Y    Y    Y    Y    Y    N/A   Y     N/A   Y    N    N
+  Duffy et al. (2013) [18]               Y    Y   Y   Y   Y   Y   N     Y    Y   N      P      N/A     N/A   Y      N/A      Y    N    Y    P    P    Y    N/A   N/A   N/A   Y    N    Y
+  Menon et al. (2014) [19]               N    Y   Y   Y   Y   N   N     P    Y   P      N      N/A     N/A   Y      N/A      Y    Y    Y    N    Y    Y    N     N/A   N/A   Y    Y    Y
+  Awad et al. (2015) [20]                N    Y   Y   Y   Y   N   Y     Y    Y   Y      N/A    Y       N/A   N/A    Y        N    Y    Y    Y    N    Y    N/A   Y     N/A   Y    Y    Y
+  Awad et al. (2015) [21]                N    Y   Y   Y   Y   Y   Y     Y    Y   Y      N/A    Y       N/A   N/A    Y        N    Y    Y    Y    Y    Y    N/A   Y     N/A   Y    Y    Y
+  Haacker et al. (2016) [22]             Y    Y   Y   Y   Y   N   Y     N    Y   P      N/A    Y       N/A   Y      Y        Y    Y    Y    Y    N    Y    N/A   Y     N/A   Y    Y    Y
+  Kripke et al. (2016) [23]              P    P   Y   Y   Y   P   Y     Y    P   N      N/A    N       P     N/A    Y        N    Y    P    N    N    Y    N/A   P     Y     Y    Y    Y
+  Kripke et al. (2016) [24]              Y    P   Y   Y   Y   N   Y     Y    P   Y      N/A    Y       N/A   N/A    Y        P    P    P    P    P    P    N/A   Y     N/A   Y    Y    Y
+  Kripke et al. (2016) [25]              N    P   Y   P   P   N   N     P    P   P      N/A    N       N/A   N/A    Y        P    Y    P    P    N    Y    N/A   Y     Y     Y    Y    Y
+  Kripke et al. (2016) [26]              N    P   Y   Y   Y   N   P     Y    P   Y      N/A    N       N/A   N/A    Y        P    Y    Y    N    N    P    N/A   Y     Y     Y    Y    Y
+  Kripke et al. (2016) [27]              N    P   P   Y   Y   N   N     Y    P   Y      N/A    P       N/A   N/A    Y        Y    P    P    Y    N    Y    N/A   Y     Y     Y    Y    Y
+  Njeuhmeli et al. (2016) [28]           P    P   Y   P   Y   N   Y     Y    P   Y      N/A    P       N/A   N/A    Y        P    Y    P    P    N    Y    N/A   P     N/A   Y    Y    Y
+
+  PrEP
+  Pretorius et al. (2010) [29]           Y    Y   Y   Y   Y   N   Y     P    N   P      Y      N/A     N     N/A    P        N    Y    Y    Y    Y    P    N/A   Y     N/A   Y    Y    Y
+  Hallett et al. (2011) [30]             N    Y   Y   Y   P   N   Y     N    P   Y      N/A    Y       N     N/A    P        N    Y    Y    Y    Y    Y    N/A   P     N/A   Y    Y    Y
+  Cremin et al. (2013) [31]              N    P   Y   Y   Y   Y   Y     Y    P   P      N/A    Y       N/A   N/A    Y        Y    Y    Y    Y    Y    P    N/A   Y     N/A   Y    Y    Y
+  Nichols et al. (2013) [32]             Y    Y   Y   Y   Y   P   Y     P    P   P      N/A    P       N     N/A    P        N    Y    Y    Y    Y    Y    N/A   Y     N/A   Y    Y    Y
+  Verguet et al. (2013) [33]             N    Y   Y   P   Y   N   Y     Y    N   P      N/A    Y       Y     N/A    P        N    Y    Y    Y    Y    Y    N/A   Y     N/A   Y    N    Y
+  Alistar et al. (2014) [34]             Y    Y   Y   P   Y   N   Y     Y    P   P      N/A    Y       N     N/A    Y        N    Y    Y    Y    Y    Y    N/A   Y     N/A   Y    Y    Y
+  Nichols et al. (2014) [35]             Y    Y   Y   Y   Y   N   Y     Y    P   P      N/A    Y       N     N/A    P        N    P    Y    Y    P    Y    N/A   P     N/A   Y    Y    Y
+  Cremin et al. (2015a) [36]             N    N   Y   Y   Y   Y   Y     Y    P   P      Y      N/A     N/A   N/A    Y        N    Y    Y    P    P    Y    N/A   N     N/A   P    Y    Y
+  Cremin et al. (2015b) [37]             Y    Y   Y   Y   Y   Y   Y     Y    P   P      N/A    Y       N/A   N/A    P        N    Y    Y    N    Y    Y    N/A   N     N/A   P    Y    Y
+  Ying et al. (2015) [38]                Y    Y   Y   Y   Y   Y   Y     Y    P   P      Y      N/A     N     N/A    Y        Y    Y    N    P    N    P    N/A   N     N/A   Y    Y    Y
+  Glaubius et al. (2016) [39]            Y    Y   Y   Y   Y   Y   Y     Y    P   P      N/A    Y       N/A   N/A    Y        Y    P    Y    Y    Y    Y    N/A   Y     N/A   Y    Y    Y
+  Walensky et al. (2016) [40]            Y    Y   Y   Y   Y   Y   Y     Y    P   P      N/A    P       N/A   N/A    Y        Y    Y    Y    Y    Y    Y    N/A   Y     N/A   Y    Y    Y
+  Cremin et al. (2017) [41]              N    Y   Y   Y   Y   Y   Y     Y    P   P      N/A    Y       N/A   N/A    Y        P    Y    Y    Y    P    P    N/A   P     N/A   Y    Y    Y
+
+  TasP
+  Barnighausen et al. (2012) [42]        P    P   Y   P   Y   N   Y     Y    Y   P      N/A    Y       N/A   N/A    P        N    Y    Y    Y    N    Y    N/A   Y     N/A   Y    N    Y
+  Granich et al. (2012) [43]             Y    Y   Y   Y   Y   P   Y     Y    Y   Y      N/A    P       Y     N/A    Y        Y    Y    Y    Y    Y    Y    N/A   Y     N/A   Y    Y    Y
+  Smith et al. (2015) [44]               Y    Y   Y   Y   Y   Y   Y     Y    P   Y      N/A    Y       P     Y      N/A      P    Y    Y    Y    P    Y    N/A   Y     N/A   Y    Y    Y
+  Bershteyn et al. (2016) [45]           N    Y   Y   P   Y   N   P     P    P   N      N/A    N       N     N/A    P        N    Y    Y    Y    N    Y    N/A   Y     Y     Y    Y    Y
+  Ying et al. (2016) [46]                N    P   Y   Y   Y   Y   Y     P    P   P      Y      N/A     N     Y      N/A      Y    P    Y    Y    N    Y    Y     N/A   N/A   Y    Y    Y
+
+  PMTCT
+  Halperin et al. (2009) [47]            N    Y   Y   P   P   Y   P     N    N   Y      N/A    Y       N/A   N/A    Y        N    N    Y    Y    Y    Y    N/A   N     N/A   Y    Y    Y
+  Nakakeeto et al. (2009) [48]           P    P   P   P   P   Y   Y     P    P   Y      N/A    Y       N/A   N/A    Y        Y    Y    Y    N    Y    P    N/A   P     N/A   Y    Y    N
+  Orlando et al. (2010) [49]             Y    Y   Y   Y   Y   Y   Y     Y    Y   Y      Y      N/A     Y     N/A    Y        Y    N    P    P    P    Y    N     N/A   N/A   Y    P    N
+  Robberstad et al. (2010) [50]          Y    Y   Y   Y   Y   N   Y     N    P   Y      N      N/A     Y     N/A    N        N    P    Y    P    P    P    Y     N/A   N/A   Y    Y    N
+  Shah et al. (2011) [51]                Y    P   Y   p   Y   Y   Y     Y    Y   N/A    N/A    Y       Y     N/A    Y        Y    Y    Y    Y    Y    Y    N/A   Y     N/A   Y    Y    Y
+  Kuznik et al. (2012) [52]              Y    Y   Y   Y   Y   Y   Y     Y    Y   Y      N/A    N       Y     N/A    Y        Y    Y    Y    Y    Y    Y    Y     N/A   N/A   Y    N    Y
+  Binagwaho et al. (2013) [53]           Y    P   Y   Y   Y   Y   Y     Y    Y   Y      N/A    Y       N/A   N/A    Y        P    N    Y    Y    Y    P    N/A   Y     Y     Y    N    N
+  Fasawe et al. (2013) [54]              Y    Y   Y   Y   Y   Y   Y     Y    P   Y      N/A    Y       P     N/A    Y        P    Y    Y    Y    Y    Y    N/A   Y     N/A   Y    P    N
+  Maredza et al. (2013) [55]             Y    Y   Y   Y   Y   Y   Y     Y    Y   Y      N/A    Y       Y     N/A    Y        Y    P    Y    Y    Y    Y    N/A   Y     N/A   Y    N    N
+  Gopalappa et al. (2014) [56]           N    Y   Y   Y   P   N   Y     Y    P   P      N/A    Y       N/A   N/A    Y        P    Y    Y    P    Y    Y    N/A   N     N/A   Y    Y    Y
+  Ishikawa et al. (2014) [57]            P    Y   Y   Y   Y   Y   Y     Y    P   Y      N/A    P       Y     N/A    Y        N    Y    Y    Y    Y    Y    N/A   Y     N/A   Y    Y    Y
+  Yu et al. (2014) [58]                  Y    Y   Y   Y   Y   N   Y     Y    P   Y      N/A    Y       Y     N/A    Y        Y    Y    Y    Y    Y    Y    N/A   Y     N/A   Y    Y    Y
+  Zulliger et al. (2014) [59]            Y    Y   P   Y   Y   N   Y     Y    Y   Y      Y      N/A     Y     Y      N/A      Y    N    Y    P    Y    Y    Y     N/A   N/A   Y    Y    Y
+  Price et al. (2016) [60]               Y    Y   Y   Y   Y   Y   Y     P    P   Y      N/A    Y       Y     N/A    Y        Y    P    Y    Y    Y    Y    N/A   Y     N/A   Y    Y    Y
+  Tweya et al. (2016) [61]               Y    Y   Y   Y   Y   N   Y     P    P   Y      N/A    Y       N     N/A    P        P    Y    Y    Y    Y    Y    N/A   Y     N/A   Y    Y    Y
+
+  Other biomedical
+  Verguet et al. (2010) [62]             Y    Y   Y   Y   P   N   Y     Y    Y   Y      N/A    Y       Y     Y      Y        Y    Y    Y    Y    Y    Y    N/A   Y     N/A   Y    N    Y
+  Williams et al. (2011) [63]            N    P   Y   N   N   N   P     P    N   Y      Y      N/A     P     N/A    Y        N    Y    Y    Y    N    Y    N/A   N     N/A   Y    Y    Y
+  Long et al. (2013) [64]                Y    Y   Y   Y   Y   N   P     Y    N   Y      N/A    Y       Y     Y      N        P    Y    Y    Y    Y    Y    N/A   Y     N/A   Y    Y    Y
+  Mbah et al. (2013) [65]                Y    P   Y   Y   Y   Y   Y     P    Y   Y      N/A    Y       N/A   Y      Y        Y    Y    Y    Y    Y    Y    N/A   Y     N/A   P    Y    Y
+  Terris-Prestholt et al. (2014) [ 66]   Y    Y   Y   Y   Y   Y   Y     Y    P   Y      N/A    Y       N     Y      Y        Y    Y    Y    Y    Y    Y    N/A   Y     N/A   Y    Y    Y
+  Mvundura et al. (2015) [67]            Y    Y   Y   N   Y   N   Y     Y    N   Y      N/A    P       N/A   N/A    Y        Y    Y    Y    N    P    Y    N/A   N     N/A   Y    P    Y
+  Moodley et al. (2016) [68]             Y    Y   Y   Y   Y   Y   Y     Y    Y   Y      N/A    Y       Y     Y      Y        Y    Y    Y    Y    Y    Y    N/A   Y     N/A   Y    Y    Y
+  Moodley et al. (2016) [69]             Y    Y   Y   Y   Y   Y   Y     Y    Y   Y      Y      N/A     N/A   N/A    Y        Y    Y    Y    Y    Y    Y    N/A   Y     N/A   Y    Y    Y
+  Wall et al. (2018) [70]                N    P   Y   P   Y   Y   Y     Y    Y   Y      P      N/A     N/A   Y      N/A      N    N    P    Y    P    Y    Y     Y     N/A   Y    Y    Y
+
+  Behaviour Change
+  Enns et al. (2011) [71]                Y    Y   Y   Y   Y   Y   Y     Y    P   P      N/A    Y       N/A   N/A    P        N    Y    Y    Y    Y    Y    N/A   Y     N/A   Y    Y    Y
+
+  Structural
+  Fieno et al. (2014) [72]               N    N   P   Y   Y   N   P     P    N   Y      Y      N/A     N/A   Y      N/A      N    P    Y    P    Y    Y    N     N/A   N/A   Y    N    Y
+  Remme et al. (2014) [73]               N    P   Y   Y   Y   Y   Y     P    P   Y      P      N/A     Y     Y      N/A      Y    Y    Y    Y    Y    Y    Y     N/A   N/A   Y    Y    Y
+  Rutstein et al. (2014) [74]            Y    P   Y   Y   Y   Y   Y     P    N   Y      Y      N/A     N/A   Y      N/A      Y    Y    Y    Y    Y    Y    Y     N/A   N/A   Y    Y    N
+
+Abbreviations: Y = item completely fulﬁlled; P = item partially fulﬁlled; N = item not fulﬁlled; N/A = item not applicable to the study
+Item Checklist: 1. Title; 2. Abstract; 3. Introduction 4. Target Population; 5. Setting and Location; 6. Study Perspective; 7. Comparators; 8. Time Horizon; 9. Discount Rate; 10. Choice of
+health outcomes; 11a. Measurement of effectiveness (single study-based estimates); 11b. Measurement of effectiveness (synthesis-based estimates); 12. Measurement of performance
+based outcomes; 13a. Estimating Resources and Costs (single study-based economic evaluation); 13b. Estimating Resources and Costs (model-based economic evaluation); 14. Currency,
+Price, Conversion; 15. Model Choice; 16. Assumptions; 17. Analytical Methods; 18. Study Parameters; 19. Incremental Costs and Outcomes; 20a. Characterizing Uncertainty (single study-
+based economic evaluation); 20b. Characterizing Uncertainty (model-based economic evaluation); 21. Heterogeneity; 22. Study Findings; 23. Funding; 24. Conﬂicts of Interest
+                                                                     S. Sarkar et al. / EClinicalMedicine 10 (2019) 10–31                                                                 29
+
+
+
+
+Fig. 8. Visual representation of CHEERS checklist evaluation. Green bars represent the number of studies that completely fulﬁlled the corresponding item of the CHEERS checklist. Blue bars
+represent the number of studies that did not fulﬁll an applicable item. Gray bars represent the number of studies that partially, but did not completely, fulﬁlled the CHEERS checklist item.
+Yellow bars represent number of studies for which the item was not applicable.
+
+
+
+    Lastly, this review is not immune to publication bias. Studies that do                        data collection and analysis, decision to publish, or preparation of the
+not demonstrate interventions as cost-effective are less likely to be sub-                        manuscript. The corresponding author had full access to all of the data
+mitted to peer-reviewed journals or to be published by journals [83]. It is                       in the study and had ﬁnal responsibility for the decision to submit for
+possible that some cost-effectiveness results of current HIV interventions                        publication.
+are not available to key policy makers, which poses a large problem. De-
+spite the aforementioned limitations, this review included studies of
+good quality, highlighting the strength of the available evidence.                                Contributors
+    The large number of studies included in this review reﬂects the in-
+creasing importance of considering cost-effectiveness as a factor in                                 KW conceived the study. SS and SE conducted the literature search.
+implementing HIV prevention interventions in sub-Saharan Africa. The                              PK, SE, and SC conducted the data extraction. SS wrote the ﬁrst draft,
+studies demonstrated intervention cost-effectiveness under a variety                              and KW, PC, SE, SC, and PK reviewed and provided feedback. All authors
+of scenarios and emphasized interventions targeting high-risk popula-                             approved the ﬁnal paper.
+tions. In contrast to the 2009 Galarraga review, which concluded that
+sufﬁcient cost-effectiveness data did not exist to inform large-scale de-
+cision making, the results from emergent, more robust and varied cost-                            Declaration of Interests
+ing studies may serve as an aid to inform evidence-based decisions. Key
+stakeholders, such as international donors and government agencies,                                   The authors declare that they do not have any competing interests.
+should consider cost-effectiveness results and affordability when devel-
+oping national guidelines and protocols for HIV prevention to maximize
+prevention impact under resource constraints. However, important                                  Acknowledgements
+gaps in the research persist: a lack of focus on vulnerable populations
+remains an important concern in this region, and additional studies                                  Funding: National Institutes of Health (K01 MH107320), Laney
+that discuss the cost-effectiveness of different combinations of interven-                        Graduate School at Emory University, and Emory Center for AIDS Re-
+tions are needed to reﬂect the reality of HIV programs in this region [84].                       search (P30AI050409).
+
+Role of Funding Source                                                                            Appendix A. Supplementary Material
+
+    The contents are the responsibility of the authors and do not neces-                             Supplementary material to this article can be found online at https://
+sarily reﬂect the views of sponsors, who had no role in study design,                             doi.org/10.1016/j.eclinm.2019.04.006.
+30                                                                  S. Sarkar et al. / EClinicalMedicine 10 (2019) 10–31
+
+
+References                                                                                            sustainability of the voluntary medical male circumcision program. PLOS ONE
+                                                                                                      2016;11(7):e0159167.
+ [1] AIDSInfo. UN joint programme on HIV/AIDS (UNAIDS). Trends of new HIV infections.            [29] Pretorius C, Stover J, Bollinger L, et al. Evaluating the cost-effectiveness of pre-
+     Available from: http://aidsinfo.unaids.org/.                                                     exposure prophylaxis (PrEP) and its impact on HIV-1 transmission in South Africa.
+ [2] Programmatic update - antiretroviral treatment as prevention (TASP) of HIV and TB.               PLoS One 2010;5(11):e13646. https://doi.org/10.1371/journal.pone.0013646 [pub-
+     HIV/AIDS programme. World Health Organization; 2012.                                             lished Online First: 2010/11/17].
+ [3] Prevention gap report: UN joint Programme on HIV/AIDS (UNAIDS); 2016.                       [30] Hallett TB, Baeten JM, Heffron R, et al. Optimal uses of antiretrovirals for prevention
+ [4] HIV Investments. UN joint Programme on HIV/AIDS (UNAIDS); 2016.                                  in HIV-1 serodiscordant heterosexual couples in South Africa: a modelling study.
+ [5] Fast-track update on investments needed in the AIDS response: UN joint pro-                      PLoS Med 2011;8(11):e1001123. doi: https://doi.org/10.1371/journal.pmed.
+     gramme on HIV/AIDS (UNAIDS); 2016.                                                               1001123 [[published Online First: 2011/11/24]].
+ [6] Get on the fast-track: The life-cycle approach to HIV: UN joint Programme on HIV/           [31] Cremin I, Alsallaq R, Dybul M, et al. The new role of antiretrovirals in combination
+     AIDS (UNAIDS); 2016.                                                                             HIV prevention: a mathematical modelling analysis. Aids 2013;27(3):447–58.
+ [7] Bautista-Arredondo S, Sosa-Rubi SG, Opuni M, et al. Assessing cost and technical ef-             https://doi.org/10.1097/QAD.0b013e32835ca2dd [published Online First: 2013/01/
+     ﬁciency of HIV prevention interventions in sub-Saharan Africa: the ORPHEA study                  09].
+     design and methods. BMC Health Serv Res 2014;14:599. https://doi.org/10.1186/               [32] Nichols BE, Boucher CA, van Dijk JH, et al. Cost-effectiveness of pre-exposure pro-
+     s12913-014-0599-9 [published Online First: 2014/01/01].                                          phylaxis (PrEP) in preventing HIV-1 infections in rural Zambia: a modeling study.
+ [8] Gomez GB, Borquez A, Case KK, et al. The cost and impact of scaling up pre-exposure              PLoS One 2013;8(3):e59549. https://doi.org/10.1371/journal.pone.0059549 [pub-
+     prophylaxis for HIV prevention: a systematic review of cost-effectiveness modelling              lished Online First: 2013/03/26].
+     studies. PLoS Med 2013;10(3):e1001401. https://doi.org/10.1371/journal.pmed.                [33] Verguet S, Stalcup M, Walsh JA. Where to deploy pre-exposure prophylaxis(prep) in
+     1001401 [published Online First: 2013/04/05].                                                    sub-saharan Africa. Sex Transm Infect 2013;89(8):628–34.
+ [9] Galarraga O, Colchero MA, Wamai RG, et al. HIV prevention cost-effectiveness: a sys-        [34] Alistar SS, Grant PM, Bendavid E. Comparative effectiveness and cost-effectiveness of
+     tematic review. BMC Public Health 2009;9:14. https://doi.org/10.1186/1471-2458-                  antiretroviral therapy and pre-exposure prophylaxis for HIV prevention in South
+     9-s1-s5.                                                                                         Africa. BMC Med 2014;12:46. https://doi.org/10.1186/1741-7015-12-46 [published
+[10] Moher D, Liberati A, Tetzlaff J, Altman DG, the PRISMA Group. Preferred reporting                Online First: 2014/03/19].
+     items for systematic reviews and meta-analyses: the PRISMA statement. Int J Surg            [35] Nichols BE, Baltussen R, van Dijk JH, et al. Cost-effectiveness of PrEP in HIV/AIDS con-
+     2010;8:336–41.                                                                                   trol in Zambia: a stochastic league approach. J Acquir Immune Deﬁc Syndr 2014;66
+[11] United Nations Development Programme. About Sub-Saharan Africa; Africa at a                      (2):221–8. https://doi.org/10.1097/qai.0000000000000145 [published Online First:
+     Turning Point. Available from: http://www.africa.undp.org/content/rba/en/home/                   2014/04/04].
+     regioninfo.html; 2019.                                                                      [36] Cremin I, Morales F, Jewell BL, et al. Seasonal PrEP for partners of migrant miners in
+[12] Husereau D, Drummond M, Petrou S, et al. Consolidated Health Economic Evaluation                 southern Mozambique: a highly focused PrEP intervention. J Int AIDS Soc 2015;18(4
+     Reporting Standards (CHEERS)—explanation and elaboration: a report of the ISPOR                  Suppl 3):19946. https://doi.org/10.7448/ias.18.4.19946 [published Online First:
+     Health Economic Evaluation Publication Guidelines Good Reporting Practices Task                  2015/07/23].
+     Force. Value Health 2013;16(2):231–50. https://doi.org/10.1016/j.jval.2013.02.002.          [37] Cremin I, Hallett TB. Estimating the range of potential epidemiological impact of pre-
+[13] Statistics USBoL. Consumer Price index. updated June 29, 2016. Available from                    exposure prophylaxis: run-away success or run-away failure? Aids 2015;29(6):
+     https://www.bls.gov/cpi/, Accessed date: 1 February 2019.                                        733–8. https://doi.org/10.1097/qad.0000000000000591.
+[14] International Monetary Fund. World economic outlook databases. Available from:              [38] Ying R, Sharma M, Heffron R, Celum CL, Baeten JM, Katabira E, et al. Cost-
+     https://www.imf.org/external/datamapper/; 2018, Accessed date: 20 February                       effectiveness of pre-exposure prophylaxis targeted to high-risk serodiscordant cou-
+     2019.                                                                                            ples as a bridge to sustained ART use in Kampala, Uganda. J Int AIDS Soc 2015;18(4
+[15] Binagwaho A, Pegurri E, Muita J, et al. Male circumcision at different ages in Rwanda:           Suppl 3):20013.
+     a cost-effectiveness study. PLoS Med 2010;7(1):e1000211. https://doi.org/10.1371/           [39] Glaubius RL, Hood G, Penrose KJ, et al. Cost-effectiveness of injectable preexposure
+     journal.pmed.1000211 [published Online First: 2010/01/26].                                       prophylaxis for HIV prevention in South Africa. Clin Infect Dis 2016;63(4):539–47.
+[16] Njeuhmeli E, Forsythe S, Reed J, et al. Voluntary medical male circumcision: model-              https://doi.org/10.1093/cid/ciw321.
+     ing the impact and cost of expanding male circumcision for HIV prevention in east-          [40] Walensky RP, Jacobsen MM, Bekker LG, et al. Potential clinical and economic value of
+     ern and southern Africa. PLoS Med 2011;8(11):e1001132. doi: https://doi.org/10.                  Long-acting preexposure prophylaxis for south African women at high-risk for HIV
+     1371/journal.pmed.1001132 [[published Online First: 2011/12/06]].                                infection. J Infect Dis 2016;213(10):1523–31. https://doi.org/10.1093/infdis/jiv523
+[17] Uthman OA, Popoola TA, Yahaya I, et al. The cost-utility analysis of adult male cir-             [published Online First: 2015/12/19].
+     cumcision for prevention of heterosexual acquisition of HIV in men in sub-Saharan           [41] Cremin I, McKinnon L, Kimani J, Cherutich P, Gakii G, Muriuki F, et al. PrEP for key
+     Africa: a probabilistic decision model. Value Health 2011;14(1):70–9. https://doi.               populations in combination HIV prevention in Nairobi: a mathematical modelling
+     org/10.1016/j.jval.2010.10.011.                                                                  study. The Lancet HIV 2017;4(5):e214–22.
+[18] Duffy K, Galukande M, Wooding N, et al. Reach and cost-effectiveness of the PrePex          [42] Barnighausen T, Eyal N, Wikler D. HIV treatment-as-prevention research at a cross-
+     device for safe male circumcision in Uganda. PLOS ONE 2013;8(5):e63134. https://                 roads. PLoS Med 2014;11(6) doi: ARTN e1001654https://doi.org/10.1371/journal.
+     doi.org/10.1371/journal.pone.0063134.                                                            pmed.1001654.
+[19] Menon V, Gold E, Godbole R, et al. Costs and impacts of scaling up voluntary medical        [43] Granich R, Kahn JG, Bennett R, et al. Expanding ART for treatment and prevention of
+     male circumcision in Tanzania. PLoS One 2014;9(5):e83925. https://doi.org/10.                    HIV in South Africa: estimated cost and cost-effectiveness 2011–2050. PLoS One
+     1371/journal.pone.0083925 [published Online First: 2014/05/08].                                  2012;7(2):e30216. https://doi.org/10.1371/journal.pone.0030216 [published Online
+[20] Awad SF, Sgaier SK, Ncube G, et al. A reevaluation of the voluntary medical male cir-            First: 2012/02/22].
+     cumcision scale-up plan in Zimbabwe. PLoS One 2015;10(11):e0140818. https://doi.            [44] Smith JA, Sharma M, Levin C, et al. Cost-effectiveness of community-based strategies
+     org/10.1371/journal.pone.0140818 [published Online First: 2015/11/04].                           to strengthen the continuum of HIV care in rural South Africa: a health economic
+[21] Awad SF, Sgaier SK, Tambatamba BC, et al. Investigating voluntary medical male cir-              modelling analysis. The lancet HIV 2015;2(4):e159–68. https://doi.org/10.1016/
+     cumcision program efﬁciency gains through subpopulation prioritization: insights                 s2352-3018(15)00016-8 [published Online First: 2015/04/07].
+     from application to Zambia. PLoS One 2015;10(12):e0145729. https://doi.org/10.              [45] Bershteyn A, Klein DJ, Eckhoff PA. Age-targeted HIV treatment and primary
+     1371/journal.pone.0145729 [published Online First: 2015/12/31].                                  prevention as a 'ring fence' to efﬁciently interrupt the age patterns of transmis-
+[22] Haacker M, Fraser-Hurt N, Gorgens M. Effectiveness of and ﬁnancial returns to vol-               sion in generalized epidemic settings in South Africa. Int Health 2016;8(4):
+     untary medical male circumcision for HIV prevention in South Africa: an incremen-                277–85.
+     tal cost-effectiveness analysis. PLoS Med 2016;13(5):19. https://doi.org/10.1371/           [46] Ying R, Sharma M, Celum C, Baeten JM, van Rooyen H, Hughes JP, et al. Home testing
+     journal.pmed.1002012.                                                                            and counselling to reduce HIV incidence in a generalised epidemic setting: a math-
+[23] Kripke K, Chimbwandira F, Mwandi Z, Matchere F, Schnure M, Reed J, et al. Volun-                 ematical modelling analysis. The lancet HIV 2016;3(6) (E275-E82).
+     tary medical male circumcision for HIV prevention in Malawi: modeling the impact            [47] Halperin DT, Stover J, Reynolds HW. Beneﬁts and costs of expanding access to family
+     and cost of focusing the program by client age and geography. PLoS ONE 2016;11                   planning programs to women living with HIV. Aids 2009;23 (S123-S30).
+     (7):e0156521.                                                                               [48] Nakakeeto ON, Umaranayake L. The global strategy to eliminate HIV infection in in-
+[24] Kripke K, Hatzold K, Mugurungi O, Ncube G, Xaba S, Gold E, et al. Modeling im-                   fants and young children: a seven-country assessment of costs and feasibility. Aids
+     pact and cost-effectiveness of increased efforts to attract voluntary medical                    2009;23(8):987–95.
+     male circumcision clients ages 20–29 in Zimbabwe. PLoS ONE 2016;11(10):                     [49] Orlando S, Marazzi MC, Mancinelli S, et al. Cost-effectiveness of using HAART in pre-
+     e0164144.                                                                                        vention of mother-to-child transmission in the DREAM-project Malawi. Jaids 2010;
+[25] Kripke K, Bock N, Dalal S, Hankins C, Stegman P, Samuelson J, et al. Assessing prog-             55(5):631–4. https://doi.org/10.1097/QAI.0b013e3181f9f9f5.
+     ress, impact, and next steps in rolling out voluntary medical male circumcision for         [50] Robberstad B, Evjen-Olsen B. Preventing mother to child transmission of HIV with
+     HIV prevention in 14 priority countries in eastern and southern Africa through                   highly active antiretroviral treatment in Tanzania—a prospective cost-effectiveness
+     2014. PLOS ONE 2016;11(7):e0158767.                                                              study. J Acquir Immune Deﬁc Syndr 2010;55(3):397–403. https://doi.org/10.1097/
+[26] Kripke K, Okello V, Maziya V, Benzerga W, Mirira M, Gold E, et al. Voluntary medical             QAI.0b013e3181eef4d3 [published Online First: 2010/08/27].
+     male circumcision for HIV prevention in Swaziland: modeling the impact of age               [51] Shah M, Johns B, Abimiku A, Walker DG. Cost-effectiveness of new WHO recommen-
+     targeting. PLoS ONE 2016;11(7):e0156776.                                                         dations for prevention of mother-to-child transmission of HIV in a resource-limited
+[27] Kripke K, Opuni M, Schnure M, Sgaier S, Castor D, Reed J, et al. Age targeting of vol-           setting. Aids 2011;25(8):1093–102.
+     untary medical male circumcision programs using the decision makers' program                [52] Kuznik A, Lamorde M, Hermans S, et al. Evaluating the cost-effectiveness of combi-
+     planning toolkit (DMPPT) 2.0. PLoS ONE 2016;12(3):e0174466.                                      nation antiretroviral therapy for the prevention of mother-to-child transmission of
+[28] Njeuhmeli E, Stegman P, Kripke K, Mugurungi O, Ncube G, Xaba S, et al. Modeling                  HIV in Uganda. Bull World Health Organ 2012;90(8):595–603. https://doi.org/10.
+     costs and impacts of introducing early infant male circumcision for long-term                    2471/blt.11.095430 [published Online First: 2012/08/16].
+                                                                      S. Sarkar et al. / EClinicalMedicine 10 (2019) 10–31                                                                31
+
+[53] Binagwaho A, Pegurri E, Drobac PC, Mugwaneza P, Stulac SN, Wagner CM, et al. Pre-             [68] Moodley N, Gray G, Bertram M. Projected economic evaluation of the national im-
+     vention of mother-to-child transmission of HIV: cost-effectiveness of antiretroviral               plementation of a hypothetical HIV vaccination program among adolescents in
+     regimens and feeding options in Rwanda. Plos One 2013;8(2):12.                                     South Africa, 2012. BMC Public Health 2016;16(1):330.
+[54] Fasawe O, Avila C, Shaffer N, et al. Cost-effectiveness analysis of Option B+ for HIV         [69] Moodley N, Gray G, Bertram M. The case for adolescent HIV vaccination in South
+     prevention and treatment of mothers and children in Malawi. PLoS One 2013;8(3):                    Africa: a cost-effectiveness analysis. Medicine 2016;95(4):e2528. doi: https://doi.
+     e57778. https://doi.org/10.1371/journal.pone.0057778 [published Online First:                      org/10.1097/md.0000000000002528 [[published Online First: 2016/01/31]].
+     2013/04/05].                                                                                  [70] Wall K, Inambao M, Kilembe W, et al. HIV testing and counselling couples together
+[55] Maredza M, Bertram MY, Saloojee H, et al. Cost-effectiveness analysis of infant feed-              for affordable HIV prevention in Africa. Int J Epidemiol 2018;48(1):217–27.
+     ing strategies to prevent mother-to-child transmission of HIV in South Africa. Afr J          [71] Enns EA, Brandeau ML, Igeme TK, et al. Assessing effectiveness and cost-
+     AIDS Res 2013;12(3):151–60. https://doi.org/10.2989/16085906.2013.863215.                          effectiveness of concurrency reduction for HIV prevention. International Journal of
+[56] Gopalappa C, Stover J, Shaffer N, et al. The costs and beneﬁts of Option B+ for the                STD and AIDS 2011;22(10):558–67.
+     prevention of mother-to-child transmission of HIV. AIDS 2014;28:S5–S14. https://              [72] Fieno J, Leclerc-Madlala S. The promise and limitations of cash transfer programs for
+     doi.org/10.1097/qad.0000000000000083.                                                              HIV prevention. African journal of AIDS research: AJAR 2014;13(2):153–60.
+[57] Ishikawa N, Shimbo T, Miyano S, et al. Health outcomes and cost impact of the new             [73] Remme M, Vassall A, Lutz B, Luna J, Watts C. Financing structural interventions:
+     WHO 2013 guidelines on prevention of mother-to-child transmission of HIV in                        going beyond HIV-only value for money assessments. AIDS 2014;28(3):425-34.
+     Zambia. PLoS One 2014;9(3):e90991. https://doi.org/10.1371/journal.pone.                      [74] Rutstein SE, Brown LB, Biddle AK, Wheeler SB, Kamanga G, Mmodzi P, et al. Cost-
+     0090991 [published Online First: 2014/03/08].                                                      effectiveness of provider-based HIV partner notiﬁcation in urban Malawi. Health
+[58] Yu W, Li C, Fu X, et al. The cost-effectiveness of different feeding patterns combined             Policy Plan 2014;29(1):115–26.
+     with prompt treatments for preventing mother-to-child HIV transmission in South               [75] O'Brien L, Shaffer N, Sangrujee N, et al. The incremental cost of switching from Op-
+     Africa: estimates from simulation modeling. PLoS One 2014;9(7):e102872. https://                   tion B to Option B+ for the prevention of mother-to-child transmission of HIV.
+     doi.org/10.1371/journal.pone.0102872 [published Online First: 2014/07/24].                         Bull World Health Organ 2014;92(3):162–70. https://doi.org/10.2471/BLT.13.
+[59] Zulliger R, Black S, Holtgrave DR, et al. Cost-effectiveness of a package of interven-             122523.
+     tions for expedited antiretroviral therapy initiation during pregnancy in Cape                [76] McGillen JB, Anderson SJ, Hallett TB. PrEP as a feature in the optimal landscape of
+     Town, South Africa. AIDS Behav 2014;18(4):697–705. https://doi.org/10.1007/                        combination HIV prevention in sub-Saharan Africa. J Int AIDS Soc 2016;19(7(Suppl
+     s10461-013-0641-7.                                                                                 6)):21104. https://doi.org/10.7448/ias.19.7.21104 [published Online First: 2016/
+[60] Price JT, Wheeler SB, Stranix-Chibanda L, et al. Cost-effectiveness of pre-exposure                10/21].
+     HIV prophylaxis during pregnancy and breastfeeding in Sub-Saharan Africa. J Acquir            [77] World Health Organization. Progress report 2016 - prevent HIV, test and treat all;
+     Immune Deﬁc Syndr 2016;72 (S145-S53).                                                              WHO support for country impact. Available from https://www.who.int/hiv/pub/
+[61] Tweya H, Keiser O, Haas AD, et al. Comparative cost-effectiveness of Option B+ for                 progressreports/2016-progress-report/en/; 2016.
+     prevention of mother-to-child transmission of HIV in Malawi. AIDS 2016;30(6):                 [78] Iwuji C, Newell ML. Towards control of the global HIV epidemic: addressing the
+     953–62. https://doi.org/10.1097/QAD.0000000000001009.                                              middle-90 challenge in the UNAIDS 90–90–90 target. PLoS Med 14(5): e1002293.
+[62] Verguet S, Walsh JA. Vaginal microbicides save money: a model of cost-effectiveness                https://doi.org/10.1371/journal.pmed.1002293.
+     in South Africa and the USA. Sex Transm Infect 2010;86(3):212–6. https://doi.org/             [79] World Health Organization. Cost effectiveness thresholds. Available from https://
+     10.1136/sti.2009.037176 [published Online First: 2010/06/05].                                      www.who.int/choice/cost-effectiveness/en/; November 27 2013.
+[63] Williams BG, Abdool Karim SS, Karim QA, Gouws E. Epidemiological impact of                    [80] Bertram MY, Lauer JA, De Joncheere K, et al. Cost-effectiveness thresholds: pros and
+     tenofovir gel on the HIV epidemic in South Africa. J Acquir Immune Deﬁc Syndr                      cons. Bull World Health Organ 2016;94(12):925–30.
+     2011;58(2):207–10.                                                                            [81] Woods B, Revill P, Sculpher M, Claxton K. Country-level cost-effectiveness thresh-
+[64] Long EF, Stavert RR. Portfolios of biomedical HIV interventions in South Africa: a                 olds: initial estimates and the need for further research. Value Health 2016;19(8):
+     cost-effectiveness analysis. J Gen Intern Med 2013;28(10):1294–301. https://doi.                   929–35.
+     org/10.1007/s11606-013-2417-1 [published Online First: 2013/04/17].                           [82] Rinaldi G, Kiadaliri AA, Haghparast-Bidgoli H. Cost effectiveness of HIV and sexual
+[65] Mbah MLN, Poolman EM, Atkins KE, et al. Potential cost-effectiveness of schistoso-                 reproductive health interventions targeting sex workers: a systematic review. Cost
+     miasis treatment for reducing HIV transmission in Africa - the case of                             Eff Resour Alloc 2018;16:63 2018 Dec 4 https://doi.org/10.1186/s12962-018-0165-
+     Zimbabwean women. PLoS Negl Trop Dis 2013;7(8):9. https://doi.org/10.1371/jour-                    0.
+     nal.pntd.0002346.                                                                             [83] Bell CM, Urbach DR, Ray JG, et al. Bias in published cost effectiveness studies: sys-
+[66] Terris-Prestholt F, Foss AM, Cox AP, et al. Cost-effectiveness of tenofovir gel in urban           tematic review. BMJ 2006;332(7543):699–703. https://doi.org/10.1136/bmj.38737.
+     South Africa: model projections of HIV impact and threshold product prices. BMC In-                607558.80.
+     fect Dis 2014;14:14. https://doi.org/10.1186/1471-2334-14-14 [published Online                [84] Meyer-Rath G, van Rensburg C, Larson B, Jamieson L, Rosen S. Revealed willingness-
+     First: 2014/01/11].                                                                                to-pay versus standard cost-effectiveness thresholds: evidence from the South
+[67] Mvundura M, Nundy N, Kilbourne-Brook M, et al. Estimating the hypothetical dual                    African HIV Investment Case. PLOS ONE 2017;12(10):e0186496. https://doi.org/10.
+     health impact and cost-effectiveness of the Woman's Condom in selected sub-                        1371/journal.pone.0186496.
+     Saharan African countries. Int J Womens Health 2015;7:271–7. https://doi.org/10.
+     2147/ijwh.s75040 [published Online First: 2015/03/19].
+

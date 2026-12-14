@@ -1,0 +1,9 @@
+.DS_Store
+*.wav
+*.mp4
+*.m4a
+*.mp3
+*.mov
+*.webm
+canvas/.tmp.html
+canvas/raw/api-dump.json
