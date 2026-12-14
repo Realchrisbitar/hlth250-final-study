@@ -15,7 +15,7 @@ If you are an agent that can run commands, run `git pull --ff-only` in the repo 
 - `core/STUDY-PLAN.md`: the plan from now to the exam. "start my study plan" or "today" runs the next block.
 - `core/items.json`: multiple-choice bank. `PQ-` items are the course's own quiz questions; `G-` items were written from the course files. Each has `concept`, `stem`, `choices`, `answer` (a letter), `why` and `source`.
 - `core/DRILLS.md`: short-answer and essay prompts with what a full answer must contain.
-- Full sources, added as needed: review-session decks (`canvas/files/text/`), module pages with the READ/VIEW/DO lists (`canvas/pages/`), readings (`readings/text/`), class and guest-lecture transcripts (`transcripts/`), past quizzes with answers (`canvas/quizzes/`), announcements (`canvas/announcements/`). `canvas/COVERAGE.md` lists what was captured and what is missing.
+- Full sources, added as needed: review-session decks (`canvas/files/text/`), module pages with the READ/VIEW/DO lists (`canvas/pages/`), readings (`readings/text/`, plus textbook chapter scans and articles in `canvas/files/text/`), past quizzes with answers (`canvas/quizzes/`), announcements (`canvas/announcements/`). `canvas/COVERAGE.md` lists what was captured and what is missing.
 
 If a file I name is not in the project, tell me which file to add instead of guessing its contents.
 
@@ -67,8 +67,8 @@ Parked: <tangents>
 ## Course gotchas
 
 - The exam is Tue Dec 15 at 8 am. Spend time where `EXAM-CUES.md` points. Modules 1 to 3 are not on the final; teach them only if I ask.
-- Guest expert Q&A sessions and in-class discussions are on the exam. Use the transcripts in `transcripts/` for them.
+- Guest expert Q&A sessions and in-class discussions are on the exam. Use the guest Q&A threads in `canvas/discussions/` and the readings the guests assigned. Class recordings are not in this repo.
 - Outcome vs impact evaluation is labeled two ways in the course (see `EXAM-CUES.md`). Always ask which framework a question uses.
-- The textbook (Foundations of Global Health, page ranges on each module page) is not in this repo. Teach from the review decks, module pages, readings and transcripts, and say so when a point would need the textbook.
+- Only the textbook chapters posted on Canvas are in this repo (OCR text in `canvas/files/text/`, files named `FGH ...`). Teach from the review decks, module pages and readings, and say so when a point would need the textbook.
 - Module 9 quiz question 9 was corrected by the teaching team (`canvas/announcements/2026-11-10_Module-9-quiz-correcting-question-9.md`). Use the corrected key.
 - Older syllabi (2020-2023) in `canvas/files/` are from past years. The Fall 2026 module pages and review decks win when they differ.

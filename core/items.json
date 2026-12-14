@@ -1,0 +1,3651 @@
+[
+  {
+    "id": "PQ-M02-01",
+    "module": "M02",
+    "concept": "colonial medicine",
+    "type": "tf",
+    "stem": "Colonial medicine was primarily designed to provide comprehensive health care to populations in colonized countries.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "B",
+    "why": "Answer: False. Colonial medicine was largely designed to protect colonial rulers, troops, and elites from disease.",
+    "source": "canvas/quizzes/Quiz-2-history-of-global-health.md",
+    "origin": "course-quiz"
+  },
+  {
+    "id": "PQ-M02-03",
+    "module": "M02",
+    "concept": "eradication vs control",
+    "type": "mc",
+    "stem": "Which statement best distinguishes eradication from disease control?",
+    "choices": [
+      "Eradication only occurs within one country.",
+      "Disease control and eradication mean the same thing.",
+      "Eradication permanently removes a disease from the world.",
+      "Disease control eliminates a disease worldwide."
+    ],
+    "answer": "C",
+    "why": "Answer: Eradication permanently removes a disease from the world.",
+    "source": "canvas/quizzes/Quiz-2-history-of-global-health.md",
+    "origin": "course-quiz"
+  },
+  {
+    "id": "PQ-M02-04",
+    "module": "M02",
+    "concept": "history of global health",
+    "type": "mc",
+    "stem": "A donor wants to fund a program that focuses exclusively on reducing tuberculosis cases worldwide. Which type of program does this most closely represent?",
+    "choices": [
+      "Vertical program",
+      "Structural adjustment program",
+      "Humanitarian relief program",
+      "Primary Health Care (PHC)"
+    ],
+    "answer": "A",
+    "why": "Answer: Vertical program. Vertical programs focus on a single disease and seek measurable disease-specific outcomes.",
+    "source": "canvas/quizzes/Quiz-2-history-of-global-health.md",
+    "origin": "course-quiz"
+  },
+  {
+    "id": "PQ-M02-05",
+    "module": "M02",
+    "concept": "white supremacy in global health",
+    "type": "mc",
+    "stem": "Which of the following is an example of supremacy in global health?",
+    "choices": [
+      "Valuing lived experience equally with academic expertise",
+      "Decentralizing knowledge platforms",
+      "Giving greater weight to research conducted by experts from high-income countries",
+      "Prioritizing local and Indigenous knowledge"
+    ],
+    "answer": "C",
+    "why": "Answer: Giving greater weight to research conducted by experts from high-income countries.",
+    "source": "canvas/quizzes/Quiz-2-history-of-global-health.md",
+    "origin": "course-quiz"
+  },
+  {
+    "id": "PQ-M02-06",
+    "module": "M02",
+    "concept": "decolonizing global health",
+    "type": "mc",
+    "stem": "A global health organization moves its headquarters to the region it serves, places local experts in leadership positions, and makes decisions based on local priorities. According to the authors, this action is most consistent with:",
+    "choices": [
+      "Structural adjustment",
+      "White saviorism",
+      "Decolonizing global health",
+      "Centralized expertise"
+    ],
+    "answer": "C",
+    "why": "Answer: Decolonizing global health. The authors of “Will global health survive its decolonization?” argue that organizations should be accountable to local communities and led by people closest to the issues.",
+    "source": "canvas/quizzes/Quiz-2-history-of-global-health.md",
+    "origin": "course-quiz"
+  },
+  {
+    "id": "PQ-M03-02",
+    "module": "M03",
+    "concept": "comparing economies",
+    "type": "tf",
+    "stem": "The European Euro is the main currency used to compare economies globally.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "B",
+    "why": "Answer: False. It is the US Dollar.",
+    "source": "canvas/quizzes/Module-3-agents-and-agencies.md",
+    "origin": "course-quiz"
+  },
+  {
+    "id": "PQ-M03-03",
+    "module": "M03",
+    "concept": "Sustainable Development Goals",
+    "type": "mc",
+    "stem": "The 17 targets for global improvements for 2015-2030 are known as:",
+    "choices": [
+      "The World Health Organization Budgetary Review",
+      "The Bilateral Aid Package",
+      "The Millennium Development Goals",
+      "The Sustainable Development Goals"
+    ],
+    "answer": "D",
+    "why": "Course quiz key: \"The Sustainable Development Goals\" (Module 3 Global Health Agents and Agencies, Q3).",
+    "source": "canvas/quizzes/Module-3-agents-and-agencies.md",
+    "origin": "course-quiz"
+  },
+  {
+    "id": "PQ-M03-04",
+    "module": "M03",
+    "concept": "biomedicine as ethnomedicine",
+    "type": "tf",
+    "stem": "Biomedicine is an ethnomedicine",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "A",
+    "why": "Course quiz key: \"True\" (Module 3 Global Health Agents and Agencies, Q4).",
+    "source": "canvas/quizzes/Module-3-agents-and-agencies.md",
+    "origin": "course-quiz"
+  },
+  {
+    "id": "PQ-M03-05",
+    "module": "M03",
+    "concept": "world-systems core and periphery",
+    "type": "tf",
+    "stem": "In this model, Germany is an example of a CORE country.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "A",
+    "why": "Course quiz key: \"True\" (Module 3 Global Health Agents and Agencies, Q5).",
+    "source": "canvas/quizzes/Module-3-agents-and-agencies.md",
+    "origin": "course-quiz"
+  },
+  {
+    "id": "PQ-M03-06",
+    "module": "M03",
+    "concept": "universal health coverage",
+    "type": "tf",
+    "stem": "Universal Health Coverage seeks to ensure that people can obtain needed health services without suffering financial hardship.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "A",
+    "why": "Course quiz key: \"True\" (Module 3 Global Health Agents and Agencies, Q6).",
+    "source": "canvas/quizzes/Module-3-agents-and-agencies.md",
+    "origin": "course-quiz"
+  },
+  {
+    "id": "PQ-M03-07",
+    "module": "M03",
+    "concept": "eradication vs control",
+    "type": "mc",
+    "stem": "The only human disease to be eradicated is:",
+    "choices": [
+      "Smallpox",
+      "None",
+      "Tuberculosis",
+      "Polio",
+      "Bubonic plague"
+    ],
+    "answer": "A",
+    "why": "Course quiz key: \"Smallpox\" (Module 3 Global Health Agents and Agencies, Q7).",
+    "source": "canvas/quizzes/Module-3-agents-and-agencies.md",
+    "origin": "course-quiz"
+  },
+  {
+    "id": "PQ-M03-08",
+    "module": "M03",
+    "concept": "universal health coverage",
+    "type": "mc",
+    "stem": "Which of the following was identified as an unacceptable trade-off on the path to Universal Health Coverage?",
+    "choices": [
+      "Expanding coverage for well-off groups before worse-off groups when costs and benefits are similar",
+      "Expanding coverage for high-priority services before low-priority services",
+      "Eliminating out-of-pocket payments for lifesaving services",
+      "Prioritizing vulnerable populations"
+    ],
+    "answer": "A",
+    "why": "Answer: Expanding coverage for well-off groups before worse-off groups when costs and benefits are similar.",
+    "source": "canvas/quizzes/Module-3-agents-and-agencies.md",
+    "origin": "course-quiz"
+  },
+  {
+    "id": "PQ-M04-01",
+    "module": "M04",
+    "concept": "leading causes of death",
+    "type": "mc",
+    "stem": "The three leading causes of death globally are:",
+    "choices": [
+      "Neonatal conditions, lower respiratory infections, heart disease",
+      "Communicable diseases, non-communicable diseases, injuries",
+      "Cancer, HIV, COVID-19",
+      "Diabetes, cancer, road traffic accidents",
+      "Heart disease, stroke, chronic obstructive pulmonary disease"
+    ],
+    "answer": "E",
+    "why": "Answer: heart disease, stroke, chronic obstructive pulmonary disease.",
+    "source": "canvas/quizzes/Module-4-epidemiology-basics.md",
+    "origin": "course-quiz"
+  },
+  {
+    "id": "PQ-M04-02",
+    "module": "M04",
+    "concept": "definition of epidemiology",
+    "type": "mc",
+    "stem": "What is the purpose of epidemiology?",
+    "choices": [
+      "To study the distribution, determinants and control of diseases in populations.",
+      "To diagnose and treat diseases in individual patients.",
+      "To develop new medications and vaccines in laboratories.",
+      "To provide emergency medical care during disease outbreaks."
+    ],
+    "answer": "A",
+    "why": "Answer: To study the distribution, determinants and control of diseases in populations.",
+    "source": "canvas/quizzes/Module-4-epidemiology-basics.md",
+    "origin": "course-quiz"
+  },
+  {
+    "id": "PQ-M04-04",
+    "module": "M04",
+    "concept": "noncommunicable diseases",
+    "type": "tf",
+    "stem": "Noncommunicable diseases are a leading cause of death globally.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "A",
+    "why": "Course quiz key: \"True\" (Module 4 Epidemiology Basics, Q4).",
+    "source": "canvas/quizzes/Module-4-epidemiology-basics.md",
+    "origin": "course-quiz"
+  },
+  {
+    "id": "PQ-M04-05",
+    "module": "M04",
+    "concept": "relative risk",
+    "type": "mc",
+    "stem": "Calculate the relative risk of low birthweight for smoking during pregnancy. Smokers: 19 of 158 babies had low birthweight. Non-smokers: 53 of 842 babies had low birthweight.",
+    "choices": [
+      "18.7",
+      "0.08",
+      "1.9",
+      "0.12"
+    ],
+    "answer": "C",
+    "why": "Risk in smokers = 19/158 = 0.120; risk in non-smokers = 53/842 = 0.063; RR = 0.120/0.063 = 1.9 (Module 4 quiz feedback).",
+    "source": "canvas/quizzes/Module-4-epidemiology-basics.md",
+    "origin": "course-quiz"
+  },
+  {
+    "id": "PQ-M04-06",
+    "module": "M04",
+    "concept": "descriptive epidemiology",
+    "type": "mc",
+    "stem": "Time, person, and place are the key elements of:",
+    "choices": [
+      "Case-control studies",
+      "Descriptive epidemiology",
+      "Epidemics",
+      "Analytic epidemiology"
+    ],
+    "answer": "B",
+    "why": "Course quiz key: \"Descriptive epidemiology\" (Module 4 Epidemiology Basics, Q6).",
+    "source": "canvas/quizzes/Module-4-epidemiology-basics.md",
+    "origin": "course-quiz"
+  },
+  {
+    "id": "PQ-M04-07",
+    "module": "M04",
+    "concept": "politics of health metrics",
+    "type": "mc",
+    "stem": "In the article \"Counting is Complicated\" based on her work in Nigeria, Adeola Oni-Orisan argues that there is a danger in global health metrics because:",
+    "choices": [
+      "they can fail to control for population size.",
+      "different health conditions are defined differently in different places.",
+      "there are not clear data reporting structures.",
+      "political motivations can encourage inaccurate data reporting."
+    ],
+    "answer": "D",
+    "why": "Course quiz key: \"political motivations can encourage inaccurate data reporting.\" (Module 4 Epidemiology Basics, Q7).",
+    "source": "canvas/quizzes/Module-4-epidemiology-basics.md",
+    "origin": "course-quiz"
+  },
+  {
+    "id": "PQ-M04-08",
+    "module": "M04",
+    "concept": "study designs",
+    "type": "tf",
+    "stem": "A randomized control trial (RCT) is really the only way to prove anything in epidemiology.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "B",
+    "why": "Course quiz key: \"False\" (Module 4 Epidemiology Basics, Q8).",
+    "source": "canvas/quizzes/Module-4-epidemiology-basics.md",
+    "origin": "course-quiz"
+  },
+  {
+    "id": "PQ-M04-09",
+    "module": "M04",
+    "concept": "DALYs",
+    "type": "mc",
+    "stem": "A measure of health loss in the quality of life is a",
+    "choices": [
+      "mortality ratio",
+      "disability-adjusted life year (DALY)",
+      "relative risk",
+      "quality-adjusted life year (QALY)"
+    ],
+    "answer": "B",
+    "why": "Course quiz key: \"disability-adjusted life year (DALY)\" (Module 4 Epidemiology Basics, Q9).",
+    "source": "canvas/quizzes/Module-4-epidemiology-basics.md",
+    "origin": "course-quiz"
+  },
+  {
+    "id": "G-M04-01",
+    "module": "M04",
+    "concept": "definition of epidemiology",
+    "type": "mc",
+    "stem": "Which is the review deck's definition of epidemiology?",
+    "choices": [
+      "The study of how health systems are financed across countries",
+      "The study of disease-causing organisms in a laboratory",
+      "The study of how individual patients respond to treatment in a clinic",
+      "The study of the distribution and determinants of health-related states or events in populations"
+    ],
+    "answer": "D",
+    "why": "Epidemiology is the study of the distribution and determinants of health-related states or events in populations (Final review, Cecily, Module 4).",
+    "source": "canvas/files/text/17557110_Final Exam Review HLTH 250, Cecily, Fall 2026 (1).txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M04-02",
+    "module": "M04",
+    "concept": "incidence formula",
+    "type": "mc",
+    "stem": "How is incidence calculated?",
+    "choices": [
+      "New cases during a period divided by the population at risk at the beginning of the period",
+      "New cases during a period divided by existing cases at the end of the period",
+      "Existing cases at a specific time divided by the total population at that time",
+      "Deaths during a period divided by the total population"
+    ],
+    "answer": "A",
+    "why": "Incidence = NEW cases during a period / population at risk at the beginning. The first distractor is prevalence (Final review, Cecily, Module 4).",
+    "source": "canvas/files/text/17557110_Final Exam Review HLTH 250, Cecily, Fall 2026 (1).txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M04-03",
+    "module": "M04",
+    "concept": "prevalence",
+    "type": "mc",
+    "stem": "In March, a survey counts everyone in a district currently living with diabetes, whether diagnosed last week or ten years ago, and divides by the district's population. What does this measure?",
+    "choices": [
+      "Comparative Risk Assessment",
+      "Years of life lost (YLL)",
+      "Prevalence",
+      "Incidence"
+    ],
+    "answer": "C",
+    "why": "Prevalence counts existing cases (new and old) at a point or period over the total population at that time (Final review, Cecily, Module 4).",
+    "source": "canvas/files/text/17557110_Final Exam Review HLTH 250, Cecily, Fall 2026 (1).txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M04-04",
+    "module": "M04",
+    "concept": "incidence vs prevalence",
+    "type": "tf",
+    "stem": "True or false: incidence includes both new and previously existing cases.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "B",
+    "why": "That describes prevalence. Incidence counts only new cases over a period (Final review, Cecily, Module 4).",
+    "source": "canvas/files/text/17557110_Final Exam Review HLTH 250, Cecily, Fall 2026 (1).txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M04-05",
+    "module": "M04",
+    "concept": "incidence for prevention",
+    "type": "mc",
+    "stem": "A team wants to know whether a new measles vaccination campaign is lowering the risk of getting measles. Which measure fits best?",
+    "choices": [
+      "Incidence",
+      "Years lived with disability (YLD)",
+      "Quality-adjusted life years (QALY)",
+      "Prevalence"
+    ],
+    "answer": "A",
+    "why": "Incidence assesses the risk of developing a disease and is useful for evaluating prevention efforts; prevalence measures overall burden (Final review, Cecily, Module 4).",
+    "source": "canvas/files/text/17557110_Final Exam Review HLTH 250, Cecily, Fall 2026 (1).txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M04-06",
+    "module": "M04",
+    "concept": "person, place, time",
+    "type": "mc",
+    "stem": "An outbreak report notes that cases peak every rainy season. Which characteristic of disease distribution does this describe?",
+    "choices": [
+      "Time",
+      "Person",
+      "Determinant",
+      "Place"
+    ],
+    "answer": "A",
+    "why": "Epidemiologists describe distribution by person (who), place (where) and time (when: seasonal patterns, outbreaks, long-term trends) (Final review, Cecily, Module 4).",
+    "source": "canvas/files/text/17557110_Final Exam Review HLTH 250, Cecily, Fall 2026 (1).txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M04-07",
+    "module": "M04",
+    "concept": "person, place, time",
+    "type": "mc",
+    "stem": "A report finds that most cases are among male miners aged 20 to 40. Which characteristic of disease distribution is this?",
+    "choices": [
+      "Prevalence",
+      "Time",
+      "Place",
+      "Person"
+    ],
+    "answer": "D",
+    "why": "Person covers who is affected: age, sex, occupation, socioeconomic status (Final review, Cecily, Module 4).",
+    "source": "canvas/files/text/17557110_Final Exam Review HLTH 250, Cecily, Fall 2026 (1).txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M04-08",
+    "module": "M04",
+    "concept": "GBD measures (matching)",
+    "type": "mc",
+    "stem": "Match each Global Burden of Disease abbreviation. 1) YLL  2) YLD  3) DALY  4) QALY. a) disability-adjusted life years  b) quality-adjusted life years  c) years of life lost  d) years lived with disability",
+    "choices": [
+      "1-a, 2-d, 3-c, 4-b",
+      "1-c, 2-d, 3-b, 4-a",
+      "1-d, 2-c, 3-a, 4-b",
+      "1-c, 2-d, 3-a, 4-b"
+    ],
+    "answer": "D",
+    "why": "YLL = years of life lost; YLD = years lived with disability; DALY = disability-adjusted life years; QALY = quality-adjusted life years (Final review, Cecily, Module 4).",
+    "source": "canvas/files/text/17557110_Final Exam Review HLTH 250, Cecily, Fall 2026 (1).txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M04-09",
+    "module": "M04",
+    "concept": "GBD data sources",
+    "type": "mc",
+    "stem": "Where do Global Burden of Disease estimates come from?",
+    "choices": [
+      "Hundreds to thousands of datasets (surveys, health measurements, epidemiological studies) compiled by IHME and run through statistical models",
+      "A single global census the WHO runs every ten years",
+      "Self-reported health ratings from one national survey",
+      "Hospital billing records from high-income countries only"
+    ],
+    "answer": "A",
+    "why": "GBD data come from population surveys, health measurements and epidemiological studies, compiled by IHME and analyzed with statistical and mathematical modeling (Final review, Cecily, Module 4).",
+    "source": "canvas/files/text/17557110_Final Exam Review HLTH 250, Cecily, Fall 2026 (1).txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M04-10",
+    "module": "M04",
+    "concept": "Comparative Risk Assessment",
+    "type": "mc",
+    "stem": "Per the review deck, which tool estimates the disease burden attributable to risk factors?",
+    "choices": [
+      "Person, place and time description",
+      "A QALY calculation",
+      "An incidence rate",
+      "Comparative Risk Assessment (CRA)"
+    ],
+    "answer": "D",
+    "why": "The deck: use Comparative Risk Assessment to estimate disease burden attributable to risk factors (Final review, Cecily, Module 4).",
+    "source": "canvas/files/text/17557110_Final Exam Review HLTH 250, Cecily, Fall 2026 (1).txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M04-11",
+    "module": "M04",
+    "concept": "counterfactual scenarios",
+    "type": "mc",
+    "stem": "A ministry asks: \"How much health would we gain if household air pollution fell by half?\" Which GBD approach answers this?",
+    "choices": [
+      "A counterfactual scenario",
+      "Years lived with disability alone",
+      "A person, place and time description",
+      "A prevalence count"
+    ],
+    "answer": "A",
+    "why": "Counterfactual scenarios estimate potential health improvements from reducing exposures; CRA estimates burden already attributable to a risk factor (Final review, Cecily, Module 4).",
+    "source": "canvas/files/text/17557110_Final Exam Review HLTH 250, Cecily, Fall 2026 (1).txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M04-12",
+    "module": "M04",
+    "concept": "prevalence",
+    "type": "tf",
+    "stem": "True or false: prevalence helps measure the overall burden of disease in a population.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "A",
+    "why": "The deck: prevalence includes new and existing cases and helps measure the overall burden of disease (Final review, Cecily, Module 4).",
+    "source": "canvas/files/text/17557110_Final Exam Review HLTH 250, Cecily, Fall 2026 (1).txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M04-13",
+    "module": "M04",
+    "concept": "incidence formula",
+    "type": "mc",
+    "stem": "Fill in the blank: incidence = new cases during a period divided by the population ___ at the beginning of the period.",
+    "choices": [
+      "surveyed at the end of the period",
+      "at risk",
+      "that died",
+      "with the disease"
+    ],
+    "answer": "B",
+    "why": "Incidence: NEW cases during a period / population at risk at the beginning (Final review, Cecily, Module 4).",
+    "source": "canvas/files/text/17557110_Final Exam Review HLTH 250, Cecily, Fall 2026 (1).txt",
+    "origin": "generated"
+  },
+  {
+    "id": "PQ-M05-01",
+    "module": "M05",
+    "concept": "social ecological model",
+    "type": "mc",
+    "stem": "The social ecological model helps us unpack the levels of impact of the social determinants of health. The levels included from smallest to biggest are:",
+    "choices": [
+      "Individual, interpersonal, organizational, community, public policy",
+      "Individual, family, organizational, ethnicity, policy",
+      "Individual, family, health system, government",
+      "Individual, interpersonal, organizational, community, health system,"
+    ],
+    "answer": "A",
+    "why": "Course quiz key: \"Individual, interpersonal, organizational, community, public policy\" (Module 5 Human Right and Social Determinants, Q1).",
+    "source": "canvas/quizzes/Module-5-human-right-social-determinants.md",
+    "origin": "course-quiz"
+  },
+  {
+    "id": "PQ-M05-02",
+    "module": "M05",
+    "concept": "UDHR and the right to health",
+    "type": "tf",
+    "stem": "Health as a human right was one of the first rights enshrined in the Universal Declaration of Human Rights.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "B",
+    "why": "Course quiz key: \"False\" (Module 5 Human Right and Social Determinants, Q2).",
+    "source": "canvas/quizzes/Module-5-human-right-social-determinants.md",
+    "origin": "course-quiz"
+  },
+  {
+    "id": "PQ-M05-03",
+    "module": "M05",
+    "concept": "social determinants of health",
+    "type": "mc",
+    "stem": "Social determinants of health refer to:",
+    "choices": [
+      "Factors impacting healthcare access",
+      "The right to social health",
+      "Factors impacting health"
+    ],
+    "answer": "C",
+    "why": "Course quiz key: \"Factors impacting health\" (Module 5 Human Right and Social Determinants, Q3).",
+    "source": "canvas/quizzes/Module-5-human-right-social-determinants.md",
+    "origin": "course-quiz"
+  },
+  {
+    "id": "PQ-M05-04",
+    "module": "M05",
+    "concept": "right to health in constitutions",
+    "type": "mc",
+    "stem": "How many national constitutions have some guarantee of health as a human right?",
+    "choices": [
+      "1/3 of all countries",
+      "all countries",
+      "2/3 of all countries",
+      "1/4 of all countries"
+    ],
+    "answer": "C",
+    "why": "Course quiz key: \"2/3 of all countries\" (Module 5 Human Right and Social Determinants, Q4).",
+    "source": "canvas/quizzes/Module-5-human-right-social-determinants.md",
+    "origin": "course-quiz"
+  },
+  {
+    "id": "PQ-M05-05",
+    "module": "M05",
+    "concept": "right to health",
+    "type": "tf",
+    "stem": "The right to health is defined by a fundamental human right that guarantees every individual the highest attainable standard of physical and mental health",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "A",
+    "why": "Course quiz key: \"True\" (Module 5 Human Right and Social Determinants, Q5).",
+    "source": "canvas/quizzes/Module-5-human-right-social-determinants.md",
+    "origin": "course-quiz"
+  },
+  {
+    "id": "PQ-M05-06",
+    "module": "M05",
+    "concept": "social determinants of health",
+    "type": "mc",
+    "stem": "In their original article defining social determinants of health, Wilkinson and Marmot include:",
+    "choices": [
+      "Stress",
+      "Longevity",
+      "Exercise",
+      "Diet"
+    ],
+    "answer": "A",
+    "why": "Course quiz key: \"Stress\" (Module 5 Human Right and Social Determinants, Q6).",
+    "source": "canvas/quizzes/Module-5-human-right-social-determinants.md",
+    "origin": "course-quiz"
+  },
+  {
+    "id": "PQ-M05-07",
+    "module": "M05",
+    "concept": "socioeconomic gradient",
+    "type": "tf",
+    "stem": "The socioeconomic gradient means that someone in a rich country will have better health than someone in a poor country.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "B",
+    "why": "Course quiz key: \"False\" (Module 5 Human Right and Social Determinants, Q7).",
+    "source": "canvas/quizzes/Module-5-human-right-social-determinants.md",
+    "origin": "course-quiz"
+  },
+  {
+    "id": "PQ-M05-08",
+    "module": "M05",
+    "concept": "race as a social construct",
+    "type": "tf",
+    "stem": "Race can be considered a social construct",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "A",
+    "why": "Course quiz key: \"True\" (Module 5 Human Right and Social Determinants, Q8).",
+    "source": "canvas/quizzes/Module-5-human-right-social-determinants.md",
+    "origin": "course-quiz"
+  },
+  {
+    "id": "PQ-M05-09",
+    "module": "M05",
+    "concept": "economic stability",
+    "type": "tf",
+    "stem": "Households that have seasonal income can have worse health than households with year-round income.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "A",
+    "why": "Course quiz key: \"True\" (Module 5 Human Right and Social Determinants, Q9).",
+    "source": "canvas/quizzes/Module-5-human-right-social-determinants.md",
+    "origin": "course-quiz"
+  },
+  {
+    "id": "PQ-M05-10",
+    "module": "M05",
+    "concept": "oral rehydration therapy",
+    "type": "tf",
+    "stem": "The Universal Declaration of Human Rights is *universal* because it was equally drafted by people from the Global North and people from the Global South.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "B",
+    "why": "It is *universal* because it applies to everyone everywhere. Source: WHO. 25‎ questions and answers on health and human rights. 2002. 94feec00-479f-4e5d-9b76-d344dc604400 Object.assign( ENV, {} ) //<![CDATA[ (window.deferredBundles || (window.deferredBundles = [])).push('usage_metrics'); (window.bundles || (window.bundles = [])).push('inst_fs_service_worker'); //]]>",
+    "source": "canvas/quizzes/Module-5-human-right-social-determinants.md",
+    "origin": "course-quiz"
+  },
+  {
+    "id": "G-M05-01",
+    "module": "M05",
+    "concept": "5 SDOH pillars",
+    "type": "mc",
+    "stem": "Which list gives the 5 SDOH pillars from the final review deck?",
+    "choices": [
+      "Culture; religion; economic stability; education; health & healthcare",
+      "Infrastructure & built environment; economic stability; education; social & community context; health & healthcare",
+      "Genetics; individual behavior; education; income; health & healthcare",
+      "Individual; interpersonal; organizational; community; public policy"
+    ],
+    "answer": "B",
+    "why": "The deck's 5 pillars: infrastructure & built environment, economic stability, education, social & community context, health & healthcare. The last distractor is the social ecological model's 5 levels (HLTH 250-01 Final Review, Week 5).",
+    "source": "canvas/files/text/17558874_HLTH 250-01 FINAL REVIEW.txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M05-02",
+    "module": "M05",
+    "concept": "SDOH pillar: infrastructure",
+    "type": "mc",
+    "stem": "In a Cambodian province, mothers cannot reach the clinic because the only road floods each rainy season. Which SDOH pillar is this?",
+    "choices": [
+      "Education",
+      "Social & community context",
+      "Infrastructure & built environment",
+      "Economic stability"
+    ],
+    "answer": "C",
+    "why": "Infrastructure & built environment covers physical surroundings and roads for supply distribution (HLTH 250-01 Final Review, Week 5).",
+    "source": "canvas/files/text/17558874_HLTH 250-01 FINAL REVIEW.txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M05-03",
+    "module": "M05",
+    "concept": "SDOH pillar: education",
+    "type": "mc",
+    "stem": "School is free on paper, but families must pay for uniforms and supplies, so many girls drop out. The deck files this under which pillar?",
+    "choices": [
+      "Economic stability",
+      "Health & healthcare",
+      "Education",
+      "Infrastructure & built environment"
+    ],
+    "answer": "C",
+    "why": "The deck's education pillar names guaranteed vs delivered free schooling and ancillary costs like uniforms and supplies (HLTH 250-01 Final Review, Week 5).",
+    "source": "canvas/files/text/17558874_HLTH 250-01 FINAL REVIEW.txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M05-04",
+    "module": "M05",
+    "concept": "SDOH pillar: economic stability",
+    "type": "mc",
+    "stem": "A farming household's income drops sharply every off-season, so they skip clinic visits for part of the year. Which pillar is this?",
+    "choices": [
+      "Infrastructure & built environment",
+      "Social & community context",
+      "Economic stability",
+      "Education"
+    ],
+    "answer": "C",
+    "why": "Economic stability covers household wage labor, agricultural seasonality, trade and urban vs rural economic gaps (HLTH 250-01 Final Review, Week 5).",
+    "source": "canvas/files/text/17558874_HLTH 250-01 FINAL REVIEW.txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M05-05",
+    "module": "M05",
+    "concept": "upstream vs downstream",
+    "type": "mc",
+    "stem": "For cancer in South Africa, which is an UPSTREAM factor?",
+    "choices": [
+      "High cancer mortality rates",
+      "Weak national screening programs and cancer registries",
+      "No chemotherapy available at the district clinic",
+      "A patient's late-stage diagnosis"
+    ],
+    "answer": "B",
+    "why": "Upstream factors are structural drivers like national screening programs, education access, air quality policy and cancer registries; downstream factors are immediate access barriers (e.g., no chemotherapy) and morbidity/mortality (HLTH 250-01 Final Review, Week 5).",
+    "source": "canvas/files/text/17558874_HLTH 250-01 FINAL REVIEW.txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M05-06",
+    "module": "M05",
+    "concept": "syndemic model",
+    "type": "mc",
+    "stem": "In a crowded, poor township, HIV and TB cluster in the same people and each disease makes the other worse. Which framework from the review deck describes this?",
+    "choices": [
+      "Medical pluralism",
+      "The social ecological model",
+      "The hierarchy of resort",
+      "The syndemic model"
+    ],
+    "answer": "D",
+    "why": "Syndemic model: disparity conditions that promote the clustering and adverse interaction of two or more diseases within a population (HLTH 250-01 Final Review, Week 5).",
+    "source": "canvas/files/text/17558874_HLTH 250-01 FINAL REVIEW.txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M05-07",
+    "module": "M05",
+    "concept": "hierarchy of resort",
+    "type": "mc",
+    "stem": "A family in Brazil first tries home remedies, then a local healer, then the district clinic, then the city hospital. Which concept describes this stepwise path?",
+    "choices": [
+      "Syndemic model",
+      "Medical pluralism",
+      "Hierarchy of resort",
+      "Cultural determinism"
+    ],
+    "answer": "C",
+    "why": "Hierarchy of resort is the logical, stepwise sequence of care-seeking actions people follow in a given social setting. Medical pluralism is using several healing traditions at the same time (HLTH 250-01 Final Review, Week 5).",
+    "source": "canvas/files/text/17558874_HLTH 250-01 FINAL REVIEW.txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M05-08",
+    "module": "M05",
+    "concept": "medical pluralism",
+    "type": "mc",
+    "stem": "A woman takes her prescribed antibiotics while also seeing a traditional herbalist during the same illness. Which concept is this?",
+    "choices": [
+      "Cultural determinism",
+      "Medical pluralism",
+      "Social ecological model",
+      "Hierarchy of resort"
+    ],
+    "answer": "B",
+    "why": "Medical pluralism is the simultaneous use of multiple healing traditions, such as ethnomedicine combined with biomedicine (HLTH 250-01 Final Review, Week 5).",
+    "source": "canvas/files/text/17558874_HLTH 250-01 FINAL REVIEW.txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M05-09",
+    "module": "M05",
+    "concept": "critique of cultural determinism",
+    "type": "mc",
+    "stem": "A report says a community uses the clinic rarely \"because of their culture\" and ignores bus fares and lost wages. What does the critique of cultural determinism say?",
+    "choices": [
+      "Communities should be required to adopt biomedicine only",
+      "Culture does not dictate behavior, and structural inequalities must not be blamed on cultural differences",
+      "Culture is the main cause of health disparities and should be targeted first",
+      "Care-seeking always follows a fixed stepwise order"
+    ],
+    "answer": "B",
+    "why": "The critique rejects the idea that culture deterministically dictates behavior; structural inequalities must not be blamed on cultural differences (HLTH 250-01 Final Review, Week 5).",
+    "source": "canvas/files/text/17558874_HLTH 250-01 FINAL REVIEW.txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M05-10",
+    "module": "M05",
+    "concept": "generations of rights",
+    "type": "mc",
+    "stem": "A government says: \"We do not torture or censor anyone, so we have met our human rights duties on health.\" What is wrong with this claim?",
+    "choices": [
+      "Health is a 3rd-generation collective right that binds only international bodies",
+      "Health is a 1st-generation civil and political right, so only courts can enforce it",
+      "Nothing: the right to health only requires the state to refrain from harm",
+      "Health is a 2nd-generation redistributive right, so the state must also provide services, not only refrain from harm"
+    ],
+    "answer": "D",
+    "why": "The deck classes health as a 2nd-generation redistributive right with explicit obligations to act. Dr. Evans: not torturing you is a negative right; the state providing something, like education, is a positive right (HLTH 250-01 Final Review, Week 5; Module 5 Q&A, 00:16:27).",
+    "source": "canvas/files/text/17558874_HLTH 250-01 FINAL REVIEW.txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M05-11",
+    "module": "M05",
+    "concept": "AAAQ: accessibility",
+    "type": "mc",
+    "stem": "A district hospital is well staffed and treats patients with respect. But it is 60 km from most villages, few people know it offers free maternity care, and the bus costs a week's wages. Which AAAQ element is failing?",
+    "choices": [
+      "Acceptability, because the care is not culturally respectful",
+      "Accessibility, in its geographic, information and financial forms",
+      "Quality, because the care is below standard",
+      "Availability, because there are too few facilities and staff"
+    ],
+    "answer": "B",
+    "why": "AAAQ = availability, accessibility, acceptability, quality. Dr. Evans named the forms of accessibility: geographic, information and financial (HLTH 250-01 Final Review, Week 5; Module 5 Q&A, 00:17:56).",
+    "source": "transcripts/2026-09-24_Module-5_Thursday.md",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M05-12",
+    "module": "M05",
+    "concept": "Alma-Ata and UHC",
+    "type": "tf",
+    "stem": "True or false: Alma-Ata (1978) established health as a fundamental right, which lines up with the SDG target of Universal Health Coverage by 2030.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "A",
+    "why": "The deck: Alma-Ata (1978) established health as a fundamental right, aligning with the SDG target of UHC by 2030 (HLTH 250-01 Final Review, Week 5).",
+    "source": "canvas/files/text/17558874_HLTH 250-01 FINAL REVIEW.txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M05-13",
+    "module": "M05",
+    "concept": "enforcement tactics (matching)",
+    "type": "mc",
+    "stem": "Match each rights-enforcement tactic. 1) Information politics  2) Accountability politics  3) Leverage politics. a) UN treaty body reviews  b) raising awareness  c) economic carrots and sticks",
+    "choices": [
+      "1-c, 2-a, 3-b",
+      "1-b, 2-c, 3-a",
+      "1-b, 2-a, 3-c",
+      "1-a, 2-b, 3-c"
+    ],
+    "answer": "C",
+    "why": "Information politics raises awareness; accountability politics uses UN treaty body reviews; leverage politics uses economic carrots and sticks (HLTH 250-01 Final Review, Week 5).",
+    "source": "canvas/files/text/17558874_HLTH 250-01 FINAL REVIEW.txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M05-14",
+    "module": "M05",
+    "concept": "IPV as a rights violation",
+    "type": "mc",
+    "stem": "How does the review deck reframe intimate partner violence (IPV)?",
+    "choices": [
+      "As a systemic human rights violation, not only a private or clinical issue",
+      "As a cultural practice that rights frameworks should not address",
+      "As a private family matter outside state obligations",
+      "As a clinical injury best left to emergency medicine"
+    ],
+    "answer": "A",
+    "why": "The deck frames IPV as a systemic human rights violation rather than solely a private or clinical issue, and stresses survivor privacy and agency in tech-based aids like Brazil's safety decision aids (HLTH 250-01 Final Review, Week 5).",
+    "source": "canvas/files/text/17558874_HLTH 250-01 FINAL REVIEW.txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M05-15",
+    "module": "M05",
+    "concept": "guest: right to health and political will",
+    "type": "mc",
+    "stem": "A health minister says: \"We are a middle-income country, so the right to health does not really apply to us yet.\" Based on Dr. Evans' Q&A, what is the best reply?",
+    "choices": [
+      "Political will matters more than resources: activists in South Africa, a middle-income country, successfully sued the government for antiretrovirals under the constitution's right to health",
+      "She is right: the right to health binds only high-income countries",
+      "Rights can be pushed only through economic pressure, never through courts",
+      "She is right: the right to health means free care for everyone, which only rich countries can afford"
+    ],
+    "answer": "A",
+    "why": "Dr. Evans: the South Africa ARV case showed people could sue their government for the right to health, and \"the will is probably more important than the resources.\" Every country owes a minimum core (Module 5 Q&A, 00:13:31, 00:15:11, 00:18:42).",
+    "source": "transcripts/2026-09-24_Module-5_Thursday.md",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M05-16",
+    "module": "M05",
+    "concept": "guest: right to health is not just free care",
+    "type": "tf",
+    "stem": "True or false: Dr. Evans said the right to health simply means free health care for everyone, whatever a country can afford.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "B",
+    "why": "She called that a common mistake: international guidance sets criteria (AAAQ) and a minimum core that every country owes, whatever its finances (Module 5 Q&A, 00:17:25 to 00:18:42).",
+    "source": "transcripts/2026-09-24_Module-5_Thursday.md",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M05-17",
+    "module": "M05",
+    "concept": "guest: supporting IPV survivors",
+    "type": "mc",
+    "stem": "A patient tells a nurse about intimate partner violence. What did Dr. Evans say she wishes providers understood?",
+    "choices": [
+      "Providers should choose the safest plan and insist the survivor follow it",
+      "The first step is always to report the partner to police",
+      "Safety apps should replace the survivor's own judgment",
+      "Survivors are their own best judge of what they need to keep them safe"
+    ],
+    "answer": "D",
+    "why": "Dr. Evans: survivors \"are their own best judge of what they need to keep them safe\" (Module 5 Q&A, 00:21:31). The review deck stresses survivor privacy and agency.",
+    "source": "transcripts/2026-09-24_Module-5_Thursday.md",
+    "origin": "generated"
+  },
+  {
+    "id": "PQ-M06-01",
+    "module": "M06",
+    "concept": "sources of global health funding",
+    "type": "mc",
+    "stem": "Which of the following is the largest source of funding for global health initiatives?",
+    "choices": [
+      "Multilateral organizations like the World Bank",
+      "Bilateral aid from high-income countries",
+      "Private philanthropic organizations"
+    ],
+    "answer": "B",
+    "why": "Course quiz key: \"Bilateral aid from high-income countries\" (Module 6 Global Health Funding, Q1).",
+    "source": "canvas/quizzes/Module-6-global-health-funding.md",
+    "origin": "course-quiz"
+  },
+  {
+    "id": "PQ-M06-02",
+    "module": "M06",
+    "concept": "brain drain",
+    "type": "mc",
+    "stem": "The phenomenon of trained health staff moving from poor countries to rich ones is called:",
+    "choices": [
+      "Personnel management",
+      "A good opportunity",
+      "Brain drain",
+      "Resource allocation"
+    ],
+    "answer": "C",
+    "why": "Course quiz key: \"Brain drain\" (Module 6 Global Health Funding, Q2).",
+    "source": "canvas/quizzes/Module-6-global-health-funding.md",
+    "origin": "course-quiz"
+  },
+  {
+    "id": "PQ-M06-03",
+    "module": "M06",
+    "concept": "vertical vs horizontal programs",
+    "type": "tf",
+    "stem": "Most global health funding from donors is directed toward specific diseases (vertical programs) rather than strengthening entire health systems.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "A",
+    "why": "Course quiz key: \"True\" (Module 6 Global Health Funding, Q3).",
+    "source": "canvas/quizzes/Module-6-global-health-funding.md",
+    "origin": "course-quiz"
+  },
+  {
+    "id": "PQ-M06-04",
+    "module": "M06",
+    "concept": "fragmentation",
+    "type": "mc",
+    "stem": "Which of the following is a key challenge identified in global health financing?",
+    "choices": [
+      "Too much domestic investment in health in low-income countries",
+      "Over-reliance on long-term, flexible donor funding",
+      "Fragmentation and vertical programming that can weaken national health systems"
+    ],
+    "answer": "C",
+    "why": "Course quiz key: \"Fragmentation and vertical programming that can weaken national health systems\" (Module 6 Global Health Funding, Q4).",
+    "source": "canvas/quizzes/Module-6-global-health-funding.md",
+    "origin": "course-quiz"
+  },
+  {
+    "id": "PQ-M06-05",
+    "module": "M06",
+    "concept": "oral rehydration therapy",
+    "type": "tf",
+    "stem": "Global health donor spending as a proportion of all health spending is increasing.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "B",
+    "why": "Course quiz key: \"False\" (Module 6 Global Health Funding, Q5).",
+    "source": "canvas/quizzes/Module-6-global-health-funding.md",
+    "origin": "course-quiz"
+  },
+  {
+    "id": "PQ-M06-06",
+    "module": "M06",
+    "concept": "NGOs and the aid system",
+    "type": "mc",
+    "stem": "In the context of Mozambique, James Pfeiffer contends that the shift toward NGOs in global health over the past 20 years:",
+    "choices": [
+      "Was unique to Mozambique",
+      "Was based on the view that they can better reach communities, but has led to conflicts across NGO and public sectors",
+      "Was because donors wanted to give most of their funding directly to governments",
+      "Was politically motivated"
+    ],
+    "answer": "B",
+    "why": "Course quiz key: \"Was based on the view that they can better reach communities, but has led to conflicts across NGO and public sectors\" (Module 6 Global Health Funding, Q6).",
+    "source": "canvas/quizzes/Module-6-global-health-funding.md",
+    "origin": "course-quiz"
+  },
+  {
+    "id": "PQ-M06-07",
+    "module": "M06",
+    "concept": "equity vs equality",
+    "type": "mc",
+    "stem": "Two communities receive the same amount of health funding. One community has significantly higher poverty, disease burden, and barriers to healthcare access. Based on the themes of The Life Equation, which approach would be more equitable?",
+    "choices": [
+      "Provide additional resources to the community experiencing greater barriers and health needs.",
+      "Maintain equal funding because equal spending automatically produces fair outcomes.",
+      "Allocate funding according to population size without considering differences in health needs.",
+      "Reduce funding for both communities to encourage greater individual responsibility."
+    ],
+    "answer": "A",
+    "why": "Course quiz key: \"Provide additional resources to the community experiencing greater barriers and health needs.\" (Module 6 Global Health Funding, Q7).",
+    "source": "canvas/quizzes/Module-6-global-health-funding.md",
+    "origin": "course-quiz"
+  },
+  {
+    "id": "PQ-M06-08",
+    "module": "M06",
+    "concept": "out-of-pocket spending",
+    "type": "tf",
+    "stem": "Out-of-pocket spending by individuals remains a significant source of health financing in many low- and middle-income countries.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "A",
+    "why": "Course quiz key: \"True\" (Module 6 Global Health Funding, Q8).",
+    "source": "canvas/quizzes/Module-6-global-health-funding.md",
+    "origin": "course-quiz"
+  },
+  {
+    "id": "PQ-M06-09",
+    "module": "M06",
+    "concept": "multilateral financing",
+    "type": "mc",
+    "stem": "The Global Fund to Fight AIDS, Tuberculosis and Malaria is best described as:",
+    "choices": [
+      "A for-profit health insurance initiative",
+      "A bilateral aid program",
+      "A private philanthropic organization",
+      "A multilateral financing mechanism pooling resources from governments, private sector, and civil society"
+    ],
+    "answer": "D",
+    "why": "Course quiz key: \"A multilateral financing mechanism pooling resources from governments, private sector, and civil society\" (Module 6 Global Health Funding, Q9).",
+    "source": "canvas/quizzes/Module-6-global-health-funding.md",
+    "origin": "course-quiz"
+  },
+  {
+    "id": "PQ-M06-10",
+    "module": "M06",
+    "concept": "sustainability of donor funding",
+    "type": "mc",
+    "stem": "Which of the following represents a major concern about the sustainability of donor funding in global health?",
+    "choices": [
+      "Donor priorities may shift over time, leaving programs underfunded.",
+      "Recipient countries often have excess reserves to replace donor funds.",
+      "Most donor funding automatically increases with inflation."
+    ],
+    "answer": "A",
+    "why": "Course quiz key: \"Donor priorities may shift over time, leaving programs underfunded.\" (Module 6 Global Health Funding, Q10).",
+    "source": "canvas/quizzes/Module-6-global-health-funding.md",
+    "origin": "course-quiz"
+  },
+  {
+    "id": "G-M06-01",
+    "module": "M06",
+    "concept": "definition of global health financing",
+    "type": "mc",
+    "stem": "WHO defines global health financing as:",
+    "choices": [
+      "The annual budget of a single Ministry of Health",
+      "Donations from rich countries to poor countries for disease campaigns",
+      "The collection, allocation and use of financial resources for health improvement across countries and populations",
+      "The money patients pay out of pocket at the point of care"
+    ],
+    "answer": "C",
+    "why": "Global health financing is the collection, allocation and use of financial resources for health improvement across countries and populations (Module 6 review, citing WHO).",
+    "source": "canvas/files/text/17558890_Module 6 Final Exam Review Global Health Finance (Binta).txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M06-02",
+    "module": "M06",
+    "concept": "equity vs equality",
+    "type": "mc",
+    "stem": "A ministry gives every district the same budget per person, regardless of disease burden or poverty. This is:",
+    "choices": [
+      "Equality",
+      "A vertical approach",
+      "A horizontal approach",
+      "Equity"
+    ],
+    "answer": "A",
+    "why": "Equality gives the same resources to everyone regardless of circumstances; equity distributes resources by need, barriers and disadvantage (Module 6 review).",
+    "source": "canvas/files/text/17558890_Module 6 Final Exam Review Global Health Finance (Binta).txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M06-03",
+    "module": "M06",
+    "concept": "equity vs equality",
+    "type": "tf",
+    "stem": "True or false: equity means giving everyone the same resources regardless of their circumstances.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "B",
+    "why": "That is equality. Equity distributes resources according to differences in health needs, barriers and existing disadvantages (Module 6 review).",
+    "source": "canvas/files/text/17558890_Module 6 Final Exam Review Global Health Finance (Binta).txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M06-04",
+    "module": "M06",
+    "concept": "vertical approach",
+    "type": "mc",
+    "stem": "A donor funds an HIV treatment campaign with its own staff, supply chain and reporting. It shows fast, measurable results. This is a:",
+    "choices": [
+      "Equity-based allocation",
+      "Shared delivery infrastructure",
+      "Horizontal approach",
+      "Vertical approach"
+    ],
+    "answer": "D",
+    "why": "Vertical approaches target specific diseases, often produce measurable short-term results, and can create parallel systems; example: an HIV treatment campaign (Module 6 review).",
+    "source": "canvas/files/text/17558890_Module 6 Final Exam Review Global Health Finance (Binta).txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M06-05",
+    "module": "M06",
+    "concept": "horizontal approach",
+    "type": "mc",
+    "stem": "Which statement describes a horizontal approach to health financing?",
+    "choices": [
+      "It builds a parallel system beside the public one",
+      "It targets one disease and shows quick measurable results",
+      "It lets donors pick a new disease priority each funding cycle",
+      "It addresses broad health needs and builds long-term system capacity, such as strengthening primary care facilities"
+    ],
+    "answer": "D",
+    "why": "Horizontal approaches address broad needs, support long-term system capacity and integrated service delivery; example: strengthening primary care (Module 6 review).",
+    "source": "canvas/files/text/17558890_Module 6 Final Exam Review Global Health Finance (Binta).txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M06-06",
+    "module": "M06",
+    "concept": "who holds power",
+    "type": "mc",
+    "stem": "A foundation will fund only polio vaccination, though the ministry's top need is maternal care. The ministry accepts and runs the polio program, and villages live with the gap in maternal care. Per the Module 6 deck, who set the priority?",
+    "choices": [
+      "Local communities",
+      "The WHO's International Health Regulations",
+      "Governments and implementing organizations",
+      "Donors and funding institutions"
+    ],
+    "answer": "D",
+    "why": "Who holds power: donors determine funding priorities; governments and implementers develop and administer programs; local communities experience the effects (Module 6 review).",
+    "source": "canvas/files/text/17558890_Module 6 Final Exam Review Global Health Finance (Binta).txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M06-07",
+    "module": "M06",
+    "concept": "LIC vs HIC financing",
+    "type": "mc",
+    "stem": "Compared with high-income countries, low-income countries have:",
+    "choices": [
+      "Greater reliance on external development assistance and higher out-of-pocket household spending",
+      "Greater capacity to finance health services domestically",
+      "A minimal role for external development assistance",
+      "Health systems that rely mainly on domestic government financing and insurance"
+    ],
+    "answer": "A",
+    "why": "LICs rely more on external assistance, have higher out-of-pocket spending and fewer domestic resources; the distractors describe HICs (Module 6 review).",
+    "source": "canvas/files/text/17558890_Module 6 Final Exam Review Global Health Finance (Binta).txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M06-08",
+    "module": "M06",
+    "concept": "limits: donor dependence",
+    "type": "mc",
+    "stem": "When a donor ended its malaria grant, the district's bed-net distribution stopped within months. Which limitation of current funding is this?",
+    "choices": [
+      "Fragmentation",
+      "Donor dependence",
+      "Equality-based allocation",
+      "Horizontal programming"
+    ],
+    "answer": "B",
+    "why": "Donor dependence: programs become vulnerable when external funding decreases or ends (Module 6 review).",
+    "source": "canvas/files/text/17558890_Module 6 Final Exam Review Global Health Finance (Binta).txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M06-09",
+    "module": "M06",
+    "concept": "limits: fragmentation",
+    "type": "mc",
+    "stem": "A Ministry of Health must file six different reports for six donors, each with its own indicators and funding stream. Which limitation is this?",
+    "choices": [
+      "Equity",
+      "Sustainability of domestic financing",
+      "Donor dependence",
+      "Fragmentation"
+    ],
+    "answer": "D",
+    "why": "Fragmentation: multiple donors and programs create separate reporting systems, priorities and funding streams (Module 6 review).",
+    "source": "canvas/files/text/17558890_Module 6 Final Exam Review Global Health Finance (Binta).txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M06-10",
+    "module": "M06",
+    "concept": "LMIC perspective on power",
+    "type": "tf",
+    "stem": "True or false: the Module 6 review warns that heavy reliance on external funding can create power imbalances when outside funders strongly influence how resources are used.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "A",
+    "why": "The LMIC perspective on the limitations slide says exactly this (Module 6 review).",
+    "source": "canvas/files/text/17558890_Module 6 Final Exam Review Global Health Finance (Binta).txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M06-11",
+    "module": "M06",
+    "concept": "guest: domestic financing as the core",
+    "type": "mc",
+    "stem": "A country's HIV program is 90% funded by one foreign donor, which suddenly cuts its aid. What lasting lesson did Dr. McFarland draw?",
+    "choices": [
+      "Switch from horizontal to vertical funding",
+      "Find a second foreign donor to replace the first",
+      "Replace donor money with higher out-of-pocket fees",
+      "Domestic financing has to be the core of a country's health financing; a country cannot rely on external financing"
+    ],
+    "answer": "D",
+    "why": "Dr. McFarland: \"domestic financing has to be the core of health financing in a particular country. A country cannot rely upon external financing\" (Module 6 Q&A, 00:26:09). Links to donor dependence and sustainability on the Module 6 deck.",
+    "source": "transcripts/2026-10-01_Module-6_Thursday.md",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M06-12",
+    "module": "M06",
+    "concept": "guest: efficiency vs effectiveness",
+    "type": "tf",
+    "stem": "True or false: Dr. McFarland said efficiency and effectiveness mean the same thing in health financing.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "B",
+    "why": "She said \"efficiency and effectiveness are not the same thing\" (Module 6 Q&A, 00:28:54).",
+    "source": "transcripts/2026-10-01_Module-6_Thursday.md",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M06-13",
+    "module": "M06",
+    "concept": "guest: river blindness elimination",
+    "type": "mc",
+    "stem": "Dr. McFarland said the goal for river blindness is now elimination, not eradication. What did that change require?",
+    "choices": [
+      "Switching to a new vaccine",
+      "Stopping mass drug distribution",
+      "Giving the same drugs more often: twice a year, and four times a year in Uganda and a few other countries",
+      "Treating only adults with symptoms"
+    ],
+    "answer": "C",
+    "why": "\"Elimination, not eradication... the same drugs just given more times per year\" (Module 6 Q&A, 00:07:37).",
+    "source": "transcripts/2026-10-01_Module-6_Thursday.md",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M06-14",
+    "module": "M06",
+    "concept": "guest: faith-based organizations",
+    "type": "mc",
+    "stem": "A ministry wants to reach rural people its own clinics miss. Which partners did Dr. McFarland call critical for this?",
+    "choices": [
+      "For-profit insurers",
+      "Foreign military medical units",
+      "Faith-based organizations",
+      "Pharmaceutical sales teams"
+    ],
+    "answer": "C",
+    "why": "Asked what religious or community organizations can do to reach people health systems miss, she said \"faith-based organizations are critical\" (Module 6 Q&A, 00:00:58 to 00:01:34).",
+    "source": "transcripts/2026-10-01_Module-6_Thursday.md",
+    "origin": "generated"
+  },
+  {
+    "id": "PQ-M07-01",
+    "module": "M07",
+    "concept": "morals vs ethics",
+    "type": "tf",
+    "stem": "Ethics and morals are not the same thing.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "A",
+    "why": "Course quiz key: \"True\" (Module 7 Global Health Ethics, Q1).",
+    "source": "canvas/quizzes/Module-7-global-health-ethics.md",
+    "origin": "course-quiz"
+  },
+  {
+    "id": "PQ-M07-02",
+    "module": "M07",
+    "concept": "history of research ethics",
+    "type": "tf",
+    "stem": "Like human rights, the beginnings of biomedical research ethics emerged following the atrocities of World War II.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "A",
+    "why": "Course quiz key: \"True\" (Module 7 Global Health Ethics, Q2).",
+    "source": "canvas/quizzes/Module-7-global-health-ethics.md",
+    "origin": "course-quiz"
+  },
+  {
+    "id": "PQ-M07-03",
+    "module": "M07",
+    "concept": "respect for persons",
+    "type": "mc",
+    "stem": "The principle of respect for persons means:",
+    "choices": [
+      "Do no harm - Protect the participant’s well-being",
+      "Choices of autonomous individuals should be respected",
+      "Risks and benefits of research must be distributed equitably"
+    ],
+    "answer": "B",
+    "why": "Course quiz key: \"Choices of autonomous individuals should be respected\" (Module 7 Global Health Ethics, Q3).",
+    "source": "canvas/quizzes/Module-7-global-health-ethics.md",
+    "origin": "course-quiz"
+  },
+  {
+    "id": "PQ-M07-04",
+    "module": "M07",
+    "concept": "justice principle",
+    "type": "mc",
+    "stem": "The principle of justice means:",
+    "choices": [
+      "Do no harm - Protect the participant’s well-being",
+      "Risks and benefits of research must be distributed equitably",
+      "Choices of autonomous individuals should be respected"
+    ],
+    "answer": "B",
+    "why": "Course quiz key: \"Risks and benefits of research must be distributed equitably\" (Module 7 Global Health Ethics, Q4).",
+    "source": "canvas/quizzes/Module-7-global-health-ethics.md",
+    "origin": "course-quiz"
+  },
+  {
+    "id": "PQ-M07-05",
+    "module": "M07",
+    "concept": "research ethics review",
+    "type": "mc",
+    "stem": "Global health research should be approved by which of the following:",
+    "choices": [
+      "Individual research participants",
+      "Local review board",
+      "All of these",
+      "Foreign institutional review board",
+      "Local government"
+    ],
+    "answer": "C",
+    "why": "Course quiz key: \"All of these\" (Module 7 Global Health Ethics, Q5).",
+    "source": "canvas/quizzes/Module-7-global-health-ethics.md",
+    "origin": "course-quiz"
+  },
+  {
+    "id": "PQ-M07-06",
+    "module": "M07",
+    "concept": "ethics in practice",
+    "type": "tf",
+    "stem": "Our global health ethical principles mean that there is a clear set of ethical guidelines for every challenge that may be encountered in every global health field setting.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "B",
+    "why": "Course quiz key: \"False\" (Module 7 Global Health Ethics, Q6).",
+    "source": "canvas/quizzes/Module-7-global-health-ethics.md",
+    "origin": "course-quiz"
+  },
+  {
+    "id": "PQ-M07-07",
+    "module": "M07",
+    "concept": "structural violence",
+    "type": "tf",
+    "stem": "Structural violence refers to building social systems and structures that promote equality.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "B",
+    "why": "Course quiz key: \"False\" (Module 7 Global Health Ethics, Q7).",
+    "source": "canvas/quizzes/Module-7-global-health-ethics.md",
+    "origin": "course-quiz"
+  },
+  {
+    "id": "PQ-M07-08",
+    "module": "M07",
+    "concept": "beneficence",
+    "type": "mc",
+    "stem": "The principle of beneficence refers to",
+    "choices": [
+      "Researchers should maximize potential benefits and minimize potential harms.",
+      "Participants must give informed consent before taking part.",
+      "Researchers must avoid causing harm to participants.",
+      "Researchers should treat all participants equally regardless of background."
+    ],
+    "answer": "A",
+    "why": "Course quiz key: \"Researchers should maximize potential benefits and minimize potential harms.\" (Module 7 Global Health Ethics, Q8).",
+    "source": "canvas/quizzes/Module-7-global-health-ethics.md",
+    "origin": "course-quiz"
+  },
+  {
+    "id": "PQ-M07-09",
+    "module": "M07",
+    "concept": "power in global health research",
+    "type": "mc",
+    "stem": "Which of the following would be considered an ethical concern in global health research?",
+    "choices": [
+      "Using local knowledge to design interventions.",
+      "Building strong community partnerships.",
+      "Conducting research without considering power imbalances or cultural contexts.",
+      "Obtaining approval from both local and international review boards."
+    ],
+    "answer": "C",
+    "why": "Course quiz key: \"Conducting research without considering power imbalances or cultural contexts.\" (Module 7 Global Health Ethics, Q9).",
+    "source": "canvas/quizzes/Module-7-global-health-ethics.md",
+    "origin": "course-quiz"
+  },
+  {
+    "id": "PQ-M07-10",
+    "module": "M07",
+    "concept": "data and benefit sharing",
+    "type": "tf",
+    "stem": "There should be laws to regulate the sharing of data, patents, and lifesaving medicines.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "A",
+    "why": "Course quiz key: \"True\" (Module 7 Global Health Ethics, Q10).",
+    "source": "canvas/quizzes/Module-7-global-health-ethics.md",
+    "origin": "course-quiz"
+  },
+  {
+    "id": "G-M07-01",
+    "module": "M07",
+    "concept": "morals vs ethics",
+    "type": "mc",
+    "stem": "A researcher personally believes paying participants is wrong. Her university's research code says fair payment is allowed. In the deck's terms, her belief is a ___ and the code is ___.",
+    "choices": [
+      "ethical standard; a moral",
+      "moral; a human right",
+      "moral; an ethical standard",
+      "human right; a moral"
+    ],
+    "answer": "C",
+    "why": "Morals: individual or cultural beliefs about right and wrong. Ethics: principles and standards used to guide behavior and decisions (Final review, Cecily, Module 7).",
+    "source": "canvas/files/text/17557110_Final Exam Review HLTH 250, Cecily, Fall 2026 (1).txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M07-02",
+    "module": "M07",
+    "concept": "history of research ethics",
+    "type": "mc",
+    "stem": "Which order of research-ethics milestones is correct?",
+    "choices": [
+      "Nuremberg Code (1947), Belmont Report (1964), Declaration of Helsinki (1979)",
+      "Belmont Report (1947), Nuremberg Code (1964), Declaration of Helsinki (1979)",
+      "Nuremberg Code (1947), Declaration of Helsinki (1964), Belmont Report (1979)",
+      "Declaration of Helsinki (1947), Nuremberg Code (1964), Belmont Report (1979)"
+    ],
+    "answer": "C",
+    "why": "After WWII experiments: Nuremberg Code 1947, Declaration of Helsinki 1964, Belmont Report 1979 (Final review, Cecily, Module 7).",
+    "source": "canvas/files/text/17557110_Final Exam Review HLTH 250, Cecily, Fall 2026 (1).txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M07-03",
+    "module": "M07",
+    "concept": "Belmont principles",
+    "type": "mc",
+    "stem": "The three core principles of research ethics from the Belmont Report are:",
+    "choices": [
+      "Equity, efficiency and effectiveness",
+      "Respect for persons, beneficence and justice",
+      "Autonomy, confidentiality and compensation",
+      "Consent, privacy and data sharing"
+    ],
+    "answer": "B",
+    "why": "Respect for persons, beneficence and justice emerged from the Belmont Report (Final review, Cecily, Module 7).",
+    "source": "canvas/files/text/17557110_Final Exam Review HLTH 250, Cecily, Fall 2026 (1).txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M07-04",
+    "module": "M07",
+    "concept": "justice principle",
+    "type": "mc",
+    "stem": "A drug trial enrolls only poor patients in a low-income country, who carry the risks, while the drug will be sold mostly in rich countries. Which principle is most directly violated?",
+    "choices": [
+      "Justice",
+      "Respect for persons",
+      "Beneficence",
+      "Medical pluralism"
+    ],
+    "answer": "A",
+    "why": "Justice means distributing the risks and benefits of research equitably (Final review, Cecily, Module 7).",
+    "source": "canvas/files/text/17557110_Final Exam Review HLTH 250, Cecily, Fall 2026 (1).txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M07-05",
+    "module": "M07",
+    "concept": "respect for persons",
+    "type": "mc",
+    "stem": "Researchers make sure each participant understands the study and freely chooses whether to join. Which principle does this protect?",
+    "choices": [
+      "Respect for persons",
+      "Beneficence",
+      "Structural violence",
+      "Justice"
+    ],
+    "answer": "A",
+    "why": "Respect for persons: respect individual autonomy and informed decision-making (Final review, Cecily, Module 7).",
+    "source": "canvas/files/text/17557110_Final Exam Review HLTH 250, Cecily, Fall 2026 (1).txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M07-06",
+    "module": "M07",
+    "concept": "beneficence",
+    "type": "tf",
+    "stem": "True or false: beneficence means distributing the risks and benefits of research equitably.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "B",
+    "why": "That is justice. Beneficence means maximizing potential benefits and minimizing potential harms (Final review, Cecily, Module 7).",
+    "source": "canvas/files/text/17557110_Final Exam Review HLTH 250, Cecily, Fall 2026 (1).txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M07-07",
+    "module": "M07",
+    "concept": "structural violence",
+    "type": "mc",
+    "stem": "Which is the review deck's definition of structural violence?",
+    "choices": [
+      "Harm caused by a single clinician's error",
+      "Social, economic, political and cultural systems that prevent people from meeting basic needs and reaching their full potential",
+      "Physical violence between individuals in a community",
+      "Building social systems that promote equality"
+    ],
+    "answer": "B",
+    "why": "Structural violence: social, economic, political and cultural systems that prevent individuals or populations from meeting basic needs and reaching their potential; examples include poverty, racism and limited care access (Final review, Cecily, Module 7).",
+    "source": "canvas/files/text/17557110_Final Exam Review HLTH 250, Cecily, Fall 2026 (1).txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M07-08",
+    "module": "M07",
+    "concept": "distal intervention",
+    "type": "mc",
+    "stem": "According to the review deck, which is a DISTAL intervention?",
+    "choices": [
+      "Giving nutritional supplements",
+      "Providing therapeutic feeding to a malnourished child",
+      "Improving access to clean water, sanitation and healthcare infrastructure",
+      "Treating a child's infection"
+    ],
+    "answer": "C",
+    "why": "Distal interventions address underlying and basic causes (water, sanitation, infrastructure, social support, inequality); proximal ones address direct causes like treatment and supplementation (Final review, Cecily, Module 7).",
+    "source": "canvas/files/text/17557110_Final Exam Review HLTH 250, Cecily, Fall 2026 (1).txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M07-09",
+    "module": "M07",
+    "concept": "proximal intervention",
+    "type": "mc",
+    "stem": "A clinic gives a child with malnutrition supplements and treats her infections. In the deck's terms this is a:",
+    "choices": [
+      "Proximal intervention",
+      "Leverage politics intervention",
+      "Structural intervention on basic causes",
+      "Distal intervention"
+    ],
+    "answer": "A",
+    "why": "Proximal interventions address immediate health needs: nutrition access, treating childhood illnesses, supplementation and therapeutic feeding (Final review, Cecily, Module 7).",
+    "source": "canvas/files/text/17557110_Final Exam Review HLTH 250, Cecily, Fall 2026 (1).txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M07-10",
+    "module": "M07",
+    "concept": "Haiti and Rwanda case",
+    "type": "mc",
+    "stem": "In the deck's rural Haiti and Rwanda example, what approach addressed structural barriers?",
+    "choices": [
+      "Treating infections in clinic without addressing living conditions",
+      "Expanding private insurance for urban workers",
+      "Building one large tertiary hospital in the capital",
+      "Community-based, home-based care by community health workers, plus help with transport, nutrition, sanitation and medicines"
+    ],
+    "answer": "D",
+    "why": "Haiti and Rwanda: community-based care, home-based care and CHWs, addressing transportation, nutrition, sanitation and medication access (Final review, Cecily, Module 7).",
+    "source": "canvas/files/text/17557110_Final Exam Review HLTH 250, Cecily, Fall 2026 (1).txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M07-11",
+    "module": "M07",
+    "concept": "Baltimore case",
+    "type": "mc",
+    "stem": "In the deck's Baltimore example, what contributed to unequal HIV/AIDS outcomes?",
+    "choices": [
+      "Medical pluralism among patients",
+      "Too few community health workers in rural villages",
+      "Lack of roads and electricity",
+      "Racism, poverty and lack of insurance"
+    ],
+    "answer": "D",
+    "why": "Baltimore: disparities in HIV/AIDS treatment and access to medicines and preventive care; racism, poverty and lack of insurance drove unequal outcomes (Final review, Cecily, Module 7).",
+    "source": "canvas/files/text/17557110_Final Exam Review HLTH 250, Cecily, Fall 2026 (1).txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M07-12",
+    "module": "M07",
+    "concept": "equitable research",
+    "type": "mc",
+    "stem": "Which step moves global health research toward equity, per the review deck?",
+    "choices": [
+      "Running studies without local review to save time",
+      "Sharing findings only in high-income journals",
+      "Community participation with both local and international research oversight",
+      "Keeping data and patents with the sponsoring institution"
+    ],
+    "answer": "C",
+    "why": "Moving toward equitable research: community participation, local and international oversight, respect for cultural context, equitable access to findings and benefits, responsible sharing of data, patents and medicines (Final review, Cecily, Module 7).",
+    "source": "canvas/files/text/17557110_Final Exam Review HLTH 250, Cecily, Fall 2026 (1).txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M07-16",
+    "module": "M07",
+    "concept": "history of research ethics",
+    "type": "mc",
+    "stem": "Fill in the blank: the Belmont Report, source of respect for persons, beneficence and justice, was published in ___.",
+    "choices": [
+      "1979",
+      "1978",
+      "1964",
+      "1947"
+    ],
+    "answer": "A",
+    "why": "Nuremberg Code 1947, Declaration of Helsinki 1964, Belmont Report 1979. (1978 is Alma-Ata, a Module 5 date.) (Final review, Cecily, Module 7).",
+    "source": "canvas/files/text/17557110_Final Exam Review HLTH 250, Cecily, Fall 2026 (1).txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M07-17",
+    "module": "M07",
+    "concept": "guest: the equality trap",
+    "type": "mc",
+    "stem": "A program gives each of five districts the same number of vaccine doses, though one district has twice the cases. What would Dr. Lavery call this?",
+    "choices": [
+      "Equity done right, since every district is treated the same",
+      "Respect for persons in action",
+      "The equality trap: equity is a logic for prioritization, so resources should follow need",
+      "Beneficence in action"
+    ],
+    "answer": "C",
+    "why": "Dr. Lavery: people focused on equality, \"we call it the equality trap,\" and missed that \"equity is actually a logic for prioritization\" (Module 7 Q&A, 00:13:15, 00:13:22).",
+    "source": "transcripts/2026-10-08_Module-7_Thursday.md",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M07-18",
+    "module": "M07",
+    "concept": "guest: benefit sharing",
+    "type": "mc",
+    "stem": "Indonesia stopped sharing flu virus samples, saying: \"Every year we give you samples, and every year we're the very last country to get vaccine.\" Which ethical problem does this show?",
+    "choices": [
+      "An unfair distribution of benefits: the country that supplied samples did not share fairly in the vaccine",
+      "A failure of research surveillance",
+      "A lack of individual informed consent",
+      "Too much community participation in research"
+    ],
+    "answer": "A",
+    "why": "Dr. Lavery defines one form of exploitation as an unfair distribution of benefits; the Indonesia case is his example (Module 7 Q&A, 00:06:53, 00:16:40). The deck calls for equitable access to research benefits.",
+    "source": "transcripts/2026-10-08_Module-7_Thursday.md",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M07-19",
+    "module": "M07",
+    "concept": "guest: acceptable to whom?",
+    "type": "mc",
+    "stem": "A trial sponsor says a cheaper study design is \"ethically acceptable.\" Following Dr. Lavery, what is the first question to ask?",
+    "choices": [
+      "Has it been done before in a high-income country?",
+      "Acceptable to whom?",
+      "Is it cheaper than the alternative?",
+      "Will the results be published quickly?"
+    ],
+    "answer": "B",
+    "why": "Dr. Lavery: \"The question is, to whom... Ethically acceptable to whom\" (Module 7 Q&A, 00:16:54 to 00:17:02).",
+    "source": "transcripts/2026-10-08_Module-7_Thursday.md",
+    "origin": "generated"
+  },
+  {
+    "id": "PQ-M08-01",
+    "module": "M08",
+    "concept": "WASH definition",
+    "type": "mc",
+    "stem": "What does WASH stand for?",
+    "choices": [
+      "Water, Sanitation, and Hygiene",
+      "Water, Agriculture, Shelter, and Health",
+      "Waste, Air, Sanitation, and Housing",
+      "Wellness, Access, Safety, and Health"
+    ],
+    "answer": "A",
+    "why": "Course quiz key: \"Water, Sanitation, and Hygiene\" (Module 8 WASH Strategies, Q1).",
+    "source": "canvas/quizzes/Module-8-wash-strategies.md",
+    "origin": "course-quiz"
+  },
+  {
+    "id": "PQ-M08-03",
+    "module": "M08",
+    "concept": "oral rehydration therapy",
+    "type": "mc",
+    "stem": "What is the main purpose of oral rehydration therapy (ORT)?",
+    "choices": [
+      "To eliminate all causes of diarrhea",
+      "To replace fluids and electrolytes lost during diarrhea",
+      "To prevent every future episode of diarrhea",
+      "To replace all calories lost during illness"
+    ],
+    "answer": "B",
+    "why": "Course quiz key: \"To replace fluids and electrolytes lost during diarrhea\" (Module 8 WASH Strategies, Q3).",
+    "source": "canvas/quizzes/Module-8-wash-strategies.md",
+    "origin": "course-quiz"
+  },
+  {
+    "id": "PQ-M08-04",
+    "module": "M08",
+    "concept": "water quality vs access",
+    "type": "tf",
+    "stem": "Having access to an improved water source always means the water is treated and safe to drink?",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "B",
+    "why": "Course quiz key: \"False\" (Module 8 WASH Strategies, Q4).",
+    "source": "canvas/quizzes/Module-8-wash-strategies.md",
+    "origin": "course-quiz"
+  },
+  {
+    "id": "PQ-M08-05",
+    "module": "M08",
+    "concept": "oral rehydration therapy",
+    "type": "mc",
+    "stem": "According to the ORT and water politics lecture, why were local community health promoters important in Guatemala?",
+    "choices": [
+      "They replaced all local healthcare services",
+      "They helped share health information through trusted community relationships",
+      "They ensured every family received zinc",
+      "They eliminated all barriers to clean water"
+    ],
+    "answer": "B",
+    "why": "Course quiz key: \"They helped share health information through trusted community relationships\" (Module 8 WASH Strategies, Q5).",
+    "source": "canvas/quizzes/Module-8-wash-strategies.md",
+    "origin": "course-quiz"
+  },
+  {
+    "id": "PQ-M08-06",
+    "module": "M08",
+    "concept": "Guatemala WASH case",
+    "type": "tf",
+    "stem": "In the Guatemala case study, zinc was sometimes unavailable at local health facilities because of supply problems, making it difficult for children with diarrhea to receive the recommended treatment.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "A",
+    "why": "Zinc was part of the recommended treatment for childhood diarrhea, but supply shortages meant it was not always available locally. Zinc was part of the recommended treatment for childhood diarrhea, but supply shortages meant it was not always available locally. Zinc was part of the recommended treatment for childhood diarrhea, but supply shortages meant it was not always available locally.",
+    "source": "canvas/quizzes/Module-8-wash-strategies.md",
+    "origin": "course-quiz"
+  },
+  {
+    "id": "PQ-M08-07",
+    "module": "M08",
+    "concept": "One Health",
+    "type": "mc",
+    "stem": "What does the One Health approach recognize?",
+    "choices": [
+      "Only infectious diseases require collaboration",
+      "The health of people, animals, plants, and their shared environment is interconnected",
+      "Human health is separate from environmental health",
+      "Environmental health matters only in rural communities"
+    ],
+    "answer": "B",
+    "why": "Course quiz key: \"The health of people, animals, plants, and their shared environment is interconnected\" (Module 8 WASH Strategies, Q7).",
+    "source": "canvas/quizzes/Module-8-wash-strategies.md",
+    "origin": "course-quiz"
+  },
+  {
+    "id": "PQ-M08-08",
+    "module": "M08",
+    "concept": "counterfactual simulation",
+    "type": "mc",
+    "stem": "In the Brouwer et al. article, what was the purpose of using a counterfactual simulation approach?",
+    "choices": [
+      "To explore how different conditions may affect intervention effectiveness and generalizability",
+      "To measure only the cost of water infrastructure",
+      "To demonstrate that one WASH intervention works identically everywhere",
+      "To replace all community-based health programs"
+    ],
+    "answer": "A",
+    "why": "Course quiz key: \"To explore how different conditions may affect intervention effectiveness and generalizability\" (Module 8 WASH Strategies, Q8).",
+    "source": "canvas/quizzes/Module-8-wash-strategies.md",
+    "origin": "course-quiz"
+  },
+  {
+    "id": "PQ-M08-09",
+    "module": "M08",
+    "concept": "broader effects of poor WASH",
+    "type": "tf",
+    "stem": "Water insecurity can affect more than physical health; it can also impact mental well-being, personal dignity, and people’s daily live",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "A",
+    "why": "Water insecurity can affect people’s physical and mental well-being, as well as their dignity and everyday activities. Water insecurity can affect people’s physical and mental well-being, as well as their dignity and everyday activities. Water insecurity can affect people’s physical and mental well-being, as well as their dignity and everyday activities.",
+    "source": "canvas/quizzes/Module-8-wash-strategies.md",
+    "origin": "course-quiz"
+  },
+  {
+    "id": "PQ-M08-10",
+    "module": "M08",
+    "concept": "Guatemala WASH case",
+    "type": "mc",
+    "stem": "Which approach best reflects the lessons from the Guatemala community health project?",
+    "choices": [
+      "Use identical materials everywhere, regardless of local context",
+      "Focus only on individual behavior and ignore supply systems",
+      "Combine locally adapted education with attention to structural barriers and community participation",
+      "Assume mobile technology will solve health system problems by itself"
+    ],
+    "answer": "C",
+    "why": "Course quiz key: \"Combine locally adapted education with attention to structural barriers and community participation\" (Module 8 WASH Strategies, Q10).",
+    "source": "canvas/quizzes/Module-8-wash-strategies.md",
+    "origin": "course-quiz"
+  },
+  {
+    "id": "G-M08-01",
+    "module": "M08",
+    "concept": "water quality vs quantity",
+    "type": "mc",
+    "stem": "A camp's water is clean, but each family gets only enough to drink, with none left for washing or cooking. Which part of water safety is failing?",
+    "choices": [
+      "Oral rehydration therapy",
+      "Water quality",
+      "The sanitation barrier",
+      "Water quantity"
+    ],
+    "answer": "D",
+    "why": "Water quality is preventing exposure to pathogens; water quantity is enough volume for drinking, cooking, hygiene and daily tasks (HLTH 250-01 Final Review, Week 8).",
+    "source": "canvas/files/text/17558874_HLTH 250-01 FINAL REVIEW.txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M08-02",
+    "module": "M08",
+    "concept": "F-diagram",
+    "type": "mc",
+    "stem": "Which sequence matches the F-diagram on the review slide?",
+    "choices": [
+      "Feces, then water, soil, flies and fingers, then food, then the host",
+      "Feces, then the host, then water and soil, then food",
+      "Water, then feces, then food, then flies and fingers",
+      "Food, then fingers and flies, then feces, then the host"
+    ],
+    "answer": "A",
+    "why": "F-diagram: Feces to Water, Soil, Flies, Fingers to Food to Host (HLTH 250-01 Final Review, Week 8).",
+    "source": "canvas/files/text/17558874_HLTH 250-01 FINAL REVIEW.txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M08-03",
+    "module": "M08",
+    "concept": "sanitation barrier",
+    "type": "mc",
+    "stem": "Building latrines that safely contain human waste at the source is which barrier on the F-diagram?",
+    "choices": [
+      "Hygiene barrier",
+      "Sanitation barrier",
+      "Oral rehydration therapy",
+      "Water quality barrier"
+    ],
+    "answer": "B",
+    "why": "Sanitation barriers contain human waste safely at the source; water quality barriers treat contaminated water; hygiene barriers are handwashing and food protection (HLTH 250-01 Final Review, Week 8).",
+    "source": "canvas/files/text/17558874_HLTH 250-01 FINAL REVIEW.txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M08-04",
+    "module": "M08",
+    "concept": "hygiene barrier",
+    "type": "mc",
+    "stem": "Handwashing with soap before preparing food blocks transmission at which barrier?",
+    "choices": [
+      "Hygiene barrier",
+      "Water quality barrier",
+      "Water quantity barrier",
+      "Sanitation barrier"
+    ],
+    "answer": "A",
+    "why": "Hygiene barrier: handwashing and food protection stop contact transmission (HLTH 250-01 Final Review, Week 8).",
+    "source": "canvas/files/text/17558874_HLTH 250-01 FINAL REVIEW.txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M08-05",
+    "module": "M08",
+    "concept": "ORT",
+    "type": "mc",
+    "stem": "After a flood, a 2-year-old has watery diarrhea and is dehydrated. Which treatment does the review deck name as the primary solution?",
+    "choices": [
+      "Chlorinating the household's water after the child is sick",
+      "Oral rehydration therapy, to restore lost fluids and electrolytes",
+      "Antibiotics for every case of diarrhea",
+      "Installing piped water in the home"
+    ],
+    "answer": "B",
+    "why": "Health risk: diarrhea, dehydration, fluid and electrolyte loss, stunting. Primary solution: ORT restores lost fluids and electrolytes (HLTH 250-01 Final Review, Week 8).",
+    "source": "canvas/files/text/17558874_HLTH 250-01 FINAL REVIEW.txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M08-06",
+    "module": "M08",
+    "concept": "household recontamination",
+    "type": "mc",
+    "stem": "Water leaves the treatment plant safe, but children still get diarrhea from the water stored in jerry cans at home. This is:",
+    "choices": [
+      "Household recontamination",
+      "A climate disruption",
+      "A water quantity problem",
+      "The \"paper\" gap"
+    ],
+    "answer": "A",
+    "why": "Household recontamination: water that is safe at treatment often gets contaminated during storage (HLTH 250-01 Final Review, Week 8).",
+    "source": "canvas/files/text/17558874_HLTH 250-01 FINAL REVIEW.txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M08-07",
+    "module": "M08",
+    "concept": "the paper gap",
+    "type": "mc",
+    "stem": "In the Guatemalan highland lesson, why did taps and pipes not reduce diarrhea?",
+    "choices": [
+      "Floods destroyed the pipes the first year",
+      "Families refused to use the new taps",
+      "The water flowing through them was untreated",
+      "There was not enough water volume for hygiene"
+    ],
+    "answer": "C",
+    "why": "The \"paper\" gap: taps and pipes installed on paper did not reduce diarrhea because the water was untreated (HLTH 250-01 Final Review, Week 8).",
+    "source": "canvas/files/text/17558874_HLTH 250-01 FINAL REVIEW.txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M08-08",
+    "module": "M08",
+    "concept": "SaniPath",
+    "type": "mc",
+    "stem": "Which tool helps pinpoint actual fecal exposure risks in urban and healthcare settings?",
+    "choices": [
+      "The PRECEDE-PROCEED model",
+      "Oral rehydration therapy",
+      "The F-diagram",
+      "SaniPath"
+    ],
+    "answer": "D",
+    "why": "Surveillance tools like SaniPath help pinpoint actual exposure risks in urban and healthcare environments (HLTH 250-01 Final Review, Week 8).",
+    "source": "canvas/files/text/17558874_HLTH 250-01 FINAL REVIEW.txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M08-09",
+    "module": "M08",
+    "concept": "disaster needs assessment",
+    "type": "mc",
+    "stem": "After a typhoon destroys a town's WASH systems, which method does the deck recommend to guide emergency aid?",
+    "choices": [
+      "Open-ended qualitative interviews asking what is happening, who is affected, what barriers exist and what people need",
+      "Rebuilding taps first and asking questions later",
+      "A closed survey written in advance by outside experts",
+      "Waiting for next year's surveillance report"
+    ],
+    "answer": "A",
+    "why": "Needs assessment: open-ended qualitative interviews guide emergency aid; key relief questions are what is happening, who is affected, what barriers exist, what people need (HLTH 250-01 Final Review, Week 8).",
+    "source": "canvas/files/text/17558874_HLTH 250-01 FINAL REVIEW.txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M08-10",
+    "module": "M08",
+    "concept": "climate threats to WASH",
+    "type": "tf",
+    "stem": "True or false: saltwater intrusion is listed in the review as a climate disruption to WASH.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "A",
+    "why": "Climate disruptions: drought, severe storms, saltwater intrusion and increased disease spread (HLTH 250-01 Final Review, Week 8).",
+    "source": "canvas/files/text/17558874_HLTH 250-01 FINAL REVIEW.txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M08-11",
+    "module": "M08",
+    "concept": "community engagement in WASH",
+    "type": "tf",
+    "stem": "True or false: the review says WASH infrastructure works on its own, so community trust and user adoption are optional.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "B",
+    "why": "The Guatemalan highland lesson: interventions fail without local trust, cultural responsiveness and user adoption (HLTH 250-01 Final Review, Week 8).",
+    "source": "canvas/files/text/17558874_HLTH 250-01 FINAL REVIEW.txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M08-12",
+    "module": "M08",
+    "concept": "guest: quantity without quality",
+    "type": "mc",
+    "stem": "A town doubles the volume of piped water, but the water is still untreated. What did Dr. Moe say to expect?",
+    "choices": [
+      "A big drop in diarrhea, since quantity is what matters most",
+      "Better hygiene that fully replaces the need for treatment",
+      "Little drop in exposure, because more water without better drinking-water quality will not do much",
+      "A rise in diarrhea, since more water spreads pathogens"
+    ],
+    "answer": "C",
+    "why": "Dr. Moe: \"If you don't also increase the quality of the drinking water, it's not going to have\" much effect (Module 8 guest lecture, 00:32:55). Links to quality vs quantity on the review deck.",
+    "source": "transcripts/2026-10-15_Module-8_Thursday.md",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M08-13",
+    "module": "M08",
+    "concept": "guest: other exposure pathways",
+    "type": "mc",
+    "stem": "A city now treats all its drinking water, yet diarrhea stays high. Which overlooked pathway did Dr. Moe's studies point to?",
+    "choices": [
+      "Oral rehydration solutions",
+      "Raw produce such as tomatoes, peppers and lettuce",
+      "Too little water for drinking",
+      "Saltwater intrusion into wells"
+    ],
+    "answer": "B",
+    "why": "Raw produce can be a bigger driver than the water pathway; safe drinking water is necessary \"but not sufficient if there are also other contamination pathways\" (Module 8 guest lecture, 00:35:00 to 00:35:38).",
+    "source": "transcripts/2026-10-15_Module-8_Thursday.md",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M08-14",
+    "module": "M08",
+    "concept": "guest: technology and behavior",
+    "type": "mc",
+    "stem": "An Ethiopian hospital moves its maternity ward into a brand-new building, but contamination stays high. What did Dr. Moe find was missing?",
+    "choices": [
+      "Stocks of oral rehydration salts",
+      "A latrine on the hospital grounds",
+      "Piped water to the new building",
+      "A good environmental cleaning program, since WASH depends on behavior as well as technology"
+    ],
+    "answer": "D",
+    "why": "Dr. Moe found plenty of contamination in the new building \"because they didn't have a good environmental cleaning program\" (Module 8 guest lecture, 00:03:40, 00:04:45).",
+    "source": "transcripts/2026-10-15_Module-8_Thursday.md",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M08-15",
+    "module": "M08",
+    "concept": "guest: sanitation as upstream",
+    "type": "tf",
+    "stem": "True or false: Dr. Moe described sanitation as an upstream intervention that contains pathogens in feces and moves them where they can be inactivated.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "A",
+    "why": "\"Sanitation is considered an upstream intervention to try to contain the pathogens in the feces\" (Module 8 guest lecture, 00:08:18).",
+    "source": "transcripts/2026-10-15_Module-8_Thursday.md",
+    "origin": "generated"
+  },
+  {
+    "id": "PQ-M09-01",
+    "module": "M09",
+    "concept": "complex interventions",
+    "type": "mc",
+    "stem": "In the chapter “Understanding HIV/AIDS in the African Context,” the authors argue that HIV prevention in sub-Saharan Africa should address interconnected factors—including malnutrition, malaria, schistosomiasis, other sexually transmitted infections, poverty, and access to healthcare—rather than focusing on HIV transmission in isolation. Which intervention approach does this best represent?",
+    "choices": [
+      "Preventive intervention",
+      "Therapeutic intervention",
+      "Diagnostic intervention",
+      "Complex intervention"
+    ],
+    "answer": "D",
+    "why": "Course quiz key: \"Complex intervention\" (Module 9 Health Intervention Design, Q1).",
+    "source": "canvas/quizzes/Module-9-health-intervention-design.md",
+    "origin": "course-quiz"
+  },
+  {
+    "id": "PQ-M09-02",
+    "module": "M09",
+    "concept": "gender and health",
+    "type": "mc",
+    "stem": "Chapter 45, “Riding High on Taru Fever,” describes the radio drama Taru, which was designed to influence attitudes and behaviors related to gender equality, reproductive health, and social development. What type of intervention does this represent?",
+    "choices": [
+      "Laboratory intervention",
+      "Health education/behavior change intervention",
+      "Rehabilitation intervention",
+      "Vaccine intervention"
+    ],
+    "answer": "B",
+    "why": "Course quiz key: \"Health education/behavior change intervention\" (Module 9 Health Intervention Design, Q2).",
+    "source": "canvas/quizzes/Module-9-health-intervention-design.md",
+    "origin": "course-quiz"
+  },
+  {
+    "id": "PQ-M09-03",
+    "module": "M09",
+    "concept": "PRECEDE-PROCEED model",
+    "type": "mc",
+    "stem": "What is the primary purpose of the PRECEDE-PROCEED Model?",
+    "choices": [
+      "To measure hospital performance",
+      "To compare pharmaceutical treatments",
+      "To guide the planning, implementation, and evaluation of health intervention",
+      "To diagnose and treat individual patients",
+      "A framework that focuses solely on evaluating program outcomes after implementation"
+    ],
+    "answer": "C",
+    "why": "Course quiz key: \"To guide the planning, implementation, and evaluation of health intervention\" (Module 9 Health Intervention Design, Q3).",
+    "source": "canvas/quizzes/Module-9-health-intervention-design.md",
+    "origin": "course-quiz"
+  },
+  {
+    "id": "PQ-M09-04",
+    "module": "M09",
+    "concept": "Kim, Farmer and Porter delivery model",
+    "type": "mc",
+    "stem": "From \"Redefining global health-care delivery\" by Kim and colleagues, which of the following best reflects the authors' recommended approach to global health-care delivery?",
+    "choices": [
+      "Focus on single diseases through separate, stand-alone programs",
+      "Prioritize economic development before investing in health care",
+      "Integrate disease-specific care with stronger health systems and local community needs",
+      "Concentrate only on prevention rather than treatment"
+    ],
+    "answer": "C",
+    "why": "Course quiz key: \"Integrate disease-specific care with stronger health systems and local community needs\" (Module 9 Health Intervention Design, Q4).",
+    "source": "canvas/quizzes/Module-9-health-intervention-design.md",
+    "origin": "course-quiz"
+  },
+  {
+    "id": "PQ-M09-05",
+    "module": "M09",
+    "concept": "preventive vs therapeutic interventions",
+    "type": "mc",
+    "stem": "Chapter 43, “Treating Depression Where There Are No Mental Health Professionals,” describes community health workers delivering brief psychological treatments and counseling to people experiencing depression. What type of intervention does this best represent?",
+    "choices": [
+      "Preventive intervention",
+      "Diagnostic intervention",
+      "Complex intervention",
+      "Therapeutic intervention"
+    ],
+    "answer": "D",
+    "why": "Course quiz key: \"Therapeutic intervention\" (Module 9 Health Intervention Design, Q5).",
+    "source": "canvas/quizzes/Module-9-health-intervention-design.md",
+    "origin": "course-quiz"
+  },
+  {
+    "id": "PQ-M09-06",
+    "module": "M09",
+    "concept": "preventive vs therapeutic interventions",
+    "type": "tf",
+    "stem": "Therapeutic interventions are intended to treat, lessen, or delay the effects of a disease after it has developed.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "A",
+    "why": "Course quiz key: \"True\" (Module 9 Health Intervention Design, Q6).",
+    "source": "canvas/quizzes/Module-9-health-intervention-design.md",
+    "origin": "course-quiz"
+  },
+  {
+    "id": "PQ-M09-07",
+    "module": "M09",
+    "concept": "preventive vs therapeutic interventions",
+    "type": "mc",
+    "stem": "A vaccination program that keeps individuals from developing a disease is best classified as which type of intervention?",
+    "choices": [
+      "Complex intervention",
+      "Therapeutic intervention",
+      "Preventive intervention",
+      "Diagnostic intervention"
+    ],
+    "answer": "C",
+    "why": "Course quiz key: \"Preventive intervention\" (Module 9 Health Intervention Design, Q7).",
+    "source": "canvas/quizzes/Module-9-health-intervention-design.md",
+    "origin": "course-quiz"
+  },
+  {
+    "id": "PQ-M09-08",
+    "module": "M09",
+    "concept": "PRECEDE-PROCEED model",
+    "type": "tf",
+    "stem": "The PRECEDE-PROCEED Model can be used to develop interventions for different populations and health-care settings.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "A",
+    "why": "Course quiz key: \"True\" (Module 9 Health Intervention Design, Q8).",
+    "source": "canvas/quizzes/Module-9-health-intervention-design.md",
+    "origin": "course-quiz"
+  },
+  {
+    "id": "PQ-M09-09",
+    "module": "M09",
+    "concept": "preventive vs therapeutic interventions",
+    "type": "mc",
+    "stem": "Chapter 43 (Treating Depression Where There Are No Mental Health Professionals) describes community health workers delivering brief psychological treatments and counseling to people with depression. This is primarily an example of:",
+    "choices": [
+      "Rehabilitation intervention",
+      "Vaccine intervention",
+      "Health education/behavior change intervention",
+      "Laboratory intervention"
+    ],
+    "answer": "A",
+    "why": "The teaching team corrected this key: the answer is \"therapeutic (or, rehabilitation) intervention\" (announcement Nov 10).",
+    "source": "canvas/quizzes/Module-9-health-intervention-design.md",
+    "origin": "course-quiz"
+  },
+  {
+    "id": "PQ-M09-10",
+    "module": "M09",
+    "concept": "PRECEDE-PROCEED model",
+    "type": "tf",
+    "stem": "The PRECEDE-PROCEED Model emphasizes planning interventions before understanding the characteristics of the target population.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "B",
+    "why": "Course quiz key: \"False\" (Module 9 Health Intervention Design, Q10).",
+    "source": "canvas/quizzes/Module-9-health-intervention-design.md",
+    "origin": "course-quiz"
+  },
+  {
+    "id": "G-M09-01",
+    "module": "M09",
+    "concept": "Kim, Farmer and Porter framework",
+    "type": "mc",
+    "stem": "Which list gives Kim, Farmer and Porter's four components of effective global health delivery?",
+    "choices": [
+      "Systems; staff; space; stuff",
+      "Care delivery value chains; shared delivery infrastructure; aligning with external context; economic and social development",
+      "Availability; accessibility; acceptability; quality",
+      "Effectiveness; feasibility; sustainability; equity"
+    ],
+    "answer": "B",
+    "why": "The four components: care delivery value chains, shared delivery infrastructure, aligning with external context, economic and social development (Final review, Cecily, Module 9).",
+    "source": "canvas/files/text/17557110_Final Exam Review HLTH 250, Cecily, Fall 2026 (1).txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M09-02",
+    "module": "M09",
+    "concept": "shared delivery infrastructure",
+    "type": "mc",
+    "stem": "A district uses the same clinics, staff and supply chain for HIV, TB and maternal care instead of separate systems for each. Which component is this?",
+    "choices": [
+      "Economic and social development",
+      "Shared delivery infrastructure",
+      "Care delivery value chains",
+      "Aligning with external context"
+    ],
+    "answer": "B",
+    "why": "Shared delivery infrastructure integrates services, personnel and facilities to reduce duplication (Final review, Cecily, Module 9).",
+    "source": "canvas/files/text/17557110_Final Exam Review HLTH 250, Cecily, Fall 2026 (1).txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M09-03",
+    "module": "M09",
+    "concept": "care delivery value chains",
+    "type": "mc",
+    "stem": "A program links prevention, diagnosis, treatment and follow-up care for diabetes into one coordinated pathway. Which component is this?",
+    "choices": [
+      "Economic and social development",
+      "Aligning with external context",
+      "Shared delivery infrastructure",
+      "Care delivery value chains"
+    ],
+    "answer": "D",
+    "why": "Care delivery value chains coordinate prevention, diagnosis, treatment and ongoing care (Final review, Cecily, Module 9).",
+    "source": "canvas/files/text/17557110_Final Exam Review HLTH 250, Cecily, Fall 2026 (1).txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M09-04",
+    "module": "M09",
+    "concept": "aligning with external context",
+    "type": "mc",
+    "stem": "A TB program pays for patients' transport and food so they can finish treatment. Which component is this?",
+    "choices": [
+      "Shared delivery infrastructure",
+      "Aligning with external context",
+      "Process evaluation",
+      "Care delivery value chains"
+    ],
+    "answer": "B",
+    "why": "Aligning with external context addresses local barriers, social determinants and economic conditions (Final review, Cecily, Module 9).",
+    "source": "canvas/files/text/17557110_Final Exam Review HLTH 250, Cecily, Fall 2026 (1).txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M09-05",
+    "module": "M09",
+    "concept": "PRECEDE phases 1-5",
+    "type": "mc",
+    "stem": "In PRECEDE-PROCEED, which phase identifies factors that enable or reinforce change?",
+    "choices": [
+      "Phase 3: behavioral and environmental assessment",
+      "Phase 5: administrative and policy assessment",
+      "Phase 1: social assessment",
+      "Phase 4: educational and ecological assessment"
+    ],
+    "answer": "D",
+    "why": "Phase 1 social, 2 epidemiological, 3 behavioral and environmental, 4 educational and ecological (enabling/reinforcing factors), 5 administrative and policy (Final review, Cecily, Module 9).",
+    "source": "canvas/files/text/17557110_Final Exam Review HLTH 250, Cecily, Fall 2026 (1).txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M09-06",
+    "module": "M09",
+    "concept": "PRECEDE-PROCEED phase 8 (Module 9 framework)",
+    "type": "mc",
+    "stem": "Using the PRECEDE-PROCEED model as labeled in the Module 9 deck, phase 8 \"impact evaluation\" asks:",
+    "choices": [
+      "What resources, services and policies are available?",
+      "Was the intervention delivered as planned?",
+      "Did behaviors or environmental conditions change?",
+      "Did health outcomes improve?"
+    ],
+    "answer": "C",
+    "why": "In PRECEDE-PROCEED: 7 process (delivered as planned?), 8 impact (behavior/environment changed?), 9 outcome (health outcomes improved?). Module 12's evaluation-type slides use the opposite outcome/impact labels, so read which framework a question names (Final review, Cecily, Module 9).",
+    "source": "canvas/files/text/17557110_Final Exam Review HLTH 250, Cecily, Fall 2026 (1).txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M09-07",
+    "module": "M09",
+    "concept": "PRECEDE phase 2",
+    "type": "mc",
+    "stem": "A planner reviews disease rates and population health data to find the main health problems. Which PRECEDE phase is this?",
+    "choices": [
+      "Phase 7: process evaluation",
+      "Phase 1: social assessment",
+      "Phase 3: behavioral and environmental assessment",
+      "Phase 2: epidemiological assessment"
+    ],
+    "answer": "D",
+    "why": "Epidemiological assessment identifies health problems and population health data; social assessment looks at community needs and quality of life (Final review, Cecily, Module 9).",
+    "source": "canvas/files/text/17557110_Final Exam Review HLTH 250, Cecily, Fall 2026 (1).txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M09-08",
+    "module": "M09",
+    "concept": "evaluation criteria: sustainability",
+    "type": "mc",
+    "stem": "An intervention works well in a pilot, but nobody can keep it running once the two-year grant ends. Which of the six evaluation criteria does it fail?",
+    "choices": [
+      "Equity",
+      "Cultural relevance",
+      "Sustainability",
+      "Effectiveness"
+    ],
+    "answer": "C",
+    "why": "Sustainability asks whether the intervention can continue long-term. The six criteria: effectiveness, accessibility, cultural relevance, feasibility, sustainability, equity (Final review, Cecily, Module 9).",
+    "source": "canvas/files/text/17557110_Final Exam Review HLTH 250, Cecily, Fall 2026 (1).txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M09-09",
+    "module": "M09",
+    "concept": "evaluation criteria: equity",
+    "type": "mc",
+    "stem": "A new program mainly reaches wealthier urban families and widens the health gap with the rural poor. Which evaluation criterion flags this?",
+    "choices": [
+      "Feasibility",
+      "Effectiveness",
+      "Cultural relevance",
+      "Equity"
+    ],
+    "answer": "D",
+    "why": "Equity asks whether an intervention reduces or worsens existing health disparities (Final review, Cecily, Module 9).",
+    "source": "canvas/files/text/17557110_Final Exam Review HLTH 250, Cecily, Fall 2026 (1).txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M09-10",
+    "module": "M09",
+    "concept": "evaluation criteria: cultural relevance",
+    "type": "mc",
+    "stem": "A diet program recommends foods that the community's religion forbids. Which criterion is the main problem?",
+    "choices": [
+      "Effectiveness",
+      "Feasibility",
+      "Cultural relevance",
+      "Sustainability"
+    ],
+    "answer": "C",
+    "why": "Cultural relevance asks whether an intervention aligns with local beliefs and practices (Final review, Cecily, Module 9).",
+    "source": "canvas/files/text/17557110_Final Exam Review HLTH 250, Cecily, Fall 2026 (1).txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M09-11",
+    "module": "M09",
+    "concept": "preventive vs therapeutic",
+    "type": "mc",
+    "stem": "Community health workers give brief counseling to people who already have depression. A Module 9 quiz classed this as which type of intervention?",
+    "choices": [
+      "Preventive intervention",
+      "Laboratory intervention",
+      "Diagnostic intervention",
+      "Therapeutic intervention"
+    ],
+    "answer": "D",
+    "why": "Treating an existing condition is therapeutic (or rehabilitation); preventive interventions keep a disease from developing, like vaccination. The teaching team confirmed \"therapeutic (or, rehabilitation)\" for this case (Module 9 quiz Q5 image; announcement Nov 10).",
+    "source": "canvas/files/text/17396848_image-6c775ebd-7edf-439d-a16f-69a54c733059.txt",
+    "origin": "generated"
+  },
+  {
+    "id": "PQ-M10-02",
+    "module": "M10",
+    "concept": "maternal mortality causes",
+    "type": "tf",
+    "stem": "The primary cause of death in childbirth is related to pre-eclampsia.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "B",
+    "why": "Course quiz key: \"False\" (Module 10 Gender Equity, Q2).",
+    "source": "canvas/quizzes/Module-10-gender-equity.md",
+    "origin": "course-quiz"
+  },
+  {
+    "id": "PQ-M10-03",
+    "module": "M10",
+    "concept": "women's health as public health",
+    "type": "mc",
+    "stem": "Which of the following count as a public health issue:",
+    "choices": [
+      "Inter-personal violence",
+      "Disproportionate maternal health outcomes",
+      "Women's mental health issues",
+      "All of the above"
+    ],
+    "answer": "D",
+    "why": "Course quiz key: \"All of the above\" (Module 10 Gender Equity, Q3).",
+    "source": "canvas/quizzes/Module-10-gender-equity.md",
+    "origin": "course-quiz"
+  },
+  {
+    "id": "PQ-M10-04",
+    "module": "M10",
+    "concept": "culturally respectful maternal care",
+    "type": "tf",
+    "stem": "In Guatemala, indigenous women's preference for home birth is honored but resources to facilitate a hospital birth when needed are offered through the safe+natal program.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "A",
+    "why": "Course quiz key: \"True\" (Module 10 Gender Equity, Q4).",
+    "source": "canvas/quizzes/Module-10-gender-equity.md",
+    "origin": "course-quiz"
+  },
+  {
+    "id": "PQ-M10-05",
+    "module": "M10",
+    "concept": "oral rehydration therapy",
+    "type": "mc",
+    "stem": "Disparities in Black maternal mortality rates in the U.S. have persisted since the time of slavery due to:",
+    "choices": [
+      "Systemic factors such as racism",
+      "Socioeconomic inequities",
+      "Unequal access to quality healthcare",
+      "All of the above"
+    ],
+    "answer": "D",
+    "why": "Course quiz key: \"All of the above\" (Module 10 Gender Equity, Q5).",
+    "source": "canvas/quizzes/Module-10-gender-equity.md",
+    "origin": "course-quiz"
+  },
+  {
+    "id": "PQ-M10-06",
+    "module": "M10",
+    "concept": "gender and health",
+    "type": "tf",
+    "stem": "Gendered violence intersects with other social determinants to impact women's health",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "A",
+    "why": "Course quiz key: \"True\" (Module 10 Gender Equity, Q6).",
+    "source": "canvas/quizzes/Module-10-gender-equity.md",
+    "origin": "course-quiz"
+  },
+  {
+    "id": "PQ-M10-07",
+    "module": "M10",
+    "concept": "community co-design",
+    "type": "mc",
+    "stem": "Which of the following is a part of the co-design process?",
+    "choices": [
+      "Problem identification",
+      "Seeking solutions alone"
+    ],
+    "answer": "A",
+    "why": "Course quiz key: \"Problem identification\" (Module 10 Gender Equity, Q7).",
+    "source": "canvas/quizzes/Module-10-gender-equity.md",
+    "origin": "course-quiz"
+  },
+  {
+    "id": "PQ-M10-08",
+    "module": "M10",
+    "concept": "gender and health",
+    "type": "tf",
+    "stem": "There is a need to consider gendered differences in research",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "A",
+    "why": "Course quiz key: \"True\" (Module 10 Gender Equity, Q8).",
+    "source": "canvas/quizzes/Module-10-gender-equity.md",
+    "origin": "course-quiz"
+  },
+  {
+    "id": "PQ-M10-09",
+    "module": "M10",
+    "concept": "barriers to women's health",
+    "type": "mc",
+    "stem": "Which of the following do NOT contribute to barriers in women's health?",
+    "choices": [
+      "Not as many funding opportunities",
+      "Not that many women in research",
+      "Under-reporting"
+    ],
+    "answer": "B",
+    "why": "Course quiz key: \"Not that many women in research\" (Module 10 Gender Equity, Q9).",
+    "source": "canvas/quizzes/Module-10-gender-equity.md",
+    "origin": "course-quiz"
+  },
+  {
+    "id": "PQ-M10-10",
+    "module": "M10",
+    "concept": "oral rehydration therapy",
+    "type": "mc",
+    "stem": "The maternal mortality ratio reflects:",
+    "choices": [
+      "The number of pregnant women in the community.",
+      "Both the health of women and the standard of care available.",
+      "The general health of women",
+      "The standard of care for women"
+    ],
+    "answer": "B",
+    "why": "Course quiz key: \"Both the health of women and the standard of care available.\" (Module 10 Gender Equity, Q10).",
+    "source": "canvas/quizzes/Module-10-gender-equity.md",
+    "origin": "course-quiz"
+  },
+  {
+    "id": "G-M10-01",
+    "module": "M10",
+    "concept": "reproductive health vs reproductive rights",
+    "type": "mc",
+    "stem": "Which item belongs to women's reproductive RIGHTS rather than the definition of reproductive health?",
+    "choices": [
+      "Protecting bodily autonomy and informed reproductive decision-making",
+      "Family planning, contraception, pregnancy, childbirth and maternal care",
+      "Access to safe, affordable, quality reproductive health services",
+      "Physical, mental and social well-being related to the reproductive system"
+    ],
+    "answer": "A",
+    "why": "Reproductive health is well-being and services; reproductive rights are bodily autonomy, informed decisions, respectful and equitable care, and freedom from discrimination and coercion (Module 10 review).",
+    "source": "canvas/files/text/17558879_Module 10 Final Exam Review - Reproductive Health (Binta).txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M10-02",
+    "module": "M10",
+    "concept": "health equity",
+    "type": "mc",
+    "stem": "Which is the Module 10 review's definition of health equity?",
+    "choices": [
+      "Everyone receives exactly the same health services and resources",
+      "Every country spends the same share of its budget on health",
+      "Health services are free at the point of use",
+      "Everyone has a fair opportunity to reach their highest attainable level of health, regardless of social or economic circumstances"
+    ],
+    "answer": "D",
+    "why": "Health equity: a fair opportunity for everyone to achieve their highest attainable level of health regardless of social or economic circumstances (Module 10 review).",
+    "source": "canvas/files/text/17558879_Module 10 Final Exam Review - Reproductive Health (Binta).txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M10-03",
+    "module": "M10",
+    "concept": "barriers to reproductive health equity",
+    "type": "mc",
+    "stem": "In one region, women earn little and cannot afford transport to the clinic, and husbands decide whether wives may seek care. Which two of the Module 10 barriers does this show?",
+    "choices": [
+      "Social and economic inequalities, and gender inequalities",
+      "Structural barriers, and lack of informed consent",
+      "Healthcare mistrust, and structural barriers",
+      "Gender inequalities, and healthcare mistrust"
+    ],
+    "answer": "A",
+    "why": "The four barriers: social & economic inequalities, gender inequalities, structural barriers, healthcare mistrust. Low income is economic; husbands deciding is gender inequality (Module 10 review).",
+    "source": "canvas/files/text/17558879_Module 10 Final Exam Review - Reproductive Health (Binta).txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M10-04",
+    "module": "M10",
+    "concept": "healthcare mistrust",
+    "type": "mc",
+    "stem": "After years of disrespectful treatment at the district hospital, women in a community avoid the maternity ward even when it is free. Which barrier is this?",
+    "choices": [
+      "Social and economic inequalities",
+      "Healthcare mistrust",
+      "Structural barriers",
+      "Gender inequalities"
+    ],
+    "answer": "B",
+    "why": "Healthcare mistrust is one of the four named barriers; the care is available and free, so cost and structure are not the main problem (Module 10 review).",
+    "source": "canvas/files/text/17558879_Module 10 Final Exam Review - Reproductive Health (Binta).txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M10-05",
+    "module": "M10",
+    "concept": "rights-based care",
+    "type": "mc",
+    "stem": "Informed consent, reproductive autonomy and respectful maternal care are approaches under which strategy?",
+    "choices": [
+      "Community co-design",
+      "Rights-based care",
+      "Universal health coverage",
+      "Health system strengthening"
+    ],
+    "answer": "B",
+    "why": "Strategy 2, rights-based care: informed consent, reproductive autonomy, respectful maternal care that prevents discrimination, coercion and obstetric violence (Module 10 review).",
+    "source": "canvas/files/text/17558879_Module 10 Final Exam Review - Reproductive Health (Binta).txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M10-06",
+    "module": "M10",
+    "concept": "community co-design",
+    "type": "mc",
+    "stem": "A program involves women, traditional birth attendants and local stakeholders in designing maternal services. Which strategy is this?",
+    "choices": [
+      "Health system strengthening",
+      "Universal health coverage",
+      "Community co-design",
+      "Rights-based care"
+    ],
+    "answer": "C",
+    "why": "Strategy 3, community co-design: involve women, traditional birth attendants and local stakeholders; integrate community knowledge; shared decision-making (Module 10 review).",
+    "source": "canvas/files/text/17558879_Module 10 Final Exam Review - Reproductive Health (Binta).txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M10-07",
+    "module": "M10",
+    "concept": "health system strengthening (maternal)",
+    "type": "mc",
+    "stem": "Strengthening referral links between community-based providers and health facilities is part of which strategy?",
+    "choices": [
+      "Universal health coverage",
+      "Rights-based care",
+      "Community co-design",
+      "Health system strengthening"
+    ],
+    "answer": "D",
+    "why": "Strategy 4, health system strengthening: infrastructure, referral systems, and culturally responsive care such as language support (Module 10 review).",
+    "source": "canvas/files/text/17558879_Module 10 Final Exam Review - Reproductive Health (Binta).txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M10-08",
+    "module": "M10",
+    "concept": "universal health coverage (maternal)",
+    "type": "mc",
+    "stem": "A country removes fees for prenatal care and skilled childbirth so women do not face financial hardship. Which strategy is this?",
+    "choices": [
+      "Universal health coverage",
+      "Community co-design",
+      "Health system strengthening",
+      "Rights-based care"
+    ],
+    "answer": "A",
+    "why": "Strategy 1, UHC: everyone can access essential reproductive and maternal care without financial hardship; reduce financial barriers; reach rural and underserved areas (Module 10 review).",
+    "source": "canvas/files/text/17558879_Module 10 Final Exam Review - Reproductive Health (Binta).txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M10-09",
+    "module": "M10",
+    "concept": "obstetric violence",
+    "type": "tf",
+    "stem": "True or false: in the Module 10 review, preventing obstetric violence falls under respectful maternal care within the rights-based care strategy.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "A",
+    "why": "Respectful maternal care, under rights-based care, means preventing discrimination, coercion and obstetric violence (Module 10 review).",
+    "source": "canvas/files/text/17558879_Module 10 Final Exam Review - Reproductive Health (Binta).txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M10-10",
+    "module": "M10",
+    "concept": "guest: checklists in maternal care",
+    "type": "mc",
+    "stem": "In Dr. Clifford's Guatemala trial, some midwives used a new device and others used a laminated paper checklist. Why was the checklist hard to beat?",
+    "choices": [
+      "The midwives could not read the device's screen",
+      "Checklists are already the standard of care and have a strong track record",
+      "Paper checklists replace the need for referrals",
+      "The device was banned by the Ministry of Health"
+    ],
+    "answer": "B",
+    "why": "\"Checklists are actually the standard of care and... are difficult to beat\" (Module 10 class, Clifford talk, 00:48:21 to 00:48:52).",
+    "source": "transcripts/2026-10-27_Module-10_Tuesday.md",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M10-11",
+    "module": "M10",
+    "concept": "guest: referral systems",
+    "type": "mc",
+    "stem": "In the same trial, what happened when midwives went from a paper checklist to having the equipment?",
+    "choices": [
+      "Home births stopped entirely",
+      "Successful referrals rose significantly",
+      "Referrals fell because midwives trusted the device over the hospital",
+      "Nothing changed in any measure"
+    ],
+    "answer": "B",
+    "why": "The later-access arm, which went from paper to the equipment, saw a significant rise in successful referrals (Module 10 class, Clifford talk, 00:55:21 to 00:55:42). Referral systems are part of health system strengthening on the Module 10 deck.",
+    "source": "transcripts/2026-10-27_Module-10_Tuesday.md",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M11-01",
+    "module": "M11",
+    "concept": "forms of undernutrition",
+    "type": "mc",
+    "stem": "Which list contains only measures of UNDERnutrition?",
+    "choices": [
+      "Stunting, obesity, underweight, diet-related NCDs",
+      "Wasting, stunting, overweight, obesity",
+      "Overweight, obesity, diet-related non-communicable diseases",
+      "Wasting, stunting, underweight, micronutrient deficiencies"
+    ],
+    "answer": "D",
+    "why": "Undernutrition: wasting, stunting, underweight, micronutrient deficiencies. Overnutrition: overweight, obesity, diet-related NCDs (Module 11 review).",
+    "source": "canvas/files/text/17558880_Module 11 review_nutrition, food, climate (Helena).txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M11-02",
+    "module": "M11",
+    "concept": "double burden of malnutrition",
+    "type": "mc",
+    "stem": "Which combination in one population counts as a double burden of malnutrition?",
+    "choices": [
+      "Stunting and obesity",
+      "Wasting and underweight",
+      "Iron deficiency and stunting",
+      "Overweight and obesity"
+    ],
+    "answer": "A",
+    "why": "Double burden = at least one measure of undernutrition AND at least one measure of overnutrition (Module 11 review).",
+    "source": "canvas/files/text/17558880_Module 11 review_nutrition, food, climate (Helena).txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M11-03",
+    "module": "M11",
+    "concept": "biochemical measures",
+    "type": "mc",
+    "stem": "Measuring blood hemoglobin to detect iron-deficiency anemia is which type of nutrition measure?",
+    "choices": [
+      "Biochemical",
+      "Anthropometric",
+      "Overnutrition measure",
+      "Greenhouse gas measure"
+    ],
+    "answer": "A",
+    "why": "Biochemical measures use body fluids and tissues; anthropometric measures use the body's physical dimensions and composition (Module 11 review).",
+    "source": "canvas/files/text/17558880_Module 11 review_nutrition, food, climate (Helena).txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M11-04",
+    "module": "M11",
+    "concept": "anthropometric measures",
+    "type": "mc",
+    "stem": "Measuring a child's height for age to detect stunting is which type of measure?",
+    "choices": [
+      "Dietary recall",
+      "Biochemical",
+      "Micronutrient assay",
+      "Anthropometric"
+    ],
+    "answer": "D",
+    "why": "Anthropometry measures the body's physical dimensions and composition (Module 11 review).",
+    "source": "canvas/files/text/17558880_Module 11 review_nutrition, food, climate (Helena).txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M11-05",
+    "module": "M11",
+    "concept": "agriculture and greenhouse gases",
+    "type": "mc",
+    "stem": "Per the Module 11 review, agriculture DIRECTLY accounts for about what share of greenhouse gas emissions?",
+    "choices": [
+      "5%",
+      "17%",
+      "13.5%",
+      "30.5%"
+    ],
+    "answer": "C",
+    "why": "Agriculture directly accounts for 13.5% of GHG emissions and indirectly for 17% through deforestation and land-use change (Module 11 review).",
+    "source": "canvas/files/text/17558880_Module 11 review_nutrition, food, climate (Helena).txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M11-06",
+    "module": "M11",
+    "concept": "agriculture and greenhouse gases",
+    "type": "tf",
+    "stem": "True or false: agriculture's indirect 17% share of greenhouse gas emissions comes from deforestation and land-use change.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "A",
+    "why": "Indirect 17% is due to deforestation and land-use change (Module 11 review).",
+    "source": "canvas/files/text/17558880_Module 11 review_nutrition, food, climate (Helena).txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M11-07",
+    "module": "M11",
+    "concept": "greenhouse effect and health",
+    "type": "mc",
+    "stem": "Which health harms does the Module 11 review link to the human-enhanced greenhouse effect?",
+    "choices": [
+      "Fewer heat deaths because winters are milder",
+      "More deaths from heat stroke and worse cardiovascular and respiratory disease",
+      "Lower rates of respiratory disease from cleaner air",
+      "A drop in micronutrient deficiencies"
+    ],
+    "answer": "B",
+    "why": "Greenhouse gases trap heat and raise temperatures, increasing heat-stroke deaths and worsening cardiovascular and respiratory disease (Module 11 review).",
+    "source": "canvas/files/text/17558880_Module 11 review_nutrition, food, climate (Helena).txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M11-08",
+    "module": "M11",
+    "concept": "pros of food fortification",
+    "type": "mc",
+    "stem": "Which is a PRO of food fortification named in the Module 11 review?",
+    "choices": [
+      "It may not reach people in remote areas where fortified foods are not sold",
+      "Consumers may worry about food additives",
+      "It may create risks for people who already get enough of the nutrient",
+      "It is invisible by design: nobody can see or taste the added nutrients"
+    ],
+    "answer": "D",
+    "why": "Pros: can reduce iron-deficiency anemia, invisible by design, a century of practice by millers in the US, Canada and UK, and the food mix is decided locally. The distractors are the listed cons (Module 11 review).",
+    "source": "canvas/files/text/17558880_Module 11 review_nutrition, food, climate (Helena).txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M11-09",
+    "module": "M11",
+    "concept": "cons of food fortification",
+    "type": "mc",
+    "stem": "Fortified flour is sold in city markets, but remote farming families grow and mill their own grain. Which con of fortification does this show?",
+    "choices": [
+      "Consumers worry about food additives",
+      "It may not reach the nutritionally vulnerable in remote areas where fortified foods are not sold",
+      "Nobody can see or taste the added nutrients",
+      "It creates risks for people who already consume enough nutrients"
+    ],
+    "answer": "B",
+    "why": "Con: fortification may not reach the nutritionally vulnerable in remote areas where fortified foods are not commercialized (Module 11 review).",
+    "source": "canvas/files/text/17558880_Module 11 review_nutrition, food, climate (Helena).txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M11-10",
+    "module": "M11",
+    "concept": "cons of food fortification",
+    "type": "tf",
+    "stem": "True or false: a fortification program could create risks for people who already consume enough of the added nutrient.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "A",
+    "why": "This is one of the listed cons of fortification (Module 11 review).",
+    "source": "canvas/files/text/17558880_Module 11 review_nutrition, food, climate (Helena).txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M11-11",
+    "module": "M11",
+    "concept": "guest: fortification and individual needs",
+    "type": "mc",
+    "stem": "After decades of vitamin A programs in Guatemala, blood tests show some people now have too much vitamin A. What does this illustrate?",
+    "choices": [
+      "The double burden of malnutrition",
+      "A fortification con: large-scale programs do not account for individual needs, and biochemical measures caught it",
+      "Proof that fortification fails in low-income countries",
+      "Anthropometric measures detecting overnutrition"
+    ],
+    "answer": "B",
+    "why": "Dr. Pachon: individual needs are not accounted for in large-scale interventions; \"some people are showing too much vitamin A when they do those biochemical measures in the blood\" (Module 11 Q&A, 00:28:47, 00:30:31).",
+    "source": "transcripts/2026-11-05_Module-11_Thursday.md",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M11-12",
+    "module": "M11",
+    "concept": "guest: reaching remote areas",
+    "type": "mc",
+    "stem": "Fortified foods sold in shops do not reach remote villages. According to Dr. Pachon, what can reach them?",
+    "choices": [
+      "Social protection programs whose fortified foods are produced centrally and then distributed",
+      "Switching remote families to organic foods",
+      "Leaving distribution to for-profit producers",
+      "Stopping fortification in remote areas"
+    ],
+    "answer": "A",
+    "why": "Social protection foods \"are produced centrally and then distributed,\" so people in remote areas can benefit (Module 11 Q&A, 00:32:16).",
+    "source": "transcripts/2026-11-05_Module-11_Thursday.md",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M11-13",
+    "module": "M11",
+    "concept": "guest: who ensures equitable distribution",
+    "type": "tf",
+    "stem": "True or false: Dr. Pachon said for-profit food companies usually make sure fortified foods are distributed equitably.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "B",
+    "why": "For-profit companies are \"not necessarily interested in equitable distribution\"; that role falls on program designers, usually including the Ministry of Health (Module 11 Q&A, 00:34:58 to 00:35:08).",
+    "source": "transcripts/2026-11-05_Module-11_Thursday.md",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M11-14",
+    "module": "M11",
+    "concept": "agriculture and greenhouse gases",
+    "type": "mc",
+    "stem": "Fill in the blank: agriculture INDIRECTLY accounts for ___ of greenhouse gas emissions, through deforestation and land-use change.",
+    "choices": [
+      "3%",
+      "17%",
+      "13.5%",
+      "30.5%"
+    ],
+    "answer": "B",
+    "why": "Direct 13.5%; indirect 17% due to deforestation and land-use change (Module 11 review).",
+    "source": "canvas/files/text/17558880_Module 11 review_nutrition, food, climate (Helena).txt",
+    "origin": "generated"
+  },
+  {
+    "id": "PQ-M12-01",
+    "module": "M12",
+    "concept": "process evaluation",
+    "type": "mc",
+    "stem": "Which of the following best describes a process evaluation of a public health program?",
+    "choices": [
+      "Measuring long-term changes in population health attributed to a program",
+      "Evaluating only the inputs (funding, staffing) without looking at activities",
+      "Determining cost-effectiveness of the program’s outcomes",
+      "Assessing how well program activities were implemented according to plan (e.g., reach, fidelity)"
+    ],
+    "answer": "D",
+    "why": "Course quiz key: \"Assessing how well program activities were implemented according to plan (e.g., reach, fidelity)\" (Module 12 Program Evaluation, Q1).",
+    "source": "canvas/quizzes/Module-12-program-evaluation.md",
+    "origin": "course-quiz"
+  },
+  {
+    "id": "PQ-M12-03",
+    "module": "M12",
+    "concept": "program evaluation",
+    "type": "tf",
+    "stem": "The fallacy of the empty vessel means there's just not enough money in global health.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "B",
+    "why": "Course quiz key: \"False\" (Module 12 Program Evaluation, Q3).",
+    "source": "canvas/quizzes/Module-12-program-evaluation.md",
+    "origin": "course-quiz"
+  },
+  {
+    "id": "PQ-M12-04",
+    "module": "M12",
+    "concept": "program evaluation",
+    "type": "mc",
+    "stem": "A public health program successfully trained 1,000 community health workers to provide nutrition counseling, but malnutrition rates in the region did not change after two years. Which type of evaluation would best help identify why the program failed to produce the desired impact?",
+    "choices": [
+      "Cost-effectiveness analysis – to determine economic value",
+      "Impact evaluation – to confirm population-level change",
+      "Process evaluation – to examine fidelity, reach, and barriers in implementation"
+    ],
+    "answer": "C",
+    "why": "Course quiz key: \"Process evaluation – to examine fidelity, reach, and barriers in implementation\" (Module 12 Program Evaluation, Q4).",
+    "source": "canvas/quizzes/Module-12-program-evaluation.md",
+    "origin": "course-quiz"
+  },
+  {
+    "id": "PQ-M12-05",
+    "module": "M12",
+    "concept": "program evaluation",
+    "type": "tf",
+    "stem": "Focusing only on impact evaluation, without understanding the process or context of implementation, can lead to misinterpretation of a program’s success or failure.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "A",
+    "why": "Course quiz key: \"True\" (Module 12 Program Evaluation, Q5).",
+    "source": "canvas/quizzes/Module-12-program-evaluation.md",
+    "origin": "course-quiz"
+  },
+  {
+    "id": "G-M12-01",
+    "module": "M12",
+    "concept": "evaluation vs research",
+    "type": "mc",
+    "stem": "Team 1 tests whether a new malaria vaccine works, so results can apply anywhere. Team 2 checks whether its own district's bed-net program is working, so the ministry can fix it. Which is which?",
+    "choices": [
+      "Team 1 is research; Team 2 is program evaluation",
+      "Team 1 is program evaluation; Team 2 is research",
+      "Both are surveillance",
+      "Team 1 is performance monitoring; Team 2 is surveillance"
+    ],
+    "answer": "A",
+    "why": "Research generates generalizable knowledge; program evaluation serves decisions to improve a specific program, show accountability and allocate resources (HLTH 250-01 Final Review, Week 12).",
+    "source": "canvas/files/text/17558874_HLTH 250-01 FINAL REVIEW.txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M12-02",
+    "module": "M12",
+    "concept": "performance monitoring",
+    "type": "mc",
+    "stem": "Tracking progress toward pre-set targets, such as the number of bed nets distributed each month, is:",
+    "choices": [
+      "Program evaluation",
+      "Performance monitoring",
+      "Surveillance",
+      "Research"
+    ],
+    "answer": "B",
+    "why": "Performance monitoring tracks progress toward pre-established targets (outputs); evaluation examines the mechanisms behind performance changes (HLTH 250-01 Final Review, Week 12).",
+    "source": "canvas/files/text/17558874_HLTH 250-01 FINAL REVIEW.txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M12-03",
+    "module": "M12",
+    "concept": "surveillance",
+    "type": "mc",
+    "stem": "Ongoing, systematic collection and interpretation of population health data is:",
+    "choices": [
+      "Process evaluation",
+      "Program evaluation",
+      "Surveillance",
+      "Performance monitoring"
+    ],
+    "answer": "C",
+    "why": "Surveillance is ongoing systematic collection and interpretation of population health data; evaluation uses it as a source but investigates why trends occur (HLTH 250-01 Final Review, Week 12).",
+    "source": "canvas/files/text/17558874_HLTH 250-01 FINAL REVIEW.txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M12-04",
+    "module": "M12",
+    "concept": "SMART objectives",
+    "type": "mc",
+    "stem": "Which objective is SMART?",
+    "choices": [
+      "Raise awareness about handwashing as soon as possible",
+      "Improve water safety in the district",
+      "By December 2027, raise the share of households in District X that treat drinking water from 40% to 60%",
+      "Achieve clean water for everyone in the world"
+    ],
+    "answer": "C",
+    "why": "SMART = specific, measurable, achievable, relevant, time-bound. Only the first names a population, a number and a deadline (HLTH 250-01 Final Review, Week 12).",
+    "source": "canvas/files/text/17558874_HLTH 250-01 FINAL REVIEW.txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M12-05",
+    "module": "M12",
+    "concept": "SMART: achievable",
+    "type": "mc",
+    "stem": "Which SMART element means the objective is grounded in a realistic landscape analysis?",
+    "choices": [
+      "Specific",
+      "Measurable",
+      "Achievable",
+      "Relevant"
+    ],
+    "answer": "C",
+    "why": "Achievable: grounded in realistic landscape analysis. Relevant: aligns with the population's needs and priorities (HLTH 250-01 Final Review, Week 12).",
+    "source": "canvas/files/text/17558874_HLTH 250-01 FINAL REVIEW.txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M12-06",
+    "module": "M12",
+    "concept": "SDGs vs project objectives",
+    "type": "tf",
+    "stem": "True or false: the SDGs are concrete SMART objectives that a single project can use directly to evaluate its effectiveness.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "B",
+    "why": "SDGs set broad global agendas; project interventions need concrete SMART objectives to evaluate effectiveness (HLTH 250-01 Final Review, Week 12).",
+    "source": "canvas/files/text/17558874_HLTH 250-01 FINAL REVIEW.txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M12-07",
+    "module": "M12",
+    "concept": "CDC evaluation framework",
+    "type": "mc",
+    "stem": "Which describes the CDC evaluation framework?",
+    "choices": [
+      "A strict linear sequence that starts with collecting data",
+      "Iterative and non-linear, starting at the 12 o'clock position with engaging stakeholders",
+      "A model with 9 phases from social assessment to outcome evaluation",
+      "A one-time check done only after the program ends"
+    ],
+    "answer": "B",
+    "why": "The CDC framework is an ongoing feedback loop that begins with engaging key stakeholders and co-designing the evaluation focus. The 9-phase model is PRECEDE-PROCEED (HLTH 250-01 Final Review, Week 12).",
+    "source": "canvas/files/text/17558874_HLTH 250-01 FINAL REVIEW.txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M12-08",
+    "module": "M12",
+    "concept": "process evaluation",
+    "type": "mc",
+    "stem": "An evaluator reviews session attendance sheets, activity logs, training materials and drug stockout logs. What type of evaluation is this?",
+    "choices": [
+      "Process evaluation",
+      "Economic evaluation",
+      "Outcome evaluation",
+      "Impact evaluation"
+    ],
+    "answer": "A",
+    "why": "Process evaluation asks whether the program was delivered as intended; data sources include calendars and activity logs, attendance, staff and participant feedback, and supply chain and stockout logs (HLTH 250-01 Final Review, Week 12).",
+    "source": "canvas/files/text/17558874_HLTH 250-01 FINAL REVIEW.txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M12-09",
+    "module": "M12",
+    "concept": "outcome evaluation (Module 12 evaluation types)",
+    "type": "mc",
+    "stem": "Using the Module 12 slides on evaluation TYPES, a baseline-to-endline survey of condom use among young adults is which type?",
+    "choices": [
+      "Process evaluation",
+      "Outcome evaluation",
+      "Economic evaluation",
+      "Impact evaluation"
+    ],
+    "answer": "B",
+    "why": "On the evaluation-type slides, outcome evaluation covers changes in knowledge, attitudes and behavior (e.g., condom uptake), using population surveys and baseline-to-endline comparisons. Watch the trap: PRECEDE-PROCEED labels behavior change as phase 8 impact (HLTH 250-01 Final Review, Week 12).",
+    "source": "canvas/files/text/17558874_HLTH 250-01 FINAL REVIEW.txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M12-10",
+    "module": "M12",
+    "concept": "impact evaluation (Module 12 evaluation types)",
+    "type": "mc",
+    "stem": "Using the Module 12 slides on evaluation TYPES, which question does an impact evaluation ask?",
+    "choices": [
+      "Was the program delivered as planned?",
+      "Did participants' knowledge and behavior change?",
+      "Did the program achieve its ultimate, big-picture population health goals, such as lower under-5 mortality?",
+      "What did the program cost per outcome?"
+    ],
+    "answer": "C",
+    "why": "Impact evaluation (evaluation-type slides): distal outcomes like HIV transmission or under-5 mortality, attribution, and epidemiologic indicators as data (HLTH 250-01 Final Review, Week 12).",
+    "source": "canvas/files/text/17558874_HLTH 250-01 FINAL REVIEW.txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M12-11",
+    "module": "M12",
+    "concept": "PRECEDE-PROCEED phase 9 (Module 12 deck)",
+    "type": "mc",
+    "stem": "Using the PRECEDE-PROCEED phases on the Module 12 deck, phase 9 is:",
+    "choices": [
+      "Process evaluation: implementation fidelity",
+      "Outcome evaluation: measuring ultimate quality-of-life and health effects",
+      "Impact evaluation: behavioral and environmental changes",
+      "Implementation"
+    ],
+    "answer": "B",
+    "why": "PRECEDE-PROCEED: 6 implementation, 7 process (fidelity), 8 impact (behavioral and environmental change), 9 outcome (quality of life and health). This is the opposite of the evaluation-type labels (HLTH 250-01 Final Review, Week 12).",
+    "source": "canvas/files/text/17558874_HLTH 250-01 FINAL REVIEW.txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M12-12",
+    "module": "M12",
+    "concept": "attribution challenge",
+    "type": "tf",
+    "stem": "True or false: in impact evaluation, long-term confounding factors make it hard to prove pure causality, yet impact data still matter for policy and funding decisions.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "A",
+    "why": "The attribution challenge slide says exactly this (HLTH 250-01 Final Review, Week 12).",
+    "source": "canvas/files/text/17558874_HLTH 250-01 FINAL REVIEW.txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M12-13",
+    "module": "M12",
+    "concept": "evaluation pyramid",
+    "type": "mc",
+    "stem": "From base to top, what are the three levels of the evaluation pyramid on the review deck?",
+    "choices": [
+      "Implementation, impact evaluation, outcome evaluation",
+      "Research, surveillance, performance monitoring",
+      "Financial, institutional and social sustainability",
+      "Conceptualization (program design and SMART objectives), process evaluation, effects evaluation"
+    ],
+    "answer": "D",
+    "why": "Pyramid: 01 conceptualization, 02 process evaluation (implementation assessment), 03 effects evaluation (grouping outcome and near-impact evaluations) (HLTH 250-01 Final Review, Week 12).",
+    "source": "canvas/files/text/17558874_HLTH 250-01 FINAL REVIEW.txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M12-14",
+    "module": "M12",
+    "concept": "economic evaluation",
+    "type": "mc",
+    "stem": "Before scaling a water-filter program nationally, a ministry compares how many diarrhea cases each option prevents per dollar spent, filters vs chlorine tablets. What kind of evaluation is this?",
+    "choices": [
+      "Process evaluation",
+      "Outcome evaluation",
+      "Economic evaluation (cost-effectiveness)",
+      "Surveillance"
+    ],
+    "answer": "C",
+    "why": "Economic evaluation weighs results against money spent (cost-effectiveness, cost-benefit) and is an essential bottleneck for scaling up (HLTH 250-01 Final Review, Week 12).",
+    "source": "canvas/files/text/17558874_HLTH 250-01 FINAL REVIEW.txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M12-15",
+    "module": "M12",
+    "concept": "CDC evaluation framework",
+    "type": "mc",
+    "stem": "Fill in the blank: the CDC evaluation framework starts at the 12 o'clock position with ___.",
+    "choices": [
+      "engaging stakeholders",
+      "measuring impact",
+      "justifying conclusions",
+      "gathering credible evidence"
+    ],
+    "answer": "A",
+    "why": "The CDC framework is iterative and non-linear and begins with engaging key stakeholders and co-designing the evaluation focus (HLTH 250-01 Final Review, Week 12).",
+    "source": "canvas/files/text/17558874_HLTH 250-01 FINAL REVIEW.txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M13-01",
+    "module": "M13",
+    "concept": "health system strengthening",
+    "type": "mc",
+    "stem": "Instead of funding one vaccine campaign, a donor pays to train health workers, fix supply chains and improve referrals so clinics can give accessible, equitable, high-quality care for any condition. This is:",
+    "choices": [
+      "Implementation research",
+      "A vertical program",
+      "Performance monitoring",
+      "Health system strengthening"
+    ],
+    "answer": "D",
+    "why": "HSS: improving the capacity, effectiveness and resilience of health systems to deliver accessible, equitable, high-quality care (Module 13 review).",
+    "source": "canvas/files/text/17558884_Module 13 Final Exam Review Strengthening Health Systems & Sustainability (Binta) -2.txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M13-02",
+    "module": "M13",
+    "concept": "types of sustainability (matching)",
+    "type": "mc",
+    "stem": "Match each type of sustainability. 1) Financial  2) Institutional  3) Social. a) strong governance, effective policies, integration into existing systems  b) community engagement, public trust, local ownership  c) reliable funding mechanisms and long-term financial planning",
+    "choices": [
+      "1-a, 2-c, 3-b",
+      "1-b, 2-a, 3-c",
+      "1-c, 2-a, 3-b",
+      "1-c, 2-b, 3-a"
+    ],
+    "answer": "C",
+    "why": "Financial: reliable funding, long-term planning, resources for operations. Institutional: governance, policies, integration into existing systems. Social: community engagement, trust, local ownership and acceptance (Module 13 review).",
+    "source": "canvas/files/text/17558884_Module 13 Final Exam Review Strengthening Health Systems & Sustainability (Binta) -2.txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M13-03",
+    "module": "M13",
+    "concept": "institutional sustainability",
+    "type": "mc",
+    "stem": "A pilot clinic program is folded into the national health system with clear governance and written policies. Which type of sustainability does this build?",
+    "choices": [
+      "Institutional sustainability",
+      "Social sustainability",
+      "Financial sustainability",
+      "Environmental sustainability"
+    ],
+    "answer": "A",
+    "why": "Institutional sustainability: strong governance, effective policies, integration into existing systems (Module 13 review).",
+    "source": "canvas/files/text/17558884_Module 13 Final Exam Review Strengthening Health Systems & Sustainability (Binta) -2.txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M13-04",
+    "module": "M13",
+    "concept": "social sustainability",
+    "type": "mc",
+    "stem": "Village committees run the water point, trust it and feel it belongs to them. Which type of sustainability is this?",
+    "choices": [
+      "Social sustainability",
+      "Implementation research",
+      "Financial sustainability",
+      "Institutional sustainability"
+    ],
+    "answer": "A",
+    "why": "Social sustainability: community engagement, public trust, local ownership and acceptance (Module 13 review).",
+    "source": "canvas/files/text/17558884_Module 13 Final Exam Review Strengthening Health Systems & Sustainability (Binta) -2.txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M13-05",
+    "module": "M13",
+    "concept": "financial sustainability",
+    "type": "mc",
+    "stem": "A ministry sets up a dedicated tax that funds clinic operations for the next ten years. Which type of sustainability is this?",
+    "choices": [
+      "Social sustainability",
+      "Institutional sustainability",
+      "Financial sustainability",
+      "Stakeholder engagement"
+    ],
+    "answer": "C",
+    "why": "Financial sustainability: reliable funding mechanisms, long-term financial planning, resources for ongoing operations (Module 13 review).",
+    "source": "canvas/files/text/17558884_Module 13 Final Exam Review Strengthening Health Systems & Sustainability (Binta) -2.txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M13-06",
+    "module": "M13",
+    "concept": "stakeholder engagement",
+    "type": "mc",
+    "stem": "Which activity is part of stakeholder engagement as the Module 13 review describes it?",
+    "choices": [
+      "Measuring disease incidence before and after the program",
+      "Limiting input to funders so decisions move faster",
+      "Identifying barriers that may not be obvious and building stakeholder feedback into program design",
+      "Designing the program first and informing stakeholders at launch"
+    ],
+    "answer": "C",
+    "why": "Stakeholder engagement: meaningful relationships, understanding interests and concerns, identifying non-obvious barriers, incorporating feedback, creating value while minimizing harm (Module 13 review).",
+    "source": "canvas/files/text/17558884_Module 13 Final Exam Review Strengthening Health Systems & Sustainability (Binta) -2.txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M13-07",
+    "module": "M13",
+    "concept": "implementation research",
+    "type": "mc",
+    "stem": "Studying how an intervention works in different social, cultural and institutional settings, and what helps or blocks it, is:",
+    "choices": [
+      "Impact evaluation",
+      "Implementation research",
+      "Surveillance",
+      "Stakeholder engagement"
+    ],
+    "answer": "B",
+    "why": "Implementation research examines how interventions function in different contexts, identifies barriers and facilitators, and supports continuous learning and adaptation (Module 13 review).",
+    "source": "canvas/files/text/17558884_Module 13 Final Exam Review Strengthening Health Systems & Sustainability (Binta) -2.txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M13-08",
+    "module": "M13",
+    "concept": "bed nets case",
+    "type": "mc",
+    "stem": "In the lecture example, why were some families reluctant to use white mosquito bed nets for their children?",
+    "choices": [
+      "The nets were too expensive for most families",
+      "White nets resembled burial shrouds to some community members",
+      "The nets did not protect against malaria",
+      "The nets were distributed only in cities"
+    ],
+    "answer": "B",
+    "why": "White bed nets resembled burial shrouds, which created concerns about using them (Module 13 review).",
+    "source": "canvas/files/text/17558884_Module 13 Final Exam Review Strengthening Health Systems & Sustainability (Binta) -2.txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M13-09",
+    "module": "M13",
+    "concept": "bed nets lesson",
+    "type": "tf",
+    "stem": "True or false: the bed net case shows that scientific effectiveness automatically guarantees community acceptance.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "B",
+    "why": "Lesson: scientific effectiveness does not automatically guarantee acceptance; local knowledge reveals non-obvious barriers, and the fix was adapting net color (Module 13 review).",
+    "source": "canvas/files/text/17558884_Module 13 Final Exam Review Strengthening Health Systems & Sustainability (Binta) -2.txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M13-10",
+    "module": "M13",
+    "concept": "bed nets solution",
+    "type": "mc",
+    "stem": "What solution did the Module 13 review suggest for the bed net problem?",
+    "choices": [
+      "Require families to use the white nets",
+      "Stop distributing nets and switch to treatment only",
+      "Run a larger trial to prove the nets work",
+      "Adapt the color of the nets and build cultural knowledge into the design"
+    ],
+    "answer": "D",
+    "why": "Potential solution: adapt the net color and incorporate cultural knowledge into intervention design (Module 13 review).",
+    "source": "canvas/files/text/17558884_Module 13 Final Exam Review Strengthening Health Systems & Sustainability (Binta) -2.txt",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M13-11",
+    "module": "M13",
+    "concept": "guest: financing UHC in Egypt",
+    "type": "mc",
+    "stem": "Under Egypt's new UHC system, people below the poverty line do not pay premiums. Who pays for them, per Mr. Hammad?",
+    "choices": [
+      "The patients' employers",
+      "The Ministry of Finance",
+      "Foreign donors",
+      "Faith-based organizations"
+    ],
+    "answer": "B",
+    "why": "\"The Ministry of Finance pay for them their premiums\" (Module 13 Q&A, 00:22:00). This is a financial-sustainability question on the Module 13 deck.",
+    "source": "transcripts/2026-11-19_Module-13_Thursday.md",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M13-12",
+    "module": "M13",
+    "concept": "guest: phased UHC rollout",
+    "type": "mc",
+    "stem": "Which description matches Egypt's UHC rollout as Mr. Hammad described it?",
+    "choices": [
+      "Private hospitals only, with no role for primary care",
+      "Run and paid for entirely by foreign donors",
+      "All governorates at once on one launch date",
+      "Five phases, choosing governorates by service readiness after collecting demographic, disease and economic data"
+    ],
+    "answer": "D",
+    "why": "\"The new law is implementing through five main phases,\" choosing governorates by readiness, with demographic, disease and economic data gathered before entering each (Module 13 Q&A, 00:36:24, 00:38:17).",
+    "source": "transcripts/2026-11-19_Module-13_Thursday.md",
+    "origin": "generated"
+  },
+  {
+    "id": "G-M13-13",
+    "module": "M13",
+    "concept": "guest: non-obvious stakeholder interests",
+    "type": "mc",
+    "stem": "A team already knows what the ministry and the clinics want. Per Dr. Lavery, what is the main goal of stakeholder engagement?",
+    "choices": [
+      "To get funders to sign off faster",
+      "To measure disease incidence before the program",
+      "To confirm the interests the team already knows",
+      "To identify and respond to non-obvious stakeholder interests and contextual factors"
+    ],
+    "answer": "D",
+    "why": "Dr. Lavery: \"the goal is to identify and respond to non-obvious stakeholder interests and contextual factors\" (Module 13 recorded talk, 00:23:41). The bed-net case is his example.",
+    "source": "transcripts/2026-11-17_Module-13_Tuesday.md",
+    "origin": "generated"
+  }
+]

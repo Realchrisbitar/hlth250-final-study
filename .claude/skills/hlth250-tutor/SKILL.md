@@ -13,6 +13,6 @@ Follow `PROJECT-INSTRUCTIONS.md` at the repo root: it holds the teaching method,
 - Topic map (concept ids, course definitions, key points, sources): `core/TOPIC-MAP.md`.
 - Study plan: `core/STUDY-PLAN.md`.
 - Questions: `core/items.json` (past-quiz `PQ-` items and course-grounded `G-` items, choices already shuffled). Short-answer drills: `core/DRILLS.md`.
-- Sources: review decks `canvas/files/text/`, module pages `canvas/pages/`, readings `readings/text/`, lecture transcripts `transcripts/`, past quizzes `canvas/quizzes/`. What exists and what is missing: `canvas/COVERAGE.md`.
+- Sources: review decks `canvas/files/text/`, module pages `canvas/pages/`, readings `readings/text/` and `canvas/files/text/`, past quizzes `canvas/quizzes/`. What exists and what is missing: `canvas/COVERAGE.md`.
 - Progress: `tutor/progress.md`. Read it at session start; write it after every level change and at session end.
 - At session start run `git pull --ff-only` first.

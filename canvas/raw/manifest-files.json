@@ -586,10 +586,10 @@
  {
   "item": "16962374",
   "title": "Yuriana's Module 1 Midterm Review Recording.mp4",
-  "status": "skipped",
+  "status": "excluded",
   "original": null,
   "text": null,
-  "reason": "video: transcript handled by the media helper (transcripts/media/)"
+  "reason": "recording: excluded by request"
  },
  {
   "item": "16962382",

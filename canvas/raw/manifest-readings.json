@@ -26,10 +26,10 @@
   {
     "item": "https://www.thenewhumanitarian.org/opinion/first-person/2020/08/18/MSF-Amsterdam-aid-institutional-racism",
     "title": "",
-    "status": "failed",
-    "original": null,
-    "text": null,
-    "reason": "Cloudflare bot challenge, not cleared in Interceptor browser tab (retried at 25 s)"
+    "status": "ok",
+    "original": "readings/originals/thenewhumanitarian-msf-amsterdam-aid-institutional-racism.html",
+    "text": "readings/text/thenewhumanitarian-msf-amsterdam-aid-institutional-racism.md",
+    "reason": "curl and an early browser attempt hit a Cloudflare challenge; a longer browser wait (40 s) loaded the article; text is the browser-rendered page text (includes site navigation), original is the rendered DOM"
   },
   {
     "item": "https://www.cdc.gov/training-publichealth101/php/training/introduction-to-public-health.html",
@@ -69,7 +69,7 @@
     "status": "failed",
     "original": null,
     "text": null,
-    "reason": "HTTP 404 (dead link, confirmed with a second direct curl)"
+    "reason": "HTTP 404 by curl; Interceptor browser tab also shows 'Page Not Found' / 'cannot be found' (dead link)"
   },
   {
     "item": "https://www.who.int/health_financing/documents/health-expenditure-report-2019/en/",
@@ -77,7 +77,7 @@
     "status": "failed",
     "original": null,
     "text": null,
-    "reason": "HTTP 404 (dead link, confirmed with a second direct curl)"
+    "reason": "HTTP 404 by curl; Interceptor browser tab also shows 'Page Not Found' / 'cannot be found' (dead link)"
   },
   {
     "item": "https://www.thenation.com/article/society/gates-covid-data-ihme/tnamp/?__twitter_impression=true&s=03",
@@ -85,7 +85,7 @@
     "status": "failed",
     "original": null,
     "text": null,
-    "reason": "HTTP 404 (dead link, confirmed with a second direct curl)"
+    "reason": "HTTP 404 by curl; Interceptor browser tab also shows 'Page Not Found' / 'cannot be found' (dead link)"
   },
   {
     "item": "https://blogs.bmj.com/bmj/2020/11/24/welcome-back-to-global-health-america-an-open-letter-to-joe-biden-and-kamala-harris/",
@@ -685,7 +685,7 @@
     "status": "failed",
     "original": null,
     "text": null,
-    "reason": "HTTP 403 Forbidden in Interceptor browser tab too (retried at 15 s)"
+    "reason": "HTTP 403 Forbidden by curl and in the Interceptor browser tab (retried twice, 15 s wait); the site likely needs a signed-in session"
   },
   {
     "item": "https://sph.emory.edu/profile/faculty/deborah-mcfarland",
@@ -837,7 +837,7 @@
     "status": "failed",
     "original": null,
     "text": null,
-    "reason": "HTTP 404 (dead link, confirmed with a second direct curl)"
+    "reason": "HTTP 404 by curl; Interceptor browser tab also shows 'Page Not Found' / 'cannot be found' (dead link)"
   },
   {
     "item": "https://archive.cdc.gov/#/details?url=https://www.cdc.gov/globalhealth/infographics/cancer/cancer-registries_cost_infographic.html",

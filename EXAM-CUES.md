@@ -10,10 +10,10 @@ Everything Canvas says about the final, quoted, with the source. The tutor uses 
 | Time | **8:00 to 10:30 am** (2.5 hours booked) | same page |
 | Room | **White Hall 208**, in person | same page |
 | Weight | **30% of the course grade** | Canvas assignment groups (`canvas/grading-weights.md`) |
-| Books/notes | **Closed notes.** Bring only a pen or pencil. | Transcripts Sep 8 and Dec 3 |
-| Format | **Mostly closed-ended questions** (multiple choice, true/false, matching, maybe fill in the blank) **plus about three open-ended questions**, each answered in several sentences. The questions test **applying concepts to scenarios**, not memorized facts. | Transcripts Aug 27, Sep 24, Nov 19, Dec 3 |
-| Scope | **Not cumulative: Modules 4 to 13 only.** It covers the homework materials (readings, recorded lectures, videos), class discussions, and the **guest expert Q&A sessions**. | Transcripts Aug 27, Nov 12, Nov 19 |
-| Study guide / practice exam | **None.** The review sessions (Dec 1 and Dec 3) and their decks are the study guide. | Transcript Sep 10 |
+| Books/notes | **Closed notes.** Bring only a pen or pencil. | Said in class, Sep 8 and Dec 3 |
+| Format | **Mostly closed-ended questions** (multiple choice, true/false, matching, maybe fill in the blank) **plus about three open-ended questions**, each answered in several sentences. The questions test **applying concepts to scenarios**, not memorized facts. | Said in class, Aug 27, Sep 24, Nov 19, Dec 3 |
+| Scope | **Not cumulative: Modules 4 to 13 only.** It covers the homework materials (readings, recorded lectures, videos), class discussions, and the **guest expert Q&A sessions**. | Said in class, Aug 27, Nov 12, Nov 19 |
+| Study guide / practice exam | **None.** The review sessions (Dec 1 and Dec 3) and their decks are the study guide. | Said in class, Sep 10 |
 | Review session | Review slides posted under Module 14; the review session recordings are on the Course recordings page (Dec 1 and Dec 3). | Announcement, Dec 3 |
 
 Quotes:
@@ -63,48 +63,27 @@ Six decks were posted for the final (Module 14 on Canvas). Every topic in them i
 - Course quizzes "assess concepts from readings, lectures, and videos" (syllabus). The past module quizzes are the best guide to the closed-ended question style: `canvas/quizzes/`.
 - No practice exam or study guide document was found on Canvas beyond the review decks.
 
-## What the teaching team said in class (transcripts)
+## What the teaching team said in class
 
-Quoted from the class transcripts in `transcripts/` (Zoom auto-transcripts; small transcription errors kept as is). Recordings are linked on the Canvas [Course recordings](https://canvas.emory.edu/courses/165062/pages/course-recordings) page.
+Class recordings are not part of this repo (excluded by request). These are short paraphrases of what the instructor and TAs said about the final in class, with the date. The recordings themselves are on the Canvas [Course recordings](https://canvas.emory.edu/courses/165062/pages/course-recordings) page for enrolled students.
 
-> "The final exam will be held on Tuesday, the 15th of December from 8 to 10:30 a.m. in Whitehall, Room 208. It will be similar to the midterm, and you only need to bring a pen or a pencil to write down your answers."
-> "So it will be they'll be closed-ended questions, which will be multiple choice, true, false, fill in the blank types, and then they're going to be three open-ended questions where you will be given a prompt and asked to respond with... several sentences with your response."
-> Source: final review session, Dec 3 (`transcripts/2026-12-03_Module-14_Thursday.md`, 00:16:58 to 00:17:49). A student then asked whether some modules weigh more; the recording ends without an answer.
-
-> "Just like the midterm exam, the final exam will be about application. Application of the material, not just a memorization of the facts, but how you would apply them to different scenarios."
-> "most of the questions will be closed-ended, so there'll be multiple choice, true, false, matching, maybe fill in the blank, maybe. And then we're going to introduce probably three open-ended questions"
-> "the final exam is going to cover for Modules 4 through 13, as mentioned before, it will cover the materials that you reviewed for homework. We'll cover discussions that we had in class. As part of that, it will include the question and answer session with our guest experts."
-> Source: Nov 19 class (`transcripts/2026-11-19_Module-13_Thursday.md`, 00:15:19 to 00:19:15)
-
-> "There was another question asking if the final exam is cumulative. It is not the final exam is going to be on Modules 4 through 13."
-> "there will also be one, two or three questions, open-ended questions for you to write a few sentences with your response."
-> Source: first class, Aug 27 (`transcripts/2026-08-27_Module-1_Thursday.md`, 00:40:14 to 00:40:59)
-
-> "The final exam is going to be similar. They're going to be closed-ended application questions, and we're going to also add a few open-ended application questions that are going to require you to write a few sentences."
-> Source: Sep 24 class (`transcripts/2026-09-24_Module-5_Thursday.md`, 00:38:11)
-
-> "the readings, the recorded lectures, and what we do in class, all three of those are the kind of main ingredients from which we will draw questions for the midterm exam and the final exam."
-> Source: Sep 15 class (`transcripts/2026-09-15_Module-4_Tuesday.md`, 00:44:12)
-
-> "we're only going to be asking about main ideas, and your ability to apply them. So if you understand them well enough, that you could apply them to other examples, or other scenarios that we might pose to you."
-> On a study guide: "I don't think so, no, but that's why we're having the review session." On practice exams: "previous instructors did not do in-person exams... So unfortunately, no." On a core-concepts list: "So definitely your book chapter has those. The course syllabus has those."
-> Source: Sep 10 class, said about the midterm (`transcripts/2026-09-10_Module-3_Thursday.md`, 01:06:49 to 01:08:38)
-
-> "For the final, I would just look at these, make sure that you're able to identify all the things on this slide and be able to apply the concepts."
-> Said by a TA about the Week 5 slide: which human rights are affected, which of the five social determinants are involved, and which upstream factors create downstream factors.
-> Source: review session, Dec 1 (`transcripts/2026-12-01_Module-14_Tuesday.md`, 01:10:53 to 01:11:17)
-
-> "So there are a few places where you're going to see this evaluation terminology, and you're going to apply it. So there's Module 9, so thinking about studying for the final exam. Module 12, thinking about studying for the final"
-> Source: Nov 12 class (`transcripts/2026-11-12_Module-12_Thursday.md`, 00:06:40). The evaluation terms (process, impact, outcome; PRECEDE-PROCEED) show up in both modules.
+- **Aug 27 (first class):** the final is not cumulative; it covers Modules 4 to 13. It has the same closed-ended question types as the midterm (multiple choice, matching, true/false) plus one to three open-ended questions answered in a few sentences.
+- **Sep 10:** questions ask about main ideas and your ability to apply them to other examples or scenarios. No study guide and no practice exams; the review session plays that role. The book chapters and syllabus list the core concepts.
+- **Sep 15:** readings, recorded lectures and class sessions are the three sources of exam questions.
+- **Sep 24:** the final will be like the midterm: closed-ended application questions plus a few open-ended application questions.
+- **Nov 12:** the evaluation terms (process, impact, outcome; PRECEDE-PROCEED) appear in Module 9 and Module 12; study them for the final and be ready to apply them.
+- **Nov 19:** the final is about application, not memorized facts. Most questions closed-ended (multiple choice, true/false, matching, maybe fill in the blank), probably three open-ended. It covers homework materials, class discussions, and the guest expert Q&A sessions.
+- **Dec 1 (review session):** for the Week 5 slide, be able to identify which human rights are affected, which of the five social determinants are involved, and which upstream factors create downstream factors, and apply them.
+- **Dec 3 (review session):** White Hall 208, Dec 15, 8:00 to 10:30 am, similar to the midterm, bring a pen or pencil. Closed-ended questions (multiple choice, true/false, fill in the blank) and three open-ended prompts answered in several sentences. Asked whether some modules weigh more; no answer was given.
 
 ## What this means for studying
 
 1. Modules 1 to 3 are **not** on the final. Spend the time on Modules 4 to 13.
 2. Practice applying each concept to a new scenario. Memorizing lists is not enough.
 3. Expect about three written answers of several sentences. The likeliest prompts: SDOH mapping (5 pillars, upstream vs downstream), human rights obligations (AAAQ, generations of rights), care-seeking logic, and evaluation design.
-4. Review the guest expert Q&A sessions (Modules 6, 8, 10, 11, 13) and the in-class discussions, as well as the readings.
+4. Review the guest expert Q&A threads (Modules 6, 8, 10, 11, 13 in `canvas/discussions/`) and the readings they assigned.
 
 ## Still unknown
 
 - The number of questions and the points split between the closed-ended and open-ended parts.
-- Whether some modules weigh more than others (asked on Dec 3; not answered on the recording).
+- Whether some modules weigh more than others.

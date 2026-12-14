@@ -4,22 +4,21 @@ Every item the Canvas API lists for course 165062, and where it is in this repo 
 
 ## Summary
 
-| Section | API count | Rows | Captured |
-|---|---|---|---|
-| Syllabus | 1 | 1 | 1 |
-| Pages | 29 | 29 | 29 |
-| Modules and module items | 17 modules, 39 items | 39 | 39 |
-| Assignments | 39 | 39 | 39 |
-| Assignment groups (weights) | 7 | 7 | 7 |
-| Discussions | 23 | 23 | 23 |
-| Announcements | 19 | 19 | 19 |
-| Tabs (course navigation) | 21 | 21 | 21 |
-| Folders | 5 | 5 | 5 |
-| Quizzes (2 classic + 10 New Quizzes + midterm) | 2 classic quizzes via API; 10 New Quizzes (LTI) assignments; 1 midterm | 13 | 12 |
-| Files (27 in course list + 73 linked from pages) | 27 + 73 linked ids | 100 | 82 |
-| External links and readings | 111 external URLs found in pages, assignments, discussions, announcements | 111 | 34 |
-| Zoom class recordings | 27 Zoom share links | 23 | 22 |
-| Other media (Canvas Studio, media objects, YouTube, Vimeo, TED, Panopto, review recording) | 6 media objects + 21 Studio embeds + non-Zoom video links | 1 | 0 |
+| Section | API count | Rows | Captured | Excluded by request |
+|---|---|---|---|---|
+| Syllabus | 1 | 1 | 1 | 0 |
+| Pages | 29 | 29 | 29 | 0 |
+| Modules and module items | 17 modules, 39 items | 39 | 39 | 0 |
+| Assignments | 39 | 39 | 39 | 0 |
+| Assignment groups (weights) | 7 | 7 | 7 | 0 |
+| Discussions | 23 | 23 | 23 | 0 |
+| Announcements | 19 | 19 | 19 | 0 |
+| Tabs (course navigation) | 21 | 21 | 21 | 0 |
+| Folders | 5 | 5 | 5 | 0 |
+| Quizzes (2 classic + 10 New Quizzes + midterm) | 2 classic quizzes via API; 10 New Quizzes (LTI) assignments; 1 midterm | 13 | 12 | 0 |
+| Files (27 in course list + 73 linked from pages) | 27 + 73 linked ids | 100 | 82 | 1 |
+| External links and readings | 111 external URLs found in pages, assignments, discussions, announcements | 111 | 35 | 18 |
+| Recordings (Zoom, Canvas Studio, media objects, YouTube, Vimeo, TED, Panopto) | 31 video links + 21 Studio embeds + 6 media objects | 58 | 0 | 58 |
 
 ## Syllabus
 
@@ -366,7 +365,7 @@ API count: 27 + 73 linked ids. Rows: 100.
 | Vaccine equity.pdf (16901092) | `canvas/files/text/16901092_Vaccine equity.txt` ; `canvas/files/originals/16901092_Vaccine equity.pdf` |
 | Dr Dabney Evans biography.pdf (16943600) | `canvas/files/text/16943600_Dr Dabney Evans biography.txt` ; `canvas/files/originals/16943600_Dr Dabney Evans biography.pdf` |
 | hlth_mod_2_Review_session (1).pdf (16962360) | `canvas/files/text/16962360_hlth_mod_2_Review_session (1).txt` ; `canvas/files/originals/16962360_hlth_mod_2_Review_session (1).pdf` |
-| Yuriana's Module 1 Midterm Review Recording.mp4 (16962374) | skipped: video: transcript handled by the media helper (transcripts/media/) |
+| Yuriana's Module 1 Midterm Review Recording.mp4 (16962374) | excluded: recording: excluded by request |
 | Module 4_date_review session_module 3_Cecily.url (16962382) | `canvas/files/text/16962382_Module 4_date_review session_module 3_Cecily.url.txt` ; `canvas/files/originals/16962382_Module 4_date_review session_module 3_Cecil |
 | SAMJ Benatar Festschrift Research Ethics 2026-1.pdf (16972268) | `canvas/files/text/16972268_SAMJ Benatar Festschrift Research Ethics 2026-1.txt` ; `canvas/files/originals/16972268_SAMJ Benatar Festschrift Research Ethics 202 |
 | Follow Along Notes.pdf (16995799) | `canvas/files/text/16995799_Follow Along Notes.txt` ; `canvas/files/originals/16995799_Follow Along Notes.pdf` |
@@ -403,16 +402,16 @@ API count: 111 external URLs found in pages, assignments, discussions, announcem
 | Black Mamas Matter Alliance - Advancing Black Maternal Health, Rights &amp; Justice. (https://blackmamasmatter.org/) | `readings/text/blackmamasmatter-org.md` ; `readings/originals/blackmamasmatter-org.html` |
 | COMMENTARY #MeToo Meets Global Health: A Call to Action &#8211; HHR Journal (https://www.hhrjournal.org/2019/06/commentary-metoo-meets-global-health-a-call-to-a | `readings/text/hhrjournal-org-2019-06-commentary-metoo-meets-global-health-a-call-to-action.md` ; `readings/originals/hhrjournal-org-2019-06-commentary-metoo-me |
 | White Supremacy in Global Health \| Think Global Health (https://www.thinkglobalhealth.org/article/white-supremacy-global-health) | `readings/text/thinkglobalhealth-org-article-white-supremacy-global-health.md` ; `readings/originals/thinkglobalhealth-org-article-white-supremacy-global-health |
-|  (https://www.thenewhumanitarian.org/opinion/first-person/2020/08/18/MSF-Amsterdam-aid-institutional-racism) | failed: Cloudflare bot challenge, not cleared in Interceptor browser tab (retried at 25 s) |
+|  (https://www.thenewhumanitarian.org/opinion/first-person/2020/08/18/MSF-Amsterdam-aid-institutional-racism) | `readings/text/thenewhumanitarian-msf-amsterdam-aid-institutional-racism.md` ; `readings/originals/thenewhumanitarian-msf-amsterdam-aid-institutional-racism.htm |
 | Introduction to Public Health (https://www.cdc.gov/training-publichealth101/php/training/introduction-to-public-health.html) | `readings/text/cdc-training-publichealth101-introduction-to-public-health.md` ; `readings/originals/cdc-training-publichealth101-introduction-to-public-health.h |
 | Digital epidemiology: harnessing big data for early detection and monitoring of viral outbreaks - PMC (https://pmc.ncbi.nlm.nih.gov/articles/PMC11292357/) | `readings/text/pmc-ncbi-nlm-nih-gov-articles-pmc11292357.md` ; `readings/originals/pmc-ncbi-nlm-nih-gov-articles-pmc11292357.html` |
 | 25‎ questions and answers on health and human rights (https://www.who.int/publications/i/item/9241545690) | `readings/text/who-int-publications-i-item-9241545690.md` ; `readings/originals/who-int-publications-i-item-9241545690.html` |
 | Gavi, the Vaccine Alliance (https://www.gavi.org/) | `readings/text/gavi-org.md` ; `readings/originals/gavi-org.html` |
-|  (https://www.worldbank.org/en/news/immersive-story/2018/12/07/lack-of-health-care-is-a-waste-of-human-capital-5-ways-to-achieve-universal-health-coverage-by-20 | failed: HTTP 404 (dead link, confirmed with a second direct curl) |
-|  (https://www.who.int/health_financing/documents/health-expenditure-report-2019/en/) | failed: HTTP 404 (dead link, confirmed with a second direct curl) |
-|  (https://www.thenation.com/article/society/gates-covid-data-ihme/tnamp/?__twitter_impression=true&s=03) | failed: HTTP 404 (dead link, confirmed with a second direct curl) |
+|  (https://www.worldbank.org/en/news/immersive-story/2018/12/07/lack-of-health-care-is-a-waste-of-human-capital-5-ways-to-achieve-universal-health-coverage-by-20 | failed: HTTP 404 by curl; Interceptor browser tab also shows 'Page Not Found' / 'cannot be found' (dead link) |
+|  (https://www.who.int/health_financing/documents/health-expenditure-report-2019/en/) | failed: HTTP 404 by curl; Interceptor browser tab also shows 'Page Not Found' / 'cannot be found' (dead link) |
+|  (https://www.thenation.com/article/society/gates-covid-data-ihme/tnamp/?__twitter_impression=true&s=03) | failed: HTTP 404 by curl; Interceptor browser tab also shows 'Page Not Found' / 'cannot be found' (dead link) |
 | Welcome back to global health, America: An open letter to Joe Biden and Kamala Harris - The BMJ (https://blogs.bmj.com/bmj/2020/11/24/welcome-back-to-global-hea | `readings/text/blogs-bmj-com-bmj-2020-11-24-welcome-back-to-global-health-america-an-open-letter-to-.md` ; `readings/originals/blogs-bmj-com-bmj-2020-11-24-welc |
-|  (https://emory.kanopy.com/video/life-equation) | skipped: streaming video, login required |
+|  (https://emory.kanopy.com/video/life-equation) | excluded by request (recording) |
 |  (https://drive.google.com/file/d/18yFpIoSRVlfJ-JsEvuZtjE-mixQj3VrV/view?usp=sharing) | skipped: Drive file is an mp4 video (public export returns video/mp4; virus-scan interstitial on the plain export); video is out of this helper's scope, needs t |
 | About Global WASH (https://www.cdc.gov/global-water-sanitation-hygiene/about/index.html) | `readings/text/cdc-global-water-sanitation-hygiene-about.md` ; `readings/originals/cdc-global-water-sanitation-hygiene-about.html` |
 | Checking your browser - reCAPTCHA (https://www.ncbi.nlm.nih.gov/books/NBK305514/) | `readings/text/ncbi-nlm-nih-gov-books-nbk305514.md` ; `readings/originals/ncbi-nlm-nih-gov-books-nbk305514.html` |
@@ -437,23 +436,23 @@ API count: 111 external URLs found in pages, assignments, discussions, announcem
 |  (https://scholar.google.com/citations?user=7oxVF-YAAAAJ&hl=en&oi=ao) | skipped: scholar.google page |
 |  (https://podcasts.apple.com/us/podcast/pin-38-helena-pach%C3%B3n/id1561653407?i=1000641276787) | skipped: podcast audio episode, no text copy |
 | 2026 Student Teams Folder  - Google Drive (https://drive.google.com/drive/folders/1PMHWfMG2YTDW0uLC3Y-zab-w33FS97A6?usp=sharing) | skipped: team challenge folder (student work): title '2026 Student Teams Folder  - Google Drive'; not fetched |
-|  (https://emory.zoom.us/launch/hub?type=recording&mid=%2BpM1dG%2BwT%2B%2BQ5CzW5esynQ%3D%3D&origin=https%3A%2F%2Femory.zoom.us%2Frecording%2Fdetail%3Fmeeting_id% | skipped: zoom recording link, handled by media helper |
-|  (https://emory.zoom.us/launch/hub?type=recording&mid=QqZ2J3vwRcyM8yPwQihP%2FA%3D%3D&origin=https%3A%2F%2Femory.zoom.us%2Frecording%2Fdetail%3Fmeeting_id%3DQqZ2 | skipped: zoom recording link, handled by media helper |
-|  (https://emory.zoom.us/launch/hub?type=recording&mid=LNgDpEeJRSeH0w0Zxke39A%3D%3D&origin=https%3A%2F%2Femory.zoom.us%2Frecording%2Fdetail%3Fmeeting_id%3DLNgDpE | skipped: zoom recording link, handled by media helper |
-|  (https://emory.zoom.us/launch/hub?type=recording&mid=R9YBJP8iQfSGtVxT1NhivA%3D%3D&origin=https%3A%2F%2Femory.zoom.us%2Frecording%2Fdetail%3Fmeeting_id%3DR9YBJP | skipped: zoom recording link, handled by media helper |
-|  (https://emory.zoom.us/launch/hub?type=recording&mid=Bu6WaycZQAmt4x2VSuZyWw%3D%3D&origin=https%3A%2F%2Femory.zoom.us%2Frecording%2Fdetail%3Fmeeting_id%3DBu6Way | skipped: zoom recording link, handled by media helper |
-|  (https://emory.zoom.us/launch/hub?type=recording&mid=bjIcXF7TQTutXH5APB86oQ%3D%3D&origin=https%3A%2F%2Femory.zoom.us%2Frecording%2Fdetail%3Fmeeting_id%3DbjIcXF | skipped: zoom recording link, handled by media helper |
-|  (https://emory.zoom.us/launch/hub?type=recording&mid=dHlAX7cgT7qciDGXBSNOFw%3D%3D&origin=https%3A%2F%2Femory.zoom.us%2Frecording%2Fdetail%3Fmeeting_id%3DdHlAX7 | skipped: zoom recording link, handled by media helper |
-|  (https://emory.zoom.us/launch/hub?type=recording&mid=oL%2BFPKHAQg66mPMA5Tv8aQ%3D%3D&origin=https%3A%2F%2Femory.zoom.us%2Frecording%2Fdetail%3Fmeeting_id%3DoL%2 | skipped: zoom recording link, handled by media helper |
-|  (https://emory.zoom.us/launch/hub?type=recording&mid=85Ajlp5SRA%2BU5IEy4LCDEg%3D%3D&origin=https%3A%2F%2Femory.zoom.us%2Frecording%2Fdetail%3Fmeeting_id%3D85Aj | skipped: zoom recording link, handled by media helper |
-|  (https://emory.zoom.us/launch/hub?type=recording&mid=YWaiuFIcROavFe8J574O0A%3D%3D&origin=https%3A%2F%2Femory.zoom.us%2Frecording%2Fdetail%3Fmeeting_id%3DYWaiuF | skipped: zoom recording link, handled by media helper |
-|  (https://emory.zoom.us/launch/hub?type=recording&mid=A9B3AdW6T8OXwDh2xGqMHQ%3D%3D&origin=https%3A%2F%2Femory.zoom.us%2Frecording%2Fdetail%3Fmeeting_id%3DA9B3Ad | skipped: zoom recording link, handled by media helper |
-|  (https://emory.zoom.us/launch/hub?type=recording&mid=uAtANGgMTdGQ3IpIC30gRA%3D%3D&origin=https%3A%2F%2Femory.zoom.us%2Frecording%2Fdetail%3Fmeeting_id%3DuAtANG | skipped: zoom recording link, handled by media helper |
-|  (https://emory.zoom.us/launch/hub?type=recording&mid=AMiu1x0NRLG6PI8FXhDCxA%3D%3D&origin=https%3A%2F%2Femory.zoom.us%2Frecording%2Fdetail%3Fmeeting_id%3DAMiu1x | skipped: zoom recording link, handled by media helper |
-|  (https://emory.zoom.us/launch/hub?type=recording&mid=0PJHbO59Tw%2B9TOmeTFq32g%3D%3D&origin=https%3A%2F%2Femory.zoom.us%2Frecording%2Fdetail%3Fmeeting_id%3D0PJH | skipped: zoom recording link, handled by media helper |
-|  (https://emory.zoom.us/launch/hub?type=recording&mid=R%2FprMgxHTGCZNf7GBDQDvQ%3D%3D&origin=https%3A%2F%2Femory.zoom.us%2Frecording%2Fdetail%3Fmeeting_id%3DR%25 | skipped: zoom recording link, handled by media helper |
-|  (https://emory.zoom.us/launch/hub?type=recording&mid=XQWvb2IXTuatR7LvCOTG3g%3D%3D&origin=https%3A%2F%2Femory.zoom.us%2Frecording%2Fdetail%3Fmeeting_id%3DXQWvb2 | skipped: zoom recording link, handled by media helper |
-|  (https://emory.zoom.us/launch/hub?type=recording&mid=0KBCTu8nRDOuwN9Dby1sVw%3D%3D&origin=https%3A%2F%2Femory.zoom.us%2Frecording%2Fdetail%3Fmeeting_id%3D0KBCTu | skipped: zoom recording link, handled by media helper |
+|  (https://emory.zoom.us/launch/hub?type=recording&mid=%2BpM1dG%2BwT%2B%2BQ5CzW5esynQ%3D%3D&origin=https%3A%2F%2Femory.zoom.us%2Frecording%2Fdetail%3Fmeeting_id% | excluded by request (recording) |
+|  (https://emory.zoom.us/launch/hub?type=recording&mid=QqZ2J3vwRcyM8yPwQihP%2FA%3D%3D&origin=https%3A%2F%2Femory.zoom.us%2Frecording%2Fdetail%3Fmeeting_id%3DQqZ2 | excluded by request (recording) |
+|  (https://emory.zoom.us/launch/hub?type=recording&mid=LNgDpEeJRSeH0w0Zxke39A%3D%3D&origin=https%3A%2F%2Femory.zoom.us%2Frecording%2Fdetail%3Fmeeting_id%3DLNgDpE | excluded by request (recording) |
+|  (https://emory.zoom.us/launch/hub?type=recording&mid=R9YBJP8iQfSGtVxT1NhivA%3D%3D&origin=https%3A%2F%2Femory.zoom.us%2Frecording%2Fdetail%3Fmeeting_id%3DR9YBJP | excluded by request (recording) |
+|  (https://emory.zoom.us/launch/hub?type=recording&mid=Bu6WaycZQAmt4x2VSuZyWw%3D%3D&origin=https%3A%2F%2Femory.zoom.us%2Frecording%2Fdetail%3Fmeeting_id%3DBu6Way | excluded by request (recording) |
+|  (https://emory.zoom.us/launch/hub?type=recording&mid=bjIcXF7TQTutXH5APB86oQ%3D%3D&origin=https%3A%2F%2Femory.zoom.us%2Frecording%2Fdetail%3Fmeeting_id%3DbjIcXF | excluded by request (recording) |
+|  (https://emory.zoom.us/launch/hub?type=recording&mid=dHlAX7cgT7qciDGXBSNOFw%3D%3D&origin=https%3A%2F%2Femory.zoom.us%2Frecording%2Fdetail%3Fmeeting_id%3DdHlAX7 | excluded by request (recording) |
+|  (https://emory.zoom.us/launch/hub?type=recording&mid=oL%2BFPKHAQg66mPMA5Tv8aQ%3D%3D&origin=https%3A%2F%2Femory.zoom.us%2Frecording%2Fdetail%3Fmeeting_id%3DoL%2 | excluded by request (recording) |
+|  (https://emory.zoom.us/launch/hub?type=recording&mid=85Ajlp5SRA%2BU5IEy4LCDEg%3D%3D&origin=https%3A%2F%2Femory.zoom.us%2Frecording%2Fdetail%3Fmeeting_id%3D85Aj | excluded by request (recording) |
+|  (https://emory.zoom.us/launch/hub?type=recording&mid=YWaiuFIcROavFe8J574O0A%3D%3D&origin=https%3A%2F%2Femory.zoom.us%2Frecording%2Fdetail%3Fmeeting_id%3DYWaiuF | excluded by request (recording) |
+|  (https://emory.zoom.us/launch/hub?type=recording&mid=A9B3AdW6T8OXwDh2xGqMHQ%3D%3D&origin=https%3A%2F%2Femory.zoom.us%2Frecording%2Fdetail%3Fmeeting_id%3DA9B3Ad | excluded by request (recording) |
+|  (https://emory.zoom.us/launch/hub?type=recording&mid=uAtANGgMTdGQ3IpIC30gRA%3D%3D&origin=https%3A%2F%2Femory.zoom.us%2Frecording%2Fdetail%3Fmeeting_id%3DuAtANG | excluded by request (recording) |
+|  (https://emory.zoom.us/launch/hub?type=recording&mid=AMiu1x0NRLG6PI8FXhDCxA%3D%3D&origin=https%3A%2F%2Femory.zoom.us%2Frecording%2Fdetail%3Fmeeting_id%3DAMiu1x | excluded by request (recording) |
+|  (https://emory.zoom.us/launch/hub?type=recording&mid=0PJHbO59Tw%2B9TOmeTFq32g%3D%3D&origin=https%3A%2F%2Femory.zoom.us%2Frecording%2Fdetail%3Fmeeting_id%3D0PJH | excluded by request (recording) |
+|  (https://emory.zoom.us/launch/hub?type=recording&mid=R%2FprMgxHTGCZNf7GBDQDvQ%3D%3D&origin=https%3A%2F%2Femory.zoom.us%2Frecording%2Fdetail%3Fmeeting_id%3DR%25 | excluded by request (recording) |
+|  (https://emory.zoom.us/launch/hub?type=recording&mid=XQWvb2IXTuatR7LvCOTG3g%3D%3D&origin=https%3A%2F%2Femory.zoom.us%2Frecording%2Fdetail%3Fmeeting_id%3DXQWvb2 | excluded by request (recording) |
+|  (https://emory.zoom.us/launch/hub?type=recording&mid=0KBCTu8nRDOuwN9Dby1sVw%3D%3D&origin=https%3A%2F%2Femory.zoom.us%2Frecording%2Fdetail%3Fmeeting_id%3D0KBCTu | excluded by request (recording) |
 | Food and Climate Change: Healthy diets for a healthier planet \| United Nations (https://www.un.org/en/climatechange/science/climate-issues/food) | `readings/text/un-org-en-climatechange-science-climate-issues-food.md` ; `readings/originals/un-org-en-climatechange-science-climate-issues-food.html` |
 | About One Health (https://www.cdc.gov/one-health/about/index.html) | `readings/text/cdc-one-health-about.md` ; `readings/originals/cdc-one-health-about.html` |
 | Wheat flour fortification and human health (https://www.bdspublishing.com/webshop/chapters/crops/cereals/wheat/wheat-flour-fortification-and-human-health/) | `readings/text/bdspublishing-com-webshop-chapters-crops-cereals-wheat-wheat-flour-fortification-and-.md` ; `readings/originals/bdspublishing-com-webshop-chapter |
@@ -485,7 +484,7 @@ API count: 111 external URLs found in pages, assignments, discussions, announcem
 | Global Health Expo_video - Google Drive (https://drive.google.com/drive/folders/1b464zlD9PGlvKuyBY7-e8yaxHEN3W-lU?usp=drive_link) | skipped: Global Health Expo student video folder (student work): title 'Global Health Expo_video - Google Drive'; not fetched |
 | Health financing (https://www.who.int/health-topics/health-financing#tab=tab_1) | `readings/text/who-int-health-topics-health-financing.md` ; `readings/originals/who-int-health-topics-health-financing.html` |
 | Ethically Managing Risks in Global Health Fieldwork: Human Rights Ideals Confront Real World Challenges &#8211; HHR Journal (https://www.hhrjournal.org/2019/06/ | `readings/text/hhrjournal-org-2019-06-ethically-managing-risks-in-global-health-fieldwork-human-righ.md` ; `readings/originals/hhrjournal-org-2019-06-ethically- |
-|  (https://scholarblogs.emory.edu/converge/) | failed: HTTP 403 Forbidden in Interceptor browser tab too (retried at 15 s) |
+|  (https://scholarblogs.emory.edu/converge/) | failed: HTTP 403 Forbidden by curl and in the Interceptor browser tab (retried twice, 15 s wait); the site likely needs a signed-in session |
 |  (https://sph.emory.edu/profile/faculty/deborah-mcfarland) | skipped: faculty profile page |
 |  (https://www.who.int/careers/en/) | skipped: careers/job board |
 |  (https://apps.sph.emory.edu/PHEC/?) | skipped: careers/job board |
@@ -504,7 +503,7 @@ API count: 111 external URLs found in pages, assignments, discussions, announcem
 | Grant opportunities \| Gates Foundation funding (https://www.gatesfoundation.org/How-We-Work/General-Information/Grant-Opportunities) | `readings/text/gatesfoundation-org-how-we-work-general-information-grant-opportunities.md` ; `readings/originals/gatesfoundation-org-how-we-work-general-informa |
 | Fogarty Funding Opportunities - Dates and Deadlines - Fogarty International Center @ NIH (https://www.fic.nih.gov/Funding/Pages/Fogarty-Funding-Opps.aspx) | `readings/text/fic-nih-gov-funding-pages-fogarty-funding-opps.md` ; `readings/originals/fic-nih-gov-funding-pages-fogarty-funding-opps.html` |
 | Data (https://www.who.int/data/inequality-monitor/data) | `readings/text/who-int-data-inequality-monitor-data.md` ; `readings/originals/who-int-data-inequality-monitor-data.html` |
-|  (https://www.who.int/data/gho/gho-search) | failed: HTTP 404 (dead link, confirmed with a second direct curl) |
+|  (https://www.who.int/data/gho/gho-search) | failed: HTTP 404 by curl; Interceptor browser tab also shows 'Page Not Found' / 'cannot be found' (dead link) |
 | CDC Archive (https://archive.cdc.gov/#/details?url=https://www.cdc.gov/globalhealth/infographics/cancer/cancer-registries_cost_infographic.html) | `readings/text/cdc-cancer-registries-cost-infographic.md` ; `readings/originals/cdc-cancer-registries-cost-infographic.html` |
 |  (http://www.healthdata.org/sites/default/files/files/infographics/GBD_IHME_poster_stories_front_FINAL_12.6.pdf) | `readings/text/healthdata-org-sites-default-files-files-infographics-gbd-ihme-poster-stories-front-f.md` ; `readings/originals/healthdata-org-sites-default-file |
 | Herd Immunity Animation - Harvard Health (https://www.health.harvard.edu/staying-healthy/herd-immunity-animation) | `readings/text/health-harvard-edu-staying-healthy-herd-immunity-animation.md` ; `readings/originals/health-harvard-edu-staying-healthy-herd-immunity-animation.h |
@@ -512,41 +511,68 @@ API count: 111 external URLs found in pages, assignments, discussions, announcem
 |  (https://docs.google.com/forms/d/e/1FAIpQLSctDwJofeXBi53coR0noUQ0RByWvhYXQ3-mBzAmhAGGVNlWXw/viewform) | skipped: Google Form |
 |  (https://collegeconnect.emory.edu/register/self-cert-student-absence) | skipped: collegeconnect form |
 
-## Zoom class recordings
+## Recordings (Zoom, Canvas Studio, media objects, YouTube, Vimeo, TED, Panopto)
 
-API count: 27 Zoom share links. Rows: 23.
-
-| Item | Where in repo / reason |
-|---|---|
-| HLTH 250 Zoom class recording, 2026-08-27 (Module 1 - Thursday) (https://emory.zoom.us/rec/share/CReyidBeqlgNeUb5sf-SxwWsrPmfvVloGorRXnwXnxB6jP6mP8C96AF3I1UEslj | `transcripts/2026-08-27_Module-1_Thursday.md` |
-| HLTH 250 Zoom class recording, 2026-09-01 (Module 2 - Tuesday) (https://emory.zoom.us/rec/share/04QAjdy0qL6lKQGX-kRTAHna6Doo0p4MEP1fzVGqMzz39vYNX8kBXD3WfQyME9Q. | `transcripts/2026-09-01_Module-2_Tuesday.md` |
-| HLTH 250 Zoom class recording, 2026-09-03 (Module 2 - Thursday) (https://emory.zoom.us/rec/share/T9ce0M_kmFFSgQSEmQYWDoK-aomsVV9DPuRBpeZ50Q3SdYYROsTbopGrRKNshkE | `transcripts/2026-09-03_Module-2_Thursday.md` |
-| HLTH 250 Zoom class recording, 2026-09-08 (Module 3 - Tuesday) (https://emory.zoom.us/rec/share/YSdVxVSGZgrlAjWusvUc6S2e6ZVODIPzcaHe1AtNlSVUSbZw6u7ViPEslHYnUuAy | `transcripts/2026-09-08_Module-3_Tuesday.md` |
-| HLTH 250 Zoom class recording, 2026-09-10 (Module 3 - Thursday) (https://emory.zoom.us/rec/share/Tu3w61LI4jFVbs9xsazQSidDrhWnZDue1773ZJEIQPGQ09eesjXU3rEPc3UOW6g | `transcripts/2026-09-10_Module-3_Thursday.md` |
-| HLTH 250 Zoom class recording, 2026-09-15 (Module 4 - Tuesday) (https://emory.zoom.us/rec/share/WbUpzJSNb8fnM6XYwvgE-yroZB96XU0l-JPQlq95LxOchSrl5cmr9xOF5VA7Bc3d | `transcripts/2026-09-15_Module-4_Tuesday.md` |
-| HLTH 250 Zoom class recording, 2026-09-17 (Module 4 Thursday) (https://emory.zoom.us/rec/share/vHukxc3CfWorMvw8ZWh75IOIZLaNKhN9RIXRX63VjCM-9uvH2R5FHIlw1EJK_Q7A. | failed: Zoom play page exposes only an 11.8 s clip (Recording Started), hasTranscript=false, no transcript. Whisper small.en on that clip returns [BLANK_AUDIO]. |
-| HLTH 250 Zoom class recording, 2026-09-24 (Module 5 - Thursday) (https://emory.zoom.us/rec/share/Uf07E-zXAPL47ZYdRZYSHwVJq6k9nKEBWc71fjJ05CJEysRP0pWnKwi_wP2_u2P | `transcripts/2026-09-24_Module-5_Thursday.md` |
-| HLTH 250 Zoom class recording, 2026-09-29 (Module 6 - Tuesday) (https://emory.zoom.us/rec/share/oW-WyAXv4Q1xEVpJZjlCBCzGooNjk0HC47PoQ6bOFZO7FpZBjz7Jw786WECgPOgS | `transcripts/2026-09-29_Module-6_Tuesday.md` |
-| HLTH 250 Zoom class recording, 2026-10-01 (Module 6 - Thursday) (https://emory.zoom.us/rec/share/2X3Jm_qG0hQ4E_EgzZBw61XIg1fLjC9HhqKsrjQPmStWZSfwsAeEXORgYPKguav | `transcripts/2026-10-01_Module-6_Thursday.md` |
-| HLTH 250 Zoom class recording, 2026-10-08 (Module 7 - Thursday) (https://emory.zoom.us/rec/share/I22YzSPpL8xpqYxdpOz3jaYdV8srBJAFqcY9qWW5uE-Qr_Z0z3JdAeBZU1HUM2q | `transcripts/2026-10-08_Module-7_Thursday.md` |
-| HLTH 250 Zoom class recording, 2026-10-15 (Module 8 - Thursday) (https://emory.zoom.us/rec/share/Bt41cIiVVLGxsvTowDTgRM5-QOLuk-blxRiggZmblAXE9wttxpqbpNcxxWBh3vx | `transcripts/2026-10-15_Module-8_Thursday.md` |
-| HLTH 250 Zoom class recording, 2026-10-20 (Module 9 - Tuesday) (https://emory.zoom.us/rec/share/u-sazDu0AEHdivyox85HhIf5ZB5iZBQdLVgi1R2i1bwModMg9u3c8kOoJkvzfo_O | `transcripts/2026-10-20_Module-9_Tuesday.md` |
-| HLTH 250 Zoom class recording, 2026-10-22 (Module 9 - Thursday) (https://emory.zoom.us/rec/share/rm2CU8LI_d_HWj2CbBd3P2M5JlMSMLQnQnJrSX9rJKl-uacQ9bDVwxDQPsTWJpI | `transcripts/2026-10-22_Module-9_Thursday.md` |
-| HLTH 250 Zoom class recording, 2026-10-27 (Module 10 - Tuesday) (https://emory.zoom.us/rec/share/vHXgbqZlwDuuHNBPXkVVGwRZwqEDQR9ja4S6w-Tz5UND-SXkGg0GcXrU44E_TeH | `transcripts/2026-10-27_Module-10_Tuesday.md` |
-| HLTH 250 Zoom class recording, 2026-11-03 (Module 10 - Tuesday) (https://emory.zoom.us/rec/share/DnLvAh2wni2ioF1s4FKpgANBED-14YYDLCky6I4d6W3jlUdjWpx33odOHDPmxL0 | `transcripts/2026-11-03_Module-10_Tuesday.md` |
-| HLTH 250 Zoom class recording, 2026-11-05 (Module 11- Thursday) (https://emory.zoom.us/rec/share/_p7RWLbx8B47PeokLkmusNd6gan1O8eOTwZeXBBDZHdikzgR9lmDB6kwfkHqCNl | `transcripts/2026-11-05_Module-11_Thursday.md` |
-| HLTH 250 Zoom class recording, 2026-11-10 (Module 12 - Tuesday) (https://emory.zoom.us/rec/share/sXsZLHnf55kgkg83Q__bdVMJcnX_zqny_Mg_-A-FeKyc0sdpEqov1ru71T4yvRI | `transcripts/2026-11-10_Module-12_Tuesday.md` |
-| HLTH 250 Zoom class recording, 2026-11-12 (Module 12 - Thursday) (https://emory.zoom.us/rec/share/Vb-7S5Dqf2pK6QihIHProbditRSXIN0FPlzCfrLNOeuT7KQBA0qcqHGYgq87PC | `transcripts/2026-11-12_Module-12_Thursday.md` |
-| HLTH 250 Zoom class recording, 2026-11-17 (Module 13 - Tuesday) (https://emory.zoom.us/rec/share/_dWgzIZ72L33UevPnEAfZSUZbsfCjWEjXxB3D0U2e8bRivoisVeu52GzYXwIS_v | `transcripts/2026-11-17_Module-13_Tuesday.md` |
-| HLTH 250 Zoom class recording, 2026-11-19 (Module 13 - Thursday) (https://emory.zoom.us/rec/share/BR9-zQPcjpkKbMWZh9Ex1fmtMA6OVV65vkDHDK_KZZc8HHpYzA43QYxwOFjUFE | `transcripts/2026-11-19_Module-13_Thursday.md` |
-| HLTH 250 Zoom class recording, 2026-12-01 (Module 14 - Tuesday) (https://emory.zoom.us/rec/share/pGb9HP4kt0bHtMizqXnZKG9WHBtr2yPLrvvftP2scdSMCFUrNRHOU6NohxtNe6m | `transcripts/2026-12-01_Module-14_Tuesday.md` |
-| HLTH 250 Zoom class recording, 2026-12-03 (Module 14 - Thursday) (https://emory.zoom.us/rec/share/UiikhQSMaBqS2WwVcL8XHvQd6M6VU7qcBkpeIaqJBQZHgrMVR8e04lFp1xkax_ | `transcripts/2026-12-03_Module-14_Thursday.md` |
-
-## Other media (Canvas Studio, media objects, YouTube, Vimeo, TED, Panopto, review recording)
-
-API count: 6 media objects + 21 Studio embeds + non-Zoom video links. Rows: 1.
+API count: 31 video links + 21 Studio embeds + 6 media objects. Rows: 58.
 
 | Item | Where in repo / reason |
 |---|---|
-| (whole section) | pending: helper still running |
+| Video link (linked from pages/module-10-reproductive-health-and-womens-rights) | excluded by request (recording) |
+| Video link (linked from pages/module-2-history-of-global-health-colonial-legacies-and-neocolonial-challenges) | excluded by request (recording) |
+| Video link (linked from pages/rhc-module-6-global-health-finance-meets-health-equity) | excluded by request (recording) |
+| Video link (linked from pages/module-8-water-sanitation-and-hygiene-wash-strategies) | excluded by request (recording) |
+| Video link (linked from pages/module-9-global-health-delivery-intervention-design) | excluded by request (recording) |
+| Zoom class recording (linked from pages/course-recordings) | excluded by request (recording) |
+| Zoom class recording (linked from pages/course-recordings) | excluded by request (recording) |
+| Zoom class recording (linked from pages/course-recordings) | excluded by request (recording) |
+| Zoom class recording (linked from pages/course-recordings) | excluded by request (recording) |
+| Zoom class recording (linked from pages/course-recordings) | excluded by request (recording) |
+| Zoom class recording (linked from pages/course-recordings) | excluded by request (recording) |
+| Zoom class recording (linked from pages/course-recordings) | excluded by request (recording) |
+| Zoom class recording (linked from pages/course-recordings) | excluded by request (recording) |
+| Zoom class recording (linked from pages/course-recordings) | excluded by request (recording) |
+| Zoom class recording (linked from pages/course-recordings) | excluded by request (recording) |
+| Zoom class recording (linked from pages/course-recordings) | excluded by request (recording) |
+| Zoom class recording (linked from pages/course-recordings) | excluded by request (recording) |
+| Zoom class recording (linked from pages/course-recordings) | excluded by request (recording) |
+| Zoom class recording (linked from pages/course-recordings) | excluded by request (recording) |
+| Zoom class recording (linked from pages/course-recordings) | excluded by request (recording) |
+| Zoom class recording (linked from pages/course-recordings) | excluded by request (recording) |
+| Zoom class recording (linked from pages/course-recordings) | excluded by request (recording) |
+| Zoom class recording (linked from pages/course-recordings) | excluded by request (recording) |
+| Zoom class recording (linked from pages/course-recordings) | excluded by request (recording) |
+| Zoom class recording (linked from pages/course-recordings) | excluded by request (recording) |
+| Zoom class recording (linked from pages/course-recordings) | excluded by request (recording) |
+| Zoom class recording (linked from pages/course-recordings) | excluded by request (recording) |
+| Zoom class recording (linked from pages/course-recordings) | excluded by request (recording) |
+| Video link (linked from pages/module-11-nutrition-global-food-systems-and-climate-change-2) | excluded by request (recording) |
+| Video link (linked from pages/module-12-global-health-program-evaluation-2) | excluded by request (recording) |
+| Video link (linked from pages/module-13-strengthening-health-systems-and-sustainability-in-global-health-2) | excluded by request (recording) |
+| Canvas Studio video 78884ede-b241-4eba-8cfe-195031591b15-25956 (embedded in pages/zoom-link) | excluded by request (recording) |
+| Canvas Studio video 7c168517-2e76-469c-bdd4-4047a6234e16-21620 (embedded in pages/module-1-scope-of-global-health-key-disciplines-areas-of-work-and-jobs) | excluded by request (recording) |
+| Canvas Studio video a337f5b5-70b4-435a-8b16-63dd335b5b51-35794 (embedded in pages/module-10-reproductive-health-and-womens-rights) | excluded by request (recording) |
+| Canvas Studio video b4cfbd29-14ab-4917-ae6e-ebc33223e119-35418 (embedded in pages/module-10-reproductive-health-and-womens-rights) | excluded by request (recording) |
+| Canvas Studio video 67d5ad72-3f27-4a7f-8fa4-34d3517c9fc4-23559 (embedded in pages/module-2-history-of-global-health-colonial-legacies-and-neocolonial-challenges | excluded by request (recording) |
+| Canvas Studio video 83839d67-6d25-4550-bfd0-78fdddcb4a51-25558 (embedded in pages/module-3-contemporary-global-health-structures-and-power-dynamics) | excluded by request (recording) |
+| Canvas Studio video ee9f5fc4-e2e1-4eaa-8e1e-c6873e4ddc43-25584 (embedded in pages/module-3-contemporary-global-health-structures-and-power-dynamics) | excluded by request (recording) |
+| Canvas Studio video f8bd166e-a762-4ffd-aec7-a717d9b95107-28766 (embedded in pages/module-5-health-as-a-human-right-and-social-determinants-of-health) | excluded by request (recording) |
+| Canvas Studio video df8cf1d5-51ab-4d0b-9a19-ed067a46a07a-28797 (embedded in pages/module-5-health-as-a-human-right-and-social-determinants-of-health) | excluded by request (recording) |
+| Canvas Studio video 6c50f6d0-bab3-4227-8568-08399402ab05-29840 (embedded in pages/rhc-module-6-global-health-finance-meets-health-equity, pages/module-6-global- | excluded by request (recording) |
+| Canvas Studio video 9d702fb3-8c8c-4724-a180-3a4d6df813be-33376 (embedded in pages/module-8-water-sanitation-and-hygiene-wash-strategies) | excluded by request (recording) |
+| Canvas Studio video 9f83f9e8-36d3-410b-b645-448c98163fe3-33411 (embedded in pages/module-8-water-sanitation-and-hygiene-wash-strategies) | excluded by request (recording) |
+| Canvas Studio video 85628703-24fb-46d4-80c9-5ac630c12346-33341 (embedded in pages/module-9-global-health-delivery-intervention-design) | excluded by request (recording) |
+| Canvas Studio video 7f7c295a-5010-497d-9dd3-7f6b0b032bdf-33349 (embedded in pages/module-9-global-health-delivery-intervention-design) | excluded by request (recording) |
+| Canvas Studio video https://canvas.emory.edu/media_attachments_iframe/16789218?embedded=true&type=video (embedded in pages/teaching-team-links-to-student-hours) | excluded by request (recording) |
+| Canvas Studio video https://canvas.emory.edu/media_attachments_iframe/16899667?embedded=true&type=video (embedded in pages/module-4-global-health-epidemiology-r | excluded by request (recording) |
+| Canvas Studio video 8bc966f9-b1b4-4fe1-8f27-9c845034f13f-37191 (embedded in pages/module-11-nutrition-global-food-systems-and-climate-change-2) | excluded by request (recording) |
+| Canvas Studio video 75000a01-79b6-40fb-8c7c-9f37604f7644-37205 (embedded in pages/module-11-nutrition-global-food-systems-and-climate-change-2) | excluded by request (recording) |
+| Canvas Studio video 7dbbaf8c-1c8a-4e50-8b56-452754dcee43-38415 (embedded in pages/module-12-global-health-program-evaluation-2) | excluded by request (recording) |
+| Canvas Studio video https://canvas.emory.edu/media_attachments_iframe/16901074?embedded=true&type=video (embedded in pages/module-7-global-health-ethics-emergin | excluded by request (recording) |
+| Canvas Studio video https://canvas.emory.edu/media_attachments_iframe/16901084?embedded=true&type=video (embedded in pages/module-7-global-health-ethics-emergin | excluded by request (recording) |
+| Canvas media object: Guest Lecture Recording.mp4 | excluded by request (recording) |
+| Canvas media object: Module 4 Recording.mp4 | excluded by request (recording) |
+| Canvas media object: Module 5 Recording.mp4 | excluded by request (recording) |
+| Canvas media object: Module 6- HLTH 250.mp4 | excluded by request (recording) |
+| Canvas media object: Pachon_welcome & career path_Aug 2026_video.mp4 | excluded by request (recording) |
+| Canvas media object: Yuriana's Module 1 Midterm Review Recording.mp4 | excluded by request (recording) |
 
