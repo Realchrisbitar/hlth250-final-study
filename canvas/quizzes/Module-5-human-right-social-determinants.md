@@ -2,7 +2,7 @@
 
 Source: https://canvas.emory.edu/courses/165062/assignments/1305731
 
-Attempt captured: Attempt 2 (highest score, kept: 10 of 10). Attempt 1 (9 of 10) captured in the attempt 1 section below.
+Attempt captured: Attempt 2 (highest score, kept: 10 of 10). Attempt 1 (9 of 10) is captured below the main section.
 
 Two attempts exist. The kept (highest) score is the attempt 2 section; the attempt 1 section follows the main section.
 

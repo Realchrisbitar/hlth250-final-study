@@ -275,7 +275,7 @@ API count: 2 classic quizzes via API; 10 New Quizzes (LTI) assignments; 1 midter
 |---|---|
 | Quiz 2: History of Global Health (295891) | `canvas/quizzes/Quiz-2-history-of-global-health.md` |
 | Module 8: WASH Strategies (296590) | `canvas/quizzes/Module-8-wash-strategies.md` |
-| Module 13 Quiz: Strengthening health systems & sustainability in global health (1324449) | partial: Attempt 1 (score 10 of 10; attempt 2 open but not taken by this capture) \| student responses and correct answers hidden by instructor setting for 10 o |
+| Module 13 Quiz: Strengthening health systems & sustainability in global health (1324449) | partial: Attempt 1 (only attempt captured; score 10 of 10) \| student responses and correct answers hidden by instructor setting for 10 of 10 questions (questio |
 | Module 12 Quiz: Program evaluation in global health (1305730) | `canvas/quizzes/Module-12-program-evaluation.md` |
 | Module 11 Quiz: Interplay of under and overnutrition (1305729) | partial: Attempt 1 \| student responses and correct answers hidden by instructor setting for 10 of 10 questions (questions, choices, points captured) \| Expecte |
 | Module 10 Quiz: Gender equity in global health (1305728) | `canvas/quizzes/Module-10-gender-equity.md` |
@@ -524,7 +524,7 @@ API count: 27 Zoom share links. Rows: 23.
 | HLTH 250 Zoom class recording, 2026-09-08 (Module 3 - Tuesday) (https://emory.zoom.us/rec/share/YSdVxVSGZgrlAjWusvUc6S2e6ZVODIPzcaHe1AtNlSVUSbZw6u7ViPEslHYnUuAy | `transcripts/2026-09-08_Module-3_Tuesday.md` |
 | HLTH 250 Zoom class recording, 2026-09-10 (Module 3 - Thursday) (https://emory.zoom.us/rec/share/Tu3w61LI4jFVbs9xsazQSidDrhWnZDue1773ZJEIQPGQ09eesjXU3rEPc3UOW6g | `transcripts/2026-09-10_Module-3_Thursday.md` |
 | HLTH 250 Zoom class recording, 2026-09-15 (Module 4 - Tuesday) (https://emory.zoom.us/rec/share/WbUpzJSNb8fnM6XYwvgE-yroZB96XU0l-JPQlq95LxOchSrl5cmr9xOF5VA7Bc3d | `transcripts/2026-09-15_Module-4_Tuesday.md` |
-| HLTH 250 Zoom class recording, 2026-09-17 (Module 4 Thursday) (https://emory.zoom.us/rec/share/vHukxc3CfWorMvw8ZWh75IOIZLaNKhN9RIXRX63VjCM-9uvH2R5FHIlw1EJK_Q7A. | failed: no Zoom transcript pulled. grab log: error: timeout: no response for 'evaluate' after 15s. A browser context is connected, so the extension is reachable |
+| HLTH 250 Zoom class recording, 2026-09-17 (Module 4 Thursday) (https://emory.zoom.us/rec/share/vHukxc3CfWorMvw8ZWh75IOIZLaNKhN9RIXRX63VjCM-9uvH2R5FHIlw1EJK_Q7A. | failed: Zoom play page exposes only an 11.8 s clip (Recording Started), hasTranscript=false, no transcript. Whisper small.en on that clip returns [BLANK_AUDIO]. |
 | HLTH 250 Zoom class recording, 2026-09-24 (Module 5 - Thursday) (https://emory.zoom.us/rec/share/Uf07E-zXAPL47ZYdRZYSHwVJq6k9nKEBWc71fjJ05CJEysRP0pWnKwi_wP2_u2P | `transcripts/2026-09-24_Module-5_Thursday.md` |
 | HLTH 250 Zoom class recording, 2026-09-29 (Module 6 - Tuesday) (https://emory.zoom.us/rec/share/oW-WyAXv4Q1xEVpJZjlCBCzGooNjk0HC47PoQ6bOFZO7FpZBjz7Jw786WECgPOgS | `transcripts/2026-09-29_Module-6_Tuesday.md` |
 | HLTH 250 Zoom class recording, 2026-10-01 (Module 6 - Thursday) (https://emory.zoom.us/rec/share/2X3Jm_qG0hQ4E_EgzZBw61XIg1fLjC9HhqKsrjQPmStWZSfwsAeEXORgYPKguav | `transcripts/2026-10-01_Module-6_Thursday.md` |

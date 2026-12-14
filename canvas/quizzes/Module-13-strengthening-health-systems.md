@@ -2,7 +2,7 @@
 
 Source: https://canvas.emory.edu/courses/165062/assignments/1324449
 
-Attempt captured: Attempt 1 (score 10 of 10; attempt 2 open but not taken by this capture)
+Attempt captured: Attempt 1 (only attempt captured; score 10 of 10)
 
 Questions captured: 10. Expected: unknown. Expected count not exposed by the API for New Quizzes; assignment points_possible = 10.
 

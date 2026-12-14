@@ -2,11 +2,11 @@
 
 Everything from the Emory HLTH 250 (Foundations of Global Health, Fall 2026) Canvas course, set up for the final: the final-exam review decks, every module page, readings, class transcripts, past quiz questions, a topic map, a question bank and a study plan. A built-in tutor teaches you one question at a time and tracks your progress.
 
-**Exam:** Tue Dec 15, 2026, 8:00 to 10:30 am, White Hall 208, in person. Worth 30% of the grade. Format and every hint the teaching team gave: `EXAM-CUES.md`.
+**Exam:** Tue Dec 15, 2026, 8:00 to 10:30 am, White Hall 208, in person. Worth 30% of the grade. Closed notes. Modules 4 to 13 only. Mostly multiple choice, true/false, matching and fill in the blank, plus about three short written answers. Every hint the teaching team gave: `EXAM-CUES.md`.
 
 ## Start here: Google Antigravity
 
-1. Clone the repo. In Antigravity, open the agent and say: "Clone `<repo HTTPS link>` and open it." Or run `git clone <repo HTTPS link>` in a terminal and open the folder. Clone instead of Download ZIP: a clone gets updates, a ZIP does not. You need access to the private repo first (ask the repo owner).
+1. Clone the repo. In Antigravity, open the agent and say: "Clone `https://github.com/Realchrisbitar/hlth250-final-study.git` and open it." Or run `git clone https://github.com/Realchrisbitar/hlth250-final-study.git` in a terminal and open the folder. Clone instead of Download ZIP: a clone gets updates, a ZIP does not. You need access to the private repo first (ask the repo owner).
 2. Tell the agent: **"Follow PROJECT-INSTRUCTIONS.md. Start my study plan."** `AGENTS.md` and `GEMINI.md` point it there automatically and tell it to pull the latest material at the start of every session.
 3. Answer one question at a time. Your progress is saved in `tutor/progress.md` on your computer.
 

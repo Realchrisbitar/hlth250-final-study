@@ -25,7 +25,7 @@
     "status": "partial",
     "original": null,
     "text": "canvas/quizzes/Module-13-strengthening-health-systems.md",
-    "reason": "Attempt 1 (score 10 of 10; attempt 2 open but not taken by this capture) | student responses and correct answers hidden by instructor setting for 10 of 10 questions (questions, choices, points captured) | Expected count not exposed by the API for New Quizzes; assignment points_possible = 10.",
+    "reason": "Attempt 1 (only attempt captured; score 10 of 10) | student responses and correct answers hidden by instructor setting for 10 of 10 questions (questions, choices, points captured) | Expected count not exposed by the API for New Quizzes; assignment points_possible = 10.",
     "captured_questions": 10,
     "expected_questions": null
   },
@@ -55,7 +55,7 @@
     "status": "ok",
     "original": null,
     "text": "canvas/quizzes/Module-10-gender-equity.md",
-    "reason": "Attempt 2 (highest score, kept: 10 of 10). Attempt 1 (9.667 of 10) is in quiz-items notes and the attempt 1 section below. | Expected count not exposed by the API for New Quizzes; assignment points_possible = 10.",
+    "reason": "Attempt 2 (highest score, kept: 10 of 10). Attempt 1 (9.667 of 10) is captured below the main section. | Expected count not exposed by the API for New Quizzes; assignment points_possible = 10.",
     "captured_questions": 10,
     "expected_questions": null
   },
@@ -95,7 +95,7 @@
     "status": "ok",
     "original": null,
     "text": "canvas/quizzes/Module-5-human-right-social-determinants.md",
-    "reason": "Attempt 2 (highest score, kept: 10 of 10). Attempt 1 (9 of 10) captured in the attempt 1 section below. | Expected count not exposed by the API for New Quizzes; assignment points_possible = 10.",
+    "reason": "Attempt 2 (highest score, kept: 10 of 10). Attempt 1 (9 of 10) is captured below the main section. | Expected count not exposed by the API for New Quizzes; assignment points_possible = 10.",
     "captured_questions": 10,
     "expected_questions": null
   },

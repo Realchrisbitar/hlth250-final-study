@@ -53,7 +53,7 @@
     "status": "failed",
     "original": null,
     "text": null,
-    "reason": "no Zoom transcript pulled. grab log: error: timeout: no response for 'evaluate' after 15s. A browser context is connected, so the extension is reachable — this is usually an oversized or slow response, not a dead extension. The outcome is unknown, not failed: run 'interceptor read' to see whether the action landed before retrying it. If it persists, the tab may be busy or the response too large (narrow with --text-only"
+    "reason": "Zoom play page exposes only an 11.8 s clip (Recording Started), hasTranscript=false, no transcript. Whisper small.en on that clip returns [BLANK_AUDIO]. Zoom metadata lists a second clip about 12 min later; its media never loaded in the page (readyState 0 after play). Needs the host or a different share link to recover."
   },
   {
     "item": "https://emory.zoom.us/rec/share/Uf07E-zXAPL47ZYdRZYSHwVJq6k9nKEBWc71fjJ05CJEysRP0pWnKwi_wP2_u2Pk.h52vRCaJcJ4_K6hp",
