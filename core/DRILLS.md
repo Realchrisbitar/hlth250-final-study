@@ -1,8 +1,17 @@
 # HLTH 250 final: short-answer drills
 
-The final has about three open-ended prompts, each answered in several sentences, and they test applying concepts to a scenario (`EXAM-CUES.md`). These drills are shaped like that. Each one lists what a full answer must contain and where the points come from.
+The final has **about three open-ended prompts**, each answered in **several sentences**, on Modules 4 to 13, and they test applying concepts to a scenario (`EXAM-CUES.md`). The rest is closed-ended (multiple choice, true/false, matching, maybe fill in the blank), which `core/items.json` covers. Each drill below is one open-ended prompt, with what a full answer must contain and where the points come from.
 
-How to use: `drill short D05` in the tutor. Write 4 to 6 sentences. Grade out of 10 against the required points; name the one missing piece.
+## How to answer an open-ended prompt
+
+Aim for 5 to 7 sentences and about 10 minutes per prompt, so three prompts fit in about 30 minutes of the 2.5-hour slot.
+
+1. **Name the concept** the prompt is about, in the deck's words (e.g., "upstream factor", "process evaluation", "2nd-generation right").
+2. **Apply it to the case.** Every point should name something specific in the scenario.
+3. **Cover the full list** when the concept has parts (5 SDOH pillars, AAAQ, three Belmont principles, three types of sustainability). Name each part you use.
+4. **Add one link or limit**: a look-alike you are ruling out, an equity or power angle, or the outcome/impact label trap.
+
+How to use: `drill short D05` in the tutor. Grade out of 10 against the required points and name the one missing piece. For exam practice, run one of the three-prompt sets at the end, timed at 30 minutes.
 
 Short names for sources used below:
 
@@ -25,9 +34,9 @@ Short names for sources used below:
 2. Upstream factors named as structural drivers: national screening programs, cancer registries, education access, air quality policy.
 3. Downstream factors named as immediate barriers and results: no chemotherapy access, high morbidity and mortality.
 4. One explicit causal link, for example: no national screening program, so cancers are found late, so mortality is high.
-5. A closing point that the fix sits upstream (the "walk upstream to see why people fall in the river" idea from the review session).
+5. A closing point that the fix sits upstream.
 
-**Sources:** Final Review (Week 5: 5 pillars, upstream vs downstream); `transcripts/2026-12-01_Module-14_Tuesday.md` (01:00 to 01:05, river analogy and pillar walk-through).
+**Sources:** Final Review (Week 5: 5 pillars, upstream vs downstream, and the review slide: "Be prepared to map upstream structural drivers, evaluate human rights obligations, and analyze care-seeking logic in short-answer prompts").
 
 ## D02. Rights obligations: cancer care in South Africa (Module 5)
 
@@ -38,9 +47,9 @@ Short names for sources used below:
 1. Health is a 2nd-generation redistributive right (with housing and sanitation), so the state has an explicit obligation to act, not only to refrain.
 2. AAAQ applied: availability (are there oncology services and drugs?), accessibility (can rural women reach and afford them?), acceptability (respectful, culturally fitting care), quality.
 3. One enforcement tactic matched correctly: information politics (raise awareness), accountability politics (UN treaty body review), or leverage politics (economic carrots and sticks).
-4. Link to Alma-Ata (1978) and the SDG target of UHC by 2030, or to the course example of activists successfully suing the South African government for antiretroviral access under the constitution's right to health.
+4. Link to Alma-Ata (1978), which established health as a fundamental right, and the SDG target of UHC by 2030.
 
-**Sources:** Final Review (Week 5: generations of rights, AAAQ, Alma-Ata and UHC, enforcement tactics); `transcripts/2026-09-24_Module-5_Thursday.md` (00:13:31, South Africa ARV case).
+**Sources:** Final Review (Week 5: generations of rights, AAAQ, Alma-Ata and UHC, enforcement tactics).
 
 ## D03. Map the drivers: maternal and child health in Cambodia (Module 5)
 
@@ -76,10 +85,10 @@ Short names for sources used below:
 
 1. IPV is a systemic human rights violation, not only a private or clinical issue, so states have obligations.
 2. A treaty named (CEDAW) and how it applies.
-3. Rights-based intervention balances technology (the safety decision aid app in Brazil) with survivor privacy, agency and cultural context; safety is a key principle.
+3. Rights-based intervention balances technology (the safety decision aid in Brazil, a project of the Module 5 guest, Dr. Dabney Evans) with survivor privacy, agency and cultural context.
 4. One enforcement tactic (information, accountability or leverage politics).
 
-**Sources:** Final Review (Week 5: rights enforcement and IPV); `transcripts/2026-09-24_Module-5_Thursday.md` (00:07:51, safety decision aid).
+**Sources:** Final Review (Week 5: rights enforcement and IPV); `canvas/files/text/16943600_Dr Dabney Evans biography.txt`.
 
 ## D06. Design an evaluation with SMART objectives (Module 12)
 
@@ -255,3 +264,32 @@ Short names for sources used below:
 4. GBD measures (DALY, YLL, YLD) and Comparative Risk Assessment (burden attributable to a risk factor) or counterfactual scenarios (gains from reducing exposure) to guide funding and policy.
 
 **Sources:** Cecily deck (Module 4).
+
+## D19. Sustaining universal health coverage: Egypt (Module 13, guest reading)
+
+**Prompt.** Egypt is rolling out universal health coverage, starting with a pilot in Port Said. Using the Module 13 reading on Egypt and the three types of sustainability, explain what helped the launch and what could make it fail.
+
+**A full answer must contain:**
+
+1. What helped: strong political will, alignment with the SDGs, existing infrastructure such as digital systems; a phased rollout starting with a well-equipped pilot area.
+2. Remaining challenges: financial sustainability, workforce shortages, gaps in public awareness and cultural adaptation.
+3. Each challenge mapped to a sustainability type: financial (reliable funding, long-term planning), institutional (governance, policies, integration into existing systems), social (community engagement, trust, local ownership).
+4. One concrete recommendation, such as new funding sources beyond the law, governance reform or public awareness work.
+
+**Sources:** `readings/text/link-springer-com-article-10-1186-s12961-025-01412-x.md` (Egypt UHC study); M13 deck.
+
+---
+
+## Timed practice: three-prompt sets
+
+Each set mixes modules the way a real exam might. Give yourself 30 minutes per set, write by hand, then grade each answer against its drill.
+
+| Set | Prompt 1 | Prompt 2 | Prompt 3 |
+|---|---|---|---|
+| A | D01 (SDOH map, South Africa) | D06 (evaluation design) | D13 (F-diagram) |
+| B | D04 (care-seeking, Brazil) | D10 (vertical vs horizontal) | D16 (bed nets, sustainability) |
+| C | D02 (rights obligations) | D08 (PRECEDE-PROCEED) | D15 (fortification) |
+| D | D03 (Cambodia MCH) | D12 (research ethics) | D17 (reproductive health equity) |
+| E | D05 (IPV and rights) | D11 (distal vs proximal) | D19 (Egypt UHC) |
+
+The review deck names SDOH mapping, rights obligations and care-seeking logic as short-answer topics, so every set opens with one of D01 to D05. D18 and D07, D09 and D14 are extra practice.

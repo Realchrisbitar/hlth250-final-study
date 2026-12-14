@@ -7,7 +7,7 @@ Updated: 2026-08-26T19:08:10Z
 
 |  |  |
 |----|----|
-| Meeting URL: | <https://emory.zoom.us/j/94356801278?pwd=5i1V0PVAq4wJNloUb1WObCnNSTarBx.1&from=addon> |
+| Meeting URL: | <https://emory.zoom.us/j/94356801278?pwd=REDACTED&from=addon> |
 | Meeting ID: | 943 5680 1278 |
 | Passcode: | 593258 |
 

@@ -33,7 +33,7 @@ Updated: 2026-09-09T15:26:58Z
 <td style="width: 18.7086%"><p><img src="https://canvas.emory.edu/courses/162204/files/16128003/preview" data-api-endpoint="https://canvas.emory.edu/api/v1/courses/162204/files/16128003" data-api-returntype="File" loading="lazy" width="116" height="144" alt="Helena Pachon_2024_1 MB.JPG" /></p>
 <p>Helena Pachó<span style="font-size: 12pt;">n</span></p></td>
 <td style="width: 19.8852%">Instructor</td>
-<td style="width: 35.0491%">Tuesdays 1:30-3:30 pm in R Randall Rollins 643, <a href="https://emory.zoom.us/j/93111535993?pwd=phU1kV34LAfDYAtfxkj0Tc2yDRbOgH.1&amp;from=addon">on Zoom</a> or by appointment </td>
+<td style="width: 35.0491%">Tuesdays 1:30-3:30 pm in R Randall Rollins 643, <a href="https://emory.zoom.us/j/93111535993?pwd=REDACTED&amp;from=addon">on Zoom</a> or by appointment </td>
 <td style="width: 26.3714%">Canvas Inbox</td>
 </tr>
 <tr>

@@ -50,6 +50,8 @@ for (const [i, it] of items.entries()) {
   if (it.origin === "generated" && normed.some((c: string) => /^(all|none) of (the above|these)/.test(c)))
     err(id, 'generated items may not use "all/none of the above"');
   if (typeof it.source === "string" && !existsSync(join(REPO, it.source))) err(id, `source file not found: ${it.source}`);
+  // Recordings and transcripts are out of scope.
+  if (typeof it.source === "string" && /^transcripts\//.test(it.source)) err(id, "source points into transcripts/, which is out of scope");
 
   // course-quiz items must carry the captured key
   if (it.origin === "course-quiz") {

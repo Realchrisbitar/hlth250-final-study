@@ -436,23 +436,23 @@ API count: 111 external URLs found in pages, assignments, discussions, announcem
 |  (https://scholar.google.com/citations?user=7oxVF-YAAAAJ&hl=en&oi=ao) | skipped: scholar.google page |
 |  (https://podcasts.apple.com/us/podcast/pin-38-helena-pach%C3%B3n/id1561653407?i=1000641276787) | skipped: podcast audio episode, no text copy |
 | 2026 Student Teams Folder  - Google Drive (https://drive.google.com/drive/folders/1PMHWfMG2YTDW0uLC3Y-zab-w33FS97A6?usp=sharing) | skipped: team challenge folder (student work): title '2026 Student Teams Folder  - Google Drive'; not fetched |
-|  (https://emory.zoom.us/launch/hub?type=recording&mid=%2BpM1dG%2BwT%2B%2BQ5CzW5esynQ%3D%3D&origin=https%3A%2F%2Femory.zoom.us%2Frecording%2Fdetail%3Fmeeting_id% | excluded by request (recording) |
-|  (https://emory.zoom.us/launch/hub?type=recording&mid=QqZ2J3vwRcyM8yPwQihP%2FA%3D%3D&origin=https%3A%2F%2Femory.zoom.us%2Frecording%2Fdetail%3Fmeeting_id%3DQqZ2 | excluded by request (recording) |
-|  (https://emory.zoom.us/launch/hub?type=recording&mid=LNgDpEeJRSeH0w0Zxke39A%3D%3D&origin=https%3A%2F%2Femory.zoom.us%2Frecording%2Fdetail%3Fmeeting_id%3DLNgDpE | excluded by request (recording) |
-|  (https://emory.zoom.us/launch/hub?type=recording&mid=R9YBJP8iQfSGtVxT1NhivA%3D%3D&origin=https%3A%2F%2Femory.zoom.us%2Frecording%2Fdetail%3Fmeeting_id%3DR9YBJP | excluded by request (recording) |
-|  (https://emory.zoom.us/launch/hub?type=recording&mid=Bu6WaycZQAmt4x2VSuZyWw%3D%3D&origin=https%3A%2F%2Femory.zoom.us%2Frecording%2Fdetail%3Fmeeting_id%3DBu6Way | excluded by request (recording) |
-|  (https://emory.zoom.us/launch/hub?type=recording&mid=bjIcXF7TQTutXH5APB86oQ%3D%3D&origin=https%3A%2F%2Femory.zoom.us%2Frecording%2Fdetail%3Fmeeting_id%3DbjIcXF | excluded by request (recording) |
-|  (https://emory.zoom.us/launch/hub?type=recording&mid=dHlAX7cgT7qciDGXBSNOFw%3D%3D&origin=https%3A%2F%2Femory.zoom.us%2Frecording%2Fdetail%3Fmeeting_id%3DdHlAX7 | excluded by request (recording) |
-|  (https://emory.zoom.us/launch/hub?type=recording&mid=oL%2BFPKHAQg66mPMA5Tv8aQ%3D%3D&origin=https%3A%2F%2Femory.zoom.us%2Frecording%2Fdetail%3Fmeeting_id%3DoL%2 | excluded by request (recording) |
-|  (https://emory.zoom.us/launch/hub?type=recording&mid=85Ajlp5SRA%2BU5IEy4LCDEg%3D%3D&origin=https%3A%2F%2Femory.zoom.us%2Frecording%2Fdetail%3Fmeeting_id%3D85Aj | excluded by request (recording) |
-|  (https://emory.zoom.us/launch/hub?type=recording&mid=YWaiuFIcROavFe8J574O0A%3D%3D&origin=https%3A%2F%2Femory.zoom.us%2Frecording%2Fdetail%3Fmeeting_id%3DYWaiuF | excluded by request (recording) |
-|  (https://emory.zoom.us/launch/hub?type=recording&mid=A9B3AdW6T8OXwDh2xGqMHQ%3D%3D&origin=https%3A%2F%2Femory.zoom.us%2Frecording%2Fdetail%3Fmeeting_id%3DA9B3Ad | excluded by request (recording) |
-|  (https://emory.zoom.us/launch/hub?type=recording&mid=uAtANGgMTdGQ3IpIC30gRA%3D%3D&origin=https%3A%2F%2Femory.zoom.us%2Frecording%2Fdetail%3Fmeeting_id%3DuAtANG | excluded by request (recording) |
-|  (https://emory.zoom.us/launch/hub?type=recording&mid=AMiu1x0NRLG6PI8FXhDCxA%3D%3D&origin=https%3A%2F%2Femory.zoom.us%2Frecording%2Fdetail%3Fmeeting_id%3DAMiu1x | excluded by request (recording) |
-|  (https://emory.zoom.us/launch/hub?type=recording&mid=0PJHbO59Tw%2B9TOmeTFq32g%3D%3D&origin=https%3A%2F%2Femory.zoom.us%2Frecording%2Fdetail%3Fmeeting_id%3D0PJH | excluded by request (recording) |
-|  (https://emory.zoom.us/launch/hub?type=recording&mid=R%2FprMgxHTGCZNf7GBDQDvQ%3D%3D&origin=https%3A%2F%2Femory.zoom.us%2Frecording%2Fdetail%3Fmeeting_id%3DR%25 | excluded by request (recording) |
-|  (https://emory.zoom.us/launch/hub?type=recording&mid=XQWvb2IXTuatR7LvCOTG3g%3D%3D&origin=https%3A%2F%2Femory.zoom.us%2Frecording%2Fdetail%3Fmeeting_id%3DXQWvb2 | excluded by request (recording) |
-|  (https://emory.zoom.us/launch/hub?type=recording&mid=0KBCTu8nRDOuwN9Dby1sVw%3D%3D&origin=https%3A%2F%2Femory.zoom.us%2Frecording%2Fdetail%3Fmeeting_id%3D0KBCTu | excluded by request (recording) |
+|  (zoom-recording-link-removed-d577494d) | excluded by request (recording) |
+|  (zoom-recording-link-removed-0961c959) | excluded by request (recording) |
+|  (zoom-recording-link-removed-cf581c46) | excluded by request (recording) |
+|  (zoom-recording-link-removed-8ee87a64) | excluded by request (recording) |
+|  (zoom-recording-link-removed-5383c0f6) | excluded by request (recording) |
+|  (zoom-recording-link-removed-bb83e276) | excluded by request (recording) |
+|  (zoom-recording-link-removed-2d3542c1) | excluded by request (recording) |
+|  (zoom-recording-link-removed-e28ff3dc) | excluded by request (recording) |
+|  (zoom-recording-link-removed-3dbfdd86) | excluded by request (recording) |
+|  (zoom-recording-link-removed-b1a7bac6) | excluded by request (recording) |
+|  (zoom-recording-link-removed-879c880e) | excluded by request (recording) |
+|  (zoom-recording-link-removed-17aec211) | excluded by request (recording) |
+|  (zoom-recording-link-removed-8fc0c1c8) | excluded by request (recording) |
+|  (zoom-recording-link-removed-db314f05) | excluded by request (recording) |
+|  (zoom-recording-link-removed-d5b23a45) | excluded by request (recording) |
+|  (zoom-recording-link-removed-9b38bfeb) | excluded by request (recording) |
+|  (zoom-recording-link-removed-f9e0debc) | excluded by request (recording) |
 | Food and Climate Change: Healthy diets for a healthier planet \| United Nations (https://www.un.org/en/climatechange/science/climate-issues/food) | `readings/text/un-org-en-climatechange-science-climate-issues-food.md` ; `readings/originals/un-org-en-climatechange-science-climate-issues-food.html` |
 | About One Health (https://www.cdc.gov/one-health/about/index.html) | `readings/text/cdc-one-health-about.md` ; `readings/originals/cdc-one-health-about.html` |
 | Wheat flour fortification and human health (https://www.bdspublishing.com/webshop/chapters/crops/cereals/wheat/wheat-flour-fortification-and-human-health/) | `readings/text/bdspublishing-com-webshop-chapters-crops-cereals-wheat-wheat-flour-fortification-and-.md` ; `readings/originals/bdspublishing-com-webshop-chapter |

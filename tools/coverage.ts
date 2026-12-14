@@ -25,7 +25,7 @@ section("Discussions", D.discussions.length, D.discussions.map((d: any) => [d.ti
 section("Announcements", D.announcements.length, D.announcements.map((d: any) => [d.title, ex(`canvas/announcements/${(d.posted_at || "").slice(0, 10)}_${slug(d.title)}.md`)]));
 section("Tabs (course navigation)", D.tabs.length, D.tabs.map((t: any) => [t.label, "navigation only; content captured under its own section"]));
 section("Folders", D.folders.length, D.folders.map((f: any) => [f.full_name, `${f.files_count} files; files listed under Files`]));
-const REC = /zoom\.us\/(rec|launch)|youtube|youtu\.be|vimeo|ted\.com\/talks|panopto|kanopy/i;
+const REC = /zoom-recording-link-removed|zoom\.us\/(rec|launch)|youtube|youtu\.be|vimeo|ted\.com\/talks|panopto|kanopy/i;
 const mrow = (m: any) => [m ? `${m.title ?? ""} (${m.item})` : "", m ? (m.status === "ok" ? [m.text, m.original].filter(Boolean).map((p: string) => ex(p)).join(" ; ") : `${m.status}: ${m.reason}`) : ""];
 for (const [name, title, api] of [["quizzes", "Quizzes (2 classic + 10 New Quizzes + midterm)", "2 classic quizzes via API; 10 New Quizzes (LTI) assignments; 1 midterm"], ["files", "Files (27 in course list + 73 linked from pages)", `${D.files.length} + 73 linked ids`], ["readings", "External links and readings", "111 external URLs found in pages, assignments, discussions, announcements"], ] as const) {
   const m = await man(name);

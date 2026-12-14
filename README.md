@@ -6,7 +6,7 @@ Everything from the Emory HLTH 250 (Foundations of Global Health, Fall 2026) Can
 
 ## Start here: Google Antigravity
 
-1. Clone the repo. In Antigravity, open the agent and say: "Clone `<repo HTTPS link>` (the link you were sent) and open it." Or run `git clone <repo HTTPS link>` in a terminal and open the folder. Clone instead of Download ZIP: a clone gets updates, a ZIP does not. You need access to the private repo first (ask the repo owner).
+1. Clone the repo. In Antigravity, open the agent and say: "Clone `<repo HTTPS link>` (the link you were sent) and open it." Or run `git clone <repo HTTPS link>` in a terminal and open the folder. Clone instead of Download ZIP: a clone gets updates, a ZIP does not.
 2. Tell the agent: **"Follow PROJECT-INSTRUCTIONS.md. Start my study plan."** `AGENTS.md` and `GEMINI.md` point it there automatically and tell it to pull the latest material at the start of every session.
 3. Answer one question at a time. Your progress is saved in `tutor/progress.md` on your computer.
 
@@ -45,5 +45,5 @@ Everything from the Emory HLTH 250 (Foundations of Global Health, Fall 2026) Can
 
 ## Notes
 
-- This repo is private. Course recordings, slides and readings are for students enrolled in the class only (Canvas "Course recordings" page). Don't share them.
+- Slides and readings are for students enrolled in the class only (syllabus, "Class Session Recording"). Don't share them.
 - The full textbook is not in the repo. Textbook chapters posted on Canvas are included (OCR text). The tutor teaches from the review decks, module pages and readings. Class recordings are not included.

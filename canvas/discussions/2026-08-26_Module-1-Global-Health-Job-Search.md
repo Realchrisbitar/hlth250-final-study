@@ -260,7 +260,7 @@ A job in global health that interests me is a WIC dietitian. I am interested in 
 
 I am interested in community outreach and education because I think it is an important part of global health and regulating what can be controlled when it comes to health. A job I would be interesting in is a Director of Communication and Community Engagement. I would be directly related with public outreach and redirecting new and existing programs to improve public health.
 
-<img src="https://canvas.emory.edu/users/317757/files/16865920/preview?hidden=1&amp;verifier=be4e13c5-572b-4e0c-bee7-abaf47fc81c7" loading="lazy" data-api-endpoint="https://canvas.emory.edu/api/v1/users/317757/files/16865920" data-api-returntype="File" alt="Screenshot 2026-08-31 at 10.28.41 AM.png" />
+<img src="https://canvas.emory.edu/users/317757/files/16865920/preview?hidden=1&amp;verifier=REDACTED" loading="lazy" data-api-endpoint="https://canvas.emory.edu/api/v1/users/317757/files/16865920" data-api-returntype="File" alt="Screenshot 2026-08-31 at 10.28.41 AM.png" />
 
 ### Reply (2026-08-31)
 

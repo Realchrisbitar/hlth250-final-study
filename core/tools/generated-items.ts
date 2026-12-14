@@ -11,14 +11,7 @@ export const SRC = {
   M10: "canvas/files/text/17558879_Module 10 Final Exam Review - Reproductive Health (Binta).txt",
   M11: "canvas/files/text/17558880_Module 11 review_nutrition, food, climate (Helena).txt",
   M13: "canvas/files/text/17558884_Module 13 Final Exam Review Strengthening Health Systems & Sustainability (Binta) -2.txt",
-  T05: "transcripts/2026-09-24_Module-5_Thursday.md",
-  T06: "transcripts/2026-10-01_Module-6_Thursday.md",
-  T07: "transcripts/2026-10-08_Module-7_Thursday.md",
-  T08: "transcripts/2026-10-15_Module-8_Thursday.md",
-  T10: "transcripts/2026-10-27_Module-10_Tuesday.md",
-  T11: "transcripts/2026-11-05_Module-11_Thursday.md",
-  T13: "transcripts/2026-11-19_Module-13_Thursday.md",
-  T13L: "transcripts/2026-11-17_Module-13_Tuesday.md",
+  EGY: "readings/text/link-springer-com-article-10-1186-s12961-025-01412-x.md",
   Q9IMG: "canvas/files/text/17396848_image-6c775ebd-7edf-439d-a16f-69a54c733059.txt",
 } as const;
 

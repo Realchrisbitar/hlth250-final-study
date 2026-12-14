@@ -11,7 +11,7 @@ For Tuesdays and Thursdays @ 10:00-11:15 am Eastern Time, the Zoom link is:<span
 
 |  |  |
 |----|----|
-| Meeting URL: | <a href="https://emory.zoom.us/j/94356801278?pwd=5i1V0PVAq4wJNloUb1WObCnNSTarBx.1&amp;from=addon" class="external" target="_blank">https://emory.zoom.us/j/94356801278?pwd=5i1V0PVAq4wJNloUb1WObCnNSTarBx.1&amp;from=addon<span class="external_link_icon" role="presentation"><span class="screenreader-only">Links to an external site.</span></span></a> |
+| Meeting URL: | <a href="https://emory.zoom.us/j/94356801278?pwd=REDACTED&amp;from=addon" class="external" target="_blank">https://emory.zoom.us/j/94356801278?pwd=REDACTED&amp;from=addon<span class="external_link_icon" role="presentation"><span class="screenreader-only">Links to an external site.</span></span></a> |
 | Meeting ID: | 943 5680 1278 |
 | Passcode: | 593258 |
 
