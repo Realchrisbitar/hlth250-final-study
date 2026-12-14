@@ -1,0 +1,2179 @@
+[
+  {
+    "quiz": "Quiz-2-History-of-Global-Health",
+    "q": 1,
+    "stem": "Colonial medicine was primarily designed to provide comprehensive health care to populations in colonized countries.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "student_answer_index": 1,
+    "correct_index": 1,
+    "correct_text": "False",
+    "student_answer_text": "False",
+    "points": "1 / 1 pts",
+    "earned": 1,
+    "possible": 1,
+    "feedback": "Answer: False. Colonial medicine was largely designed to protect colonial rulers, troops, and elites from disease.",
+    "source_url": "https://canvas.emory.edu/courses/165062/quizzes/295891"
+  },
+  {
+    "quiz": "Quiz-2-History-of-Global-Health",
+    "q": 2,
+    "stem": "Match each organization with its primary role",
+    "choices": [
+      "UNICEF -> Focuses on child health and immunization programs",
+      "World Bank -> Lends money for development and health projects",
+      "World Health Organization -> Sets norms and standards for global health"
+    ],
+    "student_answer_index": null,
+    "correct_index": null,
+    "correct_text": null,
+    "student_answer_text": "UNICEF -> Focuses on child health and immunization programs; World Bank -> Lends money for development and health projects; World Health Organization -> Sets norms and standards for global health",
+    "points": "1 / 1 pts",
+    "earned": 1,
+    "possible": 1,
+    "feedback": "UNICEF: focuses on child health and immunization programs. World Bank: lends money for development and health projects. World Health Organization: sets norms and standards for global health.",
+    "source_url": "https://canvas.emory.edu/courses/165062/quizzes/295891",
+    "notes": "Matching: pairs as displayed in the student's results (student's pick per row)."
+  },
+  {
+    "quiz": "Quiz-2-History-of-Global-Health",
+    "q": 3,
+    "stem": "Which statement best distinguishes eradication from disease control?",
+    "choices": [
+      "Disease control eliminates a disease worldwide.",
+      "Eradication permanently removes a disease from the world.",
+      "Eradication only occurs within one country.",
+      "Disease control and eradication mean the same thing."
+    ],
+    "student_answer_index": 1,
+    "correct_index": 1,
+    "correct_text": "Eradication permanently removes a disease from the world.",
+    "student_answer_text": "Eradication permanently removes a disease from the world.",
+    "points": "1 / 1 pts",
+    "earned": 1,
+    "possible": 1,
+    "feedback": "Answer: Eradication permanently removes a disease from the world.",
+    "source_url": "https://canvas.emory.edu/courses/165062/quizzes/295891"
+  },
+  {
+    "quiz": "Quiz-2-History-of-Global-Health",
+    "q": 4,
+    "stem": "A donor wants to fund a program that focuses exclusively on reducing tuberculosis cases worldwide. Which type of program does this most closely represent?",
+    "choices": [
+      "Primary Health Care (PHC)",
+      "Humanitarian relief program",
+      "Vertical program",
+      "Structural adjustment program"
+    ],
+    "student_answer_index": 2,
+    "correct_index": 2,
+    "correct_text": "Vertical program",
+    "student_answer_text": "Vertical program",
+    "points": "2 / 2 pts",
+    "earned": 2,
+    "possible": 2,
+    "feedback": "Answer: Vertical program. Vertical programs focus on a single disease and seek measurable disease-specific outcomes.",
+    "source_url": "https://canvas.emory.edu/courses/165062/quizzes/295891"
+  },
+  {
+    "quiz": "Quiz-2-History-of-Global-Health",
+    "q": 5,
+    "stem": "Which of the following is an example of supremacy in global health?",
+    "choices": [
+      "Prioritizing local and Indigenous knowledge",
+      "Valuing lived experience equally with academic expertise",
+      "Giving greater weight to research conducted by experts from high-income countries",
+      "Decentralizing knowledge platforms"
+    ],
+    "student_answer_index": 2,
+    "correct_index": 2,
+    "correct_text": "Giving greater weight to research conducted by experts from high-income countries",
+    "student_answer_text": "Giving greater weight to research conducted by experts from high-income countries",
+    "points": "1 / 1 pts",
+    "earned": 1,
+    "possible": 1,
+    "feedback": "Answer: Giving greater weight to research conducted by experts from high-income countries.",
+    "source_url": "https://canvas.emory.edu/courses/165062/quizzes/295891"
+  },
+  {
+    "quiz": "Quiz-2-History-of-Global-Health",
+    "q": 6,
+    "stem": "A global health organization moves its headquarters to the region it serves, places local experts in leadership positions, and makes decisions based on local priorities. According to the authors, this action is most consistent with:",
+    "choices": [
+      "White saviorism",
+      "Decolonizing global health",
+      "Centralized expertise",
+      "Structural adjustment"
+    ],
+    "student_answer_index": 1,
+    "correct_index": 1,
+    "correct_text": "Decolonizing global health",
+    "student_answer_text": "Decolonizing global health",
+    "points": "2 / 2 pts",
+    "earned": 2,
+    "possible": 2,
+    "feedback": "Answer: Decolonizing global health. The authors of “Will global health survive its decolonization?” argue that organizations should be accountable to local communities and led by people closest to the issues.",
+    "source_url": "https://canvas.emory.edu/courses/165062/quizzes/295891"
+  },
+  {
+    "quiz": "Quiz-2-History-of-Global-Health",
+    "q": 7,
+    "stem": "At different times in the history of global health, these terms have referred to people in the “Global South”: (Select all that apply)",
+    "choices": [
+      "Colonies",
+      "Colonizers",
+      "First world",
+      "Third world",
+      "Developed",
+      "Developing",
+      "Low- and middle-income",
+      "High-income"
+    ],
+    "student_answer_index": [
+      0,
+      3,
+      5,
+      6
+    ],
+    "correct_index": [
+      0,
+      3,
+      5,
+      6
+    ],
+    "correct_text": "Colonies; Third world; Developing; Low- and middle-income",
+    "student_answer_text": "Colonies; Third world; Developing; Low- and middle-income",
+    "points": "2 / 2 pts",
+    "earned": 2,
+    "possible": 2,
+    "feedback": "Answer: colonies, third world, developing, low- and middle-income.",
+    "source_url": "https://canvas.emory.edu/courses/165062/quizzes/295891"
+  },
+  {
+    "quiz": "Module-8-WASH-Strategies",
+    "q": 1,
+    "stem": "What does WASH stand for?",
+    "choices": [
+      "Water, Sanitation, and Hygiene",
+      "Wellness, Access, Safety, and Health",
+      "Water, Agriculture, Shelter, and Health",
+      "Waste, Air, Sanitation, and Housing"
+    ],
+    "student_answer_index": 0,
+    "correct_index": 0,
+    "correct_text": "Water, Sanitation, and Hygiene",
+    "student_answer_text": "Water, Sanitation, and Hygiene",
+    "points": "1 / 1 pts",
+    "earned": 1,
+    "possible": 1,
+    "feedback": null,
+    "source_url": "https://canvas.emory.edu/courses/165062/quizzes/296590"
+  },
+  {
+    "quiz": "Module-8-WASH-Strategies",
+    "q": 2,
+    "stem": "Which of the following is an example of an ecological determinant of health discussed in the lecture?",
+    "choices": [
+      "",
+      "A person's favorite hobby",
+      "A patient's insurance provider only",
+      "The number of hospital beds only"
+    ],
+    "student_answer_index": 0,
+    "correct_index": 0,
+    "correct_text": "",
+    "student_answer_text": "",
+    "points": "1 / 1 pts",
+    "earned": 1,
+    "possible": 1,
+    "feedback": null,
+    "source_url": "https://canvas.emory.edu/courses/165062/quizzes/296590"
+  },
+  {
+    "quiz": "Module-8-WASH-Strategies",
+    "q": 3,
+    "stem": "What is the main purpose of oral rehydration therapy (ORT)?",
+    "choices": [
+      "To eliminate all causes of diarrhea",
+      "To replace all calories lost during illness",
+      "To replace fluids and electrolytes lost during diarrhea",
+      "To prevent every future episode of diarrhea"
+    ],
+    "student_answer_index": 2,
+    "correct_index": 2,
+    "correct_text": "To replace fluids and electrolytes lost during diarrhea",
+    "student_answer_text": "To replace fluids and electrolytes lost during diarrhea",
+    "points": "1 / 1 pts",
+    "earned": 1,
+    "possible": 1,
+    "feedback": null,
+    "source_url": "https://canvas.emory.edu/courses/165062/quizzes/296590"
+  },
+  {
+    "quiz": "Module-8-WASH-Strategies",
+    "q": 4,
+    "stem": "Having access to an improved water source always means the water is treated and safe to drink?",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "student_answer_index": 1,
+    "correct_index": 1,
+    "correct_text": "False",
+    "student_answer_text": "False",
+    "points": "1 / 1 pts",
+    "earned": 1,
+    "possible": 1,
+    "feedback": "Having access to an improved water source does not necessarily mean the water is treated or safe to drink. Water may still be contaminated, which can contribute to illnesses such as diarrhea. Safe drinking water also depends on proper treatment and sanitation. Having access to an improved water source does not necessarily mean the water is treated or safe to drink. Water may still be contaminated, which can contribute to illnesses such as diarrhea. Safe drinking water also depends on proper treatment and sanitation. Having access to an improved water source does not necessarily mean the water is treated or safe to drink. Water may still be contaminated, which can contribute to illnesses such as diarrhea. Safe drinking water also depends on proper treatment and sanitation.",
+    "source_url": "https://canvas.emory.edu/courses/165062/quizzes/296590"
+  },
+  {
+    "quiz": "Module-8-WASH-Strategies",
+    "q": 5,
+    "stem": "According to the ORT and water politics lecture, why were local community health promoters important in Guatemala?",
+    "choices": [
+      "They replaced all local healthcare services",
+      "They ensured every family received zinc",
+      "They eliminated all barriers to clean water",
+      "They helped share health information through trusted community relationships"
+    ],
+    "student_answer_index": 3,
+    "correct_index": 3,
+    "correct_text": "They helped share health information through trusted community relationships",
+    "student_answer_text": "They helped share health information through trusted community relationships",
+    "points": "1 / 1 pts",
+    "earned": 1,
+    "possible": 1,
+    "feedback": null,
+    "source_url": "https://canvas.emory.edu/courses/165062/quizzes/296590"
+  },
+  {
+    "quiz": "Module-8-WASH-Strategies",
+    "q": 6,
+    "stem": "In the Guatemala case study, zinc was sometimes unavailable at local health facilities because of supply problems, making it difficult for children with diarrhea to receive the recommended treatment.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "student_answer_index": 0,
+    "correct_index": 0,
+    "correct_text": "True",
+    "student_answer_text": "True",
+    "points": "1 / 1 pts",
+    "earned": 1,
+    "possible": 1,
+    "feedback": "Zinc was part of the recommended treatment for childhood diarrhea, but supply shortages meant it was not always available locally. Zinc was part of the recommended treatment for childhood diarrhea, but supply shortages meant it was not always available locally. Zinc was part of the recommended treatment for childhood diarrhea, but supply shortages meant it was not always available locally.",
+    "source_url": "https://canvas.emory.edu/courses/165062/quizzes/296590"
+  },
+  {
+    "quiz": "Module-8-WASH-Strategies",
+    "q": 7,
+    "stem": "What does the One Health approach recognize?",
+    "choices": [
+      "Human health is separate from environmental health",
+      "Only infectious diseases require collaboration",
+      "The health of people, animals, plants, and their shared environment is interconnected",
+      "Environmental health matters only in rural communities"
+    ],
+    "student_answer_index": 2,
+    "correct_index": 2,
+    "correct_text": "The health of people, animals, plants, and their shared environment is interconnected",
+    "student_answer_text": "The health of people, animals, plants, and their shared environment is interconnected",
+    "points": "1 / 1 pts",
+    "earned": 1,
+    "possible": 1,
+    "feedback": null,
+    "source_url": "https://canvas.emory.edu/courses/165062/quizzes/296590"
+  },
+  {
+    "quiz": "Module-8-WASH-Strategies",
+    "q": 8,
+    "stem": "In the Brouwer et al. article, what was the purpose of using a counterfactual simulation approach?",
+    "choices": [
+      "To demonstrate that one WASH intervention works identically everywhere",
+      "To explore how different conditions may affect intervention effectiveness and generalizability",
+      "To replace all community-based health programs",
+      "To measure only the cost of water infrastructure"
+    ],
+    "student_answer_index": 1,
+    "correct_index": 1,
+    "correct_text": "To explore how different conditions may affect intervention effectiveness and generalizability",
+    "student_answer_text": "To explore how different conditions may affect intervention effectiveness and generalizability",
+    "points": "1 / 1 pts",
+    "earned": 1,
+    "possible": 1,
+    "feedback": null,
+    "source_url": "https://canvas.emory.edu/courses/165062/quizzes/296590"
+  },
+  {
+    "quiz": "Module-8-WASH-Strategies",
+    "q": 9,
+    "stem": "Water insecurity can affect more than physical health; it can also impact mental well-being, personal dignity, and people’s daily live",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "student_answer_index": 0,
+    "correct_index": 0,
+    "correct_text": "True",
+    "student_answer_text": "True",
+    "points": "1 / 1 pts",
+    "earned": 1,
+    "possible": 1,
+    "feedback": "Water insecurity can affect people’s physical and mental well-being, as well as their dignity and everyday activities. Water insecurity can affect people’s physical and mental well-being, as well as their dignity and everyday activities. Water insecurity can affect people’s physical and mental well-being, as well as their dignity and everyday activities.",
+    "source_url": "https://canvas.emory.edu/courses/165062/quizzes/296590"
+  },
+  {
+    "quiz": "Module-8-WASH-Strategies",
+    "q": 10,
+    "stem": "Which approach best reflects the lessons from the Guatemala community health project?",
+    "choices": [
+      "Use identical materials everywhere, regardless of local context",
+      "Focus only on individual behavior and ignore supply systems",
+      "Combine locally adapted education with attention to structural barriers and community participation",
+      "Assume mobile technology will solve health system problems by itself"
+    ],
+    "student_answer_index": 2,
+    "correct_index": 2,
+    "correct_text": "Combine locally adapted education with attention to structural barriers and community participation",
+    "student_answer_text": "Combine locally adapted education with attention to structural barriers and community participation",
+    "points": "1 / 1 pts",
+    "earned": 1,
+    "possible": 1,
+    "feedback": null,
+    "source_url": "https://canvas.emory.edu/courses/165062/quizzes/296590"
+  },
+  {
+    "quiz": "Module-13-Strengthening-Health-Systems",
+    "q": 1,
+    "stem": "(From the Egypt reading). The phased implementation approach used in Egypt may help promote sustainability by allowing lessons learned to inform future expansion.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "student_answer_index": null,
+    "correct_index": null,
+    "correct_text": null,
+    "student_answer_text": "not displayed",
+    "points": "1 / 1 point",
+    "earned": 1,
+    "possible": 1,
+    "feedback": null,
+    "source_url": "https://canvas.emory.edu/courses/165062/assignments/1324449",
+    "notes": "Response not displayed by instructor setting in results view; correct answer not displayed."
+  },
+  {
+    "quiz": "Module-13-Strengthening-Health-Systems",
+    "q": 2,
+    "stem": "(From the Egypt reading). Long-term sustainability of UHC depends only on the availability of financial resources.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "student_answer_index": null,
+    "correct_index": null,
+    "correct_text": null,
+    "student_answer_text": "not displayed",
+    "points": "1 / 1 point",
+    "earned": 1,
+    "possible": 1,
+    "feedback": "Stakeholders emphasized multiple factors, including financing, governance, workforce capacity, and public engagement.",
+    "source_url": "https://canvas.emory.edu/courses/165062/assignments/1324449",
+    "notes": "Response not displayed by instructor setting in results view; correct answer not displayed."
+  },
+  {
+    "quiz": "Module-13-Strengthening-Health-Systems",
+    "q": 3,
+    "stem": "(From the Egypt reading). Which of the following is most important for sustaining improvements in healthcare access under UHC?",
+    "choices": [
+      "Reducing healthcare utilization",
+      "Continuous governance and system reforms",
+      "Limiting provider training",
+      "Decreasing public communication"
+    ],
+    "student_answer_index": null,
+    "correct_index": null,
+    "correct_text": null,
+    "student_answer_text": "not displayed",
+    "points": "1 / 1 point",
+    "earned": 1,
+    "possible": 1,
+    "feedback": null,
+    "source_url": "https://canvas.emory.edu/courses/165062/assignments/1324449",
+    "notes": "Response not displayed by instructor setting in results view; correct answer not displayed."
+  },
+  {
+    "quiz": "Module-13-Strengthening-Health-Systems",
+    "q": 4,
+    "stem": "(From the Egypt reading). Which factor contributes most directly to the financial sustainability of a UHC system?",
+    "choices": [
+      "Restricting access to healthcare services",
+      "Ensuring adequate and reliable funding mechanisms",
+      "Reducing health information systems",
+      "Limiting stakeholder involvement"
+    ],
+    "student_answer_index": null,
+    "correct_index": null,
+    "correct_text": null,
+    "student_answer_text": "not displayed",
+    "points": "1 / 1 point",
+    "earned": 1,
+    "possible": 1,
+    "feedback": null,
+    "source_url": "https://canvas.emory.edu/courses/165062/assignments/1324449",
+    "notes": "Response not displayed by instructor setting in results view; correct answer not displayed."
+  },
+  {
+    "quiz": "Module-13-Strengthening-Health-Systems",
+    "q": 5,
+    "stem": "(From the Egypt reading). According to stakeholders, sustaining UHC reforms will require continued attention to:",
+    "choices": [
+      "Eliminating all private healthcare providers",
+      "Limiting digital technologies",
+      "Reducing healthcare utilization",
+      "Workforce development and retention"
+    ],
+    "student_answer_index": null,
+    "correct_index": null,
+    "correct_text": null,
+    "student_answer_text": "not displayed",
+    "points": "1 / 1 point",
+    "earned": 1,
+    "possible": 1,
+    "feedback": null,
+    "source_url": "https://canvas.emory.edu/courses/165062/assignments/1324449",
+    "notes": "Response not displayed by instructor setting in results view; correct answer not displayed."
+  },
+  {
+    "quiz": "Module-13-Strengthening-Health-Systems",
+    "q": 6,
+    "stem": "(From the textbook reading). The most effective global health practitioners think:",
+    "choices": [
+      "Primarily about funding opportunities",
+      "Globally but act only internationally",
+      "Independently rather than collaboratively",
+      "Small and realistically before trying to scale up"
+    ],
+    "student_answer_index": null,
+    "correct_index": null,
+    "correct_text": null,
+    "student_answer_text": "not displayed",
+    "points": "1 / 1 point",
+    "earned": 1,
+    "possible": 1,
+    "feedback": null,
+    "source_url": "https://canvas.emory.edu/courses/165062/assignments/1324449",
+    "notes": "Response not displayed by instructor setting in results view; correct answer not displayed."
+  },
+  {
+    "quiz": "Module-13-Strengthening-Health-Systems",
+    "q": 7,
+    "stem": "(From the textbook reading). Effective global health programs should primarily be accountable to:",
+    "choices": [
+      "Donors",
+      "Governments",
+      "Universities",
+      "The people they serve"
+    ],
+    "student_answer_index": null,
+    "correct_index": null,
+    "correct_text": null,
+    "student_answer_text": "not displayed",
+    "points": "1 / 1 point",
+    "earned": 1,
+    "possible": 1,
+    "feedback": null,
+    "source_url": "https://canvas.emory.edu/courses/165062/assignments/1324449",
+    "notes": "Response not displayed by instructor setting in results view; correct answer not displayed."
+  },
+  {
+    "quiz": "Module-13-Strengthening-Health-Systems",
+    "q": 8,
+    "stem": "(From the textbook reading). Which of the following is NOT listed as a moral obligation of a world citizen?",
+    "choices": [
+      "Travel internationally",
+      "Stay informed",
+      "Take care of your own health",
+      "Be actively involved in helping others"
+    ],
+    "student_answer_index": null,
+    "correct_index": null,
+    "correct_text": null,
+    "student_answer_text": "not displayed",
+    "points": "1 / 1 point",
+    "earned": 1,
+    "possible": 1,
+    "feedback": null,
+    "source_url": "https://canvas.emory.edu/courses/165062/assignments/1324449",
+    "notes": "Response not displayed by instructor setting in results view; correct answer not displayed."
+  },
+  {
+    "quiz": "Module-13-Strengthening-Health-Systems",
+    "q": 9,
+    "stem": "(From the recorded lecture). Stakeholder engagement can contribute to sustainably addressing complex global health programs.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "student_answer_index": null,
+    "correct_index": null,
+    "correct_text": null,
+    "student_answer_text": "not displayed",
+    "points": "1 / 1 point",
+    "earned": 1,
+    "possible": 1,
+    "feedback": null,
+    "source_url": "https://canvas.emory.edu/courses/165062/assignments/1324449",
+    "notes": "Response not displayed by instructor setting in results view; correct answer not displayed."
+  },
+  {
+    "quiz": "Module-13-Strengthening-Health-Systems",
+    "q": 10,
+    "stem": "(From the recorded lecture). Implementation research may support the sustainability of global health interventions.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "student_answer_index": null,
+    "correct_index": null,
+    "correct_text": null,
+    "student_answer_text": "not displayed",
+    "points": "1 / 1 point",
+    "earned": 1,
+    "possible": 1,
+    "feedback": null,
+    "source_url": "https://canvas.emory.edu/courses/165062/assignments/1324449",
+    "notes": "Response not displayed by instructor setting in results view; correct answer not displayed."
+  },
+  {
+    "quiz": "Module-12-Program-Evaluation",
+    "q": 1,
+    "stem": "Which of the following best describes a process evaluation of a public health program?",
+    "choices": [
+      "Assessing how well program activities were implemented according to plan (e.g., reach, fidelity)",
+      "Measuring long-term changes in population health attributed to a program",
+      "Determining cost-effectiveness of the program’s outcomes",
+      "Evaluating only the inputs (funding, staffing) without looking at activities"
+    ],
+    "student_answer_index": 0,
+    "correct_index": 0,
+    "correct_text": "Assessing how well program activities were implemented according to plan (e.g., reach, fidelity)",
+    "student_answer_text": "Assessing how well program activities were implemented according to plan (e.g., reach, fidelity)",
+    "points": "2 / 2 points",
+    "earned": 2,
+    "possible": 2,
+    "feedback": null,
+    "source_url": "https://canvas.emory.edu/courses/165062/assignments/1305730"
+  },
+  {
+    "quiz": "Module-12-Program-Evaluation",
+    "q": 2,
+    "stem": "Which of the following are characteristics of an outcome evaluation in public health programs?",
+    "choices": [
+      "It focuses on the immediate activities and whether they happened.",
+      "It may use indicators of health status, behaviour change or systems change.",
+      "It typically happens before implementation begins.",
+      "It asks whether the program caused the intended changes in the target population."
+    ],
+    "student_answer_index": [
+      1,
+      3
+    ],
+    "correct_index": [
+      1,
+      3
+    ],
+    "correct_text": "It may use indicators of health status, behaviour change or systems change.; It asks whether the program caused the intended changes in the target population.",
+    "student_answer_text": "It may use indicators of health status, behaviour change or systems change.; It asks whether the program caused the intended changes in the target population.",
+    "points": "2 / 2 points",
+    "earned": 2,
+    "possible": 2,
+    "feedback": null,
+    "source_url": "https://canvas.emory.edu/courses/165062/assignments/1305730"
+  },
+  {
+    "quiz": "Module-12-Program-Evaluation",
+    "q": 3,
+    "stem": "The fallacy of the empty vessel means there's just not enough money in global health.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "student_answer_index": 1,
+    "correct_index": 1,
+    "correct_text": "False",
+    "student_answer_text": "False",
+    "points": "2 / 2 points",
+    "earned": 2,
+    "possible": 2,
+    "feedback": null,
+    "source_url": "https://canvas.emory.edu/courses/165062/assignments/1305730",
+    "notes": "Correct answer not displayed by Canvas; inferred from full credit (the student’s selected answers are the correct ones)."
+  },
+  {
+    "quiz": "Module-12-Program-Evaluation",
+    "q": 4,
+    "stem": "A public health program successfully trained 1,000 community health workers to provide nutrition counseling, but malnutrition rates in the region did not change after two years. Which type of evaluation would best help identify why the program failed to produce the desired impact?",
+    "choices": [
+      "Cost-effectiveness analysis – to determine economic value",
+      "Process evaluation – to examine fidelity, reach, and barriers in implementation",
+      "Impact evaluation – to confirm population-level change"
+    ],
+    "student_answer_index": 1,
+    "correct_index": 1,
+    "correct_text": "Process evaluation – to examine fidelity, reach, and barriers in implementation",
+    "student_answer_text": "Process evaluation – to examine fidelity, reach, and barriers in implementation",
+    "points": "2 / 2 points",
+    "earned": 2,
+    "possible": 2,
+    "feedback": null,
+    "source_url": "https://canvas.emory.edu/courses/165062/assignments/1305730",
+    "notes": "Correct answer not displayed by Canvas; inferred from full credit (the student’s selected answers are the correct ones)."
+  },
+  {
+    "quiz": "Module-12-Program-Evaluation",
+    "q": 5,
+    "stem": "Focusing only on impact evaluation, without understanding the process or context of implementation, can lead to misinterpretation of a program’s success or failure.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "student_answer_index": 0,
+    "correct_index": 0,
+    "correct_text": "True",
+    "student_answer_text": "True",
+    "points": "2 / 2 points",
+    "earned": 2,
+    "possible": 2,
+    "feedback": null,
+    "source_url": "https://canvas.emory.edu/courses/165062/assignments/1305730",
+    "notes": "Correct answer not displayed by Canvas; inferred from full credit (the student’s selected answers are the correct ones)."
+  },
+  {
+    "quiz": "Module-11-Under-and-Overnutrition",
+    "q": 1,
+    "stem": "Compared to the global north, the global south",
+    "choices": [
+      "Are experiencing a syndemic of under and overnutrition.",
+      "Mostly face undernutrition.",
+      "Mostly face overnutrition.",
+      "Are nutritionally better off than populations in the Global North."
+    ],
+    "student_answer_index": null,
+    "correct_index": null,
+    "correct_text": null,
+    "student_answer_text": "not displayed",
+    "points": "1 / 1 point",
+    "earned": 1,
+    "possible": 1,
+    "feedback": null,
+    "source_url": "https://canvas.emory.edu/courses/165062/assignments/1305729",
+    "notes": "Response not displayed by instructor setting in results view; correct answer not displayed."
+  },
+  {
+    "quiz": "Module-11-Under-and-Overnutrition",
+    "q": 2,
+    "stem": "Marasmus",
+    "choices": [
+      "is a type of undernutrition most marked by wasting.",
+      "is a type of undernutrition most marked by bacteria overgrowth in the small intestine.",
+      "mostly affects adolescents in life transitions.",
+      "is no longer a global health problem."
+    ],
+    "student_answer_index": null,
+    "correct_index": null,
+    "correct_text": null,
+    "student_answer_text": "not displayed",
+    "points": "1 / 1 point",
+    "earned": 1,
+    "possible": 1,
+    "feedback": null,
+    "source_url": "https://canvas.emory.edu/courses/165062/assignments/1305729",
+    "notes": "Response not displayed by instructor setting in results view; correct answer not displayed."
+  },
+  {
+    "quiz": "Module-11-Under-and-Overnutrition",
+    "q": 3,
+    "stem": "Nutrition plays a key role in development.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "student_answer_index": null,
+    "correct_index": null,
+    "correct_text": null,
+    "student_answer_text": "not displayed",
+    "points": "1 / 1 point",
+    "earned": 1,
+    "possible": 1,
+    "feedback": null,
+    "source_url": "https://canvas.emory.edu/courses/165062/assignments/1305729",
+    "notes": "Response not displayed by instructor setting in results view; correct answer not displayed."
+  },
+  {
+    "quiz": "Module-11-Under-and-Overnutrition",
+    "q": 4,
+    "stem": "Which represent the four dimensions of food security?",
+    "choices": [
+      "Availability, access, stability and utilization",
+      "Availability, security, utilization and finances",
+      "Growth, money, access and stability"
+    ],
+    "student_answer_index": null,
+    "correct_index": null,
+    "correct_text": null,
+    "student_answer_text": "not displayed",
+    "points": "1 / 1 point",
+    "earned": 1,
+    "possible": 1,
+    "feedback": null,
+    "source_url": "https://canvas.emory.edu/courses/165062/assignments/1305729",
+    "notes": "Response not displayed by instructor setting in results view; correct answer not displayed."
+  },
+  {
+    "quiz": "Module-11-Under-and-Overnutrition",
+    "q": 5,
+    "stem": "The agricultural sector impacts climate change:",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "student_answer_index": null,
+    "correct_index": null,
+    "correct_text": null,
+    "student_answer_text": "not displayed",
+    "points": "1 / 1 point",
+    "earned": 1,
+    "possible": 1,
+    "feedback": null,
+    "source_url": "https://canvas.emory.edu/courses/165062/assignments/1305729",
+    "notes": "Response not displayed by instructor setting in results view; correct answer not displayed."
+  },
+  {
+    "quiz": "Module-11-Under-and-Overnutrition",
+    "q": 6,
+    "stem": "In North America, around what percent of available food is lost or wasted?",
+    "choices": [
+      "45",
+      "70",
+      "20",
+      "5"
+    ],
+    "student_answer_index": null,
+    "correct_index": null,
+    "correct_text": null,
+    "student_answer_text": "not displayed",
+    "points": "1 / 1 point",
+    "earned": 1,
+    "possible": 1,
+    "feedback": null,
+    "source_url": "https://canvas.emory.edu/courses/165062/assignments/1305729",
+    "notes": "Response not displayed by instructor setting in results view; correct answer not displayed."
+  },
+  {
+    "quiz": "Module-11-Under-and-Overnutrition",
+    "q": 7,
+    "stem": "Which of the following accurately describes food fortification? (Select all that apply)",
+    "choices": [
+      "Evidence-based intervention",
+      "Practice of deliberately increasing the content of one or more micronutrients",
+      "Was used to reduce anemia in Costa Rica",
+      "Has not been shown to be effective"
+    ],
+    "student_answer_index": null,
+    "correct_index": null,
+    "correct_text": null,
+    "student_answer_text": "not displayed",
+    "points": "1 / 1 point",
+    "earned": 1,
+    "possible": 1,
+    "feedback": null,
+    "source_url": "https://canvas.emory.edu/courses/165062/assignments/1305729",
+    "notes": "Response not displayed by instructor setting in results view; correct answer not displayed."
+  },
+  {
+    "quiz": "Module-11-Under-and-Overnutrition",
+    "q": 8,
+    "stem": "Which of the following statements correctly describe connections between nutrition and climate change? (Select all that apply.)",
+    "choices": [
+      "The production of animal-based foods, such as beef and dairy, is a major source of methane and other greenhouse gas emissions.",
+      "Palm oil cultivation contributes to deforestation, biodiversity loss, and increased carbon emissions.",
+      "Shifting toward plant-based diets can help reduce greenhouse gas emissions associated with food production.",
+      "Food systems have a minimal impact on climate change compared to transportation and energy sectors."
+    ],
+    "student_answer_index": null,
+    "correct_index": null,
+    "correct_text": null,
+    "student_answer_text": "not displayed",
+    "points": "1 / 1 point",
+    "earned": 1,
+    "possible": 1,
+    "feedback": null,
+    "source_url": "https://canvas.emory.edu/courses/165062/assignments/1305729",
+    "notes": "Response not displayed by instructor setting in results view; correct answer not displayed."
+  },
+  {
+    "quiz": "Module-11-Under-and-Overnutrition",
+    "q": 9,
+    "stem": "Which correctly describes One Health?",
+    "choices": [
+      "A collaborative, interdisciplinary approach that recognizes the interconnectedness of human, animal, and environmental health",
+      "About looking at the world together and considering different perspectives on shared global issues",
+      "A distinction between individual people and broader global outcomes that influence society",
+      "The study of animal health, disease prevention, and veterinary care in domestic and wild species"
+    ],
+    "student_answer_index": null,
+    "correct_index": null,
+    "correct_text": null,
+    "student_answer_text": "not displayed",
+    "points": "1 / 1 point",
+    "earned": 1,
+    "possible": 1,
+    "feedback": null,
+    "source_url": "https://canvas.emory.edu/courses/165062/assignments/1305729",
+    "notes": "Response not displayed by instructor setting in results view; correct answer not displayed."
+  },
+  {
+    "quiz": "Module-11-Under-and-Overnutrition",
+    "q": 10,
+    "stem": "Which of the following are examples of One Health in action? (Select all that apply.)",
+    "choices": [
+      "A hospital expanding its emergency room to treat more patients.",
+      "A joint program where veterinarians, doctors, and ecologists work together to monitor and prevent zoonotic diseases.",
+      "A campaign encouraging people to exercise more and eat healthier foods.",
+      "A government subsidy to increase meat production for export."
+    ],
+    "student_answer_index": null,
+    "correct_index": null,
+    "correct_text": null,
+    "student_answer_text": "not displayed",
+    "points": "1 / 1 point",
+    "earned": 1,
+    "possible": 1,
+    "feedback": null,
+    "source_url": "https://canvas.emory.edu/courses/165062/assignments/1305729",
+    "notes": "Response not displayed by instructor setting in results view; correct answer not displayed."
+  },
+  {
+    "quiz": "Module-10-Gender-Equity",
+    "q": 1,
+    "stem": "Women are more vulnerable to the negative effects of sex due to (select all that apply)",
+    "choices": [
+      "Biological Reasons",
+      "Cultural stereotypes",
+      "Interpersonal violence",
+      "Clinical reasons"
+    ],
+    "student_answer_index": [
+      0,
+      1,
+      2
+    ],
+    "correct_index": [
+      0,
+      1,
+      2
+    ],
+    "correct_text": "Biological Reasons; Cultural stereotypes; Interpersonal violence",
+    "student_answer_text": "Biological Reasons; Cultural stereotypes; Interpersonal violence",
+    "points": "1 / 1 point",
+    "earned": 1,
+    "possible": 1,
+    "feedback": null,
+    "source_url": "https://canvas.emory.edu/courses/165062/assignments/1305728"
+  },
+  {
+    "quiz": "Module-10-Gender-Equity",
+    "q": 2,
+    "stem": "The primary cause of death in childbirth is related to pre-eclampsia.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "student_answer_index": 1,
+    "correct_index": 1,
+    "correct_text": "False",
+    "student_answer_text": "False",
+    "points": "1 / 1 point",
+    "earned": 1,
+    "possible": 1,
+    "feedback": null,
+    "source_url": "https://canvas.emory.edu/courses/165062/assignments/1305728"
+  },
+  {
+    "quiz": "Module-10-Gender-Equity",
+    "q": 3,
+    "stem": "Which of the following count as a public health issue:",
+    "choices": [
+      "Inter-personal violence",
+      "Disproportionate maternal health outcomes",
+      "Women's mental health issues",
+      "All of the above"
+    ],
+    "student_answer_index": 3,
+    "correct_index": 3,
+    "correct_text": "All of the above",
+    "student_answer_text": "All of the above",
+    "points": "1 / 1 point",
+    "earned": 1,
+    "possible": 1,
+    "feedback": null,
+    "source_url": "https://canvas.emory.edu/courses/165062/assignments/1305728"
+  },
+  {
+    "quiz": "Module-10-Gender-Equity",
+    "q": 4,
+    "stem": "In Guatemala, indigenous women's preference for home birth is honored but resources to facilitate a hospital birth when needed are offered through the safe+natal program.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "student_answer_index": 0,
+    "correct_index": 0,
+    "correct_text": "True",
+    "student_answer_text": "True",
+    "points": "1 / 1 point",
+    "earned": 1,
+    "possible": 1,
+    "feedback": null,
+    "source_url": "https://canvas.emory.edu/courses/165062/assignments/1305728"
+  },
+  {
+    "quiz": "Module-10-Gender-Equity",
+    "q": 5,
+    "stem": "Disparities in Black maternal mortality rates in the U.S. have persisted since the time of slavery due to:",
+    "choices": [
+      "Systemic factors such as racism",
+      "Socioeconomic inequities",
+      "Unequal access to quality healthcare",
+      "All of the above"
+    ],
+    "student_answer_index": 3,
+    "correct_index": 3,
+    "correct_text": "All of the above",
+    "student_answer_text": "All of the above",
+    "points": "1 / 1 point",
+    "earned": 1,
+    "possible": 1,
+    "feedback": null,
+    "source_url": "https://canvas.emory.edu/courses/165062/assignments/1305728"
+  },
+  {
+    "quiz": "Module-10-Gender-Equity",
+    "q": 6,
+    "stem": "Gendered violence intersects with other social determinants to impact women's health",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "student_answer_index": 0,
+    "correct_index": 0,
+    "correct_text": "True",
+    "student_answer_text": "True",
+    "points": "1 / 1 point",
+    "earned": 1,
+    "possible": 1,
+    "feedback": null,
+    "source_url": "https://canvas.emory.edu/courses/165062/assignments/1305728"
+  },
+  {
+    "quiz": "Module-10-Gender-Equity",
+    "q": 7,
+    "stem": "Which of the following is a part of the co-design process?",
+    "choices": [
+      "Problem identification",
+      "Seeking solutions alone"
+    ],
+    "student_answer_index": 0,
+    "correct_index": 0,
+    "correct_text": "Problem identification",
+    "student_answer_text": "Problem identification",
+    "points": "1 / 1 point",
+    "earned": 1,
+    "possible": 1,
+    "feedback": null,
+    "source_url": "https://canvas.emory.edu/courses/165062/assignments/1305728"
+  },
+  {
+    "quiz": "Module-10-Gender-Equity",
+    "q": 8,
+    "stem": "There is a need to consider gendered differences in research",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "student_answer_index": 0,
+    "correct_index": 0,
+    "correct_text": "True",
+    "student_answer_text": "True",
+    "points": "1 / 1 point",
+    "earned": 1,
+    "possible": 1,
+    "feedback": null,
+    "source_url": "https://canvas.emory.edu/courses/165062/assignments/1305728"
+  },
+  {
+    "quiz": "Module-10-Gender-Equity",
+    "q": 9,
+    "stem": "Which of the following do NOT contribute to barriers in women's health?",
+    "choices": [
+      "Not as many funding opportunities",
+      "Not that many women in research",
+      "Under-reporting"
+    ],
+    "student_answer_index": 1,
+    "correct_index": 1,
+    "correct_text": "Not that many women in research",
+    "student_answer_text": "Not that many women in research",
+    "points": "1 / 1 point",
+    "earned": 1,
+    "possible": 1,
+    "feedback": null,
+    "source_url": "https://canvas.emory.edu/courses/165062/assignments/1305728"
+  },
+  {
+    "quiz": "Module-10-Gender-Equity",
+    "q": 10,
+    "stem": "The maternal mortality ratio reflects:",
+    "choices": [
+      "The number of pregnant women in the community.",
+      "The general health of women",
+      "The standard of care for women",
+      "Both the health of women and the standard of care available."
+    ],
+    "student_answer_index": 3,
+    "correct_index": 3,
+    "correct_text": "Both the health of women and the standard of care available.",
+    "student_answer_text": "Both the health of women and the standard of care available.",
+    "points": "1 / 1 point",
+    "earned": 1,
+    "possible": 1,
+    "feedback": null,
+    "source_url": "https://canvas.emory.edu/courses/165062/assignments/1305728"
+  },
+  {
+    "quiz": "Module-9-Health-Intervention-Design",
+    "q": 1,
+    "stem": "In the chapter “Understanding HIV/AIDS in the African Context,” the authors argue that HIV prevention in sub-Saharan Africa should address interconnected factors—including malnutrition, malaria, schistosomiasis, other sexually transmitted infections, poverty, and access to healthcare—rather than focusing on HIV transmission in isolation. Which intervention approach does this best represent?",
+    "choices": [
+      "Preventive intervention",
+      "Therapeutic intervention",
+      "Complex intervention",
+      "Diagnostic intervention"
+    ],
+    "student_answer_index": 2,
+    "correct_index": 2,
+    "correct_text": "Complex intervention",
+    "student_answer_text": "Complex intervention",
+    "points": "1 / 1 point",
+    "earned": 1,
+    "possible": 1,
+    "feedback": null,
+    "source_url": "https://canvas.emory.edu/courses/165062/assignments/1262665"
+  },
+  {
+    "quiz": "Module-9-Health-Intervention-Design",
+    "q": 2,
+    "stem": "Chapter 45, “Riding High on Taru Fever,” describes the radio drama Taru, which was designed to influence attitudes and behaviors related to gender equality, reproductive health, and social development. What type of intervention does this represent?",
+    "choices": [
+      "Health education/behavior change intervention",
+      "Laboratory intervention",
+      "Rehabilitation intervention",
+      "Vaccine intervention"
+    ],
+    "student_answer_index": 0,
+    "correct_index": 0,
+    "correct_text": "Health education/behavior change intervention",
+    "student_answer_text": "Health education/behavior change intervention",
+    "points": "1 / 1 point",
+    "earned": 1,
+    "possible": 1,
+    "feedback": null,
+    "source_url": "https://canvas.emory.edu/courses/165062/assignments/1262665"
+  },
+  {
+    "quiz": "Module-9-Health-Intervention-Design",
+    "q": 3,
+    "stem": "What is the primary purpose of the PRECEDE-PROCEED Model?",
+    "choices": [
+      "A framework that focuses solely on evaluating program outcomes after implementation",
+      "To diagnose and treat individual patients",
+      "To guide the planning, implementation, and evaluation of health intervention",
+      "To measure hospital performance",
+      "To compare pharmaceutical treatments"
+    ],
+    "student_answer_index": 2,
+    "correct_index": 2,
+    "correct_text": "To guide the planning, implementation, and evaluation of health intervention",
+    "student_answer_text": "To guide the planning, implementation, and evaluation of health intervention",
+    "points": "1 / 1 point",
+    "earned": 1,
+    "possible": 1,
+    "feedback": null,
+    "source_url": "https://canvas.emory.edu/courses/165062/assignments/1262665"
+  },
+  {
+    "quiz": "Module-9-Health-Intervention-Design",
+    "q": 4,
+    "stem": "From \"Redefining global health-care delivery\" by Kim and colleagues, which of the following best reflects the authors' recommended approach to global health-care delivery?",
+    "choices": [
+      "Focus on single diseases through separate, stand-alone programs",
+      "Concentrate only on prevention rather than treatment",
+      "Integrate disease-specific care with stronger health systems and local community needs",
+      "Prioritize economic development before investing in health care"
+    ],
+    "student_answer_index": 2,
+    "correct_index": 2,
+    "correct_text": "Integrate disease-specific care with stronger health systems and local community needs",
+    "student_answer_text": "Integrate disease-specific care with stronger health systems and local community needs",
+    "points": "1 / 1 point",
+    "earned": 1,
+    "possible": 1,
+    "feedback": null,
+    "source_url": "https://canvas.emory.edu/courses/165062/assignments/1262665"
+  },
+  {
+    "quiz": "Module-9-Health-Intervention-Design",
+    "q": 5,
+    "stem": "Chapter 43, “Treating Depression Where There Are No Mental Health Professionals,” describes community health workers delivering brief psychological treatments and counseling to people experiencing depression. What type of intervention does this best represent?",
+    "choices": [
+      "Preventive intervention",
+      "Therapeutic intervention",
+      "Complex intervention",
+      "Diagnostic intervention"
+    ],
+    "student_answer_index": 1,
+    "correct_index": 1,
+    "correct_text": "Therapeutic intervention",
+    "student_answer_text": "Therapeutic intervention",
+    "points": "1 / 1 point",
+    "earned": 1,
+    "possible": 1,
+    "feedback": null,
+    "source_url": "https://canvas.emory.edu/courses/165062/assignments/1262665"
+  },
+  {
+    "quiz": "Module-9-Health-Intervention-Design",
+    "q": 6,
+    "stem": "Therapeutic interventions are intended to treat, lessen, or delay the effects of a disease after it has developed.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "student_answer_index": 0,
+    "correct_index": 0,
+    "correct_text": "True",
+    "student_answer_text": "True",
+    "points": "1 / 1 point",
+    "earned": 1,
+    "possible": 1,
+    "feedback": null,
+    "source_url": "https://canvas.emory.edu/courses/165062/assignments/1262665"
+  },
+  {
+    "quiz": "Module-9-Health-Intervention-Design",
+    "q": 7,
+    "stem": "A vaccination program that keeps individuals from developing a disease is best classified as which type of intervention?",
+    "choices": [
+      "Preventive intervention",
+      "Therapeutic intervention",
+      "Complex intervention",
+      "Diagnostic intervention"
+    ],
+    "student_answer_index": 0,
+    "correct_index": 0,
+    "correct_text": "Preventive intervention",
+    "student_answer_text": "Preventive intervention",
+    "points": "1 / 1 point",
+    "earned": 1,
+    "possible": 1,
+    "feedback": null,
+    "source_url": "https://canvas.emory.edu/courses/165062/assignments/1262665"
+  },
+  {
+    "quiz": "Module-9-Health-Intervention-Design",
+    "q": 8,
+    "stem": "The PRECEDE-PROCEED Model can be used to develop interventions for different populations and health-care settings.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "student_answer_index": 0,
+    "correct_index": 0,
+    "correct_text": "True",
+    "student_answer_text": "True",
+    "points": "1 / 1 point",
+    "earned": 1,
+    "possible": 1,
+    "feedback": null,
+    "source_url": "https://canvas.emory.edu/courses/165062/assignments/1262665"
+  },
+  {
+    "quiz": "Module-9-Health-Intervention-Design",
+    "q": 9,
+    "stem": "Chapter 43 (Treating Depression Where There Are No Mental Health Professionals) describes community health workers delivering brief psychological treatments and counseling to people with depression. This is primarily an example of:",
+    "choices": [
+      "Health education/behavior change intervention",
+      "Laboratory intervention",
+      "Rehabilitation intervention",
+      "Vaccine intervention"
+    ],
+    "student_answer_index": 2,
+    "correct_index": 2,
+    "correct_text": "Rehabilitation intervention",
+    "student_answer_text": "Rehabilitation intervention",
+    "points": "1 / 1 pts (regraded)",
+    "earned": 1,
+    "possible": 1,
+    "feedback": null,
+    "source_url": "https://canvas.emory.edu/courses/165062/assignments/1262665",
+    "notes": "Regraded: header shows previous score then regrade score; the regrade score is recorded above. Module 9 correction announcement 2026-11-10 applies to this question."
+  },
+  {
+    "quiz": "Module-9-Health-Intervention-Design",
+    "q": 10,
+    "stem": "The PRECEDE-PROCEED Model emphasizes planning interventions before understanding the characteristics of the target population.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "student_answer_index": 1,
+    "correct_index": 1,
+    "correct_text": "False",
+    "student_answer_text": "False",
+    "points": "1 / 1 point",
+    "earned": 1,
+    "possible": 1,
+    "feedback": null,
+    "source_url": "https://canvas.emory.edu/courses/165062/assignments/1262665"
+  },
+  {
+    "quiz": "Module-7-Global-Health-Ethics",
+    "q": 1,
+    "stem": "Ethics and morals are not the same thing.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "student_answer_index": 0,
+    "correct_index": 0,
+    "correct_text": "True",
+    "student_answer_text": "True",
+    "points": "1 / 1 point",
+    "earned": 1,
+    "possible": 1,
+    "feedback": null,
+    "source_url": "https://canvas.emory.edu/courses/165062/assignments/1305732"
+  },
+  {
+    "quiz": "Module-7-Global-Health-Ethics",
+    "q": 2,
+    "stem": "Like human rights, the beginnings of biomedical research ethics emerged following the atrocities of World War II.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "student_answer_index": 0,
+    "correct_index": 0,
+    "correct_text": "True",
+    "student_answer_text": "True",
+    "points": "1 / 1 point",
+    "earned": 1,
+    "possible": 1,
+    "feedback": null,
+    "source_url": "https://canvas.emory.edu/courses/165062/assignments/1305732"
+  },
+  {
+    "quiz": "Module-7-Global-Health-Ethics",
+    "q": 3,
+    "stem": "The principle of respect for persons means:",
+    "choices": [
+      "Risks and benefits of research must be distributed equitably",
+      "Do no harm - Protect the participant’s well-being",
+      "Choices of autonomous individuals should be respected"
+    ],
+    "student_answer_index": 2,
+    "correct_index": 2,
+    "correct_text": "Choices of autonomous individuals should be respected",
+    "student_answer_text": "Choices of autonomous individuals should be respected",
+    "points": "1 / 1 point",
+    "earned": 1,
+    "possible": 1,
+    "feedback": null,
+    "source_url": "https://canvas.emory.edu/courses/165062/assignments/1305732"
+  },
+  {
+    "quiz": "Module-7-Global-Health-Ethics",
+    "q": 4,
+    "stem": "The principle of justice means:",
+    "choices": [
+      "Do no harm - Protect the participant’s well-being",
+      "Choices of autonomous individuals should be respected",
+      "Risks and benefits of research must be distributed equitably"
+    ],
+    "student_answer_index": 2,
+    "correct_index": 2,
+    "correct_text": "Risks and benefits of research must be distributed equitably",
+    "student_answer_text": "Risks and benefits of research must be distributed equitably",
+    "points": "1 / 1 point",
+    "earned": 1,
+    "possible": 1,
+    "feedback": null,
+    "source_url": "https://canvas.emory.edu/courses/165062/assignments/1305732"
+  },
+  {
+    "quiz": "Module-7-Global-Health-Ethics",
+    "q": 5,
+    "stem": "Global health research should be approved by which of the following:",
+    "choices": [
+      "Individual research participants",
+      "Local review board",
+      "All of these",
+      "Foreign institutional review board",
+      "Local government"
+    ],
+    "student_answer_index": 2,
+    "correct_index": 2,
+    "correct_text": "All of these",
+    "student_answer_text": "All of these",
+    "points": "1 / 1 point",
+    "earned": 1,
+    "possible": 1,
+    "feedback": null,
+    "source_url": "https://canvas.emory.edu/courses/165062/assignments/1305732"
+  },
+  {
+    "quiz": "Module-7-Global-Health-Ethics",
+    "q": 6,
+    "stem": "Our global health ethical principles mean that there is a clear set of ethical guidelines for every challenge that may be encountered in every global health field setting.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "student_answer_index": 1,
+    "correct_index": 1,
+    "correct_text": "False",
+    "student_answer_text": "False",
+    "points": "1 / 1 point",
+    "earned": 1,
+    "possible": 1,
+    "feedback": null,
+    "source_url": "https://canvas.emory.edu/courses/165062/assignments/1305732"
+  },
+  {
+    "quiz": "Module-7-Global-Health-Ethics",
+    "q": 7,
+    "stem": "Structural violence refers to building social systems and structures that promote equality.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "student_answer_index": 1,
+    "correct_index": 1,
+    "correct_text": "False",
+    "student_answer_text": "False",
+    "points": "1 / 1 point",
+    "earned": 1,
+    "possible": 1,
+    "feedback": null,
+    "source_url": "https://canvas.emory.edu/courses/165062/assignments/1305732"
+  },
+  {
+    "quiz": "Module-7-Global-Health-Ethics",
+    "q": 8,
+    "stem": "The principle of beneficence refers to",
+    "choices": [
+      "Researchers should maximize potential benefits and minimize potential harms.",
+      "Researchers should treat all participants equally regardless of background.",
+      "Participants must give informed consent before taking part.",
+      "Researchers must avoid causing harm to participants."
+    ],
+    "student_answer_index": 0,
+    "correct_index": 0,
+    "correct_text": "Researchers should maximize potential benefits and minimize potential harms.",
+    "student_answer_text": "Researchers should maximize potential benefits and minimize potential harms.",
+    "points": "1 / 1 point",
+    "earned": 1,
+    "possible": 1,
+    "feedback": null,
+    "source_url": "https://canvas.emory.edu/courses/165062/assignments/1305732"
+  },
+  {
+    "quiz": "Module-7-Global-Health-Ethics",
+    "q": 9,
+    "stem": "Which of the following would be considered an ethical concern in global health research?",
+    "choices": [
+      "Obtaining approval from both local and international review boards.",
+      "Using local knowledge to design interventions.",
+      "Conducting research without considering power imbalances or cultural contexts.",
+      "Building strong community partnerships."
+    ],
+    "student_answer_index": 2,
+    "correct_index": 2,
+    "correct_text": "Conducting research without considering power imbalances or cultural contexts.",
+    "student_answer_text": "Conducting research without considering power imbalances or cultural contexts.",
+    "points": "1 / 1 point",
+    "earned": 1,
+    "possible": 1,
+    "feedback": null,
+    "source_url": "https://canvas.emory.edu/courses/165062/assignments/1305732"
+  },
+  {
+    "quiz": "Module-7-Global-Health-Ethics",
+    "q": 10,
+    "stem": "There should be laws to regulate the sharing of data, patents, and lifesaving medicines.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "student_answer_index": 0,
+    "correct_index": 0,
+    "correct_text": "True",
+    "student_answer_text": "True",
+    "points": "1 / 1 point",
+    "earned": 1,
+    "possible": 1,
+    "feedback": null,
+    "source_url": "https://canvas.emory.edu/courses/165062/assignments/1305732"
+  },
+  {
+    "quiz": "Module-6-Global-Health-Funding",
+    "q": 1,
+    "stem": "Which of the following is the largest source of funding for global health initiatives?",
+    "choices": [
+      "Multilateral organizations like the World Bank",
+      "Bilateral aid from high-income countries",
+      "Private philanthropic organizations"
+    ],
+    "student_answer_index": 1,
+    "correct_index": 1,
+    "correct_text": "Bilateral aid from high-income countries",
+    "student_answer_text": "Bilateral aid from high-income countries",
+    "points": "1 / 1 point",
+    "earned": 1,
+    "possible": 1,
+    "feedback": null,
+    "source_url": "https://canvas.emory.edu/courses/165062/assignments/1305733"
+  },
+  {
+    "quiz": "Module-6-Global-Health-Funding",
+    "q": 2,
+    "stem": "The phenomenon of trained health staff moving from poor countries to rich ones is called:",
+    "choices": [
+      "Resource allocation",
+      "Personnel management",
+      "A good opportunity",
+      "Brain drain"
+    ],
+    "student_answer_index": 3,
+    "correct_index": 3,
+    "correct_text": "Brain drain",
+    "student_answer_text": "Brain drain",
+    "points": "1 / 1 point",
+    "earned": 1,
+    "possible": 1,
+    "feedback": null,
+    "source_url": "https://canvas.emory.edu/courses/165062/assignments/1305733"
+  },
+  {
+    "quiz": "Module-6-Global-Health-Funding",
+    "q": 3,
+    "stem": "Most global health funding from donors is directed toward specific diseases (vertical programs) rather than strengthening entire health systems.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "student_answer_index": 0,
+    "correct_index": 0,
+    "correct_text": "True",
+    "student_answer_text": "True",
+    "points": "1 / 1 point",
+    "earned": 1,
+    "possible": 1,
+    "feedback": null,
+    "source_url": "https://canvas.emory.edu/courses/165062/assignments/1305733"
+  },
+  {
+    "quiz": "Module-6-Global-Health-Funding",
+    "q": 4,
+    "stem": "Which of the following is a key challenge identified in global health financing?",
+    "choices": [
+      "Too much domestic investment in health in low-income countries",
+      "Over-reliance on long-term, flexible donor funding",
+      "Fragmentation and vertical programming that can weaken national health systems"
+    ],
+    "student_answer_index": 2,
+    "correct_index": 2,
+    "correct_text": "Fragmentation and vertical programming that can weaken national health systems",
+    "student_answer_text": "Fragmentation and vertical programming that can weaken national health systems",
+    "points": "1 / 1 point",
+    "earned": 1,
+    "possible": 1,
+    "feedback": null,
+    "source_url": "https://canvas.emory.edu/courses/165062/assignments/1305733"
+  },
+  {
+    "quiz": "Module-6-Global-Health-Funding",
+    "q": 5,
+    "stem": "Global health donor spending as a proportion of all health spending is increasing.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "student_answer_index": 1,
+    "correct_index": 1,
+    "correct_text": "False",
+    "student_answer_text": "False",
+    "points": "1 / 1 point",
+    "earned": 1,
+    "possible": 1,
+    "feedback": null,
+    "source_url": "https://canvas.emory.edu/courses/165062/assignments/1305733"
+  },
+  {
+    "quiz": "Module-6-Global-Health-Funding",
+    "q": 6,
+    "stem": "In the context of Mozambique, James Pfeiffer contends that the shift toward NGOs in global health over the past 20 years:",
+    "choices": [
+      "Was unique to Mozambique",
+      "Was because donors wanted to give most of their funding directly to governments",
+      "Was politically motivated",
+      "Was based on the view that they can better reach communities, but has led to conflicts across NGO and public sectors"
+    ],
+    "student_answer_index": 3,
+    "correct_index": 3,
+    "correct_text": "Was based on the view that they can better reach communities, but has led to conflicts across NGO and public sectors",
+    "student_answer_text": "Was based on the view that they can better reach communities, but has led to conflicts across NGO and public sectors",
+    "points": "1 / 1 point",
+    "earned": 1,
+    "possible": 1,
+    "feedback": null,
+    "source_url": "https://canvas.emory.edu/courses/165062/assignments/1305733"
+  },
+  {
+    "quiz": "Module-6-Global-Health-Funding",
+    "q": 7,
+    "stem": "Two communities receive the same amount of health funding. One community has significantly higher poverty, disease burden, and barriers to healthcare access. Based on the themes of The Life Equation, which approach would be more equitable?",
+    "choices": [
+      "Maintain equal funding because equal spending automatically produces fair outcomes.",
+      "Allocate funding according to population size without considering differences in health needs.",
+      "Provide additional resources to the community experiencing greater barriers and health needs.",
+      "Reduce funding for both communities to encourage greater individual responsibility."
+    ],
+    "student_answer_index": 2,
+    "correct_index": 2,
+    "correct_text": "Provide additional resources to the community experiencing greater barriers and health needs.",
+    "student_answer_text": "Provide additional resources to the community experiencing greater barriers and health needs.",
+    "points": "1 / 1 point",
+    "earned": 1,
+    "possible": 1,
+    "feedback": null,
+    "source_url": "https://canvas.emory.edu/courses/165062/assignments/1305733"
+  },
+  {
+    "quiz": "Module-6-Global-Health-Funding",
+    "q": 8,
+    "stem": "Out-of-pocket spending by individuals remains a significant source of health financing in many low- and middle-income countries.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "student_answer_index": 0,
+    "correct_index": 0,
+    "correct_text": "True",
+    "student_answer_text": "True",
+    "points": "1 / 1 point",
+    "earned": 1,
+    "possible": 1,
+    "feedback": null,
+    "source_url": "https://canvas.emory.edu/courses/165062/assignments/1305733"
+  },
+  {
+    "quiz": "Module-6-Global-Health-Funding",
+    "q": 9,
+    "stem": "The Global Fund to Fight AIDS, Tuberculosis and Malaria is best described as:",
+    "choices": [
+      "A bilateral aid program",
+      "A multilateral financing mechanism pooling resources from governments, private sector, and civil society",
+      "A private philanthropic organization",
+      "A for-profit health insurance initiative"
+    ],
+    "student_answer_index": 1,
+    "correct_index": 1,
+    "correct_text": "A multilateral financing mechanism pooling resources from governments, private sector, and civil society",
+    "student_answer_text": "A multilateral financing mechanism pooling resources from governments, private sector, and civil society",
+    "points": "1 / 1 point",
+    "earned": 1,
+    "possible": 1,
+    "feedback": null,
+    "source_url": "https://canvas.emory.edu/courses/165062/assignments/1305733"
+  },
+  {
+    "quiz": "Module-6-Global-Health-Funding",
+    "q": 10,
+    "stem": "Which of the following represents a major concern about the sustainability of donor funding in global health?",
+    "choices": [
+      "Most donor funding automatically increases with inflation.",
+      "Recipient countries often have excess reserves to replace donor funds.",
+      "Donor priorities may shift over time, leaving programs underfunded."
+    ],
+    "student_answer_index": 2,
+    "correct_index": 2,
+    "correct_text": "Donor priorities may shift over time, leaving programs underfunded.",
+    "student_answer_text": "Donor priorities may shift over time, leaving programs underfunded.",
+    "points": "1 / 1 point",
+    "earned": 1,
+    "possible": 1,
+    "feedback": null,
+    "source_url": "https://canvas.emory.edu/courses/165062/assignments/1305733"
+  },
+  {
+    "quiz": "Module-5-Human-Right-and-Social-Determinants",
+    "q": 1,
+    "stem": "The social ecological model helps us unpack the levels of impact of the social determinants of health. The levels included from smallest to biggest are:",
+    "choices": [
+      "Individual, interpersonal, organizational, community, health system,",
+      "Individual, family, health system, government",
+      "Individual, family, organizational, ethnicity, policy",
+      "Individual, interpersonal, organizational, community, public policy"
+    ],
+    "student_answer_index": 3,
+    "correct_index": 3,
+    "correct_text": "Individual, interpersonal, organizational, community, public policy",
+    "student_answer_text": "Individual, interpersonal, organizational, community, public policy",
+    "points": "1 / 1 point",
+    "earned": 1,
+    "possible": 1,
+    "feedback": null,
+    "source_url": "https://canvas.emory.edu/courses/165062/assignments/1305731"
+  },
+  {
+    "quiz": "Module-5-Human-Right-and-Social-Determinants",
+    "q": 2,
+    "stem": "Health as a human right was one of the first rights enshrined in the Universal Declaration of Human Rights.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "student_answer_index": 1,
+    "correct_index": 1,
+    "correct_text": "False",
+    "student_answer_text": "False",
+    "points": "1 / 1 point",
+    "earned": 1,
+    "possible": 1,
+    "feedback": null,
+    "source_url": "https://canvas.emory.edu/courses/165062/assignments/1305731"
+  },
+  {
+    "quiz": "Module-5-Human-Right-and-Social-Determinants",
+    "q": 3,
+    "stem": "Social determinants of health refer to:",
+    "choices": [
+      "The right to social health",
+      "Factors impacting healthcare access",
+      "Factors impacting health"
+    ],
+    "student_answer_index": 2,
+    "correct_index": 2,
+    "correct_text": "Factors impacting health",
+    "student_answer_text": "Factors impacting health",
+    "points": "1 / 1 point",
+    "earned": 1,
+    "possible": 1,
+    "feedback": null,
+    "source_url": "https://canvas.emory.edu/courses/165062/assignments/1305731"
+  },
+  {
+    "quiz": "Module-5-Human-Right-and-Social-Determinants",
+    "q": 4,
+    "stem": "How many national constitutions have some guarantee of health as a human right?",
+    "choices": [
+      "2/3 of all countries",
+      "1/4 of all countries",
+      "all countries",
+      "1/3 of all countries"
+    ],
+    "student_answer_index": 0,
+    "correct_index": 0,
+    "correct_text": "2/3 of all countries",
+    "student_answer_text": "2/3 of all countries",
+    "points": "1 / 1 point",
+    "earned": 1,
+    "possible": 1,
+    "feedback": null,
+    "source_url": "https://canvas.emory.edu/courses/165062/assignments/1305731"
+  },
+  {
+    "quiz": "Module-5-Human-Right-and-Social-Determinants",
+    "q": 5,
+    "stem": "The right to health is defined by a fundamental human right that guarantees every individual the highest attainable standard of physical and mental health",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "student_answer_index": 0,
+    "correct_index": 0,
+    "correct_text": "True",
+    "student_answer_text": "True",
+    "points": "1 / 1 point",
+    "earned": 1,
+    "possible": 1,
+    "feedback": null,
+    "source_url": "https://canvas.emory.edu/courses/165062/assignments/1305731"
+  },
+  {
+    "quiz": "Module-5-Human-Right-and-Social-Determinants",
+    "q": 6,
+    "stem": "In their original article defining social determinants of health, Wilkinson and Marmot include:",
+    "choices": [
+      "Longevity",
+      "Exercise",
+      "Stress",
+      "Diet"
+    ],
+    "student_answer_index": 2,
+    "correct_index": 2,
+    "correct_text": "Stress",
+    "student_answer_text": "Stress",
+    "points": "1 / 1 point",
+    "earned": 1,
+    "possible": 1,
+    "feedback": null,
+    "source_url": "https://canvas.emory.edu/courses/165062/assignments/1305731"
+  },
+  {
+    "quiz": "Module-5-Human-Right-and-Social-Determinants",
+    "q": 7,
+    "stem": "The socioeconomic gradient means that someone in a rich country will have better health than someone in a poor country.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "student_answer_index": 1,
+    "correct_index": 1,
+    "correct_text": "False",
+    "student_answer_text": "False",
+    "points": "1 / 1 point",
+    "earned": 1,
+    "possible": 1,
+    "feedback": null,
+    "source_url": "https://canvas.emory.edu/courses/165062/assignments/1305731"
+  },
+  {
+    "quiz": "Module-5-Human-Right-and-Social-Determinants",
+    "q": 8,
+    "stem": "Race can be considered a social construct",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "student_answer_index": 0,
+    "correct_index": 0,
+    "correct_text": "True",
+    "student_answer_text": "True",
+    "points": "1 / 1 point",
+    "earned": 1,
+    "possible": 1,
+    "feedback": null,
+    "source_url": "https://canvas.emory.edu/courses/165062/assignments/1305731"
+  },
+  {
+    "quiz": "Module-5-Human-Right-and-Social-Determinants",
+    "q": 9,
+    "stem": "Households that have seasonal income can have worse health than households with year-round income.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "student_answer_index": 0,
+    "correct_index": 0,
+    "correct_text": "True",
+    "student_answer_text": "True",
+    "points": "1 / 1 point",
+    "earned": 1,
+    "possible": 1,
+    "feedback": null,
+    "source_url": "https://canvas.emory.edu/courses/165062/assignments/1305731"
+  },
+  {
+    "quiz": "Module-5-Human-Right-and-Social-Determinants",
+    "q": 10,
+    "stem": "The Universal Declaration of Human Rights is *universal* because it was equally drafted by people from the Global North and people from the Global South.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "student_answer_index": 1,
+    "correct_index": 1,
+    "correct_text": "False",
+    "student_answer_text": "False",
+    "points": "1 / 1 point",
+    "earned": 1,
+    "possible": 1,
+    "feedback": "It is *universal* because it applies to everyone everywhere. Source: WHO. 25‎ questions and answers on health and human rights. 2002. 94feec00-479f-4e5d-9b76-d344dc604400 Object.assign( ENV, {} ) //<![CDATA[ (window.deferredBundles || (window.deferredBundles = [])).push('usage_metrics'); (window.bundles || (window.bundles = [])).push('inst_fs_service_worker'); //]]>",
+    "source_url": "https://canvas.emory.edu/courses/165062/assignments/1305731"
+  },
+  {
+    "quiz": "Module-4-Epidemiology-Basics",
+    "q": 1,
+    "stem": "The three leading causes of death globally are:",
+    "choices": [
+      "Heart disease, stroke, chronic obstructive pulmonary disease",
+      "Diabetes, cancer, road traffic accidents",
+      "Cancer, HIV, COVID-19",
+      "Communicable diseases, non-communicable diseases, injuries",
+      "Neonatal conditions, lower respiratory infections, heart disease"
+    ],
+    "student_answer_index": 0,
+    "correct_index": 0,
+    "correct_text": "Heart disease, stroke, chronic obstructive pulmonary disease",
+    "student_answer_text": "Heart disease, stroke, chronic obstructive pulmonary disease",
+    "points": "1 / 1 point",
+    "earned": 1,
+    "possible": 1,
+    "feedback": "Answer: heart disease, stroke, chronic obstructive pulmonary disease.",
+    "source_url": "https://canvas.emory.edu/courses/165062/assignments/1262660"
+  },
+  {
+    "quiz": "Module-4-Epidemiology-Basics",
+    "q": 2,
+    "stem": "What is the purpose of epidemiology?",
+    "choices": [
+      "To develop new medications and vaccines in laboratories.",
+      "To study the distribution, determinants and control of diseases in populations.",
+      "To diagnose and treat diseases in individual patients.",
+      "To provide emergency medical care during disease outbreaks."
+    ],
+    "student_answer_index": 1,
+    "correct_index": 1,
+    "correct_text": "To study the distribution, determinants and control of diseases in populations.",
+    "student_answer_text": "To study the distribution, determinants and control of diseases in populations.",
+    "points": "1 / 1 point",
+    "earned": 1,
+    "possible": 1,
+    "feedback": "Answer: To study the distribution, determinants and control of diseases in populations.",
+    "source_url": "https://canvas.emory.edu/courses/165062/assignments/1262660"
+  },
+  {
+    "quiz": "Module-4-Epidemiology-Basics",
+    "q": 3,
+    "stem": "What are common measures of association? (Choose all that apply)",
+    "choices": [
+      "Prevalence",
+      "Risk ratio",
+      "Incidence",
+      "Time",
+      "None of the above",
+      "Odds ratio"
+    ],
+    "student_answer_index": [
+      1,
+      5
+    ],
+    "correct_index": [
+      1,
+      5
+    ],
+    "correct_text": "Risk ratio; Odds ratio",
+    "student_answer_text": "Risk ratio; Odds ratio",
+    "points": "1 / 1 point",
+    "earned": 1,
+    "possible": 1,
+    "feedback": "Answer: odds ratio and risk ratio.",
+    "source_url": "https://canvas.emory.edu/courses/165062/assignments/1262660"
+  },
+  {
+    "quiz": "Module-4-Epidemiology-Basics",
+    "q": 4,
+    "stem": "Noncommunicable diseases are a leading cause of death globally.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "student_answer_index": 0,
+    "correct_index": 0,
+    "correct_text": "True",
+    "student_answer_text": "True",
+    "points": "1 / 1 point",
+    "earned": 1,
+    "possible": 1,
+    "feedback": null,
+    "source_url": "https://canvas.emory.edu/courses/165062/assignments/1262660"
+  },
+  {
+    "quiz": "Module-4-Epidemiology-Basics",
+    "q": 5,
+    "stem": "Calculate the relative risk of low birthweight for smoking during pregnancy:",
+    "choices": [
+      "0.12",
+      "0.08",
+      "18.7",
+      "1.9"
+    ],
+    "student_answer_index": 3,
+    "correct_index": 3,
+    "correct_text": "1.9",
+    "student_answer_text": "1.9",
+    "points": "2 / 2 points",
+    "earned": 2,
+    "possible": 2,
+    "feedback": "To calculate the Relative Risk (RR) of low birthweight for mothers who smoked during pregnancy compared with those who did not smoke : Step 1: Set up the 2 × 2 table Low Birth Weight (Yes) Low Birth Weight (No) Total Smoked (Yes) 19 139 158 Smoked (No) 53 789 842 Step 2: Calculate the risk in each group Risk among smokers (exposed): Unexpected text node: '\\text{Risk}_{\\text{smokers}} = \\frac{19}{158}' Unexpected text node: '\\text{Risk}_{\\text{smokers}} = \\frac{19}{158}' <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mtext>Risk</mtext><mtext>smokers</mtext></msub><mo>=</mo><mfrac><mn>19</mn><mn>158</mn></mfrac></mrow>\\text{Risk}_{\\text{smokers}} = \\frac{19}{158}</math> ​ Unexpected text node: '= 0.1203' Unexpected text node: '= 0.1203' <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mo>=</mo><mn>0.1203</mn></mrow>= 0.1203</math> Risk among non-smokers (unexposed): Unexpected text node: '\\text{Risk}_{\\text{non-smokers}} = \\frac{53}{842}' Unexpected text node: '\\text{Risk}_{\\text{non-smokers}} = \\frac{53}{842}' <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><msub><mtext>Risk</mtext><mtext>non-smokers</mtext></msub><mo>=</mo><mfrac><mn>53</mn><mn>842</mn></mfrac></mrow>\\text{Risk}_{\\text{non-smokers}} = \\frac{53}{842}</math> ​ Unexpected text node: '= 0.0629' Unexpected text node: '= 0.0629' <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mo>=</mo><mn>0.0629</mn></mrow>= 0.0629</math> Step 3: Calculate the Relative Risk (RR) Unexpected text node: 'RR = \\frac{\\text{Risk}_{\\text{smokers}}}{\\text{Risk}_{\\text{non-smokers}}}' Unexpected text node: 'RR = \\frac{\\text{Risk}_{\\text{smokers}}}{\\text{Risk}_{\\text{non-smokers}}}' <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mi>R</mi><mi>R</mi><mo>=</mo><mfrac><msub><mtext>Risk</mtext><mtext>smokers</mtext></msub><msub><mtext>Risk</mtext><mtext>non-smokers</mtext></msub></mfrac></mrow>RR = \\frac{\\text{Risk}_{\\text{smokers}}}{\\text{Risk}_{\\text{non-smokers}}}</math> ​ ​ Unexpected text node: 'RR = \\frac{19/158}{53/842}' Unexpected text node: 'RR = \\frac{19/158}{53/842}' <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mi>R</mi><mi>R</mi><mo>=</mo><mfrac><mrow><mn>19</mn><mi mathvariant=\"normal\">/</mi><mn>158</mn></mrow><mrow><mn>53</mn><mi mathvariant=\"normal\">/</mi><mn>842</mn></mrow></mfrac></mrow>RR = \\frac{19/158}{53/842}</math> ​ Unexpected text node: 'RR = \\frac{0.1203}{0.0629}' Unexpected text node: 'RR = \\frac{0.1203}{0.0629}' <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mi>R</mi><mi>R</mi><mo>=</mo><mfrac><mn>0.1203</mn><mn>0.0629</mn></mfrac></mrow>RR = \\frac{0.1203}{0.0629}</math> ​ Unexpected text node: 'RR = 1.91' Unexpected text node: 'RR = 1.91' <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mi>R</mi><mi>R</mi><mo>=</mo><mn>1.91</mn></mrow>RR = 1.91</math> Answer Unexpected text node: '\\boxed{RR = 1.91}' Unexpected text node: '\\boxed{RR = 1.91}' <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><menclose notation=\"box\"><mstyle scriptlevel=\"0\" displaystyle=\"false\"><mstyle scriptlevel=\"0\" displaystyle=\"false\"><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mrow><mi>R</mi><mi>R</mi><mo>=</mo><mn>1.91</mn></mrow></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{RR = 1.91}</math> ​ Interpretation Mothers who smoked during pregnancy had approximately 1.9 times the risk of delivering a low-birthweight infant compared with mothers who did not smoke during pregnancy . Alternatively, smoking during pregnancy was associated with about a 91% higher risk of low birthweight.",
+    "source_url": "https://canvas.emory.edu/courses/165062/assignments/1262660"
+  },
+  {
+    "quiz": "Module-4-Epidemiology-Basics",
+    "q": 6,
+    "stem": "Time, person, and place are the key elements of:",
+    "choices": [
+      "Descriptive epidemiology",
+      "Analytic epidemiology",
+      "Epidemics",
+      "Case-control studies"
+    ],
+    "student_answer_index": 0,
+    "correct_index": 0,
+    "correct_text": "Descriptive epidemiology",
+    "student_answer_text": "Descriptive epidemiology",
+    "points": "1 / 1 point",
+    "earned": 1,
+    "possible": 1,
+    "feedback": null,
+    "source_url": "https://canvas.emory.edu/courses/165062/assignments/1262660"
+  },
+  {
+    "quiz": "Module-4-Epidemiology-Basics",
+    "q": 7,
+    "stem": "In the article \"Counting is Complicated\" based on her work in Nigeria, Adeola Oni-Orisan argues that there is a danger in global health metrics because:",
+    "choices": [
+      "there are not clear data reporting structures.",
+      "they can fail to control for population size.",
+      "different health conditions are defined differently in different places.",
+      "political motivations can encourage inaccurate data reporting."
+    ],
+    "student_answer_index": 3,
+    "correct_index": 3,
+    "correct_text": "political motivations can encourage inaccurate data reporting.",
+    "student_answer_text": "political motivations can encourage inaccurate data reporting.",
+    "points": "1 / 1 point",
+    "earned": 1,
+    "possible": 1,
+    "feedback": null,
+    "source_url": "https://canvas.emory.edu/courses/165062/assignments/1262660"
+  },
+  {
+    "quiz": "Module-4-Epidemiology-Basics",
+    "q": 8,
+    "stem": "A randomized control trial (RCT) is really the only way to prove anything in epidemiology.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "student_answer_index": 1,
+    "correct_index": 1,
+    "correct_text": "False",
+    "student_answer_text": "False",
+    "points": "1 / 1 point",
+    "earned": 1,
+    "possible": 1,
+    "feedback": null,
+    "source_url": "https://canvas.emory.edu/courses/165062/assignments/1262660"
+  },
+  {
+    "quiz": "Module-4-Epidemiology-Basics",
+    "q": 9,
+    "stem": "A measure of health loss in the quality of life is a",
+    "choices": [
+      "relative risk",
+      "disability-adjusted life year (DALY)",
+      "quality-adjusted life year (QALY)",
+      "mortality ratio"
+    ],
+    "student_answer_index": 1,
+    "correct_index": 1,
+    "correct_text": "disability-adjusted life year (DALY)",
+    "student_answer_text": "disability-adjusted life year (DALY)",
+    "points": "1 / 1 point",
+    "earned": 1,
+    "possible": 1,
+    "feedback": null,
+    "source_url": "https://canvas.emory.edu/courses/165062/assignments/1262660"
+  },
+  {
+    "quiz": "Module-3-Global-Health-Agents-and-Agencies",
+    "q": 1,
+    "stem": "Match each term with its correct description.",
+    "choices": [
+      "Mortality -> Death",
+      "Morbidity -> Illness"
+    ],
+    "student_answer_index": null,
+    "correct_index": null,
+    "correct_text": null,
+    "student_answer_text": "All pairs marked correct: Mortality -> Death; Morbidity -> Illness",
+    "points": "1 / 1 point",
+    "earned": 1,
+    "possible": 1,
+    "feedback": null,
+    "source_url": "https://canvas.emory.edu/courses/165062/assignments/1262659",
+    "notes": "Matching: per-row check marks correct, correct."
+  },
+  {
+    "quiz": "Module-3-Global-Health-Agents-and-Agencies",
+    "q": 2,
+    "stem": "The European Euro is the main currency used to compare economies globally.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "student_answer_index": 1,
+    "correct_index": 1,
+    "correct_text": "False",
+    "student_answer_text": "False",
+    "points": "1 / 1 point",
+    "earned": 1,
+    "possible": 1,
+    "feedback": "Answer: False. It is the US Dollar.",
+    "source_url": "https://canvas.emory.edu/courses/165062/assignments/1262659"
+  },
+  {
+    "quiz": "Module-3-Global-Health-Agents-and-Agencies",
+    "q": 3,
+    "stem": "The 17 targets for global improvements for 2015-2030 are known as:",
+    "choices": [
+      "The World Health Organization Budgetary Review",
+      "The Sustainable Development Goals",
+      "The Bilateral Aid Package",
+      "The Millennium Development Goals"
+    ],
+    "student_answer_index": 1,
+    "correct_index": 1,
+    "correct_text": "The Sustainable Development Goals",
+    "student_answer_text": "The Sustainable Development Goals",
+    "points": "1 / 1 point",
+    "earned": 1,
+    "possible": 1,
+    "feedback": null,
+    "source_url": "https://canvas.emory.edu/courses/165062/assignments/1262659"
+  },
+  {
+    "quiz": "Module-3-Global-Health-Agents-and-Agencies",
+    "q": 4,
+    "stem": "Biomedicine is an ethnomedicine",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "student_answer_index": 0,
+    "correct_index": 0,
+    "correct_text": "True",
+    "student_answer_text": "True",
+    "points": "1 / 1 point",
+    "earned": 1,
+    "possible": 1,
+    "feedback": null,
+    "source_url": "https://canvas.emory.edu/courses/165062/assignments/1262659"
+  },
+  {
+    "quiz": "Module-3-Global-Health-Agents-and-Agencies",
+    "q": 5,
+    "stem": "In this model, Germany is an example of a CORE country.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "student_answer_index": 0,
+    "correct_index": 0,
+    "correct_text": "True",
+    "student_answer_text": "True",
+    "points": "1 / 1 point",
+    "earned": 1,
+    "possible": 1,
+    "feedback": null,
+    "source_url": "https://canvas.emory.edu/courses/165062/assignments/1262659"
+  },
+  {
+    "quiz": "Module-3-Global-Health-Agents-and-Agencies",
+    "q": 6,
+    "stem": "Universal Health Coverage seeks to ensure that people can obtain needed health services without suffering financial hardship.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "student_answer_index": 0,
+    "correct_index": 0,
+    "correct_text": "True",
+    "student_answer_text": "True",
+    "points": "1 / 1 point",
+    "earned": 1,
+    "possible": 1,
+    "feedback": null,
+    "source_url": "https://canvas.emory.edu/courses/165062/assignments/1262659"
+  },
+  {
+    "quiz": "Module-3-Global-Health-Agents-and-Agencies",
+    "q": 7,
+    "stem": "The only human disease to be eradicated is:",
+    "choices": [
+      "Bubonic plague",
+      "None",
+      "Polio",
+      "Tuberculosis",
+      "Smallpox"
+    ],
+    "student_answer_index": 4,
+    "correct_index": 4,
+    "correct_text": "Smallpox",
+    "student_answer_text": "Smallpox",
+    "points": "1 / 1 point",
+    "earned": 1,
+    "possible": 1,
+    "feedback": null,
+    "source_url": "https://canvas.emory.edu/courses/165062/assignments/1262659"
+  },
+  {
+    "quiz": "Module-3-Global-Health-Agents-and-Agencies",
+    "q": 8,
+    "stem": "Which of the following was identified as an unacceptable trade-off on the path to Universal Health Coverage?",
+    "choices": [
+      "Prioritizing vulnerable populations",
+      "Expanding coverage for well-off groups before worse-off groups when costs and benefits are similar",
+      "Expanding coverage for high-priority services before low-priority services",
+      "Eliminating out-of-pocket payments for lifesaving services"
+    ],
+    "student_answer_index": 1,
+    "correct_index": 1,
+    "correct_text": "Expanding coverage for well-off groups before worse-off groups when costs and benefits are similar",
+    "student_answer_text": "Expanding coverage for well-off groups before worse-off groups when costs and benefits are similar",
+    "points": "1 / 1 point",
+    "earned": 1,
+    "possible": 1,
+    "feedback": "Answer: Expanding coverage for well-off groups before worse-off groups when costs and benefits are similar.",
+    "source_url": "https://canvas.emory.edu/courses/165062/assignments/1262659"
+  },
+  {
+    "quiz": "Module-3-Global-Health-Agents-and-Agencies",
+    "q": 9,
+    "stem": "Match each WHO health system building block with the correct description.",
+    "choices": [
+      "Service Delivery -> The actual provision of preventive, diagnostic, and treatment services to people.",
+      "Health-care Financing -> Funding mechanisms and financial resources needed to support health services and infrastructure.",
+      "Information and Research -> Collection, analysis, and use of health data, including disease surveillance and research activities.",
+      "Leadership/Governance -> Management, oversight, and policy direction to ensure the health system functions effectively.",
+      "Health Workforce -> Trained personnel such as doctors, nurses, and community health workers who provide care.",
+      "Medical Products and Technologies -> Medicines, vaccines, diagnostic tests, equipment, and the supply chains needed to deliver them."
+    ],
+    "student_answer_index": null,
+    "correct_index": null,
+    "correct_text": null,
+    "student_answer_text": "All pairs marked correct: Service Delivery -> The actual provision of preventive, diagnostic, and treatment services to people.; Health-care Financing -> Funding mechanisms and financial resources needed to support health services and infrastructure.; Information and Research -> Collection, analysis, and use of health data, including disease surveillance and research activities.; Leadership/Governance -> Management, oversight, and policy direction to ensure the health system functions effectively.; Health Workforce -> Trained personnel such as doctors, nurses, and community health workers who provide care.; Medical Products and Technologies -> Medicines, vaccines, diagnostic tests, equipment, and the supply chains needed to deliver them.",
+    "points": "2 / 2 points",
+    "earned": 2,
+    "possible": 2,
+    "feedback": null,
+    "source_url": "https://canvas.emory.edu/courses/165062/assignments/1262659",
+    "notes": "Matching: per-row check marks correct, correct, correct, correct, correct, correct."
+  }
+]

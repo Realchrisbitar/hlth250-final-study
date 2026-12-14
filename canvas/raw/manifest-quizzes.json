@@ -1,0 +1,132 @@
+[
+  {
+    "item": "295891",
+    "title": "Quiz 2: History of Global Health",
+    "status": "ok",
+    "original": null,
+    "text": "canvas/quizzes/Quiz-2-history-of-global-health.md",
+    "reason": "Attempt 1 (only attempt; score 10 of 10) | count matches expected",
+    "captured_questions": 7,
+    "expected_questions": 7
+  },
+  {
+    "item": "296590",
+    "title": "Module 8: WASH Strategies",
+    "status": "ok",
+    "original": null,
+    "text": "canvas/quizzes/Module-8-wash-strategies.md",
+    "reason": "Attempt 1 (only attempt; score 10 of 10) | count matches expected",
+    "captured_questions": 10,
+    "expected_questions": 10
+  },
+  {
+    "item": "1324449",
+    "title": "Module 13 Quiz: Strengthening health systems & sustainability in global health",
+    "status": "partial",
+    "original": null,
+    "text": "canvas/quizzes/Module-13-strengthening-health-systems.md",
+    "reason": "Attempt 1 (score 10 of 10; attempt 2 open but not taken by this capture) | student responses and correct answers hidden by instructor setting for 10 of 10 questions (questions, choices, points captured) | Expected count not exposed by the API for New Quizzes; assignment points_possible = 10.",
+    "captured_questions": 10,
+    "expected_questions": null
+  },
+  {
+    "item": "1305730",
+    "title": "Module 12 Quiz: Program evaluation in global health",
+    "status": "ok",
+    "original": null,
+    "text": "canvas/quizzes/Module-12-program-evaluation.md",
+    "reason": "Attempt 1 | Expected count not exposed by the API for New Quizzes; assignment points_possible = 10.",
+    "captured_questions": 5,
+    "expected_questions": null
+  },
+  {
+    "item": "1305729",
+    "title": "Module 11 Quiz: Interplay of under and overnutrition",
+    "status": "partial",
+    "original": null,
+    "text": "canvas/quizzes/Module-11-under-and-overnutrition.md",
+    "reason": "Attempt 1 | student responses and correct answers hidden by instructor setting for 10 of 10 questions (questions, choices, points captured) | Expected count not exposed by the API for New Quizzes; assignment points_possible = 10.",
+    "captured_questions": 10,
+    "expected_questions": null
+  },
+  {
+    "item": "1305728",
+    "title": "Module 10 Quiz: Gender equity in global health",
+    "status": "ok",
+    "original": null,
+    "text": "canvas/quizzes/Module-10-gender-equity.md",
+    "reason": "Attempt 2 (highest score, kept: 10 of 10). Attempt 1 (9.667 of 10) is in quiz-items notes and the attempt 1 section below. | Expected count not exposed by the API for New Quizzes; assignment points_possible = 10.",
+    "captured_questions": 10,
+    "expected_questions": null
+  },
+  {
+    "item": "1262665",
+    "title": "Module 9 Quiz: Health intervention design",
+    "status": "ok",
+    "original": null,
+    "text": "canvas/quizzes/Module-9-health-intervention-design.md",
+    "reason": "Attempt 1 (only attempt; score 10 of 10 after regrade of question 9) | Expected count not exposed by the API for New Quizzes; assignment points_possible = 10.",
+    "captured_questions": 10,
+    "expected_questions": null
+  },
+  {
+    "item": "1305732",
+    "title": "Module 7 Quiz: Global Health Ethics",
+    "status": "ok",
+    "original": null,
+    "text": "canvas/quizzes/Module-7-global-health-ethics.md",
+    "reason": "Attempt 1 | Expected count not exposed by the API for New Quizzes; assignment points_possible = 10.",
+    "captured_questions": 10,
+    "expected_questions": null
+  },
+  {
+    "item": "1305733",
+    "title": "Module 6 Quiz: Global Health Funding",
+    "status": "ok",
+    "original": null,
+    "text": "canvas/quizzes/Module-6-global-health-funding.md",
+    "reason": "Attempt 1 | Expected count not exposed by the API for New Quizzes; assignment points_possible = 10.",
+    "captured_questions": 10,
+    "expected_questions": null
+  },
+  {
+    "item": "1305731",
+    "title": "Module 5 Quiz: Health as a human right and social determinants of health",
+    "status": "ok",
+    "original": null,
+    "text": "canvas/quizzes/Module-5-human-right-social-determinants.md",
+    "reason": "Attempt 2 (highest score, kept: 10 of 10). Attempt 1 (9 of 10) captured in the attempt 1 section below. | Expected count not exposed by the API for New Quizzes; assignment points_possible = 10.",
+    "captured_questions": 10,
+    "expected_questions": null
+  },
+  {
+    "item": "1262660",
+    "title": "Module 4 Quiz: Epidemiology Basics",
+    "status": "ok",
+    "original": null,
+    "text": "canvas/quizzes/Module-4-epidemiology-basics.md",
+    "reason": "Attempt 1 | Expected count not exposed by the API for New Quizzes; assignment points_possible = 10.",
+    "captured_questions": 9,
+    "expected_questions": null
+  },
+  {
+    "item": "1262659",
+    "title": "Module 3 Quiz: Global health agents and agencies",
+    "status": "ok",
+    "original": null,
+    "text": "canvas/quizzes/Module-3-agents-and-agencies.md",
+    "reason": "Attempt 1 | Expected count not exposed by the API for New Quizzes; assignment points_possible = 9.",
+    "captured_questions": 9,
+    "expected_questions": null
+  },
+  {
+    "item": "1308564",
+    "title": "Midterm exam (assignment 1308564)",
+    "status": "skipped",
+    "original": null,
+    "text": null,
+    "reason": "Midterm is in person; assignment page has no questions and no results view.",
+    "captured_questions": 0,
+    "expected_questions": null
+  }
+]

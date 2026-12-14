@@ -1,0 +1,802 @@
+[
+ {
+  "item": "16128001",
+  "title": null,
+  "status": "failed",
+  "original": null,
+  "text": null,
+  "reason": "Canvas API returned HTTP 403 for this file id (linked from a course page); not available to the student account"
+ },
+ {
+  "item": "16128003",
+  "title": null,
+  "status": "failed",
+  "original": null,
+  "text": null,
+  "reason": "Canvas API returned HTTP 403 for this file id (linked from a course page); not available to the student account"
+ },
+ {
+  "item": "16128083",
+  "title": null,
+  "status": "failed",
+  "original": null,
+  "text": null,
+  "reason": "Canvas API returned HTTP 403 for this file id (linked from a course page); not available to the student account"
+ },
+ {
+  "item": "16128085",
+  "title": null,
+  "status": "failed",
+  "original": null,
+  "text": null,
+  "reason": "Canvas API returned HTTP 403 for this file id (linked from a course page); not available to the student account"
+ },
+ {
+  "item": "16128104",
+  "title": null,
+  "status": "failed",
+  "original": null,
+  "text": null,
+  "reason": "Canvas API returned HTTP 403 for this file id (linked from a course page); not available to the student account"
+ },
+ {
+  "item": "16128114",
+  "title": null,
+  "status": "failed",
+  "original": null,
+  "text": null,
+  "reason": "Canvas API returned HTTP 403 for this file id (linked from a course page); not available to the student account"
+ },
+ {
+  "item": "16128117",
+  "title": null,
+  "status": "failed",
+  "original": null,
+  "text": null,
+  "reason": "Canvas API returned HTTP 403 for this file id (linked from a course page); not available to the student account"
+ },
+ {
+  "item": "16566949",
+  "title": "FGH Module 3 readings.pdf",
+  "status": "ok",
+  "original": "canvas/files/originals/16566949_FGH Module 3 readings.pdf",
+  "text": "canvas/files/text/16566949_FGH Module 3 readings.txt",
+  "reason": "linked from a course page"
+ },
+ {
+  "item": "16566957",
+  "title": "2021 DISASTER HACK Hackathon_flyer_landscape (2).pdf",
+  "status": "ok",
+  "original": "canvas/files/originals/16566957_2021 DISASTER HACK Hackathon_flyer_landscape (2).pdf",
+  "text": "canvas/files/text/16566957_2021 DISASTER HACK Hackathon_flyer_landscape (2).txt",
+  "reason": "course file list"
+ },
+ {
+  "item": "16566960",
+  "title": "Foundations of Global Health (4).png",
+  "status": "ok",
+  "original": "canvas/files/originals/16566960_Foundations of Global Health (4).png",
+  "text": "canvas/files/text/16566960_Foundations of Global Health (4).txt",
+  "reason": "course file list"
+ },
+ {
+  "item": "16566962",
+  "title": "Global Health Nutrition in Peru Flyer_14 Nov 2021.pdf",
+  "status": "ok",
+  "original": "canvas/files/originals/16566962_Global Health Nutrition in Peru Flyer_14 Nov 2021.pdf",
+  "text": "canvas/files/text/16566962_Global Health Nutrition in Peru Flyer_14 Nov 2021.txt",
+  "reason": "course file list"
+ },
+ {
+  "item": "16566969",
+  "title": "SE Model.jpg",
+  "status": "ok",
+  "original": "canvas/files/originals/16566969_SE Model.jpg",
+  "text": "canvas/files/text/16566969_SE Model.txt",
+  "reason": "linked from a course page"
+ },
+ {
+  "item": "16566975",
+  "title": "HLTH 250 Syllabus Fall 2022.pdf",
+  "status": "ok",
+  "original": "canvas/files/originals/16566975_HLTH 250 Syllabus Fall 2022.pdf",
+  "text": "canvas/files/text/16566975_HLTH 250 Syllabus Fall 2022.txt",
+  "reason": "course file list"
+ },
+ {
+  "item": "16566976",
+  "title": "HLTH 250 Syllabus Spring 2021 1.21.21.pdf",
+  "status": "ok",
+  "original": "canvas/files/originals/16566976_HLTH 250 Syllabus Spring 2021 1.21.21.pdf",
+  "text": "canvas/files/text/16566976_HLTH 250 Syllabus Spring 2021 1.21.21.txt",
+  "reason": "course file list"
+ },
+ {
+  "item": "16566977",
+  "title": "HLTH 250 Syllabus Fall 2020.pdf",
+  "status": "ok",
+  "original": "canvas/files/originals/16566977_HLTH 250 Syllabus Fall 2020.pdf",
+  "text": "canvas/files/text/16566977_HLTH 250 Syllabus Fall 2020.txt",
+  "reason": "course file list"
+ },
+ {
+  "item": "16566985",
+  "title": "Social Determinants of Health.png",
+  "status": "ok",
+  "original": "canvas/files/originals/16566985_Social Determinants of Health.png",
+  "text": "canvas/files/text/16566985_Social Determinants of Health.txt",
+  "reason": "linked from a course page"
+ },
+ {
+  "item": "16567013",
+  "title": "Will global health survive its decolonisation.pdf",
+  "status": "ok",
+  "original": "canvas/files/originals/16567013_Will global health survive its decolonisation.pdf",
+  "text": "canvas/files/text/16567013_Will global health survive its decolonisation.txt",
+  "reason": "linked from a course page"
+ },
+ {
+  "item": "16567022",
+  "title": "View icon.png",
+  "status": "ok",
+  "original": "canvas/files/originals/16567022_View icon.png",
+  "text": "canvas/files/text/16567022_View icon.txt",
+  "reason": "linked from a course page"
+ },
+ {
+  "item": "16567026",
+  "title": "Reimagining Global Health, Preface - Paul Farmer.pdf",
+  "status": "ok",
+  "original": "canvas/files/originals/16567026_Reimagining Global Health, Preface - Paul Farmer.pdf",
+  "text": "canvas/files/text/16567026_Reimagining Global Health, Preface - Paul Farmer.txt",
+  "reason": "linked from a course page"
+ },
+ {
+  "item": "16567033",
+  "title": "Redefining global health-care delivery.pdf",
+  "status": "ok",
+  "original": "canvas/files/originals/16567033_Redefining global health-care delivery.pdf",
+  "text": "canvas/files/text/16567033_Redefining global health-care delivery.txt",
+  "reason": "linked from a course page"
+ },
+ {
+  "item": "16567040",
+  "title": "Do icon.png",
+  "status": "ok",
+  "original": "canvas/files/originals/16567040_Do icon.png",
+  "text": "canvas/files/text/16567040_Do icon.txt",
+  "reason": "linked from a course page"
+ },
+ {
+  "item": "16567042",
+  "title": "Foundations of Global Health (4).png",
+  "status": "skipped",
+  "original": "canvas/files/originals/16566960_Foundations of Global Health (4).png",
+  "text": null,
+  "reason": "byte-identical duplicate of 16566960_Foundations of Global Health (4).png"
+ },
+ {
+  "item": "16567043",
+  "title": "Course Requirements (4)-1.png",
+  "status": "ok",
+  "original": "canvas/files/originals/16567043_Course Requirements (4)-1.png",
+  "text": "canvas/files/text/16567043_Course Requirements (4)-1.txt",
+  "reason": "linked from a course page"
+ },
+ {
+  "item": "16567044",
+  "title": "FGH 2-12.pdf",
+  "status": "ok",
+  "original": "canvas/files/originals/16567044_FGH 2-12.pdf",
+  "text": "canvas/files/text/16567044_FGH 2-12.txt",
+  "reason": "linked from a course page"
+ },
+ {
+  "item": "16567046",
+  "title": "Read icon.png",
+  "status": "ok",
+  "original": "canvas/files/originals/16567046_Read icon.png",
+  "text": "canvas/files/text/16567046_Read icon.txt",
+  "reason": "linked from a course page"
+ },
+ {
+  "item": "16567050",
+  "title": "Mukherjee UHC.pdf",
+  "status": "ok",
+  "original": "canvas/files/originals/16567050_Mukherjee UHC.pdf",
+  "text": "canvas/files/text/16567050_Mukherjee UHC.txt",
+  "reason": "linked from a course page"
+ },
+ {
+  "item": "16567053",
+  "title": "HLTH 250 Syllabus Fall 2021.pdf",
+  "status": "ok",
+  "original": "canvas/files/originals/16567053_HLTH 250 Syllabus Fall 2021.pdf",
+  "text": "canvas/files/text/16567053_HLTH 250 Syllabus Fall 2021.txt",
+  "reason": "course file list"
+ },
+ {
+  "item": "16567054",
+  "title": "FGH Module 10.pdf",
+  "status": "ok",
+  "original": "canvas/files/originals/16567054_FGH Module 10.pdf",
+  "text": "canvas/files/text/16567054_FGH Module 10.txt",
+  "reason": "linked from a course page"
+ },
+ {
+  "item": "16567060",
+  "title": "FGH 337-354.pdf",
+  "status": "ok",
+  "original": "canvas/files/originals/16567060_FGH 337-354.pdf",
+  "text": "canvas/files/text/16567060_FGH 337-354.txt",
+  "reason": "linked from a course page"
+ },
+ {
+  "item": "16567066",
+  "title": "2021 GH Photo Contest_flyer-1.pdf",
+  "status": "ok",
+  "original": "canvas/files/originals/16567066_2021 GH Photo Contest_flyer-1.pdf",
+  "text": "canvas/files/text/16567066_2021 GH Photo Contest_flyer-1.txt",
+  "reason": "course file list"
+ },
+ {
+  "item": "16567076",
+  "title": "FGH Module 6.pdf",
+  "status": "ok",
+  "original": "canvas/files/originals/16567076_FGH Module 6.pdf",
+  "text": "canvas/files/text/16567076_FGH Module 6.txt",
+  "reason": "linked from a course page"
+ },
+ {
+  "item": "16567083",
+  "title": "Foundations of Global Health.png",
+  "status": "ok",
+  "original": "canvas/files/originals/16567083_Foundations of Global Health.png",
+  "text": "canvas/files/text/16567083_Foundations of Global Health.txt",
+  "reason": "linked from a course page"
+ },
+ {
+  "item": "16567084",
+  "title": "Cost-effectiveness of HIV Prevention Interventions in Sub-Saharan Africa – Sarkar et al..pdf",
+  "status": "ok",
+  "original": "canvas/files/originals/16567084_Cost-effectiveness of HIV Prevention Interventions in Sub-Saharan Africa – Sarkar et al..pdf",
+  "text": "canvas/files/text/16567084_Cost-effectiveness of HIV Prevention Interventions in Sub-Saharan Africa – Sarkar et al..txt",
+  "reason": "linked from a course page"
+ },
+ {
+  "item": "16567086",
+  "title": "Creation of a globally informed and locally relevant KMC model - Gobezayehu et al..pdf",
+  "status": "ok",
+  "original": "canvas/files/originals/16567086_Creation of a globally informed and locally relevant KMC model - Gobezayehu et al..pdf",
+  "text": "canvas/files/text/16567086_Creation of a globally informed and locally relevant KMC model - Gobezayehu et al..txt",
+  "reason": "linked from a course page"
+ },
+ {
+  "item": "16567087",
+  "title": "HLTH 250 Syllabus Fall 2023.pdf",
+  "status": "ok",
+  "original": "canvas/files/originals/16567087_HLTH 250 Syllabus Fall 2023.pdf",
+  "text": "canvas/files/text/16567087_HLTH 250 Syllabus Fall 2023.txt",
+  "reason": "course file list"
+ },
+ {
+  "item": "16790086",
+  "title": "Market in Chorrillos.jpg",
+  "status": "ok",
+  "original": "canvas/files/originals/16790086_Market in Chorrillos.jpg",
+  "text": "canvas/files/text/16790086_Market in Chorrillos.txt",
+  "reason": "linked from a course page"
+ },
+ {
+  "item": "16790089",
+  "title": "Anthropometry.jpg",
+  "status": "ok",
+  "original": "canvas/files/originals/16790089_Anthropometry.jpg",
+  "text": "canvas/files/text/16790089_Anthropometry.txt",
+  "reason": "linked from a course page"
+ },
+ {
+  "item": "16790090",
+  "title": "Assessing built environment.jpg",
+  "status": "ok",
+  "original": "canvas/files/originals/16790090_Assessing built environment.jpg",
+  "text": "canvas/files/text/16790090_Assessing built environment.txt",
+  "reason": "linked from a course page"
+ },
+ {
+  "item": "16810913",
+  "title": "image-5.png",
+  "status": "ok",
+  "original": "canvas/files/originals/16810913_image-5.png",
+  "text": "canvas/files/text/16810913_image-5.txt",
+  "reason": "linked from a course page"
+ },
+ {
+  "item": "16811183",
+  "title": "image-6.png",
+  "status": "ok",
+  "original": "canvas/files/originals/16811183_image-6.png",
+  "text": "canvas/files/text/16811183_image-6.txt",
+  "reason": "linked from a course page"
+ },
+ {
+  "item": "16811310",
+  "title": "image-7.png",
+  "status": "ok",
+  "original": "canvas/files/originals/16811310_image-7.png",
+  "text": "canvas/files/text/16811310_image-7.txt",
+  "reason": "linked from a course page"
+ },
+ {
+  "item": "16811355",
+  "title": "image-788d9d7e-b4a0-4ed7-8e0d-fe0eb7c458bc.png",
+  "status": "ok",
+  "original": "canvas/files/originals/16811355_image-788d9d7e-b4a0-4ed7-8e0d-fe0eb7c458bc.png",
+  "text": "canvas/files/text/16811355_image-788d9d7e-b4a0-4ed7-8e0d-fe0eb7c458bc.txt",
+  "reason": "linked from a course page"
+ },
+ {
+  "item": "16816190",
+  "title": "IMG_4743.jpg",
+  "status": "ok",
+  "original": "canvas/files/originals/16816190_IMG_4743.jpg",
+  "text": "canvas/files/text/16816190_IMG_4743.txt",
+  "reason": "linked from a course page"
+ },
+ {
+  "item": "16816191",
+  "title": "IMG_4750.jpg",
+  "status": "ok",
+  "original": "canvas/files/originals/16816191_IMG_4750.jpg",
+  "text": "canvas/files/text/16816191_IMG_4750.txt",
+  "reason": "linked from a course page"
+ },
+ {
+  "item": "16816274",
+  "title": "IMG_4751.jpg",
+  "status": "ok",
+  "original": "canvas/files/originals/16816274_IMG_4751.jpg",
+  "text": "canvas/files/text/16816274_IMG_4751.txt",
+  "reason": "linked from a course page"
+ },
+ {
+  "item": "16816294",
+  "title": "IMG_4753-1.jpg",
+  "status": "ok",
+  "original": "canvas/files/originals/16816294_IMG_4753-1.jpg",
+  "text": "canvas/files/text/16816294_IMG_4753-1.txt",
+  "reason": "linked from a course page"
+ },
+ {
+  "item": "16830195",
+  "title": "headshot.jpg",
+  "status": "ok",
+  "original": "canvas/files/originals/16830195_headshot.jpg",
+  "text": "canvas/files/text/16830195_headshot.txt",
+  "reason": "linked from a course page"
+ },
+ {
+  "item": "16833905",
+  "title": "2E951BBF-98A4-41ED-9385-568976130E37.jpeg",
+  "status": "ok",
+  "original": "canvas/files/originals/16833905_2E951BBF-98A4-41ED-9385-568976130E37.jpeg",
+  "text": "canvas/files/text/16833905_2E951BBF-98A4-41ED-9385-568976130E37.txt",
+  "reason": "linked from a course page"
+ },
+ {
+  "item": "16834196",
+  "title": "copy_EA384BE3-1B69-4FF4-A2DB-086F3DCB4CE3.jpg",
+  "status": "ok",
+  "original": "canvas/files/originals/16834196_copy_EA384BE3-1B69-4FF4-A2DB-086F3DCB4CE3.jpg",
+  "text": "canvas/files/text/16834196_copy_EA384BE3-1B69-4FF4-A2DB-086F3DCB4CE3.txt",
+  "reason": "linked from a course page"
+ },
+ {
+  "item": "16834201",
+  "title": "IMG_1271-1.JPG",
+  "status": "ok",
+  "original": "canvas/files/originals/16834201_IMG_1271-1.JPG",
+  "text": "canvas/files/text/16834201_IMG_1271-1.txt",
+  "reason": "linked from a course page"
+ },
+ {
+  "item": "16834206",
+  "title": "IMG_8067.jpg",
+  "status": "ok",
+  "original": "canvas/files/originals/16834206_IMG_8067.jpg",
+  "text": "canvas/files/text/16834206_IMG_8067.txt",
+  "reason": "linked from a course page"
+ },
+ {
+  "item": "16834210",
+  "title": "IMG_4541.jpg",
+  "status": "ok",
+  "original": "canvas/files/originals/16834210_IMG_4541.jpg",
+  "text": "canvas/files/text/16834210_IMG_4541.txt",
+  "reason": "linked from a course page"
+ },
+ {
+  "item": "16834214",
+  "title": "IMG_7556 2.JPG",
+  "status": "ok",
+  "original": "canvas/files/originals/16834214_IMG_7556 2.JPG",
+  "text": "canvas/files/text/16834214_IMG_7556 2.txt",
+  "reason": "linked from a course page"
+ },
+ {
+  "item": "16834223",
+  "title": "IMG_0072.jpg",
+  "status": "ok",
+  "original": "canvas/files/originals/16834223_IMG_0072.jpg",
+  "text": "canvas/files/text/16834223_IMG_0072.txt",
+  "reason": "linked from a course page"
+ },
+ {
+  "item": "16834228",
+  "title": "IMG_2489 3.JPG",
+  "status": "ok",
+  "original": "canvas/files/originals/16834228_IMG_2489 3.JPG",
+  "text": "canvas/files/text/16834228_IMG_2489 3.txt",
+  "reason": "linked from a course page"
+ },
+ {
+  "item": "16834233",
+  "title": "IMG_2144-1.JPG",
+  "status": "ok",
+  "original": "canvas/files/originals/16834233_IMG_2144-1.JPG",
+  "text": "canvas/files/text/16834233_IMG_2144-1.txt",
+  "reason": "linked from a course page"
+ },
+ {
+  "item": "16834237",
+  "title": "IMG_8796.jpg",
+  "status": "ok",
+  "original": "canvas/files/originals/16834237_IMG_8796.jpg",
+  "text": "canvas/files/text/16834237_IMG_8796.txt",
+  "reason": "linked from a course page"
+ },
+ {
+  "item": "16834247",
+  "title": "IMG_8579.jpg",
+  "status": "ok",
+  "original": "canvas/files/originals/16834247_IMG_8579.jpg",
+  "text": "canvas/files/text/16834247_IMG_8579.txt",
+  "reason": "linked from a course page"
+ },
+ {
+  "item": "16836458",
+  "title": "Headshot (3)-3.png",
+  "status": "ok",
+  "original": "canvas/files/originals/16836458_Headshot (3)-3.png",
+  "text": "canvas/files/text/16836458_Headshot (3)-3.txt",
+  "reason": "linked from a course page"
+ },
+ {
+  "item": "16836972",
+  "title": "UNICEF photo of smiling children pointing.jpg",
+  "status": "ok",
+  "original": "canvas/files/originals/16836972_UNICEF photo of smiling children pointing.jpg",
+  "text": "canvas/files/text/16836972_UNICEF photo of smiling children pointing.txt",
+  "reason": "course file list"
+ },
+ {
+  "item": "16844372",
+  "title": "Foundations of Global Health_Syllabus_Fall 2026-1.pdf",
+  "status": "ok",
+  "original": "canvas/files/originals/16844372_Foundations of Global Health_Syllabus_Fall 2026-1.pdf",
+  "text": "canvas/files/text/16844372_Foundations of Global Health_Syllabus_Fall 2026-1.txt",
+  "reason": "linked from a course page"
+ },
+ {
+  "item": "16879094",
+  "title": "KFF 2026_fact-sheet-the-trump-administrations-foreign-aid-review-reorganization-of-us-global-health-programs.pdf",
+  "status": "ok",
+  "original": "canvas/files/originals/16879094_KFF 2026_fact-sheet-the-trump-administrations-foreign-aid-review-reorganization-of-us-global-health-programs.pdf",
+  "text": "canvas/files/text/16879094_KFF 2026_fact-sheet-the-trump-administrations-foreign-aid-review-reorganization-of-us-global-health-programs.txt",
+  "reason": "linked from a course page"
+ },
+ {
+  "item": "16899668",
+  "title": "View icon-1.png",
+  "status": "skipped",
+  "original": "canvas/files/originals/16567022_View icon.png",
+  "text": null,
+  "reason": "byte-identical duplicate of 16567022_View icon.png"
+ },
+ {
+  "item": "16899669",
+  "title": "Read icon-1.png",
+  "status": "skipped",
+  "original": "canvas/files/originals/16567046_Read icon.png",
+  "text": null,
+  "reason": "byte-identical duplicate of 16567046_Read icon.png"
+ },
+ {
+  "item": "16899670",
+  "title": "Do icon-1.png",
+  "status": "skipped",
+  "original": "canvas/files/originals/16567040_Do icon.png",
+  "text": null,
+  "reason": "byte-identical duplicate of 16567040_Do icon.png"
+ },
+ {
+  "item": "16901075",
+  "title": "Epi of Compassion - Addiss et al.-1.pdf",
+  "status": "ok",
+  "original": "canvas/files/originals/16901075_Epi of Compassion - Addiss et al.-1.pdf",
+  "text": "canvas/files/text/16901075_Epi of Compassion - Addiss et al.-1.txt",
+  "reason": "linked from a course page"
+ },
+ {
+  "item": "16901076",
+  "title": "Nonsense in Global Health - BMJ 2022-1.pdf",
+  "status": "ok",
+  "original": "canvas/files/originals/16901076_Nonsense in Global Health - BMJ 2022-1.pdf",
+  "text": "canvas/files/text/16901076_Nonsense in Global Health - BMJ 2022-1.txt",
+  "reason": "linked from a course page"
+ },
+ {
+  "item": "16901083",
+  "title": "Building an evidence base for stakeholder engagement - J. Lavery-3-1.pdf",
+  "status": "ok",
+  "original": "canvas/files/originals/16901083_Building an evidence base for stakeholder engagement - J. Lavery-3-1.pdf",
+  "text": "canvas/files/text/16901083_Building an evidence base for stakeholder engagement - J. Lavery-3-1.txt",
+  "reason": "linked from a course page"
+ },
+ {
+  "item": "16901085",
+  "title": "Modernizing GH Security- Chapter 2 Ethics.pdf",
+  "status": "ok",
+  "original": "canvas/files/originals/16901085_Modernizing GH Security- Chapter 2 Ethics.pdf",
+  "text": "canvas/files/text/16901085_Modernizing GH Security- Chapter 2 Ethics.txt",
+  "reason": "linked from a course page"
+ },
+ {
+  "item": "16901089",
+  "title": "America-First-Global-Health-Strategy-Report.pdf",
+  "status": "ok",
+  "original": "canvas/files/originals/16901089_America-First-Global-Health-Strategy-Report.pdf",
+  "text": "canvas/files/text/16901089_America-First-Global-Health-Strategy-Report.txt",
+  "reason": "linked from a course page"
+ },
+ {
+  "item": "16901092",
+  "title": "Vaccine equity.pdf",
+  "status": "ok",
+  "original": "canvas/files/originals/16901092_Vaccine equity.pdf",
+  "text": "canvas/files/text/16901092_Vaccine equity.txt",
+  "reason": "linked from a course page"
+ },
+ {
+  "item": "16943600",
+  "title": "Dr Dabney Evans biography.pdf",
+  "status": "ok",
+  "original": "canvas/files/originals/16943600_Dr Dabney Evans biography.pdf",
+  "text": "canvas/files/text/16943600_Dr Dabney Evans biography.txt",
+  "reason": "linked from a course page"
+ },
+ {
+  "item": "16962360",
+  "title": "hlth_mod_2_Review_session (1).pdf",
+  "status": "ok",
+  "original": "canvas/files/originals/16962360_hlth_mod_2_Review_session (1).pdf",
+  "text": "canvas/files/text/16962360_hlth_mod_2_Review_session (1).txt",
+  "reason": "course file list"
+ },
+ {
+  "item": "16962374",
+  "title": "Yuriana's Module 1 Midterm Review Recording.mp4",
+  "status": "skipped",
+  "original": null,
+  "text": null,
+  "reason": "video: transcript handled by the media helper (transcripts/media/)"
+ },
+ {
+  "item": "16962382",
+  "title": "Module 4_date_review session_module 3_Cecily.url",
+  "status": "ok",
+  "original": "canvas/files/originals/16962382_Module 4_date_review session_module 3_Cecily.url",
+  "text": "canvas/files/text/16962382_Module 4_date_review session_module 3_Cecily.url.txt",
+  "reason": "course file list"
+ },
+ {
+  "item": "16972268",
+  "title": "SAMJ Benatar Festschrift Research Ethics 2026-1.pdf",
+  "status": "ok",
+  "original": "canvas/files/originals/16972268_SAMJ Benatar Festschrift Research Ethics 2026-1.pdf",
+  "text": "canvas/files/text/16972268_SAMJ Benatar Festschrift Research Ethics 2026-1.txt",
+  "reason": "linked from a course page"
+ },
+ {
+  "item": "16995799",
+  "title": "Follow Along Notes.pdf",
+  "status": "ok",
+  "original": "canvas/files/originals/16995799_Follow Along Notes.pdf",
+  "text": "canvas/files/text/16995799_Follow Along Notes.txt",
+  "reason": "linked from a course page"
+ },
+ {
+  "item": "17004130",
+  "title": "ehp15200.pdf",
+  "status": "ok",
+  "original": "canvas/files/originals/17004130_ehp15200.pdf",
+  "text": "canvas/files/text/17004130_ehp15200.txt",
+  "reason": "linked from a course page"
+ },
+ {
+  "item": "17004424",
+  "title": "Week 8 Reading Guide.pdf",
+  "status": "ok",
+  "original": "canvas/files/originals/17004424_Week 8 Reading Guide.pdf",
+  "text": "canvas/files/text/17004424_Week 8 Reading Guide.txt",
+  "reason": "linked from a course page"
+ },
+ {
+  "item": "17004584",
+  "title": "week 8 Video Guide.pdf",
+  "status": "ok",
+  "original": "canvas/files/originals/17004584_week 8 Video Guide.pdf",
+  "text": "canvas/files/text/17004584_week 8 Video Guide.txt",
+  "reason": "linked from a course page"
+ },
+ {
+  "item": "17005321",
+  "title": "Team Challenge Rubric.pdf",
+  "status": "ok",
+  "original": "canvas/files/originals/17005321_Team Challenge Rubric.pdf",
+  "text": "canvas/files/text/17005321_Team Challenge Rubric.txt",
+  "reason": "course file list"
+ },
+ {
+  "item": "17272440",
+  "title": "image-840fa642-709f-47a2-bdbd-ded412674733.png",
+  "status": "ok",
+  "original": "canvas/files/originals/17272440_image-840fa642-709f-47a2-bdbd-ded412674733.png",
+  "text": "canvas/files/text/17272440_image-840fa642-709f-47a2-bdbd-ded412674733.txt",
+  "reason": "linked from a course page"
+ },
+ {
+  "item": "17304928",
+  "title": "image-d7ffe22a-7d3b-4900-8c9b-db748f2aa4bc.png",
+  "status": "ok",
+  "original": "canvas/files/originals/17304928_image-d7ffe22a-7d3b-4900-8c9b-db748f2aa4bc.png",
+  "text": "canvas/files/text/17304928_image-d7ffe22a-7d3b-4900-8c9b-db748f2aa4bc.txt",
+  "reason": "linked from a course page"
+ },
+ {
+  "item": "17396848",
+  "title": "image-6c775ebd-7edf-439d-a16f-69a54c733059.png",
+  "status": "ok",
+  "original": "canvas/files/originals/17396848_image-6c775ebd-7edf-439d-a16f-69a54c733059.png",
+  "text": "canvas/files/text/17396848_image-6c775ebd-7edf-439d-a16f-69a54c733059.txt",
+  "reason": "linked from a course page"
+ },
+ {
+  "item": "17396850",
+  "title": "image-19b8ef96-3272-4aeb-8a91-f60801ce0031.png",
+  "status": "ok",
+  "original": "canvas/files/originals/17396850_image-19b8ef96-3272-4aeb-8a91-f60801ce0031.png",
+  "text": "canvas/files/text/17396850_image-19b8ef96-3272-4aeb-8a91-f60801ce0031.txt",
+  "reason": "linked from a course page"
+ },
+ {
+  "item": "17462282",
+  "title": "Global Health Expo.png",
+  "status": "ok",
+  "original": "canvas/files/originals/17462282_Global Health Expo.png",
+  "text": "canvas/files/text/17462282_Global Health Expo.txt",
+  "reason": "linked from a course page"
+ },
+ {
+  "item": "17482947",
+  "title": "image-8345b7bf-5a32-4071-9804-cf63b93f029c.png",
+  "status": "ok",
+  "original": "canvas/files/originals/17482947_image-8345b7bf-5a32-4071-9804-cf63b93f029c.png",
+  "text": "canvas/files/text/17482947_image-8345b7bf-5a32-4071-9804-cf63b93f029c.txt",
+  "reason": "linked from a course page"
+ },
+ {
+  "item": "17482948",
+  "title": "image-7a70cb9e-210e-46e7-aa1b-51053adc676a.png",
+  "status": "ok",
+  "original": "canvas/files/originals/17482948_image-7a70cb9e-210e-46e7-aa1b-51053adc676a.png",
+  "text": "canvas/files/text/17482948_image-7a70cb9e-210e-46e7-aa1b-51053adc676a.txt",
+  "reason": "linked from a course page"
+ },
+ {
+  "item": "17557110",
+  "title": "Final Exam Review HLTH 250, Cecily, Fall 2026 (1).pdf",
+  "status": "ok",
+  "original": "canvas/files/originals/17557110_Final Exam Review HLTH 250, Cecily, Fall 2026 (1).pdf",
+  "text": "canvas/files/text/17557110_Final Exam Review HLTH 250, Cecily, Fall 2026 (1).txt",
+  "reason": "course file list"
+ },
+ {
+  "item": "17558874",
+  "title": "HLTH 250-01 FINAL REVIEW.pdf",
+  "status": "ok",
+  "original": "canvas/files/originals/17558874_HLTH 250-01 FINAL REVIEW.pdf",
+  "text": "canvas/files/text/17558874_HLTH 250-01 FINAL REVIEW.txt",
+  "reason": "course file list"
+ },
+ {
+  "item": "17558879",
+  "title": "Module 10 Final Exam Review - Reproductive Health (Binta).pdf",
+  "status": "ok",
+  "original": "canvas/files/originals/17558879_Module 10 Final Exam Review - Reproductive Health (Binta).pdf",
+  "text": "canvas/files/text/17558879_Module 10 Final Exam Review - Reproductive Health (Binta).txt",
+  "reason": "course file list"
+ },
+ {
+  "item": "17558880",
+  "title": "Module 11 review_nutrition, food, climate (Helena).pdf",
+  "status": "ok",
+  "original": "canvas/files/originals/17558880_Module 11 review_nutrition, food, climate (Helena).pdf",
+  "text": "canvas/files/text/17558880_Module 11 review_nutrition, food, climate (Helena).txt",
+  "reason": "course file list"
+ },
+ {
+  "item": "17558884",
+  "title": "Module 13 Final Exam Review Strengthening Health Systems & Sustainability (Binta) ​-2.pdf",
+  "status": "ok",
+  "original": "canvas/files/originals/17558884_Module 13 Final Exam Review Strengthening Health Systems & Sustainability (Binta) -2.pdf",
+  "text": "canvas/files/text/17558884_Module 13 Final Exam Review Strengthening Health Systems & Sustainability (Binta) -2.txt",
+  "reason": "course file list"
+ },
+ {
+  "item": "17558890",
+  "title": "Module 6 Final Exam Review Global Health Finance (Binta).pdf",
+  "status": "ok",
+  "original": "canvas/files/originals/17558890_Module 6 Final Exam Review Global Health Finance (Binta).pdf",
+  "text": "canvas/files/text/17558890_Module 6 Final Exam Review Global Health Finance (Binta).txt",
+  "reason": "course file list"
+ },
+ {
+  "item": "17558905",
+  "title": "Module 6 Final Exam Review Global Health Finance (Binta).pdf",
+  "status": "skipped",
+  "original": "canvas/files/originals/17558890_Module 6 Final Exam Review Global Health Finance (Binta).pdf",
+  "text": null,
+  "reason": "byte-identical duplicate of 17558890_Module 6 Final Exam Review Global Health Finance (Binta).pdf"
+ },
+ {
+  "item": "17558907",
+  "title": "Module 13 Final Exam Review Strengthening Health Systems & Sustainability (Binta) ​-2.pdf",
+  "status": "skipped",
+  "original": "canvas/files/originals/17558884_Module 13 Final Exam Review Strengthening Health Systems & Sustainability (Binta) -2.pdf",
+  "text": null,
+  "reason": "byte-identical duplicate of 17558884_Module 13 Final Exam Review Strengthening Health Systems & Sustainability (Binta) -2.pdf"
+ },
+ {
+  "item": "17558908",
+  "title": "Module 11 review_nutrition, food, climate (Helena).pdf",
+  "status": "skipped",
+  "original": "canvas/files/originals/17558880_Module 11 review_nutrition, food, climate (Helena).pdf",
+  "text": null,
+  "reason": "byte-identical duplicate of 17558880_Module 11 review_nutrition, food, climate (Helena).pdf"
+ },
+ {
+  "item": "17558909",
+  "title": "Module 10 Final Exam Review - Reproductive Health (Binta).pdf",
+  "status": "skipped",
+  "original": "canvas/files/originals/17558879_Module 10 Final Exam Review - Reproductive Health (Binta).pdf",
+  "text": null,
+  "reason": "byte-identical duplicate of 17558879_Module 10 Final Exam Review - Reproductive Health (Binta).pdf"
+ },
+ {
+  "item": "17558910",
+  "title": "HLTH 250-01 FINAL REVIEW.pdf",
+  "status": "skipped",
+  "original": "canvas/files/originals/17558874_HLTH 250-01 FINAL REVIEW.pdf",
+  "text": null,
+  "reason": "byte-identical duplicate of 17558874_HLTH 250-01 FINAL REVIEW.pdf"
+ },
+ {
+  "item": "17558911",
+  "title": "Final Exam Review HLTH 250, Cecily, Fall 2026 (1).pdf",
+  "status": "skipped",
+  "original": "canvas/files/originals/17557110_Final Exam Review HLTH 250, Cecily, Fall 2026 (1).pdf",
+  "text": null,
+  "reason": "byte-identical duplicate of 17557110_Final Exam Review HLTH 250, Cecily, Fall 2026 (1).pdf"
+ }
+]
